@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '3000'
+source-wordcount: '3361'
 ht-degree: 58%
 ---
 # Best Practices für die Campaign-Sicherheit {#ac-security}
@@ -170,9 +170,26 @@ Die Datenschutzverwaltung bezieht sich auf alle Prozesse und Tools, die Ihnen be
 Adobe Campaign bietet Ihnen verschiedene Funktionen zur Datenschutzverwaltung:
 * Einverständnisverwaltung, Datenbeibehaltung und Benutzerrollen. Siehe [Einverständnis, Datenbeibehaltung und Rollen](#consent).
 * Datenschutzanfragen (Recht auf Zugriff und Recht auf Vergessenwerden). Siehe [Datenschutzanfragen](#privacy-requests).
-* Abmeldung (Opt-out) vom Verkauf von personenbezogenen Daten (CCPA-spezifisch).
+* Abmeldung (Opt-out) vom Verkauf von personenbezogenen Daten (CCPA-spezifisch). Siehe [Opt-out aus dem Verkauf personenbezogener Daten (CCPA)](../start/privacy-ccpa.md).
 
-Die wichtigsten Datenschutzfunktionen in Campaign und ein Beispiel der beteiligten Personas werden unter &quot;[&#x200B; und Personas“ &#x200B;](#personal-data).
+Die fünf Hauptfunktionen, die Adobe Campaign bietet, um die Einhaltung von Datenschutzbestimmungen sicherzustellen, sind **Recht auf Zugriff**, **Recht auf Löschen**, **Einverständnisverwaltung** **Datenspeicherung** und **Rights Management**.
+
+![Abbildung der fünf wichtigsten Datenschutzfunktionen von Adobe Campaign: Recht auf Zugriff, Recht auf Löschung, Einverständnisverwaltung, Datenspeicherung und Rechteverwaltung.](assets/privacy-gdpr-use-cases.png)
+
+Die wichtigsten Datenschutzfunktionen in Campaign und ein Beispiel der beteiligten Personas werden unter &quot;[ und Personas“ ](#personal-data).
+
+### Vorschriften zur Datenschutzverwaltung {#privacy-regulations}
+
+Die Funktionen von Adobe Campaign helfen Ihnen bei der Einhaltung der folgenden Verordnungen:
+
+* Die **DSGVO** (Datenschutz-Grundverordnung) ist das Datenschutzgesetz der Europäischen Union (EU), in dem die Anforderungen an den Datenschutz in den Ländern der EU harmonisiert und neu geregelt werden.
+* Der **CCPA** (California Consumer Privacy Act) gibt in Kalifornien ansässigen Personen neue Rechte in Bezug auf ihre personenbezogenen Daten und verpflichtet bestimmte in Kalifornien tätige Unternehmen zur Einhaltung von Datenschutzvorschriften.
+* Der **PDPA** (Personal Data Protection Act) ist das neue Datenschutzgesetz, in dem die Anforderungen an den Datenschutz in Thailand harmonisiert und neu geregelt werden.
+* Der **LGPD** (Lei Geral de Proteção de Dados) gilt für alle Unternehmen, die in Brasilien personenbezogene Daten sammeln oder verarbeiten.
+* **CASL** (Kanadisches Anti-Spam-Gesetz) umfasst alle Nachrichten, die nach oder aus Kanada gesendet werden, jedoch keine Nachrichten, die durch Kanada geleitet werden.
+* Der **VCDPA** (Virginia Consumer Data Protection Act) und **CPA** (Colorado Privacy Act) gelten für alle Unternehmen, die in diesen Bundesstaaten geschäftlich tätig sind oder Personen mit Wohnsitz in diesen Staaten ansprechen.
+
+Alle diese Verordnungen gelten für Adobe Campaign-Kundinnen und -Kunden, die über Daten von betroffenen Personen mit Wohnsitz in den oben genannten Regionen oder Ländern verfügen.
 
 ### Einverständnis, Datenbeibehaltung und Benutzerrollen {#consent}
 
@@ -180,7 +197,28 @@ Zunächst bietet Adobe Campaign wichtige Funktionen, die für den Datenschutz un
 
 * **Einverständnisverwaltung**: Mithilfe der Abonnementverwaltung können Sie die Voreinstellungen Ihrer Empfänger verwalten und erfassen, welche Empfänger sich für welche Art von Abonnements entschieden haben. Weitere Informationen hierzu finden Sie im Abschnitt [Über Abonnements](../../automation/workflow/subscription-services.md).
 * **Datenbeibehaltung**: Alle integrierten standardmäßigen Protokolltabellen in Campaign verfügen über eine vordefinierte Beibehaltungsdauer, die üblicherweise auf maximal sechs Monate begrenzt ist. Mit Workflows können weitere Beibehaltungszeiträume eingerichtet werden. Weitere Informationen hierzu erhalten Sie von den Adobe-Beratern oder technischen Administratoren.
+
+  Im Folgenden finden Sie die standardmäßige Beibehaltungsdauer für Standardtabellen. Die Aufbewahrungskonfiguration wird von den technischen Admins von Adobe während der Implementierung festgelegt, und die Werte können für jede Implementierung je nach Kundenanforderungen variieren.
+
+  * **Konsolidiertes Tracking**: 1 Jahr
+  * **Versandlogs**: 6 Monate
+  * **Trackinglogs**: 1 Jahr
+  * **Gelöschte Sendungen**: 1 Woche
+  * **Importzurückweisungen**: 6 Monate
+  * **Besucherprofile**: 1 Monat
+  * **Angebotsvorschläge**: 1 Jahr
+  * **Ereignisse**: 1 Monat
+  * **Statistiken zur Ereignisverarbeitung**: 1 Jahr
+  * **Ereignisse mit Verlauf**: 1 Jahr
+  * **Ignorierte Pipeline-Ereignisse**: 1 Monat
+  * **Dynamische Berichterstellung**: 13 Monate
+
+  Mit den standardmäßigen Workflow-Funktionen können Sie auch Aufbewahrungsfristen für jede benutzerdefinierte Tabelle einrichten.
 * **Berechtigungs-Management**: Adobe Campaign bietet Ihnen die Möglichkeit, die den unterschiedlichen Campaign-Benutzern zugewiesenen Rechte mithilfe von vordefinierten oder benutzerdefinierten spezifischen Rollen zu verwalten. Damit können Sie festlegen, wer in Ihrem Unternehmen auf unterschiedliche Arten von Daten zugreifen, diese ändern und exportieren kann. Weitere Informationen hierzu finden Sie unter [Über die Zugriffsverwaltung](https://experienceleague.adobe.com/de/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}.
+
+![Abonnementverwaltung: Empfänger melden sich für die Abonnements an, die Sie in Adobe Campaign verwalten.](assets/privacy-consent-management.png)
+
+![Rights Management: Benutzenden werden vorgefertigte oder benutzerdefinierte Rollen zugewiesen, die steuern, wer auf Daten zugreifen, sie ändern oder exportieren kann.](assets/privacy-user-management.png)
 
 ### Datenschutzanfragen {#privacy-requests}
 
@@ -192,7 +230,7 @@ Adobe Campaign bietet zusätzliche Funktionen, mit denen Sie sich als Datenveran
 
 Die Anfragen **Zugriff** und **Löschen** werden unter [Verwalten von Datenschutzanfragen in Campaign](../start/privacy.md) aufgeführt.
 
-Die Implementierungsschritte zum Erstellen dieser Anfragen werden unter [Verwalten von Datenschutzanfragen in Campaign“ &#x200B;](../start/privacy.md).
+Die Implementierungsschritte zum Erstellen dieser Anfragen werden unter [Verwalten von Datenschutzanfragen in Campaign“ ](../start/privacy.md).
 
 ## Tracking-Funktionen {#tracking-capabilities}
 
@@ -292,7 +330,7 @@ Wenn Sie personalisierte Links zu Ihrem Inhalt hinzufügen, achten Sie darauf, d
 
 Sie müssen sicherstellen, dass keine authentifizierten Benutzer mit unzureichender Berechtigung auf die verschlüsselten Passwörter zugreifen können. Dazu können Sie den Zugriff entweder auf Passwortfelder oder auf die gesamte Entität einschränken.
 
-Mit dieser Einschränkung können Sie Passwortfelder entfernen, das externe Konto jedoch für alle Benutzer über die Benutzeroberfläche zugänglich machen. Weitere Informationen finden Sie unter [Anzeige von personenbezogenen Daten &#x200B;](../dev/restrict-pi-view.md).
+Mit dieser Einschränkung können Sie Passwortfelder entfernen, das externe Konto jedoch für alle Benutzer über die Benutzeroberfläche zugänglich machen. Weitere Informationen finden Sie unter [Anzeige von personenbezogenen Daten ](../dev/restrict-pi-view.md).
 
 1. Gehen Sie zu **[!UICONTROL Administration]** > **[!UICONTROL Konfigurieren]** > **[!UICONTROL Datenschemata]**.
 

@@ -33,26 +33,26 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1154'
-ht-degree: 86%
+source-wordcount: '1062'
+ht-degree: 82%
 ---
 # Verwalten von Datenschutzanfragen in Campaign {#privacy}
 
 Je nach Art Ihres Unternehmens und der Gerichtsbarkeit, der es unterliegt, können Ihre Datenoperationen rechtlichen Datenschutzbestimmungen unterliegen. Durch diese Vorschriften erhalten Ihre Kundinnen und Kunden häufig das Recht, den Zugriff auf ihre von Ihnen erfassten Daten anzufordern und die Löschung dieser gespeicherten Daten zu veranlassen. Diese Kundenanfragen in Bezug auf ihre personenbezogenen Daten werden in der gesamten Dokumentation als „Datenschutzanfragen“ bezeichnet.
 
-Adobe bietet Datenverantwortlichen Tools zum Erstellen und Verarbeiten von Datenschutzanfragen für in Campaign gespeicherte Daten. Als Datenverantwortlicher sind Sie außerdem verpflichtet, die Identität der betroffenen Person zu überprüfen, die die Anfrage stellt, und sicherzustellen, dass die dem Anfragenden übermittelten Daten zur betroffenen Person gehören. Weitere Informationen zu personenbezogenen Daten und zu den verschiedenen Entitäten, die Daten verwalten, finden Sie in der [Dokumentation zu Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=de#personal-data){target="_blank"}.
+Adobe bietet Datenverantwortlichen Tools zum Erstellen und Verarbeiten von Datenschutzanfragen für in Campaign gespeicherte Daten. Als Datenverantwortlicher sind Sie außerdem verpflichtet, die Identität der betroffenen Person zu überprüfen, die die Anfrage stellt, und sicherzustellen, dass die dem Anfragenden übermittelten Daten zur betroffenen Person gehören. Erfahren Sie mehr über personenbezogene Daten und die verschiedenen Entitäten, die Daten in verwalten [personenbezogene Daten und Personas](../config/security.md#personal-data).
 
 
 Um Datenschutzanfragen in Campaign zu verwalten, müssen Sie zunächst [einen Namespace definieren](#namespaces). Anschließend können Sie Datenschutzanfragen erstellen und verwalten. Verwenden Sie zum Ausführen von Datenschutzanfragen die Integration **Adobe Privacy Service**. Datenschutzanfragen, die von Privacy Service an alle [!DNL Adobe CX Enterprise]-Lösungen gesendet werden, werden von Campaign automatisch über einen speziellen Workflow verarbeitet. [Weitere Informationen](#create-privacy-request)
 
-Mehr über das **Recht auf Zugriff** und das **Recht auf Vergessenwerden** (Löschanfrage) erfahren Sie in der [Dokumentation zu Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=de#right-access-forgotten){target="_blank"}.
+Erfahren Sie mehr über **Recht auf Zugriff** und das **Recht auf Vergessenwerden** (Löschanfrage) in [Datenschutzanfragen](../config/security.md#privacy-requests).
 
 
 >[!NOTE]
 >
->Diese Funktion ist ab Campaign v8.3 verfügbar. Informationen zum Überprüfen Ihrer Version finden Sie in [&#x200B; Kompatibilitätsmatrix für Campaign v8](compatibility-matrix.md)
+>Diese Funktion ist ab Campaign v8.3 verfügbar. Informationen zum Überprüfen Ihrer Version finden Sie in [ Kompatibilitätsmatrix für Campaign v8](compatibility-matrix.md)
 
 ## Definieren eines Namespace {#namespaces}
 
@@ -178,12 +178,10 @@ Unten finden Sie die verschiedenen Status von Datenschutzanfragen in Adobe Campa
 * **[!UICONTROL Beendet]**: Die Verarbeitung der Anfrage wurde ohne Fehler abgeschlossen.
 * **[!UICONTROL Fehler]**: Workflow ist fehlerhaft. Die Spalte **[!UICONTROL Anfragestatus]** in der Liste der Datenschutzanfragen zeigt den Grund an. Beispielsweise bedeutet **[!UICONTROL Fehlerdaten nicht gefunden]**, dass in der Datenbank keine Empfängerdaten gefunden wurden, die dem **[!UICONTROL Abstimmwert]** der betroffenen Person entsprechen.
 
-**Verwandte Themen in der Dokumentation zu Campaign Classic v7:**
+**Verwandte Themen:**
 
-* [Datenschutz und Einverständniserklärung](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=de){target="_blank"}
+* [Best Practices für die Campaign-Sicherheit](../config/security.md)
 
-* [Erste Schritte mit der Datenschutzverwaltung](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=de){target="_blank"}
+* [Vorschriften zur Datenschutzverwaltung](../config/security.md#privacy-regulations) (DSGVO, CCPA, PDPA und LGPD)
 
-* [Vorschriften zur Datenschutzverwaltung](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-management.html?lang=de#privacy-management-regulations){target="_blank"} (DSGVO, CCPA, PDPA und LGPD)
-
-* [Opt-out vom Verkauf personenbezogener Daten](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-requests/privacy-requests-ccpa.html?lang=de){target="_blank"} (speziell für CCPA)
+* [Opt-out vom Verkauf personenbezogener Daten](privacy-ccpa.md) (speziell für CCPA)

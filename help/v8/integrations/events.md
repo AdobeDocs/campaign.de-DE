@@ -38,10 +38,10 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1224'
-ht-degree: 98%
+source-wordcount: '1210'
+ht-degree: 99%
 ---
 # Konfigurieren von Ereignissen für eine benutzerdefinierte Implementierung {#events}
 
@@ -248,7 +248,7 @@ Die Ereignisse können mit einem einfachen Formular, das auf dem Ereignisschema 
 
 >[!NOTE]
 >
->Der Knoten &quot;Pipeline Event&quot; ist nicht nativ und muss hinzugefügt werden. Außerdem muss in Campaign das zugehörige Formular erstellt werden. Diese Aufgaben sind erfahrenen Benutzern vorbehalten. Weitere Informationen hierzu finden Sie unter [Bearbeiten von Formularen](https://experienceleague.adobe.com/de/docs/campaign-classic/using/configuring-campaign-classic/input-forms/editing-forms){target="_blank"}.
+>Der Knoten &quot;Pipeline Event&quot; ist nicht nativ und muss hinzugefügt werden. Außerdem muss in Campaign das zugehörige Formular erstellt werden. Diese Aufgaben sind erfahrenen Benutzern vorbehalten. Weitere Informationen hierzu finden Sie unter [Formulare bearbeiten](../configuration/editing-forms.md).
 
 ![](assets/triggers_7.png)
 
