@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Implementation
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '489'
-ht-degree: 66%
+source-wordcount: '446'
+ht-degree: 62%
 ---
 # Verbinden von Campaign mit Ihren Lösungen{#gs-ac-connectors}
 
@@ -57,9 +57,9 @@ Campaign v8 kann eine Verbindung zu den folgenden Adobe-Lösungen herstellen. Ge
 
 Sie können Ihre **Audiences** und **Assets** auch über [!DNL CX Enterprise] Lösungen hinweg mit Funktionen zum Freigeben von Assets und Audiences kombinieren.
 
-Weitere Informationen zur **Zielgruppenfreigabe** zwischen Campaign- und [!DNL CX Enterprise]-Lösungen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/audience-sharing/sharing-audiences-with-adobe-experience-cloud.html?lang=de#integrating-with-adobe-experience-cloud){target="_blank"}.
+Weitere Informationen zur **gemeinsamen Nutzung von Audiences** zwischen Campaign- und [!DNL CX Enterprise]-Lösungen finden Sie unter [ von Audiences mit Adobe CX Enterprise-Lösungen ](../start/shared-audiences.md).
 
-Weitere Informationen zur **Asset-Freigabe** zwischen Campaign- und [!DNL CX Enterprise]-Lösungen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/asset-sharing/sharing-assets-with-adobe-experience-cloud.html?lang=de#integrating-with-adobe-experience-cloud){target="_blank"}.
+Weitere Informationen zur **Asset-Freigabe** zwischen Campaign- und [!DNL CX Enterprise]-Lösungen finden Sie unter [Freigeben von Assets für Adobe CX Enterprise](../integrations/sharing-assets-with-adobe-experience-cloud.md).
 
 >[!NOTE]
 >
@@ -91,6 +91,6 @@ Sie haben folgende Möglichkeiten:
 * Posten auf Ihrem X-Konto
 * Neue Kontakte sammeln
 
-Erfahren Sie, wie Sie die X-Integration in [Arbeiten mit Campaign und X (Twitter) einrichten und &#x200B;](../connect/ac-tw.md).
+Erfahren Sie, wie Sie die X-Integration in [Arbeiten mit Campaign und X (Twitter) einrichten und ](../connect/ac-tw.md).
 
 Erfahren Sie in [Nachrichten auf X (Twitter) mit Adobe Campaign](../send/twitter.md), wie Sie X-Posts erstellen und Direktnachrichten an Ihre Follower senden.

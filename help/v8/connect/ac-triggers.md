@@ -27,20 +27,38 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
 workflow-type: tm+mt
-source-wordcount: '141'
-ht-degree: 82%
+source-wordcount: '387'
+ht-degree: 50%
 ---
 # Verwenden von Campaign und Experience Cloud Triggers
 
 >[!NOTE]
 >
->Wenn Sie Managed Cloud Services verwenden, [kontaktieren Sie Adobe](../start/campaign-faq-comprehensive.md#support), um Experience Cloud Triggers in Campaign zu implementieren.
+>Wenn Sie Managed Cloud Services verwenden, [kontaktieren Sie Adobe](../start/campaign-faq-comprehensive.md#support), um Experience Cloud Triggers in Campaign zu implementieren. Diese Funktion ist nicht im Produkt vorkonfiguriert.
 
 Sie können Experience Cloud Triggers verwenden, um Daten mithilfe der Pipeline zwischen Adobe Campaign und Adobe Analytics zu verbinden. Die Pipeline ruft Aktionen oder Auslöser der Benutzer von Ihrer Website ab. Ein Beispiel für einen Trigger ist ein Warenkorbabbruch. Trigger werden in Adobe Campaign verarbeitet, um in nahezu Echtzeit E-Mails zu senden.
 
-Weitere Informationen zu Adobe Campaign und Experience Cloud Triggers finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/experience-triggers/about-triggers.html?lang=de){target="_blank"}.
+Trigger führen Marketing-Aktionen innerhalb eines kurzen Zeitraums nach der Aktion eines Benutzers aus. Die typische Reaktionszeit beträgt weniger als eine Stunde. Trigger ermöglichen agilere Integrationen, da die Konfiguration minimal ist und kein Drittanbieter beteiligt ist. Außerdem unterstützen sie hohes Traffic-Aufkommen, ohne die Leistung von Marketing-Aktivitäten zu beeinträchtigen: Beispielsweise kann die Integration eine Million Trigger pro Stunde verarbeiten.
 
 Entdecken Sie, wie [einen Experience Cloud-Trigger erstellen](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=de){target="_blank"} und kritische Verbraucherverhaltensweisen identifizieren, definieren und überwachen können.
 
+## Trigger-Architektur {#triggers-architecture}
+
+Der Pipeline-Prozess wird immer auf dem Adobe Campaign Marketing-Server ausgeführt. Er stellt eine Verbindung zur Pipeline her, ruft die Ereignisse ab und verarbeitet sie sofort.
+
+![](assets/triggers_2.png)
+
+Der Pipeline-Prozess meldet sich bei Adobe CX Enterprise mit einem Authentifizierungs-Service an und sendet einen privaten Schlüssel. Der Authentifizierungsdienst gibt ein Token zurück. Das Token dient beim Abrufen der Ereignisse zum Authentifizieren.
+
+## Voraussetzungen {#adobe-io-prerequisites}
+
+Bevor Sie mit dieser Implementierung beginnen, stellen Sie sicher, dass Sie über Folgendes verfügen:
+
+* Eine gültige **Organisationskennung**: Die Organisations-ID ist die eindeutige Kennung innerhalb der Adobe CX Enterprise, die zum Beispiel für den Besucher-ID-Service und das IMS Single Sign-On (SSO) verwendet wird. [Weitere Informationen](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=de){target="_blank"}
+* Ein **Entwicklerzugriff** auf Ihre Organisation. Der Systemadministrator der Organisation muss das Verfahren zum **Hinzufügen von Entwicklern zu einem einzelnen Produktprofil** befolgen, das [auf dieser Seite](https://helpx.adobe.com/de/enterprise/using/manage-developers.html){target="_blank"} beschrieben wird. Damit ermöglicht er den Entwicklerzugriff für das `Analytics - {tenantID}` Produktprofil des Adobe Analytics-Produkts, das mit Triggers verbunden ist.
+
+## Implementierungsschritte {#implement}
+
+Um Campaign- und Experience Cloud-Trigger zu implementieren, erstellen Sie ein OAuth-Projekt, fügen Sie seine Anmeldeinformationen in Adobe Campaign hinzu und konfigurieren Sie die Pipeline. Die Konfigurationsschritte werden unter „Konfigurieren [ Pipeline“ ](../integrations/configuring-pipeline.md).
