@@ -43,7 +43,7 @@ ht-degree: 11%
 ---
 # Verwenden einer benutzerdefinierten Empfängertabelle{#gs-ac-custom-recipient}
 
-Adobe Campaign umfasst eine integrierte Profitabelle: **nmsRecipient**. Diese Tabelle beinhaltet eine Reihe vordefinierter Felder und Tabellen, die sich leicht erweitern lassen. Weitere Informationen zu dieser Tabelle finden [ in der integrierten Profiltabelle](datamodel.md#ootb-profiles).
+Adobe Campaign umfasst eine integrierte Profitabelle: **nmsRecipient**. Diese Tabelle beinhaltet eine Reihe vordefinierter Felder und Tabellen, die sich leicht erweitern lassen. Weitere Informationen zu dieser Tabelle finden [&#x200B; in der integrierten Profiltabelle](datamodel.md#ootb-profiles).
 
 Die integrierte Tabellenerweiterung bietet Flexibilität, ermöglicht jedoch nicht das Entfernen einiger nicht verwendeter Felder oder Links. Wenn Ihr Datenmodell deutlich von der in Campaign integrierten Empfängertabellenstruktur abweicht oder Sie über eine große Anzahl von Profilen verfügen, kann daher die Verwendung einer benutzerdefinierten Empfängertabelle sinnvoll sein.  Bei ihrer Implementierung ist allerdings gewisse Vorsicht geboten.
 
@@ -85,11 +85,11 @@ Die Verwendung einer benutzerdefinierten Empfängertabelle weist die folgenden E
   * Zuweisen der **[!UICONTROL nms:BroadLogRcp]** und **[!UICONTROL nms:TrackingLogRcp]**-Schemata zu den vorkonfigurierten **[!UICONTROL nms:Recipientschema]**. Diese beiden Protokolltabellen sollten nicht mit einer zusätzlichen benutzerdefinierten Empfängertabelle verknüpft werden.
   * Definieren von dedizierten benutzerdefinierten Broadlog- und Trackinglog-Schemata für jedes neue benutzerdefinierte Empfängerschema. Dies kann automatisch erfolgen, wenn Sie das Zielgruppen-Mapping einrichten. Siehe [Zielgruppen-Mapping](../configuration/target-mapping.md).
 
-* Sie können die im Produkt angebotenen **[!UICONTROL Services und Abonnements]** nicht verwenden. Der in [ Abschnitt beschriebene Vorgang ](../start/subscriptions.md) daher nicht anwendbar.
+* Sie können die im Produkt angebotenen **[!UICONTROL Services und Abonnements]** nicht verwenden. Der in [&#x200B; Abschnitt beschriebene Vorgang &#x200B;](../start/subscriptions.md) daher nicht anwendbar.
 
 * Die Verknüpfung mit der **[!UICONTROL Besucher]**-Tabelle funktioniert nicht. Um das Modul **[!UICONTROL Social Marketing]** verwenden zu können, müssen Sie den Speicherschritt so konfigurieren, dass er auf die richtige Tabelle verweist. Ebenso müssen Sie bei Verwendung von Verweisfunktionen die standardmäßige Vorlage für die erste Nachrichtenübertragung anpassen.
 
-* Profile können nicht manuell zu einer Liste hinzugefügt werden. Das in [ Abschnitt beschriebene Verfahren ](../audiences/create-audiences.md) daher ohne eine zusätzliche Konfiguration nicht anwendbar.
+* Profile können nicht manuell zu einer Liste hinzugefügt werden. Das in [&#x200B; Abschnitt beschriebene Verfahren &#x200B;](../audiences/create-audiences.md) daher ohne eine zusätzliche Konfiguration nicht anwendbar.
 
   >[!NOTE]
   >

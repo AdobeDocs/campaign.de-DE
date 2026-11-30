@@ -61,4 +61,4 @@ Bevor Sie mit dieser Implementierung beginnen, stellen Sie sicher, dass Sie übe
 
 ## Implementierungsschritte {#implement}
 
-Um Campaign- und Experience Cloud-Trigger zu implementieren, erstellen Sie ein OAuth-Projekt, fügen Sie seine Anmeldeinformationen in Adobe Campaign hinzu und konfigurieren Sie die Pipeline. Die Konfigurationsschritte werden unter „Konfigurieren [ Pipeline“ ](../integrations/configuring-pipeline.md).
+Um Campaign- und Experience Cloud-Trigger zu implementieren, erstellen Sie ein OAuth-Projekt, fügen Sie seine Anmeldeinformationen in Adobe Campaign hinzu und konfigurieren Sie die Pipeline. Die Konfigurationsschritte werden unter „Konfigurieren [&#x200B; Pipeline“ &#x200B;](../integrations/configuring-pipeline.md).

@@ -57,7 +57,7 @@ Campaign v8 kann eine Verbindung zu den folgenden Adobe-Lösungen herstellen. Ge
 
 Sie können Ihre **Audiences** und **Assets** auch über [!DNL CX Enterprise] Lösungen hinweg mit Funktionen zum Freigeben von Assets und Audiences kombinieren.
 
-Weitere Informationen zur **gemeinsamen Nutzung von Audiences** zwischen Campaign- und [!DNL CX Enterprise]-Lösungen finden Sie unter [ von Audiences mit Adobe CX Enterprise-Lösungen ](../start/shared-audiences.md).
+Weitere Informationen zur **gemeinsamen Nutzung von Audiences** zwischen Campaign- und [!DNL CX Enterprise]-Lösungen finden Sie unter [&#x200B; von Audiences mit Adobe CX Enterprise-Lösungen &#x200B;](../start/shared-audiences.md).
 
 Weitere Informationen zur **Asset-Freigabe** zwischen Campaign- und [!DNL CX Enterprise]-Lösungen finden Sie unter [Freigeben von Assets für Adobe CX Enterprise](../integrations/sharing-assets-with-adobe-experience-cloud.md).
 
@@ -91,6 +91,6 @@ Sie haben folgende Möglichkeiten:
 * Posten auf Ihrem X-Konto
 * Neue Kontakte sammeln
 
-Erfahren Sie, wie Sie die X-Integration in [Arbeiten mit Campaign und X (Twitter) einrichten und ](../connect/ac-tw.md).
+Erfahren Sie, wie Sie die X-Integration in [Arbeiten mit Campaign und X (Twitter) einrichten und &#x200B;](../connect/ac-tw.md).
 
 Erfahren Sie in [Nachrichten auf X (Twitter) mit Adobe Campaign](../send/twitter.md), wie Sie X-Posts erstellen und Direktnachrichten an Ihre Follower senden.
