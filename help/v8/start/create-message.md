@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1798'
-ht-degree: 81%
+source-wordcount: '1776'
+ht-degree: 80%
 ---
 # Erstellen Ihres ersten Versands {#create-a-msg}
 
@@ -145,7 +145,7 @@ Um die Versandempfänger auszuwählen, gehen Sie wie folgt vor:
 
      ![Dialogfeld „Target-Element“, in dem Informationen zu Services wie Newsletter für Abonnenten aufgelistet werden](assets/target-service.png)
 
-   * **[!UICONTROL Benutzerfilter]**: Mit dieser Option können Sie auf vorkonfigurierte Filter zugreifen, um sie als Filterkriterien für Profile in der Datenbank zu verwenden. Vorkonfigurierte Filter werden unter [Standardfilter“ &#x200B;](../audiences/create-filters.md#default-filters).
+   * **[!UICONTROL Benutzerfilter]**: Mit dieser Option können Sie auf vorkonfigurierte Filter zugreifen, um sie als Filterkriterien für Profile in der Datenbank zu verwenden. Vorkonfigurierte Filter werden unter [Standardfilter“ ](../audiences/create-filters.md#default-filters).
    * Mit **[!UICONTROL Option Empfänger von diesem Segment]** können Sie Empfänger auswählen, die die definierten Zielgruppenkriterien nicht erfüllen. Um diese Option zu verwenden, aktivieren Sie das entsprechende Kontrollkästchen und wenden Sie dann die Zielgruppenbestimmung an (wie zuvor definiert), um die resultierenden Profile auszuschließen.
 
 1. Geben Sie im Feld **[!UICONTROL Titel]** einen Namen für diese Zielgruppenbestimmung ein. Der Titel entspricht standardmäßig dem Titel der ersten Zielgruppenbestimmung. Bei der Kombination von Filterkriterien wird empfohlen, einen expliziten Namen zu verwenden.
@@ -164,7 +164,7 @@ Sie können Nachrichten an Profile senden, die nicht in der Datenbank, sondern i
 1. Wählen Sie die Datei mit den Empfangenden aus.
 1. Wählen Sie beim Import der Empfänger den Link **[!UICONTROL Dateiformat definieren...]** aus, um die externe Datei auszuwählen und zu konfigurieren.
 
-   Weitere Informationen zum Datenimport finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/de/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}.
+   Weitere Informationen zum Datenimport finden Sie unter [Verwenden der Import- und Exportassistenten](import.md#step-2---source-file-selection).
 
 1. Wählen Sie **[!UICONTROL Beenden]** und konfigurieren Sie Ihren Versand als Standardversand.
 
@@ -209,7 +209,7 @@ Weitere Informationen zu Testversand-Empfängern und zum Versand finden Sie unte
 
 In diesem Video erfahren Sie, wie Sie einer vorhandenen E-Mail Testadressen und Testsendungen hinzufügen und diese ausführen.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447008?captions=ger&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/333404?quality=12)
 
 Weitere Anleitungsvideos zu Campaign Classic finden Sie [hier](https://experienceleague.adobe.com/docs/campaign-classic-learn/tutorials/overview.html?lang=de).
 

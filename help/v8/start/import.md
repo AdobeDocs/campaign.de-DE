@@ -1,6 +1,6 @@
 ---
-title: Erste Schritte mit Profilen
-description: Erste Schritte mit Profilen
+title: Verwenden der Import- und Exportassistenten
+description: Erfahren Sie, wie Sie die Importe und Exporte von Daten in Campaign mit den Import- und Exportassistenten konfigurieren und ausführen.
 feature: Profiles, Data Management
 role: User
 level: Beginner
@@ -29,12 +29,14 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '4826'
-ht-degree: 80%
+source-wordcount: '4877'
+ht-degree: 79%
 ---
-# Daten in Campaign importieren {#ootb-profiles}
+# Verwenden der Import- und Exportassistenten {#ootb-profiles}
+
+Diese Seite ist Teil von [Daten importieren und exportieren](../platform/import-and-export-data.md).
 
 Mit Campaign können Sie der Datenbank Kontakte hinzufügen. Sie können eine Datei laden, mehrere Kontaktaktualisierungen planen und automatisieren, Daten im Internet sammeln oder Profilinformationen direkt in die Empfängertabelle eingeben.
 
@@ -55,7 +57,7 @@ Mit Adobe Campaign können Sie Daten aus einer oder mehreren Dateien im Text-, C
 
 Mit dem Import-Assistenten können Sie einen Import konfigurieren, seine Optionen definieren (z. B. Formatierung) und die Ausführung starten. Es handelt sich dabei um eine Reihe von Bildschirmen, deren Inhalt von der Art des Imports (einfach oder mehrfach) und den Rechten der Benutzerin bzw. des Benutzers abhängt.
 
-Der Import-Assistent wird nach der Erstellung eines neuen Importauftrags angezeigt.
+Der Import-Assistent wird nach der Erstellung eines neuen Importauftrags angezeigt. Weitere Informationen zu bearbeiteten Beispielen finden Sie unter [Beispiele importieren](../platform/import-operations-samples.md).
 
 ![Auftragsliste mit dem Menü Erstellen , das die Optionen Neuer Import und Neuer Export sowie das Dialogfeld Zu importierende Datei des Importassistenten anzeigt.](assets/new-import.png)
 
@@ -331,7 +333,7 @@ Im letzten Schritt des Assistenten wird der Datenimport ausgelöst. Klicken Sie 
 
 ![Ausführungsbildschirm für den Datenimport mit der Schaltfläche Start, Ausführungsprotokollen, Anzahl der verarbeiteten Vorgänge und einer Fortschrittsleiste zu 100 Prozent.](assets/s_ncs_user_import_wizard06_1.png)
 
-Anschließend können Sie die Ausführung des Importauftrages überwachen (siehe [Überwachen der Workflow-Ausführung](../../automation/workflow/monitor-workflow-execution.md)).
+Sie können dann die Ausführung des Importvorgangs überwachen (siehe [Ausführung von Aufträgen überwachen](../platform/monitoring-jobs-execution.md) und [Ausführung von Workflows überwachen](../../automation/workflow/monitor-workflow-execution.md)).
 
 ## Daten exportieren
 
@@ -453,7 +455,7 @@ Klicken Sie auf die Schaltfläche **[!UICONTROL Starten]**, um den Exportprozess
 
 ![Ausführungsbildschirm für den Datenexport mit der Schaltfläche Start, Ausführungsprotokollen und einer Fortschrittsleiste von 100 Prozent.](assets/s_ncs_user_export_wizard08.png)
 
-Anschließend können Sie die Ausführung des Exportvorgangs überwachen.
+Sie können dann die Ausführung des Exportvorgangs überwachen (siehe [Ausführung von Vorgängen überwachen](../platform/monitoring-jobs-execution.md)).
 
 
 ## Erfassen von Profilen über Web-Anwendungen
@@ -466,6 +468,8 @@ Erfahren Sie, wie Sie Web-Formulare in erstellen [Erste Schritte mit Web-Formula
 
 **Verwandte Themen**
 
+* [Best Practices beim Import und Export](../platform/import-export-best-practices.md)
+* [Komprimieren und Verschlüsseln von Dateien](../platform/compress-encrypt-files.md)
 * [Zielgruppen erstellen](audiences.md)
 * [Profile deduplizieren](../../automation/workflow/deduplication-merge.md)
 * [Profildaten anreichern](../../automation/workflow/enrich-data.md)

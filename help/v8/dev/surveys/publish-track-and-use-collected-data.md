@@ -22,16 +22,16 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1198'
-ht-degree: 71%
+source-wordcount: '1200'
+ht-degree: 70%
 ---
 # Erfasste Daten veröffentlichen, tracken und verwenden{#publish-track-and-use-collected-data}
 
 >[!AVAILABILITY]
 >
->Für Campaign-FFDA[Bereitstellungen sind keine Umfragen &#x200B;](../../architecture/enterprise-deployment.md).
+>Für Campaign-FFDA[Bereitstellungen sind keine Umfragen ](../../architecture/enterprise-deployment.md).
 
 
 
@@ -103,7 +103,7 @@ Antworten auf Umfragen können zur späteren Verarbeitung in eine externe Datei 
 
    Um Berichtsdaten zu exportieren, wählen Sie die Schaltfläche **[!UICONTROL Exportieren]** und danach das Exportformat aus.
 
-   Weiterführende Informationen zum Exportieren von Berichtdaten finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}.
+   Weiterführende Informationen zum Exportieren von Berichtdaten finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign-classic/using/reporting/creating-new-reports/about-reports-creation-in-campaign){target="_blank"}.
 
 1. Antworten exportieren
 
@@ -129,7 +129,7 @@ Antworten auf Umfragen können zur späteren Verarbeitung in eine externe Datei 
 
    >[!NOTE]
    >
-   >Datenexporte und die Schritte ihrer Konfiguration werden in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/data/import){target="_blank"} (Dokumentation zu Campaign v8) beschrieben.
+   >Datenexporte und die Schritte ihrer Konfiguration werden in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Dokumentation zu Campaign v8) beschrieben.
 
 ## Die erfassten Daten nutzen {#using-the-collected-data}
 
@@ -175,7 +175,7 @@ Bearbeiten Sie die Aufspaltungsbox, um sie zu konfigurieren:
 
 * Wählen Sie die Schaltfläche **[!UICONTROL Weiter]** aus und beschränken Sie die Anzahl der Datensätze auf fünf.
 
-  ![Schritt zur Begrenzung der Datensatzanzahl mit der Einstellung Maximale Größe auf 5 und der Schaltfläche Beenden &#x200B;](assets/s_ncs_admin_survey_responses_wf_box_9.png)
+  ![Schritt zur Begrenzung der Datensatzanzahl mit der Einstellung Maximale Größe auf 5 und der Schaltfläche Beenden ](assets/s_ncs_admin_survey_responses_wf_box_9.png)
 
 * Wählen Sie **[!UICONTROL Beenden]** aus und starten Sie dann den Workflow neu, um die Zielgruppenbestimmung zu validieren.
 
