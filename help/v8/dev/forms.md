@@ -114,7 +114,7 @@ Das Eingabefeld passt sich automatisch dem gewählten Datentyp an und verwendet 
 
 Standardmäßig wird jedes Feld, je nach Datentyp, einzeilig über den gesamten verfügbaren Platz angezeigt.
 
-Alle Formularattribute sind in der (Campaign[API-Dokumentation) ](https://experienceleague.adobe.com/de/tools/campaign-api){target="_blank"}.
+Alle Formularattribute sind in der (Campaign[API-Dokumentation) &#x200B;](https://experienceleague.adobe.com/de/tools/campaign-api){target="_blank"}.
 
 ## Formatierung {#formatting}
 
