@@ -40,10 +40,10 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 79%
+source-wordcount: '1222'
+ht-degree: 78%
 ---
 # Leitlinien für die Implementierung von Campaign{#gs-implementation}
 
@@ -71,11 +71,11 @@ Adobe Campaign verfügt über Prozesse und Einstellungen, die es Ihnen ermöglic
 
 * **Datenakquise**: Mit Adobe Campaign können Sie Daten, einschließlich persönlicher und vertraulicher Daten, erfassen. Es ist daher unerlässlich, dass Sie das Einverständnis Ihrer Empfängerinnen und Empfängern erhalten und managen.
 
-  Weitere Informationen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=de#data-acquisition){target="_blank"}
+  Weitere Informationen finden Sie unter [Datenakquise](../config/security.md#data-acquisition)
 
 * **Benutzerzustimmung und Datenspeicherung**: Sie müssen die Einwilligungen der jeweiligen Benutzenden einholen, Anmeldemechanismen mit Double-Opt-in einrichten, den Opt-out erleichtern und die Datenspeicherung konfigurieren.
 
-  Weitere Informationen finden Sie in der Dokumentation zum Datenschutz in Campaign Classic v7[&#128279;](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/privacy/privacy-and-recommendations.html?lang=de#consent){target="_blank"}
+  Weitere Informationen finden Sie unter [Einverständnis, Bindung und Rollen](../config/security.md#consent)
 
 * **Datenschutzbestimmungen** Informationen zu Datenschutzanforderungen und deren Auswirkungen auf Ihr Unternehmen [&#x200B; Adobe Campaign finden Sie unter Verwalten von Datenschutzanfragen in &#x200B;](privacy.md)).
 

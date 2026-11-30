@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '1798'
-ht-degree: 81%
+source-wordcount: '1776'
+ht-degree: 80%
 ---
 # Erstellen Ihres ersten Versands {#create-a-msg}
 
@@ -164,7 +164,7 @@ Sie können Nachrichten an Profile senden, die nicht in der Datenbank, sondern i
 1. Wählen Sie die Datei mit den Empfangenden aus.
 1. Wählen Sie beim Import der Empfänger den Link **[!UICONTROL Dateiformat definieren...]** aus, um die externe Datei auszuwählen und zu konfigurieren.
 
-   Weitere Informationen zum Datenimport finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/de/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs#step-2---source-file-selection){target="_blank"}.
+   Weitere Informationen zum Datenimport finden Sie unter [Verwenden der Import- und Exportassistenten](import.md#step-2---source-file-selection).
 
 1. Wählen Sie **[!UICONTROL Beenden]** und konfigurieren Sie Ihren Versand als Standardversand.
 

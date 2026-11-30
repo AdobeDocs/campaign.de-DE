@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '308'
-ht-degree: 78%
+source-wordcount: '291'
+ht-degree: 76%
 ---
 # Importieren von Profilen aus einer Datei{#create-profiles}
 
@@ -63,4 +63,4 @@ Allgemeine Importe werden über das Menü **[!UICONTROL Profile und Zielgruppen 
 
 ![Auftragsliste unter Profile und Zielgruppen mit dem Menü Erstellen, das für „Neuer Import“ und „Neuer Export“ geöffnet ist.](assets/new-import-job.png)
 
-Die Schritte zum Ausführen eines allgemeinen Imports werden in der [Dokumentation zu Campaign Classic v7 &#x200B;](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/about-generic-imports-exports.html?lang=de#getting-started){target="_blank"}.
+Die Schritte zum Ausführen eines allgemeinen Imports werden unter [Verwenden der Import- und Exportassistenten“ &#x200B;](../start/import.md).

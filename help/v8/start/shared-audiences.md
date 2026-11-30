@@ -24,23 +24,25 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: edaf625cfe93558dcbfa8570646633ab1bbf3adc
+source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
 workflow-type: tm+mt
-source-wordcount: '258'
-ht-degree: 82%
+source-wordcount: '349'
+ht-degree: 62%
 ---
 # Audiences für [!DNL Adobe CX Enterprise] Lösungen freigeben{#shared-audiences}
 
 
-Option 1: AEP-Quellen und -Ziele
+>[!CAUTION]
+>
+>Um Zielgruppen für Adobe CX Enterprise-Lösungen freizugeben, müssen Sie das Adobe Identity Management System (IMS) implementieren. [Erfahren Sie mehr über die Verbindung mit einer Adobe ID](connect.md).
 
-Option 2: Adobe Personen/AAM
+Mit Adobe Campaign können Sie Audiences und Segmente für Adobe CX Enterprise-Services freigeben. Dazu sind zwei Optionen verfügbar:
 
-Sie können **Adobe Campaign** mit **People Core Service** oder Adobe Audience Manager integrieren. Anschließend können Sie:
+* **Option 1: Adobe Experience Platform-Quellen und -Ziele.** Senden Sie Adobe Experience Platform-Segmentdaten an Adobe Campaign. Um diese Integration zu implementieren, müssen Sie Ihre Real-Time Customer Data Platform (RTCDP) mit Campaign verbinden. [Weitere Informationen finden Sie in diesem Abschnitt](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=de){target="_blank"}
+* **Option 2: Adobe People Core Service oder Adobe Audience Manager.** Integrieren von **Adobe Campaign** mit **People Core Service** oder Adobe Audience Manager. Anschließend können Sie:
 
-* Importieren Sie freigegebene Audiences/Segmente aus verschiedenen [!DNL CX Enterprise]-Lösungen in Adobe Campaign. Zielgruppen können über Listen in Adobe Campaign importiert werden.
-
-* Exportieren Sie Listen in Form [!DNL CX Enterprise] freigegebenen Audiences. Diese Zielgruppen können in den verschiedenen [!DNL CX Enterprise]-Lösungen verwendet werden, die Sie verwenden. Der Export von Zielgruppen erfolgt innerhalb eines Workflows im Anschluss an eine Zielgruppenbestimmung mithilfe der dedizierten Aktivität **[!UICONTROL Aktualisierung freigegebener Zielgruppen]**.
+  * Importieren Sie freigegebene Audiences/Segmente aus verschiedenen [!DNL CX Enterprise]-Lösungen in Adobe Campaign. Zielgruppen können über Listen in Adobe Campaign importiert werden.
+  * Exportieren Sie Listen in Form [!DNL CX Enterprise] freigegebenen Audiences. Diese Zielgruppen können in den verschiedenen [!DNL CX Enterprise]-Lösungen verwendet werden, die Sie verwenden. Der Export von Zielgruppen erfolgt innerhalb eines Workflows im Anschluss an eine Zielgruppenbestimmung mithilfe der dedizierten Aktivität **[!UICONTROL Aktualisierung freigegebener Zielgruppen]**.
 
 Diese Integration unterstützt zwei Arten von Adobe Experience Cloud-IDs:
 

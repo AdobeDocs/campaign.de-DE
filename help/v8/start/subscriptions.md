@@ -25,10 +25,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8ab3ced33b95f977032d9f0ffccd1dc50c7a59e8
+source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
 workflow-type: tm+mt
-source-wordcount: '587'
-ht-degree: 76%
+source-wordcount: '564'
+ht-degree: 73%
 ---
 # Verwaltung von Abonnements und Abmeldungen {#optin-optout}
 
@@ -57,7 +57,7 @@ Folgende Optionen stehen zum Anmelden (Opt-in) eines Profils für einen Service 
 
 * Importieren Sie Empfängerinnen und Empfänger und abonnieren Sie sie automatisch für einen Informationsdienst. Wählen Sie dazu im letzten Schritt des Importassistenten den betreffenden Service aus.
 
-  Weitere Informationen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/importing-and-exporting-data/generic-imports-exports/executing-import-jobs.html?lang=de#step-5---additional-step-when-importing-recipients){target="_blank"}.
+  Weitere Informationen finden [&#x200B; unter „Verwenden der Import- und Exportassistenten](import.md#step-5---additional-step-when-importing-recipients).
 
 * Empfänger melden sich persönlich über ein Webformular an.
 
