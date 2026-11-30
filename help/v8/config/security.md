@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '3361'
-ht-degree: 58%
+source-wordcount: '3332'
+ht-degree: 57%
 ---
 # Best Practices für die Campaign-Sicherheit {#ac-security}
 
@@ -159,7 +159,7 @@ Dies ist das übliche Verfahren für ein derartiges Szenario:
 Mit Adobe Campaign können Sie Daten, einschließlich personenbezogener und vertraulicher Daten, erfassen. Es ist daher unerlässlich, dass Sie das Einverständnis Ihrer Empfänger erhalten und überwachen.
 
 * Fordern Sie die Empfänger immer auf, dem Empfang von Nachrichten zuzustimmen. Dazu müssen Sie Opt-out-Anfragen so schnell wie möglich erfüllen und das Einverständnis durch einen Anmeldeprozess mit zweifacher Bestätigung überprüfen. Weitere Informationen hierzu finden Sie unter [Abonnement-Formular mit zweifacher Bestätigung erstellen](../dev/web/use-cases-web-forms.md).
-* Importieren Sie keine betrügerischen Listen und verwenden Sie Testadressen, um sicherzustellen, dass Ihre Client-Datei nicht betrügerisch verwendet wird. Weiterführende Informationen dazu finden Sie im Abschnitt [Über Testadressen](https://experienceleague.adobe.com/de/docs/campaign-classic/using/sending-messages/using-seed-addresses/about-seed-addresses){target=_blank}.
+* Importieren Sie keine betrügerischen Listen und verwenden Sie Testadressen, um sicherzustellen, dass Ihre Client-Datei nicht betrügerisch verwendet wird. Weitere Informationen hierzu finden Sie unter [Testadressen](../configuration/seed-addresses.md).
 * Mithilfe von Einverständnisverwaltung und Berechtigungs-Management können Sie die Voreinstellungen Ihrer Empfänger erfassen und verwalten, wer in Ihrem Unternehmen auf welche Daten zugreifen kann. Weitere Informationen hierzu finden Sie unter [Einverständnis, Datenbeibehaltung und Benutzerrollen](#consent).
 * Erleichtern und verwalten Sie Datenschutzanfragen von Ihren Empfängern. Weitere Informationen hierzu finden Sie unter [Datenschutzanfragen](#privacy-requests).
 
@@ -176,7 +176,7 @@ Die fünf Hauptfunktionen, die Adobe Campaign bietet, um die Einhaltung von Date
 
 ![Abbildung der fünf wichtigsten Datenschutzfunktionen von Adobe Campaign: Recht auf Zugriff, Recht auf Löschung, Einverständnisverwaltung, Datenspeicherung und Rechteverwaltung.](assets/privacy-gdpr-use-cases.png)
 
-Die wichtigsten Datenschutzfunktionen in Campaign und ein Beispiel der beteiligten Personas werden unter &quot;[&#x200B; und Personas“ &#x200B;](#personal-data).
+Die wichtigsten Datenschutzfunktionen in Campaign und ein Beispiel der beteiligten Personas werden unter &quot;[ und Personas“ ](#personal-data).
 
 ### Vorschriften zur Datenschutzverwaltung {#privacy-regulations}
 
@@ -214,7 +214,7 @@ Zunächst bietet Adobe Campaign wichtige Funktionen, die für den Datenschutz un
   * **Dynamische Berichterstellung**: 13 Monate
 
   Mit den standardmäßigen Workflow-Funktionen können Sie auch Aufbewahrungsfristen für jede benutzerdefinierte Tabelle einrichten.
-* **Berechtigungs-Management**: Adobe Campaign bietet Ihnen die Möglichkeit, die den unterschiedlichen Campaign-Benutzern zugewiesenen Rechte mithilfe von vordefinierten oder benutzerdefinierten spezifischen Rollen zu verwalten. Damit können Sie festlegen, wer in Ihrem Unternehmen auf unterschiedliche Arten von Daten zugreifen, diese ändern und exportieren kann. Weitere Informationen hierzu finden Sie unter [Über die Zugriffsverwaltung](https://experienceleague.adobe.com/de/docs/campaign-classic/using/installing-campaign-classic/security-privacy/access-management){target=_blank}.
+* **Berechtigungs-Management**: Adobe Campaign bietet Ihnen die Möglichkeit, die den unterschiedlichen Campaign-Benutzern zugewiesenen Rechte mithilfe von vordefinierten oder benutzerdefinierten spezifischen Rollen zu verwalten. Damit können Sie festlegen, wer in Ihrem Unternehmen auf unterschiedliche Arten von Daten zugreifen, diese ändern und exportieren kann. Weitere Informationen hierzu finden Sie unter [Erste Schritte mit Berechtigungen](../start/gs-permissions.md).
 
 ![Abonnementverwaltung: Empfänger melden sich für die Abonnements an, die Sie in Adobe Campaign verwalten.](assets/privacy-consent-management.png)
 
@@ -230,7 +230,7 @@ Adobe Campaign bietet zusätzliche Funktionen, mit denen Sie sich als Datenveran
 
 Die Anfragen **Zugriff** und **Löschen** werden unter [Verwalten von Datenschutzanfragen in Campaign](../start/privacy.md) aufgeführt.
 
-Die Implementierungsschritte zum Erstellen dieser Anfragen werden unter [Verwalten von Datenschutzanfragen in Campaign“ &#x200B;](../start/privacy.md).
+Die Implementierungsschritte zum Erstellen dieser Anfragen werden unter [Verwalten von Datenschutzanfragen in Campaign“ ](../start/privacy.md).
 
 ## Tracking-Funktionen {#tracking-capabilities}
 
@@ -330,7 +330,7 @@ Wenn Sie personalisierte Links zu Ihrem Inhalt hinzufügen, achten Sie darauf, d
 
 Sie müssen sicherstellen, dass keine authentifizierten Benutzer mit unzureichender Berechtigung auf die verschlüsselten Passwörter zugreifen können. Dazu können Sie den Zugriff entweder auf Passwortfelder oder auf die gesamte Entität einschränken.
 
-Mit dieser Einschränkung können Sie Passwortfelder entfernen, das externe Konto jedoch für alle Benutzer über die Benutzeroberfläche zugänglich machen. Weitere Informationen finden Sie unter [Anzeige von personenbezogenen Daten &#x200B;](../dev/restrict-pi-view.md).
+Mit dieser Einschränkung können Sie Passwortfelder entfernen, das externe Konto jedoch für alle Benutzer über die Benutzeroberfläche zugänglich machen. Weitere Informationen finden Sie unter [Anzeige von personenbezogenen Daten ](../dev/restrict-pi-view.md).
 
 1. Gehen Sie zu **[!UICONTROL Administration]** > **[!UICONTROL Konfigurieren]** > **[!UICONTROL Datenschemata]**.
 

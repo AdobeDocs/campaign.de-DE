@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
 workflow-type: tm+mt
-source-wordcount: '2842'
+source-wordcount: '2841'
 ht-degree: 85%
 ---
 # Erste Schritte mit Formularen {#gs-ac-forms}
@@ -114,7 +114,7 @@ Das Eingabefeld passt sich automatisch dem gewählten Datentyp an und verwendet 
 
 Standardmäßig wird jedes Feld, je nach Datentyp, einzeilig über den gesamten verfügbaren Platz angezeigt.
 
-In der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/de/tools/campaign-api){target="_blank"} sind alle Formularattribute aufgeführt.
+Alle Formularattribute sind in der (Campaign[API-Dokumentation) ](https://experienceleague.adobe.com/de/tools/campaign-api){target="_blank"}.
 
 ## Formatierung {#formatting}
 
