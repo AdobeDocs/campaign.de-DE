@@ -76,7 +76,7 @@ Sie können verschiedene Arten von Eingabeformularen erstellen. Der Formulartyp 
 
 * Content-Management
 
-  Verwenden Sie diesen Formulartyp für das Content-Management. Siehe diesen [Anwendungsfall](https://experienceleague.adobe.com/en/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Verwenden Sie diesen Formulartyp für das Content-Management. Siehe diesen [Anwendungsfall](https://experienceleague.adobe.com/de/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
 
   ![](assets/d_ncs_content_form13.png)
 
