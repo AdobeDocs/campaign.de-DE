@@ -94,7 +94,7 @@ Sie können eine personalisierte URL in die Extraktionsdatei einfügen. Weitere 
 
 >[!NOTE]
 >
->Dieser Assistent enthält die Schritte des Exportassistenten, die unter [Verwenden der Import- und Exportassistenten“ beschrieben ](../start/import.md).
+>Dieser Assistent enthält die Schritte des Exportassistenten, die unter [Verwenden der Import- und Exportassistenten“ beschrieben &#x200B;](../start/import.md).
 
 ## Versand validieren{#validating}
 
@@ -108,7 +108,7 @@ Die Ausgabedatei eines Briefpost-Versands wird während der Versandanalyse gener
 
 >[!NOTE]
 >
->Die Analysephase wird in diesem [ beschrieben](delivery-analysis.md).
+>Die Analysephase wird in diesem [&#x200B; beschrieben](delivery-analysis.md).
 
 Während der Analysephase wird die Datei generiert, es werden aber keine Empfängerinformationen (z. B. Versandlogs) aktualisiert. Sie können diesen Auftrag daher ohne Risiko abbrechen.
 

@@ -57,7 +57,7 @@ Folgende Optionen stehen zum Anmelden (Opt-in) eines Profils für einen Service 
 
 * Importieren Sie Empfängerinnen und Empfänger und abonnieren Sie sie automatisch für einen Informationsdienst. Wählen Sie dazu im letzten Schritt des Importassistenten den betreffenden Service aus.
 
-  Weitere Informationen finden [ unter „Verwenden der Import- und Exportassistenten](import.md#step-5---additional-step-when-importing-recipients).
+  Weitere Informationen finden [&#x200B; unter „Verwenden der Import- und Exportassistenten](import.md#step-5---additional-step-when-importing-recipients).
 
 * Empfänger melden sich persönlich über ein Webformular an.
 

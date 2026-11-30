@@ -63,4 +63,4 @@ Allgemeine Importe werden über das Menü **[!UICONTROL Profile und Zielgruppen 
 
 ![Auftragsliste unter Profile und Zielgruppen mit dem Menü Erstellen, das für „Neuer Import“ und „Neuer Export“ geöffnet ist.](assets/new-import-job.png)
 
-Die Schritte zum Ausführen eines allgemeinen Imports werden unter [Verwenden der Import- und Exportassistenten“ ](../start/import.md).
+Die Schritte zum Ausführen eines allgemeinen Imports werden unter [Verwenden der Import- und Exportassistenten“ &#x200B;](../start/import.md).
