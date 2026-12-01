@@ -5,10 +5,10 @@ user-guide-description: Produktdokumentation zu Adobe Campaign v8 (Client-Konsol
 title: Dokumentation zu Adobe Campaign v8
 description: Dokumentation zu Campaign v8
 breadcrumb-title: Dokumentation zu Campaign v8
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: 54e9f5a298a33963c3eac9dc9488ba661f61f771
 workflow-type: tm+mt
-source-wordcount: '1210'
-ht-degree: 85%
+source-wordcount: '1213'
+ht-degree: 84%
 ---
 
 # Dokumentation zu Adobe Campaign v8 (Konsole) {#campaign-v8}
@@ -31,13 +31,14 @@ ht-degree: 85%
 + Jetzt loslegen {#new}
   + [Erste Schritte mit Adobe Campaign](start/get-started.md)
   + [Wichtigste Funktionen](start/whats-new.md)
+  + [Arbeiten mit KI](start/ai-features.md)
   + [Erkunden der Benutzeroberfläche](start/campaign-ui.md)
   + [Herstellen einer Verbindung zu Campaign](start/connect.md)
   + [Komponenten und Prozesse](start/ac-components.md)
   + [Wechsel von Campaign Classic v7 zu v8](start/v7-to-v8.md)
   + [Wechsel von Campaign Standard zu v8](start/acs-to-v8.md)
   + [Häufig gestellte Fragen](start/campaign-faq-comprehensive.md)
-  + {hide-from-toc}[E-Mail-Tracking-Pixel und CNIL-Anleitung](start/cnil-pixel-tracking.md)
+  + {hide-from-toc}[E-Mail-Tracking-Pixel und CNIL-Anleitungen](start/cnil-pixel-tracking.md)
 + Nachrichten {#send}
   + [Erste Schritte mit Nachrichten](start/gs-message.md)
   + [Erstellen Ihres ersten Versands](start/create-message.md)
@@ -127,11 +128,11 @@ ht-degree: 85%
     + [Erstellen von Testprofilen](audiences/test-profiles.md)
   + Zielgruppen erstellen {#create-audiences}
     + [Erstellen einer Liste von Kontakten](audiences/create-audiences.md)
-    + {hide-from-toc}[Audiences mit Adobe-Lösungen freigeben](start/shared-audiences.md)
+    + {hide-from-toc}[Audiences für Adobe-Lösungen freigeben](start/shared-audiences.md)
     + [Anfrage an Adobe übermitteln](integrations/submitting-request-to-adobe.md)
     + [Integration mit freigegebenen Audiences konfigurieren](integrations/configuring-shared-audiences-integration-in-adobe-campaign.md)
     + [Importieren und Exportieren von Zielgruppen](integrations/importing-and-exporting-audiences.md)
-    + {hide-from-toc}[Fehlerbehebung bei der Zielgruppenfreigabe](integrations/integrations-troubleshooting.md)
+    + {hide-from-toc}[Fehlerbehebung bei der Freigabe einer Zielgruppe](integrations/integrations-troubleshooting.md)
   + {hide-from-toc}[Best Practices](audiences/audiences-best-practices.md)
   + [Abonnements verwalten](start/subscriptions.md)
 + Landingpages und Formulare {#content}
@@ -290,7 +291,7 @@ ht-degree: 85%
 + Architektur {#architecture}
   + [Allgemeine Prinzipien](architecture/general-architecture.md)
   + [Architekturmodelle](architecture/architecture.md)
-  + {hide-from-toc}[Integrierte Pakete](architecture/built-in-packages.md)
+  + {hide-from-toc}[Native Pakete](architecture/built-in-packages.md)
   + {hide-from-toc}[Kampagnenoptionen](architecture/campaign-options.md)
   + [Campaign FDA-Bereitstellung](architecture/fda-deployment.md)
   + Bereitstellung in Unternehmen (FFDA) {#ffda}
@@ -309,7 +310,7 @@ ht-degree: 85%
     + [Verwalten von Ordnern und Ansichten](audiences/folders-and-views.md)
     + [Arbeiten mit Aufzählungen](config/enumerations.md)
     + [Einstellungen für Transaktionsnachrichten](config/transactional-msg-settings.md)
-    + {hide-from-toc}[Campaign SDKs mit Ihrer Mobile App integrieren - VERALTETE SEITE](config/push-config.md)
+    + {hide-from-toc}[Campaign-SDKs mit Ihrer Mobile App integrieren - VERALTETE SEITE](config/push-config.md)
     + [Externe Konten](config/external-accounts.md)
 + Ressourcen für Entwickelnde {#developer}
   + [Campaign-Datenmodell](dev/datamodel.md)
@@ -365,7 +366,7 @@ ht-degree: 85%
       + [Steuern eines Workflows](dev/api/controlling-a-workflow.md)
       + [Auslösen einer Signalaktivität](dev/api/triggering-a-signal-activity.md)
 + API-Dokumentation {#api-documentation}
-  + [Campaign-API-Dokumentation >](https://experienceleague.adobe.com/de/docs/campaign/campaign-api/home)
+  + [Campaign-API-Dokumentation >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Zusätzliche Ressourcen {#resources}
   + [Technische Hinweise zu Campaign >](https://experienceleague.adobe.com/de/docs/campaign/technotes-ac/technotes-home)
   + [Dokumentation zur Campaign-Web-Benutzeroberfläche >](https://experienceleague.adobe.com/de/docs/campaign-web/v8/campaign-web-home)
