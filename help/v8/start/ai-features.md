@@ -74,7 +74,7 @@ Alles wird auf Ihrer eigenen Instanz ausgeführt, mit Ihrer Adobe-Anmeldung und 
 
 ## Mitarbeiterqualifikationen für Campaign v8 {#cx-coworker-skills}
 
-In Adobe Campaign v8 bietet Coworker Kenntnisse zur Erkennung von Kampagnen, Workflows und Sendungen, Erstellung und Überwachung von Workflows, Erstellung und Aktualisierung von Sendungen, Verwaltung von Assets, Abrufen von Leistungsberichten und Untersuchen Ihres Datenmodells. [Alle Mitarbeiterfähigkeiten für Campaign v8 anzeigen](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
+In Adobe Campaign v8 bietet Coworker Kenntnisse zur Erkennung von Kampagnen, Workflows und Sendungen, Erstellung und Überwachung von Workflows, Erstellung und Aktualisierung von Sendungen, Verwaltung von Assets, Abrufen von Leistungsberichten und Untersuchen Ihres Datenmodells. [Alle Mitarbeiterfähigkeiten für Campaign v8 anzeigen](https://experienceleague.adobe.com/de/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"}.
 
 
 ## Kollegen zugreifen {#access-coworker}
@@ -89,5 +89,5 @@ Beide Optionen bieten Ihnen Zugriff auf dieselben Campaign v8-Kenntnisse. Eine s
 ## Weitere Informationen {#learn-more}
 
 * [Arbeiten mit KI in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} - Zugriff auf Kollegen, detaillierte Kenntnisse, empfohlene Eingabeaufforderungen, Leitlinien und häufig gestellte Fragen.
-* [Anwendungsfälle für den Coworker Chat: Campaign v8](https://experienceleague.adobe.com/en/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — alle Campaign v8-Fähigkeiten, die dahinter stehenden Tools und Beispielaufforderungen.
-* [Erste Schritte mit dem Kollegen-Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"} — wie Sie auf den Kollegen-Chat zugreifen und darin navigieren können und wo jedes Erlebnis verfügbar ist.
+* [Anwendungsfälle für den Coworker Chat: Campaign v8](https://experienceleague.adobe.com/de/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — alle Campaign v8-Fähigkeiten, die dahinter stehenden Tools und Beispielaufforderungen.
+* [Erste Schritte mit dem Kollegen-Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide){target="_blank"} — wie Sie auf den Kollegen-Chat zugreifen und darin navigieren können und wo jedes Erlebnis verfügbar ist.
