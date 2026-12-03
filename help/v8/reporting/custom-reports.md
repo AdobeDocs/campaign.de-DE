@@ -24,10 +24,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '321'
-ht-degree: 89%
+source-wordcount: '183'
+ht-degree: 85%
 ---
 # Wichtige Schritte zum Erstellen eines benutzerdefinierten Berichts{#key-steps-to-create-a-report}
 
@@ -35,13 +35,13 @@ Um Statistiken über Daten Ihrer Campaign-Datenbank zu erzeugen, können Sie Ber
 
 >[!NOTE]
 >
->Benutzerdefinierte Berichte sind auf fortgeschrittene Benutzer beschränkt. Ausführliche Anweisungen zur Erstellung und Konfiguration finden Sie in der Dokumentation zu Adobe Campaign Classic v7 .
+>Benutzerdefinierte Berichte sind auf fortgeschrittene Benutzer beschränkt. Detaillierte Erstellungs- und Konfigurationsschritte werden auf den unten aufgeführten Seiten beschrieben.
 
 Um einen Analysebericht Ihrer Daten zu erstellen, zu veröffentlichen und zu versenden, durchlaufen Sie folgende Schritte:
 
-1. Erstellen eines neuen Berichts (siehe [Erstellen eines neuen Berichts](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-new-report.html?lang=de){target="_blank"});
-1. Abrufen der zu analysierenden Daten (siehe [Abrufen der zu analysierenden Daten](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=de){target="_blank"} und [Verwenden des Kontexts](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/collecting-data-to-analyze.html?lang=de){target="_blank"},
-1. Definieren des Inhalts des Berichts mit den Aktivitäten und ihren Containern (siehe [Erstellen einer Tabelle](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-table.html?lang=de){target="_blank"}, [Erstellen eines Diagramms](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/creating-a-chart.html?lang=de){target="_blank"} und [Element-Layout](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/element-layout.html?lang=de){target="_blank"});
-1. Konfigurieren der Anzeigeoptionen: Anzeigetyp, freigegebene Berichte: siehe [Definieren eines bedingten Inhalts](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/defining-a-conditional-content.html?lang=de){target="_blank"} und [Konfigurieren des Berichtzugriffs](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=de){target="_blank"},
-1. Veröffentlichen des Berichts (Veröffentlichungsassistent; siehe [Veröffentlichen des Berichts](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=de#publishing-the-report){target="_blank"});
-1. Umwandlung des Berichts durch Export, Verlaufserstellung oder Anzeige im Browser (siehe [Mit Berichten arbeiten](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports.html?lang=de){target="_blank"}).
+1. Erstellen eines neuen Berichts (siehe [Erstellen eines neuen Berichts](creating-a-new-report.md));
+1. Abrufen der zu analysierenden Daten: siehe [Abrufen der zu analysierenden Daten](collecting-data-to-analyze.md) und [Verwenden des Kontexts](using-the-context.md),
+1. Definieren des Inhalts des Berichts mit den Aktivitäten und ihren Containern (siehe [Erstellen einer Tabelle](creating-a-table.md), [Erstellen eines Diagramms](creating-a-chart.md) und [Element-Layout](element-layout.md));
+1. Konfigurieren der Anzeigeoptionen: Anzeigetyp, freigegebene Berichte (siehe [Anzeigekontext von Berichten](configuring-access-to-the-report.md#report-display-context), [Erstellen bedingter Inhalte](defining-a-conditional-content.md) und [Konfigurieren des Zugriffs auf den Bericht](configuring-access-to-the-report.md));
+1. Veröffentlichen des Berichts (Veröffentlichungsassistent; siehe [Veröffentlichen des Berichts](configuring-access-to-the-report.md#publishing-the-report));
+1. Umwandlung des Berichts durch Export, Verlaufserstellung oder Anzeige im Browser (siehe [Mit Berichten arbeiten](actions-on-reports.md)).

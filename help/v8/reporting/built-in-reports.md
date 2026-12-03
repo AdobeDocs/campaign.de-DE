@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1192'
-ht-degree: 90%
+source-wordcount: '1326'
+ht-degree: 78%
 ---
 # Integrierte Berichte in Adobe Campaign {#ootb-reports}
 
@@ -48,7 +48,7 @@ Der Zugriff auf integrierte Berichte erfolgt über die Campaign-Startseite, das 
 
 Auf der Startseite steht eine Liste wichtiger Berichte zur Verfügung, mit denen Sie schnell auf die Versanddaten zugreifen können. Diese Liste kann Ihren Bedürfnissen entsprechend geändert werden. Außerdem erfahren Sie, wie Sie Ihre eigenen Berichte zur Registerkarte **[!UICONTROL Berichte]** hinzufügen.
 
-Weiterführende Informationen zu diesen benutzerdefinierten Konfigurationen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/creating-new-reports/configuring-access-to-the-report.html?lang=de){target="_blank"}.
+Weitere Informationen zu diesen benutzerdefinierten Konfigurationen finden Sie unter [Zugriff auf den Bericht konfigurieren](configuring-access-to-the-report.md). Weitere mögliche Aktionen für einen bearbeiteten Bericht finden Sie unter [Aktionen für Berichte](actions-on-reports.md).
 
 
 ## Zugriff auf native Berichte {#access-ootb-reports}
@@ -57,15 +57,15 @@ Zugriff auf native Campaign-Berichte:
 
 1. Wählen Sie in der Benutzeroberfläche von Adobe Campaign den Tab **[!UICONTROL Berichte]** aus.
 
-   ![Registerkarte „Berichte“ auf der Campaign-Startseite hervorgehoben, wo die Liste Globale Berichte mit den integrierten Berichten angezeigt wird.](assets/reporting-access-from-home.png)
+   ![Die Registerkarte „Berichte“ ist auf der Campaign-Startseite hervorgehoben und zeigt die Liste Globale Berichte mit integrierten Berichten an.](assets/reporting-access-from-home.png)
 
 1. Mithilfe des Suchfelds können die angezeigten Berichte gefiltert werden.
 
 1. Durch Klick auf einen Bericht wird dieser geöffnet.
 
-   ![Globale Berichtsliste, die mit dem Suchfeld nach Budget gefiltert wurde und die übereinstimmenden Berichte anzeigt, die geöffnet werden sollen.](assets/edit-a-report.png)
+   ![Globale Berichtsliste, die mit dem Suchfeld nach Budget gefiltert wurde und die passenden zu öffnenden Berichte anzeigt.](assets/edit-a-report.png)
 
-1. Klicken Sie auf **[!UICONTROL Zurück]** oben im Bildschirm, um zur Liste der Berichte zurückzukehren.
+1. Klicken Sie auf den Link **[!UICONTROL Zurück]** oben im Bildschirm, um zur Liste der Berichte zurückzukehren.
 
    ![Kostenanalysebericht mit hervorgehobener Schaltfläche „Zurück“ oben rechts, um zur Berichtsliste zurückzukehren.](assets/back-button.png)
 
@@ -78,11 +78,18 @@ Der Zugriff auf Berichte über Listen, Dienste, Angebote etc. erfolgt auf die gl
 ![Listen-Dashboard mit hervorgehobenem Link „Berichte“, um auf die Listenberichte zuzugreifen.](assets/reporting-on-offer.png)
 
 
+## Datenfrische und E-Mail-Versandraten {#data-freshness}
+
+Versandberichte basieren auf den Versandlogs und -zählern, die nicht gleichzeitig aktualisiert werden:
+
+* Die Versandlogs werden stündlich von der Mid-Sourcing-Instanz in die Marketing-Instanz kopiert, und die Zähler werden alle 10 Minuten aktualisiert. Die in einem Bericht angezeigten Daten können daher je nach Quelle leicht verzögert sein.
+* Wenn E-Mail-Feedback vom [E-Mail-Feedback-Service (EFS)](../send/send.md#email-feedback-service) verarbeitet wird, beginnt die **[!UICONTROL Erfolgs]**-Rate eines E-Mail-Versands bei 0 % und kann zunächst ausgeblendet werden. Sie erhöht sich, wenn der E-Mail-Dienstanbieter den Status der Nachrichten meldet. Ein Hardbounce ändert die Rate nicht sofort (das Protokoll ist **Fehlgeschlagen**), ein temporärer Bounce ändert sie auch nicht und ein erfolgreicher erneuter Versuch erhöht sie (das Protokoll ist **Gesendet**).
+
 ## Versandberichte {#reports-on-deliveries}
 
 Die nativen Berichte von Adobe Campaign werden in der folgenden Tabelle aufgelistet.
 
-Weitere Informationen zum Inhalt dieser Berichte finden Sie unter [Integrierte Adobe Campaign-Versandberichte](delivery-reports.md).
+Weitere Informationen zum Inhalt dieser Berichte finden Sie unter [Integrierte Versandberichte in Adobe Campaign](delivery-reports.md).
 
 <table> 
  <tbody> 

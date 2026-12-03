@@ -5,10 +5,10 @@ user-guide-description: Produktdokumentation zu Adobe Campaign v8 (Client-Konsol
 title: Dokumentation zu Adobe Campaign v8
 description: Dokumentation zu Campaign v8
 breadcrumb-title: Dokumentation zu Campaign v8
-source-git-commit: cad5cae7fa1a710309c63e11afb90bbe6ed72bfe
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 84%
+source-wordcount: '1279'
+ht-degree: 85%
 ---
 
 # Dokumentation zu Adobe Campaign v8 (Konsole) {#campaign-v8}
@@ -241,6 +241,7 @@ ht-degree: 84%
   + [Audit-Protokoll](reporting/audit-trail.md)
   + Arbeiten mit Berichten{#reports}
     + [Erste Schritte mit Berichten](reporting/gs-reporting.md)
+    + [Best Practices für das Reporting](reporting/best-practices.md)
     + Cubes zu erstellen{#cubes}
       + [Erste Schritte mit Cubes](reporting/gs-cubes.md)
       + [Erstellen von Cubes](reporting/cube-indicators.md)
@@ -252,6 +253,23 @@ ht-degree: 84%
       + [Versandberichte](reporting/delivery-reports.md)
       + [Berechnung integrierter Metriken](reporting/metrics-calculation.md)
     + [Benutzerdefinierte Berichte](reporting/custom-reports.md)
+    + Analysieren von Populationen {#analyzing-populations}
+      + [Informationen zur deskriptiven Analyse](reporting/about-descriptive-analysis.md)
+      + [Erstellen des ersten deskriptiven Analyseberichts](reporting/using-the-descriptive-analysis-wizard.md)
+      + [Verwalten und Konfigurieren des Analyseberichts](reporting/processing-a-report.md)
+      + [Anwendungsfälle für das Analyse-Reporting](reporting/use-cases.md)
+    + Erstellen neuer Berichte {#creating-new-reports}
+      + [Erstellen eines neuen Berichts](reporting/creating-a-new-report.md)
+      + [Daten zur Analyse erfassen](reporting/collecting-data-to-analyze.md)
+      + [Verwenden des Kontextes](reporting/using-the-context.md)
+      + [Tabelle erstellen](reporting/creating-a-table.md)
+      + [Diagramm erstellen](reporting/creating-a-chart.md)
+      + [Elemente anordnen](reporting/element-layout.md)
+      + [Bedingte Inhalte definieren](reporting/defining-a-conditional-content.md)
+      + [Erweiterte Funktionen](reporting/advanced-functionalities.md)
+      + [Berichteigenschaften](reporting/properties-of-the-report.md)
+      + [Zugriff auf den Bericht konfigurieren](reporting/configuring-access-to-the-report.md)
+      + [Mit Berichten arbeiten](reporting/actions-on-reports.md)
 + Integrationen {#connect}
   + [Campaign mit anderen Lösungen verbinden](connect/integration.md)
   + Campaign + Experience Platform {#ac-aep}
