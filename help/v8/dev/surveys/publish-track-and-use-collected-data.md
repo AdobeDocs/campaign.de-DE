@@ -129,7 +129,7 @@ Antworten auf Umfragen können zur späteren Verarbeitung in eine externe Datei 
 
    >[!NOTE]
    >
-   >Datenexporte und die Schritte ihrer Konfiguration werden in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Dokumentation zu Campaign v8) beschrieben.
+   >Datenexporte und die Schritte ihrer Konfiguration werden in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (Dokumentation zu Campaign v8) beschrieben.
 
 ## Die erfassten Daten nutzen {#using-the-collected-data}
 

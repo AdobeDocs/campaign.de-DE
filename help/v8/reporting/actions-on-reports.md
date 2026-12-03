@@ -102,9 +102,9 @@ In einigen Instanzen ist der Standardwert **maxMB** (**SKMS** für gehostete Ins
 
 Um die Änderungen der Konfiguration zu übernehmen, ist ein Neustart des **nlserver**-Dienstes erforderlich.
 
-Weiterführende Informationen zur Datei **serverConf.xml** finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Weiterführende Informationen zur Datei **serverConf.xml** finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Weiterführende Informationen zum **nlserver**-Service finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Weiterführende Informationen zum **nlserver**-Service finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Drucken eines Berichts {#printing-a-report}
 
