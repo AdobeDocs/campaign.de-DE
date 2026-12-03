@@ -29,27 +29,27 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '204'
-ht-degree: 53%
+source-wordcount: '177'
+ht-degree: 61%
 ---
 # Simulationsverfolgung{#simulation-tracking}
 
 
 
-Sobald die Simulation abgeschlossen ist, können Sie das Ergebnis über die Registerkarte **[!UICONTROL Ergebnisse]** analysieren, die zum Simulationsfenster hinzugefügt wird, und den Bericht **[!UICONTROL Aufschlüsselung der Angebote nach Rang]** , der über das Simulations-Dashboard verfügbar ist.
+Sobald die Simulation abgeschlossen ist, können Sie das Ergebnis über die Registerkarte **[!UICONTROL Ergebnisse]** analysieren, die zum Simulationsfenster hinzugefügt wird, und den Bericht **[!UICONTROL Aufschlüsselung der Angebote nach Rang]**, der über das Simulations-Dashboard verfügbar ist.
 
 Das Simulationsergebnis zeigt die Aufschlüsselung der Vorschläge nach Rang und Zielgruppe. Berichtsachsen werden ebenfalls berücksichtigt und in dieser Registerkarte angezeigt.
 
 Sie haben die Möglichkeit, die Ergebnisse zu speichern und sie in Form einer deskriptiven Analyse zu exportieren. Klicken Sie hierzu auf den entsprechenden Link im Ergebnisfenster.
 
-Weitere Informationen zur deskriptiven Analyse finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis){target="_blank"}.
+Weitere Informationen zur deskriptiven Analyse finden Sie in [diesem Abschnitt](../reporting/about-descriptive-analysis.md).
 
-![Registerkarte „Simulationsergebnisse“ mit der Aufschlüsselung der Vorschläge nach Angeboten und dem Link „Deskriptive Analyse der Ergebnisse“](assets/offer_simulation_012.png)
+![Registerkarte „Simulationsergebnisse“ mit der Verteilung der Vorschläge nach Angeboten und dem Link „Deskriptive Analyse der Ergebnisse“](assets/offer_simulation_012.png)
 
 Eine Pivot-Tabelle bietet eine schnelle Ansicht der Angebotsaufschlüsselungen pro Ranking. Wie alle Berichte in Adobe Campaign kann auch dieser exportiert, gedruckt, archiviert oder in einem Webbrowser angezeigt werden.
 
-Weiterführende Informationen hierzu finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/reporting/creating-new-reports/actions-on-reports){target="_blank"}.
+Weiterführende Informationen hierzu finden Sie in [diesem Abschnitt](../reporting/actions-on-reports.md).
 
-![Simulations-Dashboard, Bericht zur Aufschlüsselung der Angebote nach Ranking, mit Ranking-Tabelle der Angebote, Tortendiagramm und Export-Symbolleiste](assets/offer_simulation_013.png)
+![Simulations-Dashboard, Aufschlüsselung der Angebote nach Ranking-Bericht mit Ranking-Tabelle, Tortendiagramm und Export-Symbolleiste](assets/offer_simulation_013.png)

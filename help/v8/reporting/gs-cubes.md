@@ -26,10 +26,10 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '529'
-ht-degree: 96%
+source-wordcount: '565'
+ht-degree: 90%
 ---
 # Erste Schritte mit Campaign-Analyseberichten {#gs-cube}
 
@@ -40,6 +40,11 @@ Verwenden Sie Marketing-Analysefunktionen, um Daten zu analysieren und zu messen
 Dies ermöglicht es, die Kapazitäten zur Datenexploration und -analyse optimal zu nutzen. Gleichzeitig wird die Konfiguration der Berichte und Tabellen für den Endbenutzer vereinfacht: Es muss nur ein existierender, vollständig konfigurierter Cube bei der Bericht- oder Tabellenerstellung ausgewählt werden, um dessen Berechnungen, Kennzahlen und Statistiken zu übernehmen.
 
 Cubes werden für die Erstellung bestimmter integrierter Berichte verwendet, einschließlich [Versandberichte](delivery-reports.md) (Versand-Tracking, Klicks, Öffnungen usw.).
+
+>[!NOTE]
+>
+>Je nach Datentopologie (FDA oder FFDA) kann ein Cube in Snowflake gespeichert werden, wodurch die Leistung analytischer Abfragen verbessert werden kann. In einem einzigen Cube können keine Daten aus der lokalen Datenbank und aus Snowflake kombiniert werden.
+
 
 Nach ihrer Erstellung und Konfiguration werden Cubes in Berichtsabfragefeldern und Web-Anwendungen verwendet. Sie können in Pivot-Tabellen verwendet und bearbeitet werden.
 

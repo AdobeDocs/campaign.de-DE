@@ -23,16 +23,16 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
 workflow-type: tm+mt
-source-wordcount: '929'
-ht-degree: 79%
+source-wordcount: '915'
+ht-degree: 78%
 ---
 # Verwenden von Workflow-Daten{#how-to-use-workflow-data}
 
 Sie können Workflow-Aktivitäten zur Durchführung unterschiedlicher Aufgaben verwenden. Im Folgenden finden Sie Beispiele zur Aktualisierung der Datenbank durch die Erstellung von Listen, die Verwaltung von Abonnements, den Versand von Nachrichten über einen Workflow oder die Anreicherung von Sendungen und ihren Zielgruppen.
 
-Eine Reihe von Workflow-Anwendungsfällen ist unter [Workflow-Anwendungsfälle“ &#x200B;](workflow-use-cases.md).
+Mehrere Anwendungsfälle für Workflows sind in [Anwendungsfällen für Workflows](workflow-use-cases.md) verfügbar.
 
 ## Lebenszyklus der Arbeitsdaten {#data-life-cycle}
 
@@ -42,7 +42,7 @@ In einem Workflow werden die von einer Aktivität zur anderen übertragenen Date
 
 Die Daten können durch Rechtsklick auf die entsprechende Transition angezeigt und analysiert werden.
 
-![Workflow mit einem Kontextmenü auf einer Transition, das die Optionen Zielgruppe anzeigen und Zielgruppe analysieren anzeigt.](assets/wf-right-click-analyze.png)
+![Workflow mit einem Kontextmenü auf eine Transition, die die Optionen Zielgruppe anzeigen und Zielgruppe analysieren anzeigt.](assets/wf-right-click-analyze.png)
 
 Wählen Sie im Kontextmenü die entsprechende Option aus:
 
@@ -50,11 +50,11 @@ Wählen Sie im Kontextmenü die entsprechende Option aus:
 
   In diesem Menü werden die verfügbaren Daten der Zielpopulation angezeigt.
 
-  ![Populationsfenster anzeigen, Registerkarte „Daten“, auf der die Datensätze der Zielgruppe mit ihren Feldern aufgeführt sind.](assets/wf-right-click-display.png)
+  ![Populationsfenster anzeigen, Registerkarte „Daten“, auf der die Datensätze der Zielgruppe mit ihren Feldern aufgelistet sind.](assets/wf-right-click-display.png)
 
   Sie können auf die Struktur der Arbeitstabelle in der Registerkarte **[!UICONTROL Schema]** zugreifen.
 
-  ![Populationsfenster anzeigen, Registerkarte Schema , auf der die Struktur der temporären Arbeitstabelle :enrich ihrer Felder angezeigt wird.](assets/wf-right-click-schema.png)
+  ![Populationsfenster anzeigen, Registerkarte „Schema“, auf der die Struktur der temporären Arbeitstabelle:enrich und ihrer Felder angezeigt wird.](assets/wf-right-click-schema.png)
 
   Weitere Informationen finden Sie unter [Arbeitstabellen und Workflow-Schemata](monitor-workflow-execution.md#worktables-and-workflow-schema).
 
@@ -62,11 +62,11 @@ Wählen Sie im Kontextmenü die entsprechende Option aus:
 
   Greifen Sie über dieses Menü auf den Analyse-Assistenten (deskriptiv) zu, mit dem dem Sie Statistiken und Berichte über die Transitionsdaten erstellen können.
 
-  Informationen zum Verwenden des Analyse-Assistenten (deskriptiv) finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/reporting/analyzing-populations/about-descriptive-analysis.html?lang=de){target="_blank"}.
+  Erfahren Sie in [diesem Abschnitt](../../v8/reporting/about-descriptive-analysis.md), wie Sie den Assistenten für deskriptive Analysen verwenden.
 
 Die Zielgruppendaten werden bei Ausführung des Workflows bereinigt. Nur die letzte Arbeitstabelle ist zugänglich. Sie haben die Möglichkeit, den Workflow dahingehend zu konfigurieren, dass alle Arbeitstabellen beibehalten werden. Aktivieren Sie hierzu in den Workflow-Eigenschaften die Option **[!UICONTROL Zwischen zwei Ausführungen die ermittelte Population festhalten]**.
 
-![Workflow-Eigenschaften mit der Option Zwischen zwei Ausführungen die ermittelte Population festhalten aktiviert.](assets/wf-purge-data-option.png)
+![Workflow-Eigenschaften mit aktivierter Option Zwischen zwei Ausführungen die ermittelte Population festhalten.](assets/wf-purge-data-option.png)
 
 >[!CAUTION]
 >
@@ -89,7 +89,7 @@ Im folgenden Beispiel sollen Kundeninformationen in einer Liste gesammelt und da
 
 1. Erstellen Sie einen Workflow, um die Informationen zu sammeln, sie mit der Datenbank abzustimmen und den Versand zu starten.
 
-   ![Workflows, bei denen die Aktivitäten Laden (Datei), Anreichern und Versand nacheinander verbunden sind.](assets/wf-targetdata-sample-1.png)
+   ![Workflow mit sequenzieller Verbindung von Laden (Datei), Anreicherung und Versand.](assets/wf-targetdata-sample-1.png)
 
 1. Im vorliegenden Beispiel enthält die Datei folgende Informationen:
 
@@ -109,7 +109,7 @@ Im folgenden Beispiel sollen Kundeninformationen in einer Liste gesammelt und da
 
 1. Konfigurieren Sie nun eine Aktivität vom Typ **[!UICONTROL Anreicherung]**, um die geladenen Daten mit denen, die sich schon in der Adobe Campaign-Datenbank befinden, abzustimmen. Hier dient die Kundennummer als Abstimmschlüssel:
 
-   ![Anreicherungsaktivität, Registerkarte Abstimmung , wobei das Quellausdruckskonto mit dem @account abgeglichen wird.](assets/wf-targetdata-sample-3.png)
+   ![Anreicherungsaktivität, Registerkarte „Abstimmung“, auf der das Quellausdruckskonto mit dem @account abgeglichen ist.](assets/wf-targetdata-sample-3.png)
 
 1. Konfigurieren Sie dann die **[!UICONTROL Versandaktivität]**. Sie wird basierend auf einer Vorlage erstellt und die Empfänger werden durch die eingehende Transition bestimmt.
 
@@ -129,7 +129,7 @@ Im folgenden Beispiel sollen Kundeninformationen in einer Liste gesammelt und da
 
    Des Weiteren enthält der Versand ein Angebot für Kunden mit Kundenkarte, d. h. für Kunden, bei denen der Wert &#39;Kundenkarte&#39; gleich 1 ist.
 
-   ![Versandinhalt mit einem Skript, das 10 % Rabatt bietet, wenn targetData.card gleich 1 ist, und targetData.Music-Personalisierung.](assets/wf-targetdata-sample-6.png)
+   ![Versandinhalt mit einem Skript, das 10 % Rabatt bietet, wenn targetData.Card gleich 1 ist, und targetData.Music-Personalisierung.](assets/wf-targetdata-sample-6.png)
 
    Daten des Typs **[!UICONTROL Zielgruppenerweiterung]** (targetData) werden mit denselben Eigenschaften wie alle anderen Personalisierungsfelder in Sendungen eingefügt. Sie können auch im Betreff, in Link-Titeln oder in den Links selbst verwendet werden.
 
