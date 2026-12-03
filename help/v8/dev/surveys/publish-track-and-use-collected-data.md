@@ -171,7 +171,7 @@ Bearbeiten Sie die Aufspaltungsbox, um sie zu konfigurieren:
 
 * Wählen Sie die Option **[!UICONTROL Die ersten aus einer Sortierung hervorgehenden Elemente beibehalten]** und dann die Spalte, nach der sortiert werden soll, aus. Aktivieren Sie die Option **[!UICONTROL Absteigende Sortierung]**.
 
-  Assistent zur Begrenzung der Datensatzanzahl mit Beibehalten der ersten Datensätze nach dem Sortieren und absteigender Sortierung nach der Bewertung](assets/s_ncs_admin_survey_responses_wf_box_8.png)![
+  Assistent zur Begrenzung der Datensatzanzahl mit Beibehalten der ersten Datensätze nach dem Sortieren und absteigender Sortierung nach der Bewertung![&#128279;](assets/s_ncs_admin_survey_responses_wf_box_8.png)
 
 * Wählen Sie die Schaltfläche **[!UICONTROL Weiter]** aus und beschränken Sie die Anzahl der Datensätze auf fünf.
 
