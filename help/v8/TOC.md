@@ -5,9 +5,9 @@ user-guide-description: Produktdokumentation zu Adobe Campaign v8 (Client-Konsol
 title: Dokumentation zu Adobe Campaign v8
 description: Dokumentation zu Campaign v8
 breadcrumb-title: Dokumentation zu Campaign v8
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
 workflow-type: tm+mt
-source-wordcount: '1279'
+source-wordcount: '1280'
 ht-degree: 85%
 ---
 
@@ -19,6 +19,7 @@ ht-degree: 85%
   + [Versionen und Upgrades](start/upgrades.md)
   + [Neueste Versionen](start/release-notes.md)
   + Frühere Versionen {#previous-rn}
+    + [2026](start/release-notes-2026.md)
     + [2025](start/release-notes-2025.md)
     + [2024](start/release-notes-2024.md)
     + {hide-from-toc}[2023](start/release-notes-2023.md)
@@ -384,7 +385,7 @@ ht-degree: 85%
       + [Steuern eines Workflows](dev/api/controlling-a-workflow.md)
       + [Auslösen einer Signalaktivität](dev/api/triggering-a-signal-activity.md)
 + API-Dokumentation {#api-documentation}
-  + [Campaign-API-Dokumentation >](https://experienceleague.adobe.com/de/docs/campaign/campaign-api/home)
+  + [Campaign-API-Dokumentation >](https://experienceleague.adobe.com/en/docs/campaign/campaign-api/home)
 + Zusätzliche Ressourcen {#resources}
   + [Technische Hinweise zu Campaign >](https://experienceleague.adobe.com/de/docs/campaign/technotes-ac/technotes-home)
   + [Dokumentation zur Campaign-Web-Benutzeroberfläche >](https://experienceleague.adobe.com/de/docs/campaign-web/v8/campaign-web-home)
