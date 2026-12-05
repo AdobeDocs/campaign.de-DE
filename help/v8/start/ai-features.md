@@ -84,10 +84,10 @@ Coworker ist für Adobe Campaign v8 über die Campaign Web-Benutzeroberfläche v
 * **Direkt in Campaign Web:** Klicken Sie auf das Symbol **[!UICONTROL Kollegen fragen]** in der oberen Leiste von Campaign Web. Ein Mitarbeiter wird in einem Bedienfeld auf der rechten Seite der Benutzeroberfläche geöffnet, sodass Sie Fragen stellen können, ohne die Seite zu verlassen, an der Sie gerade arbeiten.
 * **In der Coworker-Anwendung:** Öffnen Sie Coworker über den Abschnitt **[!UICONTROL Schnellzugriff]** von Adobe CX Enterprise oder das Anwendungsmenü. Ein Mitarbeiter wird als ganzseitiges Erlebnis mit Ihrem Gesprächsverlauf, Artefakten und Anpassungen geöffnet.
 
-Beide Optionen bieten Ihnen Zugriff auf dieselben Campaign v8-Kenntnisse. Eine schrittweise Anleitung, Screenshots und einen Vergleich der beiden Optionen finden Sie unter [Arbeiten mit KI in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}.
+Beide Optionen bieten Ihnen Zugriff auf dieselben Campaign v8-Kenntnisse. Eine schrittweise Anleitung, Screenshots und einen Vergleich der beiden Optionen finden Sie unter [Arbeiten mit KI in Campaign Web](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/ai-features#access-coworker){target="_blank"}.
 
 ## Weitere Informationen {#learn-more}
 
-* [Arbeiten mit KI in Campaign Web](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/ai-features){target="_blank"} - Zugriff auf Kollegen, detaillierte Kenntnisse, empfohlene Eingabeaufforderungen, Leitlinien und häufig gestellte Fragen.
+* [Arbeiten mit KI in Campaign Web](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/ai-features){target="_blank"} - Zugriff auf Kollegen, detaillierte Kenntnisse, empfohlene Eingabeaufforderungen, Leitlinien und häufig gestellte Fragen.
 * [Anwendungsfälle für den Coworker Chat: Campaign v8](https://experienceleague.adobe.com/de/docs/coworker/content/chat/use-cases/workflows#campaign-v8){target="_blank"} — alle Campaign v8-Fähigkeiten, die dahinter stehenden Tools und Beispielaufforderungen.
 * [Erste Schritte mit dem Kollegen-Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide){target="_blank"} — wie Sie auf den Kollegen-Chat zugreifen und darin navigieren können und wo jedes Erlebnis verfügbar ist.
