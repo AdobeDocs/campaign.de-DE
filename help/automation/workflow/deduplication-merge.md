@@ -36,7 +36,7 @@ ht-degree: 78%
 
 In diesem Anwendungsfall wird beschrieben, wie Sie die Funktion **[!UICONTROL Zusammenführen]** in der Aktivität **[!UICONTROL Deduplizierung]** verwenden.
 
-Weitere Informationen zu dieser Funktion finden Sie unter [Zusammenführen von Feldern zu einem einzelnen Datensatz](deduplication.md#merging-fields-into-single-record).
+Weitere Informationen zu dieser Funktion finden Sie unter [Zusammenführen von Feldern zu einem einzigen Datensatz](deduplication.md#merging-fields-into-single-record).
 
 Die Aktivität **[!UICONTROL Deduplizierung]** wird zum Entfernen von Duplikat-Zeilen aus einem Datensatz verwendet. In diesem Anwendungsfall werden die unten angezeigten Daten anhand des E-Mail-Felds dupliziert.
 
@@ -57,11 +57,11 @@ Um die Zusammenführungsfunktion zu aktivieren, müssen Sie zunächst die Aktivi
 
 1. Wählen Sie das für das Deduplizierung zu verwendende Abstimmungsfeld aus und klicken Sie dann auf **[!UICONTROL Weiter]**. In diesem Beispiel möchten wir die Duplizierung basierend auf dem E-Mail-Feld deduplizieren.
 
-   ![Fenster der Zielgruppendimension „Deduplizierung“, in dem die Empfänger und das Feld für die E-Mail-Abstimmung ausgewählt sind.](assets/uc_merge_edit.png)
+   ![Fenster der Zielgruppendimension für die Deduplizierung, in dem die Empfänger und das Feld für die E-Mail-Abstimmung ausgewählt sind.](assets/uc_merge_edit.png)
 
 1. Klicken Sie auf den Link **[!UICONTROL Erweiterte Parameter]** und aktivieren Sie dann die Optionen **[!UICONTROL Datensätze zusammenführen]** und **[!UICONTROL Mehrere Kriterien zum Zusammenführen von Datensätzen verwenden]**.
 
-   ![Dialogfeld „Deduplizierungsparameter“ mit aktivierten Optionen Datensätze zusammenführen und Mehrere Datensätze verwenden](assets/uc_merge_advanced_parameters.png)
+   ![Dialogfeld „Deduplizierungsparameter“ mit aktivierten Optionen „Datensätze zusammenführen“ und „Mehrere Datensatzzusammenführungskriterien verwenden“.](assets/uc_merge_advanced_parameters.png)
 
 1. Die Registerkarte **[!UICONTROL Zusammenführen]** wird dem Konfigurationsbildschirm **[!UICONTROL Deduplizierung]** hinzugefügt. Auf dieser Registerkarte können Sie die Daten angeben, die beim Ausführen der Deduplizierung zusammengeführt werden sollen.
 
@@ -78,11 +78,11 @@ Gehen Sie wie folgt vor, um diese Regeln zu konfigurieren:
 
 1. Öffnen Sie die Registerkarte **[!UICONTROL Zusammenführen]** und klicken Sie dann auf die Schaltfläche **[!UICONTROL Hinzufügen]**.
 
-   ![Registerkarte „Zusammenführen“ der Aktivität „Deduplizierung“ mit der Schaltfläche Hinzufügen oberhalb einer leeren Liste zusammengeführter Daten.](assets/uc_merge_add.png)
+   ![Registerkarte „Zusammenführen“ der Aktivität „Deduplizierung“ mit der Schaltfläche „Hinzufügen“ oberhalb einer leeren Liste zusammengeführter Daten.](assets/uc_merge_add.png)
 
 1. Geben Sie die Kennung und die Bezeichnung der Gruppe von Feldern an, die zusammengeführt werden sollen.
 
-   ![Schritt Kennung und Bezeichnung des Assistenten Zusammenzuführende Daten auswählen mit dem Kennungsnamen und dem eingegebenen Kennungsnamen.](assets/uc_merge_identifier.png)
+   ![Identifikator- und Kennzeichnungsschritt des Assistenten „Zusammenzuführende Select-Daten“, mit dem Kennungsnamen und dem eingegebenen Kennungsnamen.](assets/uc_merge_identifier.png)
 
 1. Geben Sie die Bedingungen für die Auswahl der zu berücksichtigenden Datensätze an.
 
@@ -90,7 +90,7 @@ Gehen Sie wie folgt vor, um diese Regeln zu konfigurieren:
 
 1. Sortieren Sie nach dem Datum der letzten Änderung, um den neuesten Namen auszuwählen.
 
-   ![Schritt mit Änderungsdatum in absteigender Reihenfolge sortieren, um den letzten Datensatz auszuwählen.](assets/uc_merge_sort.png)
+   ![Schritt sortieren, wobei das Änderungsdatum in absteigender Reihenfolge sortiert wird, um den letzten Datensatz auszuwählen.](assets/uc_merge_sort.png)
 
 1. Wählen Sie die zusammenzuführenden Felder aus. In diesem Beispiel möchten wir die Felder für Vor- und Nachnamen beibehalten.
 
@@ -100,9 +100,9 @@ Gehen Sie wie folgt vor, um diese Regeln zu konfigurieren:
 
    Wiederholen Sie diese Schritte, um die Felder für Mobil- und Festnetztelefonnummern zu konfigurieren.
 
-   ![Registerkarte Zusammenführen mit dem Namen, dem Mobilgerät und dem Telefon der zusammengeführten Gruppen sowie ihren Aliassen und aktivierten Wenn-Bedingungen.](assets/dedup8.png)
+   ![Registerkarte „Zusammenführen“, auf der der Name, das Mobilgerät und das Telefon der zusammengeführten Gruppen mit ihren Aliassen und aktivierten Wenn-Bedingungen aufgeführt sind.](assets/dedup8.png)
 
-   ![Registerkarte „Schema“ mit der generierten Datenstruktur der Deduplizierung mit den Knoten „Mobile“, „Name“ und „Telefon“.](assets/dedup9.png)
+   ![Registerkarte „Schema“ mit der generierten Datenstruktur der Deduplizierung mit den Mobile-, Name- und Telefonknoten.](assets/dedup9.png)
 
 ## Ergebnisse {#results}
 

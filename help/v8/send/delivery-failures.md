@@ -110,7 +110,7 @@ Die Art und Weise, wie die Bounce-Message-Qualifizierung in Adobe Campaign verar
 
 * **Synchrone Fehler**: Der MTA bestimmt den Bounce-Typ und die Qualifizierung und sendet diese Informationen an Campaign zurück. Die Bounce-Qualifizierungen in der Tabelle **[!UICONTROL Versandlogqualifizierung]** werden nicht für Fehlernachrichten bei **synchronen** Sendungen verwendet.
 
-* **Asynchrone Fehler**: Die von Campaign zur Qualifizierung von fehlgeschlagenen Sendungen verwendeten Regeln werden im Knoten **[!UICONTROL Administration > Campaign Management > Unzustellbarkeitsverwaltung > Versandlogqualifizierung]** aufgelistet. Asynchrone Bounces werden vom InMail-Prozess über die Regeln **[!UICONTROL Eingehende E-Mails]** qualifiziert.
+* **Asynchrone Fehler**: Die von Campaign zur Qualifizierung von fehlgeschlagenen Sendungen verwendeten Regeln werden im Knoten **[!UICONTROL Administration > Campaign Management > Unzustellbarkeitsverwaltung > Versandlogqualifizierung]** aufgelistet. Asynchrone Bounces werden vom InMail-Prozess über die **[!UICONTROL Regeln für eingehende E-Mails]** qualifiziert.
 
 <!--
 NO LONGER WITH MOMENTUM - The message returned by the remote server on the first occurrence of this error type is displayed in the **[!UICONTROL First text]** column of the **[!UICONTROL Audit]** tab.
@@ -246,7 +246,7 @@ Für den E-Mail-Kanal sind im Folgenden mögliche Ursachen für einen fehlgeschl
    <td> Postfach voll </td> 
    <td> Soft </td> 
    <td> 5 </td> 
-   <td> Das Postfach dieses Benutzers ist voll und kann keine weiteren Nachrichten akzeptieren. An dieses Profil werden wiederholte Zustellversuche unternommen, bis die Fehleranzahl 5 erreicht. Danach wird der Eintrag in den Quarantänestatus versetzt und die Zustellversuche werden eingestellt.<br /> Diese Art von Fehler wird durch einen Bereinigungsprozess verwaltet, wobei die Adresse nach 30 Tagen auf einen gültigen Status gesetzt wird.<br /> Warnung: Damit die Adresse automatisch aus der Quarantäne genommen werden kann, muss der technische Workflow für die Datenbankbereinigung gestartet sein.<br /> </td> 
+   <td> Das Postfach dieses Benutzers ist voll und kann keine weiteren Nachrichten akzeptieren. An dieses Profil werden wiederholte Zustellversuche unternommen, bis die Fehleranzahl 5 erreicht. Danach wird der Eintrag in den Quarantänestatus versetzt und die Zustellversuche werden eingestellt.<br /> Dieser Fehlertyp wird durch einen Bereinigungsprozess verwaltet. Die Adresse wird nach 30 Tagen auf einen gültigen Status gesetzt.<br /> Warnung: Damit die Adresse automatisch aus der Quarantäne genommen werden kann, muss der technische Workflow für die Datenbankbereinigung gestartet sein.<br /> </td> 
   </tr> 
   <tr> 
    <td> Nicht angemeldet </td> 
@@ -451,7 +451,7 @@ Der Quarantänemechanismus für Android V2 verwendet denselben Prozess wie für 
   <tr> 
    <td> Nachrichtenerstellung/Analysephase: Nutzdaten zu groß<br /> </td> 
    <td> Fehlgeschlagen<br /> </td> 
-   <td> Die Benachrichtigung ist zu umfangreich: {1} Bits, aber nur {2} autorisiert<br /> </td> 
+   <td> Die Benachrichtigung ist zu umfangreich: {1} Bit, während nur {2} autorisiert sind<br /> </td> 
    <td> Soft<br /> </td> 
    <td> Zurückgewiesen<br /> </td> 
    <td> Nein<br /> </td> 
@@ -459,7 +459,7 @@ Der Quarantänemechanismus für Android V2 verwendet denselben Prozess wie für 
   <tr> 
    <td> Netzwerkverbindung während des Versands abgebrochen<br /> </td> 
    <td> Fehlgeschlagen<br /> </td> 
-   <td> Keine Antwort vom Firebase Cloud Messaging-Dienst bei dieser Adresse: {1}<br /> </td> 
+   <td> Keine Antwort vom Firebase Cloud Messaging-Dienst bei folgender Adresse: {1}<br /> </td> 
    <td> Soft<br /> </td> 
    <td> Unerreichbar<br /> </td> 
    <td> Ja<br /> </td> 
@@ -682,7 +682,7 @@ Die Besonderheiten für den SMS-Kanal sind unten aufgeführt.
   <tr> 
    <td> Ungültige MT-Quittierung<br /> </td> 
    <td> Fehlgeschlagen<br /> </td> 
-   <td> Fehler '{1}' bei der Verarbeitung des Bestätigungsrahmens für die Sendeabfrage<br /> </td> 
+   <td> Fehler "{1}" bei der Verarbeitung des Bestätigungsrahmens für die Sendeabfrage <br /> </td> 
    <td> Soft<br /> </td> 
    <td> Unerreichbar<br /> </td> 
   </tr> 
@@ -736,7 +736,7 @@ SR Generic DELIVRD 000|#MESSAGE#
 
 * Alles, was hinter dem senkrechten Strich (|) steht, wird nur in der Spalte **[!UICONTROL Erster Text]** der Tabelle **[!UICONTROL Versandlogqualifizierung]** angezeigt. Dieser Inhalt wird immer durch **#MESSAGE#** ersetzt, nachdem die Nachricht normalisiert wurde. Dadurch wird verhindert, dass mehrere Einträge für ähnliche Fehler vorliegen, und der Prozess ist mit dem für E-Mails identisch.
 
-Der Connector für erweitertes allgemeines SMPP wendet eine Heuristik an, um sinnvolle Standardwerte zu finden: Wenn der Status mit **DELIV** beginnt, wird er als erfolgreich betrachtet, da er mit den gängigen Status **DELIVRD** oder **DELIVERED** übereinstimmt, die von den meisten Anbietern verwendet werden. Jeder andere Status führt zu einem Hardbounce.
+Der Connector für erweitertes allgemeines SMPP wendet eine Heuristik an, um sinnvolle Standardwerte zu finden: Wenn der Status mit **DELIV** beginnt, wird er als erfolgreich betrachtet, da er mit den allgemeinen Status **DELIVRD** oder **DELIVERED** übereinstimmt, die von den meisten Anbietern verwendet werden. Jeder andere Status führt zu einem Hardbounce.
 
 ## Fehlerbehebung bei fehlgeschlagenen Sendungen {#troubleshooting}
 
@@ -768,9 +768,9 @@ Wenn ein Versand fehlschlägt, kann der folgende Fehler in den Versandlogs angez
 DLV-XXXX The count of message prepared (123) is greater than the number of messages to send (111). Please contact support.
 ```
 
-**Ursache**: Es gibt ein Personalisierungsfeld oder -block in der E-Mail, das mehr als einen Wert für den Empfänger hat. Es wird ein Personalisierungsblock verwendet, mit dem mehrere Datensätze für einen bestimmten Empfänger abgerufen werden.
+**Ursache**: Es gibt ein Personalisierungsfeld oder einen -block in der E-Mail, das bzw. der mehr als einen Wert für den Empfänger hat. Es wird ein Personalisierungsblock verwendet, mit dem mehrere Datensätze für einen bestimmten Empfänger abgerufen werden.
 
-**Lösung**: Überprüfen Sie die verwendeten Personalisierungsdaten und überprüfen Sie dann die Zielgruppe auf Empfänger, die mehr als einen Eintrag für eines dieser Felder haben. Sie können im Zielgruppen **[!UICONTROL Workflow auch vor der Versandaktivität eine Aktivität des Typs „Deduplizierung]** verwenden, um sicherzustellen, dass jeweils nur ein Personalisierungsfeld vorhanden ist. Weitere Informationen zur Deduplizierung finden Sie in der [Workflow-Dokumentation](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/deduplication.html?lang=de){target="_blank"}.
+**Lösung**: Überprüfen Sie die verwendeten Personalisierungsdaten und überprüfen Sie dann die Zielgruppe auf Empfänger, die mehr als einen Eintrag für eines dieser Felder haben. Sie können auch eine **[!UICONTROL Deduplizierungs]**-Aktivität im Zielgruppen-Workflow vor der Versandaktivität verwenden, um sicherzustellen, dass jeweils nur ein Personalisierungsfeld vorhanden ist. Weitere Informationen zur Deduplizierung finden Sie in der [Workflow-Dokumentation](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/deduplication.html?lang=de){target="_blank"}.
 
 ### Verarbeitung automatischer Antworten {#auto-reply-handling}
 
@@ -780,15 +780,15 @@ Einige Sendungen können mit dem Fehler „Unerreichbar“ fehlschlagen, der Fol
 Inbound email bounce (rule 'Auto_replies' has matched this bounce).
 ```
 
-**Erläuterung**: Dies bedeutet, dass der Versand erfolgreich war, Adobe Campaign jedoch eine automatische Antwort vom Empfänger erhalten hat (z. B. eine Antwort „Abwesend„), die den Regeln für automatische Antworten auf eingehende E-Mails entsprach.
+**Erklärung**: Der Versand war erfolgreich, aber Adobe Campaign erhielt eine automatische Antwort vom Empfänger (z. B. eine „Abwesenheitsantwort„), die den Regeln für eingehende automatische Antworten entsprach.
 
 Die automatische Antwort-E-Mail wird von Adobe Campaign ignoriert, und die Empfängeradresse wird nicht unter Quarantäne gestellt. Dieses Verhalten ist zu erwarten und weist nicht auf einen fehlgeschlagenen Versand hin.
 
 ## Verwandte Themen
 
-[Versandstatus](delivery-statuses.md) erläutert die verschiedenen Status, die ein Versand während seines Lebenszyklus aufweisen kann.
+[Versandstatus](delivery-statuses.md) Erläutert die verschiedenen Status, die ein Versand während seines Lebenszyklus haben kann.
 
-[Überwachen von Sendungen in der Campaign-](delivery-dashboard.md): Bietet Anleitungen dazu, wie Sie mit dem Versand-Dashboard die Versandleistung verfolgen und Probleme diagnostizieren können.
+[Sendungen in der Campaign-Benutzeroberfläche überwachen](delivery-dashboard.md) bietet Anleitungen zur Verwendung des Versand-Dashboards, um die Versandleistung zu verfolgen und Probleme zu diagnostizieren.
 
 [Quarantäneverwaltung](quarantines.md) erläutert, wie Campaign unter Quarantäne gestellte Adressen verwaltet, um Ihre Reputation als Versender zu schützen.
 
