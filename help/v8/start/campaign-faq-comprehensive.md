@@ -33,13 +33,13 @@ ht-degree: 16%
 
 Erhalten Sie schnelle Antworten auf die häufigsten Fragen zu Adobe Campaign v8. Unabhängig davon, ob Sie gerade erst anfangen oder nach Hilfe zur erweiterten Konfiguration suchen, finden Sie Antworten, die nach Themen geordnet unten sind.
 
-**Neu bei Campaign?** Beginnen Sie mit [Erste Schritte](#getting-started) um das Wesentliche zu lernen.\
-**Benötigen Sie Hilfe zu Versionen?** Überprüfen Sie [Upgrades](#upgrades) auf Versionsinformationen und Upgrade-Prozesse.\
-**Migration von v7 oder Standard?** Siehe [Campaign v8 und frühere Versionen](#v7-differences) für Unterschiede und Übergangsanleitungen.\
+**Neu bei Campaign?** Beginnen Sie mit [Erste Schritte](#getting-started), um die Grundlagen zu erlernen.\
+**Benötigen Sie Hilfe bei Versionen?** Überprüfen Sie [Upgrades](#upgrades) auf Versionsinformationen und Upgrade-Prozesse.\
+**Migration von v7 oder Standard?** Unterschiede und Übergangsanleitungen finden Sie unter [Campaign v8 und frühere Versionen](#v7-differences).\
 **Benötigen Sie technische Hilfe?** Überprüfen Sie [Entwickler](#developers) und [Kampagneneinstellungen](#settings).\
-**Finden Sie Ihre Antwort nicht?** Besuchen Sie unsere [Community-Foren](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=de){target="_blank"} oder [Support kontaktieren](#get-help).
+**Sie können Ihre Antwort nicht finden?** Besuchen Sie unsere [Community-Foren](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community){target="_blank"} oder [Wenden Sie sich an den Support](#get-help).
 
-**Tipp** Verwenden Sie Strg+F (Befehl+F auf Mac), um auf dieser Seite nach bestimmten Keywords zu suchen. Klicken Sie auf eine Frage, um die Antwort zu erweitern.
+**Tipp:** Verwenden Sie Strg+F (Befehl+F auf Mac), um auf dieser Seite nach bestimmten Keywords zu suchen. Klicken Sie auf eine Frage, um die Antwort zu erweitern.
 
 
 ## Erste Schritte {#getting-started}
@@ -50,15 +50,15 @@ Lernen Sie die Grundlagen zur Arbeit mit Adobe Campaign v8 kennen, von der Insta
 
 Adobe Campaign v8 ist eine leistungsstarke kanalübergreifende Marketing-Automatisierungsplattform, mit der Sie personalisierte Kampagnen erstellen, koordinieren und auf E-Mail-, Mobile-, Social- und Offline-Kanälen bereitstellen können. Es kombiniert eine robuste Marketing-Datenbank, eine Orchestrierungs-Engine für Kampagnen und Echtzeit-Interaktionsfunktionen, um Kunden während ihres gesamten Journey anzusprechen.
 
-**Schlüsselfunktionen:** Multi-Channel-Kampagnen-Management, Audience-Segmentierung und -Zielgruppenbestimmung, Workflow-Automatisierung, skalierbare Personalisierung, Echtzeit- und Batch-Messaging, Reporting und Analysen, Integration mit [!DNL Adobe CX Enterprise].
+**Schlüsselfunktionen:** Multi-Channel-Kampagnen-Management, Zielgruppensegmentierung und Zielgruppenbestimmung, Workflow-Automatisierung, skalierbare Personalisierung, Echtzeit- und Batch-Messaging, Reporting und Analysen, Integration mit [!DNL Adobe CX Enterprise].
 
-**Was v8 einzigartig macht:** Cloud-native Architektur (nur Managed Cloud Services), Performance auf Unternehmensniveau basierend auf Snowflake-Datenbank, automatische Upgrades, verbesserte Sicherheit und bidirektionale Integration mit Adobe Experience Platform.
+**Was v8 einzigartig macht:** Cloud-native Architektur (nur Managed Cloud Services), Performance auf Unternehmensniveau basierend auf Snowflake-Datenbank, automatische Upgrades, erweiterte Sicherheit und bidirektionale Integration mit Adobe Experience Platform.
 
-**Ideal für:** Marketing-Teams für Unternehmen, die komplexe Kampagnen mit hohem Volumen über mehrere Kanäle und Kunden-Touchpoints verwalten.
+**Ideal für:** Marketing-Teams von Unternehmen, die komplexe Kampagnen mit hohem Volumen über mehrere Kanäle und Kunden-Touchpoints verwalten.
 
 **Verwandte Themen:**
 
-[Produktbeschreibung zu Campaign v8](https://helpx.adobe.com/de/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"} | [Neue Funktionen in v8](whats-new.md) | [Erste Schritte](get-started.md)
+[Produktbeschreibung für Campaign v8](https://helpx.adobe.com/de/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"} | [Neue Funktionen in v8](whats-new.md) | [Handbuch für erste Schritte](get-started.md)
 
 +++
 
@@ -66,9 +66,9 @@ Adobe Campaign v8 ist eine leistungsstarke kanalübergreifende Marketing-Automat
 
 Sie können das Installationsprogramm und die Client-Konsole vom Adobe Download Center abrufen.
 
-Greifen Sie als Admin-Benutzerin bzw. -Benutzer auf Adobe [Software-Verteilung](https://experience.adobe.com/#/downloads/content/software-distribution/de/campaign.html){target="_blank"} zu, um Adobe Campaign herunterzuladen.
+Greifen Sie als Admin-Benutzerin bzw. -Benutzer auf die Adobe [Softwareverteilung](https://experience.adobe.com/#/downloads/content/software-distribution/de/campaign.html){target="_blank"} zu, um Adobe Campaign herunterzuladen.
 
-Weitere Informationen zum Verteilungs-Center [&#x200B; Sie auf dieser Seite](https://experienceleague.adobe.com/docs/experience-cloud/software-distribution/home.html?lang=de){target="_blank"}.
+Weitere Informationen zum Verteilungs-Center [ finden Sie auf dieser Seite](https://experienceleague.adobe.com/docs/experience-cloud/software-distribution/home.html?lang=de){target="_blank"}.
 
 +++
 
@@ -76,9 +76,9 @@ Weitere Informationen zum Verteilungs-Center [&#x200B; Sie auf dieser Seite](htt
 
 Sie müssen die Campaign-Client-Konsole herunterladen und installieren, um eine Verbindung zu Adobe Campaign herzustellen. [Weitere Informationen](connect.md).
 
-Ab Campaign Version 8.6 haben Sie Zugriff auf die **Campaign Web-Benutzeroberfläche**, die über die zentrale [!DNL CX Enterprise] verfügbar ist. [!DNL CX Enterprise] ist die integrierte Produktfamilie von Adobe mit Programmen, Produkten und Services für Digital Marketing.
+Ab Campaign Version 8.6 haben Sie Zugriff auf die **Campaign Web-Benutzeroberfläche**, verfügbar über die zentrale [!DNL CX Enterprise]-Umgebung. [!DNL CX Enterprise] ist die integrierte Produktfamilie von Adobe mit Programmen, Produkten und Services für Digital Marketing.
 
-Erfahren Sie auf dieser Seite , wie Sie eine Verbindung zu [!DNL CX Enterprise] herstellen und auf [&#x200B; Adobe Campaign-Web-Benutzeroberfläche &#x200B;](campaign-ui.md#ac-web-ui). Weitere Informationen finden Sie in der [Dokumentation zur Adobe Campaign Web-Benutzeroberfläche](https://experienceleague.adobe.com/de/docs/campaign-web/v8/campaign-web-home){target="_blank"}.
+Auf dieser Seite](campaign-ui.md#ac-web-ui) erfahren Sie, wie Sie eine Verbindung zu [!DNL CX Enterprise] herstellen und auf die Adobe Campaign-Web-Schnittstelle [ zugreifen können. Weitere Informationen finden Sie in der [Dokumentation zur Adobe Campaign Web-Benutzeroberfläche](https://experienceleague.adobe.com/de/docs/campaign-web/v8/campaign-web-home){target="_blank"}.
 
 
 **Verwandte Themen:**
@@ -91,7 +91,7 @@ Erfahren Sie auf dieser Seite , wie Sie eine Verbindung zu [!DNL CX Enterprise] 
 
 Ja! Dank der Integration mit dem IMS (Adobe Identity Management System) können Benutzende über ihre Adobe ID eine Verbindung zur Adobe Campaign-Konsole herstellen. Diese Integration bietet die folgenden Vorteile:
 
-* Dieselbe ID kann für alle [!DNL CX Enterprise] Lösungen verwendet werden.
+* Für alle [!DNL CX Enterprise]-Lösungen kann dieselbe ID verwendet werden.
 * Speicherung der Verbindung bei der Verwendung von Adobe Campaign mit den verschiedenen Integrationen;
 * Optimierte Sicherheitsrichtlinien für die Kennwortverwaltung;
 * Verwendung von Konten des Typs Federated ID (externer ID-Provider).
@@ -102,9 +102,9 @@ Ja! Dank der Integration mit dem IMS (Adobe Identity Management System) können 
 
 +++ Über welche Benutzeroberflächen-Konzepte von Campaign sollte ich Bescheid wissen?
 
-Weitere Informationen [&#x200B; Grundlagen zur Benutzeroberfläche von Adobe Campaign finden &#x200B;](campaign-ui.md) unter „Erkunden Campaign-Benutzeroberfläche“.
+Weitere Informationen zu den Grundlagen der Adobe Campaign-Benutzeroberfläche finden Sie unter [Erkunden der Campaign-Benutzeroberfläche](campaign-ui.md).
 
-Ab Campaign v8.6 haben Sie auch Zugriff auf die neue **Campaign Web-Benutzeroberfläche**, die über die zentrale [!DNL CX Enterprise] verfügbar ist.
+Ab Campaign Version 8.6 haben Sie auch Zugriff auf die neue **Campaign Web-Benutzeroberfläche**, die über die zentrale [!DNL CX Enterprise]-Umgebung verfügbar ist.
 
 [Weitere Informationen finden Sie in der Dokumentation zur Web-Benutzeroberfläche von Adobe Campaign](https://experienceleague.adobe.com/de/docs/campaign-web/v8/campaign-web-home){target="_blank"}.
 
@@ -130,11 +130,11 @@ Die damit einhergehenden Rechte und Einschränkungen ermöglichen dem Benutzer F
 
 Campaign bietet mehrere Zielgruppenbestimmungsmethoden, um die richtige Audience für Ihre Nachrichten auszuwählen:
 
-**Targeting-Methoden:**
+**Zielgruppenbestimmungsmethoden:**
 
-* **Abfrage-Editor** - Erstellen von Zielgruppen mithilfe visueller Filter für Empfängerattribute, Verhaltensweisen oder Demografie
+* **Abfrage-Editor** - Zielgruppen mithilfe visueller Filter auf Empfängerattribute, Verhaltensweisen oder Demografie erstellen
 * **Listen** - Vordefinierte statische oder dynamische Empfängerlisten verwenden
-* **Dateiimport** - Hochladen externer Empfängerdateien für einmalige Kampagnen
+* **Dateiimport** - Laden Sie externe Empfängerdateien für einmalige Kampagnen hoch.
 * **Workflows** - Erstellen einer komplexen Zielgruppenbestimmungslogik mit Abfrage-, Aufspaltungs- und Anreicherungsaktivitäten
 * **Vordefinierte Filter** - Anwenden von einsatzbereiten Filtern (aktive Kunden, Abonnenten, VIPs)
 * **Segmente aus Adobe Experience Platform** - Nutzen Sie einheitliche Profile und Echtzeit-Segmente
@@ -149,19 +149,19 @@ Sie können mehrere Kriterien (Standort, Kaufverlauf, Interaktion) kombinieren u
 
 +++ Wie erstelle und sende ich die erste E-Mail?
 
-Die Erstellung Ihrer ersten E-Mail in Campaign v8 ist unkompliziert. Sie beginnen mit einer Vorlage, wählen Ihre Zielgruppe aus, entwerfen Ihre Inhalte mit Personalisierung, testen sie mit Testsendungen und senden dann die Nachrichten. Campaign bietet zwei Schnittstellen zur E-Mail-Erstellung: die voll ausgestattete **Client-Konsole** für erfahrene Benutzer und die moderne **Campaign Web-Benutzeroberfläche** für eine schnellere, intuitivere E-Mail-Erstellung.
+Die Erstellung Ihrer ersten E-Mail in Campaign v8 ist unkompliziert. Sie beginnen mit einer Vorlage, wählen Ihre Zielgruppe aus, gestalten Ihre Inhalte mit Personalisierung, testen sie mit Testsendungen und senden dann die Nachrichten. Campaign bietet zwei Schnittstellen zur E-Mail-Erstellung: die voll ausgestattete **Client-Konsole** für erfahrene Benutzer und die moderne **Campaign-Web-Benutzeroberfläche** für eine schnellere, intuitivere E-Mail-Erstellung.
 
 **5 wichtige Schritte:**
 
 1. **Versand erstellen** - Von einer E-Mail-Vorlage starten oder von Grund auf neu erstellen
-2. **Audience definieren** - Auswahl von Empfängern mithilfe von Abfragen, Listen oder Workflows
+2. **Audience definieren** - Select-Empfänger mithilfe von Abfragen, Listen oder Workflows
 3. **Inhalt gestalten** - Verwenden Sie den E-Mail-Designer, um Ihre Nachricht mit Personalisierungsfeldern zu erstellen
 4. **Testsendungen durchführen** - Validieren des Renderings und der Inhalte auf allen Geräten und E-Mail-Clients
-5. **Analysieren und senden** - Versandanalyse durchführen, um Fehler zu finden, und dann E-Mail senden
+5. **Analysieren und senden** - Führen Sie eine Versandanalyse durch, um nach Fehlern zu suchen, und senden Sie dann Ihre E-Mail
 
 **Verwandte Themen:**
 
-[E-Mail-Design und &#x200B;](../send/email.md) | [Ersten Versand erstellen](create-message.md) | [Versandvorlagen](../send/create-templates.md) | [Inhalt personalisieren](../send/personalize.md)
+[E-Mail-Design und -Validierung](../send/email.md) | [Ersten Versand erstellen](create-message.md) | [Versandvorlagen](../send/create-templates.md) | [Inhalt personalisieren](../send/personalize.md)
 
 +++
 
@@ -171,13 +171,13 @@ Um den Adobe-Support zu kontaktieren, verbinden Sie sich mit [Adobe Admin Consol
 
 Erfordert individuelle Konten mit korrekten Berechtigungen. Wenn Sie sich nicht anmelden können, fordern Sie den Zugriff über Experience League an. [Weitere Informationen](https://helpx.adobe.com/de/enterprise/using/support-for-experience-cloud.html){target="_blank"}
 
-Alternativ können Sie der [Campaign-Community](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=de){target="_blank"} beitreten, um nach Antworten zu suchen oder Experten zu fragen.
+Alternativ können Sie der [Campaign-Community](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community){target="_blank"} beitreten, um nach Antworten zu suchen oder Experten zu fragen.
 
 +++
 
 +++ Mit welchen Systemen und Komponenten ist Campaign v8 kompatibel?
 
-Eine Liste mit allen Systemen und Komponenten, die vom aktuellen Build von Campaign unterstützt werden, finden Sie in der [Kompatibilitätsmatrix von Adobe Campaign &#x200B;](compatibility-matrix.md).
+Eine Liste mit allen Systemen und Komponenten, die vom aktuellen Build von Campaign unterstützt werden, finden Sie in der [Kompatibilitätsmatrix von Adobe Campaign ](compatibility-matrix.md).
 
 +++
 
@@ -187,11 +187,11 @@ Ja. Campaign v8 lässt sich nahtlos in [!DNL CX Enterprise]-Lösungen integriere
 
 **Wichtige Integrationen:** Adobe Experience Platform (einheitliche Profile, Echtzeitdaten), Adobe Analytics (Leistungsmessung), Adobe Target (Personalisierung), Adobe Experience Manager (Content-Management), Adobe Audience Manager (Zielgruppensegmente).
 
-**Setup:** Erfordert die Adobe IMS-Authentifizierung, die automatisch für Campaign v8 Managed Cloud Services konfiguriert wird.
+**Setup:** erfordert eine Adobe IMS-Authentifizierung, die automatisch für Campaign v8 Managed Cloud Services konfiguriert wird.
 
 **Verwandte Themen:**
 
-[Adobe Campaign-Integrationen](../connect/integration.md) | [Mit Adobe ID verbinden](connect.md)
+[Adobe Campaign-Integrationen](../connect/integration.md) | [Verbindung mit Adobe ID herstellen](connect.md)
 
 +++
 
@@ -199,14 +199,14 @@ Ja. Campaign v8 lässt sich nahtlos in [!DNL CX Enterprise]-Lösungen integriere
 
 Campaign v8 bietet erhebliche Leistungsverbesserungen, weist jedoch einige architektonische Unterschiede zu Campaign Classic v7 auf, insbesondere bei FFDA-Bereitstellungen.
 
-**Wichtige Aspekte:**
+**Wichtige Überlegungen:**
 
-* **FFDA-**: Verwendet eine Cloud-Datenbank (Snowflake) mit unterschiedlichen Datenzugriffsmustern
-* **Datenaktualisierungen** - sollte in Workflows und nicht über direkten Datenbankzugriff erfolgen
+* **FFDA-Architektur** - Verwendet Cloud-Datenbank (Snowflake) mit unterschiedlichen Datenzugriffsmustern
+* **Datenaktualisierungen** - sollten in Workflows und nicht über direkten Datenbankzugriff erfolgen
 * **Batch-optimiert** - Optimiert für Batch-Vorgänge anstelle von hochfrequenten individuellen Aktualisierungen
 * **In FFDA nicht verfügbar** - Umfragen, Marketing Resource Management (MRM), einige spezifische Connectoren
 
-**Auswirkungen der Migration:** Benutzerdefinierter Code, der direkte Datenbankschreibvorgänge verwendet, muss umgestaltet werden. API-Integrationen müssen möglicherweise für die Batch-Verarbeitung angepasst werden.
+**Auswirkungen der Migration:** Benutzerdefinierter Code, der direkte Datenbankschreibvorgänge verwendet, muss umstrukturiert werden. API-Integrationen müssen möglicherweise für die Batch-Verarbeitung angepasst werden.
 
 Diese Einschränkungen ändern sich mit der Erweiterung von Adobe v8. Den aktuellen Status finden Sie in der aktuellen Dokumentation.
 
@@ -224,7 +224,7 @@ Campaign v8 ist **nur** als Managed Cloud Service verfügbar und kann nicht in e
 
 Weitere Informationen zum Migrationsprozess erhalten Sie von Ihrer Adobe-Support-Kontaktperson.
 
-Weitere Informationen finden Sie im Abschnitt [Campaign v8 im Vergleich zu früheren &#x200B;](#v7-differences)).
+Weitere Informationen finden Sie im Abschnitt [Vergleich von Campaign v8 und früheren Versionen](#v7-differences).
 
 +++
 
@@ -255,12 +255,12 @@ Weitere Informationen zu [Campaign-Versionen und -Upgrades](upgrades.md).
 
 Bleiben Sie über diese Kanäle über neue Campaign-Versionen auf dem Laufenden:
 
-* **Adobe-Support** - Kontaktiert Sie direkt, wenn eine neue Version verfügbar ist
-* **Versionshinweise** - Alle Versionen und Änderungen, die in den [Versionshinweisen zu Campaign dokumentiert sind](release-notes.md)
-* **Adobe Priority Product Updates** - [Abonnieren](https://www.adobe.com/de/subscription/priority-product-update.html){target="_blank"} für E-Mail-Benachrichtigungen
-* **Campaign-Community** - Nehmen Sie an [Diskussionen](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=de){target="_blank"} teil, um frühzeitig Updates zu erhalten
+* **Adobe-Support-Mitarbeiter** - Kontaktiert Sie direkt, wenn eine neue Version verfügbar ist
+* **Versionshinweise** - Alle Versionen und Änderungen sind in den [Versionshinweisen zu Campaign](release-notes.md) dokumentiert
+* **Vorrangige Adobe-Produktaktualisierungen** - [E-Mail-Benachrichtigungen abonnieren](https://www.adobe.com/de/subscription/priority-product-update.html){target="_blank"}
+* **Campaign-Community** - Nehmen Sie an [Diskussionen](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community){target="_blank"} teil, um frühzeitig Updates zu erhalten
 
-Als Managed Cloud Services-Anwender erledigt Adobe Upgrades und koordiniert die zeitliche Abstimmung mit Ihnen.
+Als Managed Cloud Services-Anwender erledigt Adobe Upgrades und koordiniert die zeitliche Planung mit Ihnen.
 
 **Verwandte Themen:**
 
@@ -274,36 +274,36 @@ Die Aktualisierung auf die neueste Campaign-Version ist für die Sicherheit, Lei
 
 **Wichtigste Vorteile:**
 
-* **Verbesserte Sicherheit** - Schutz vor Sicherheitslücken, neueste Patches, verbesserter Datenschutz
-* **Besserer Support** - Schnellere Problembehebung, Zugriff auf Fehlerbehebungen, vorrangiger Support für aktuelle Versionen
-* **Verbesserte Leistung** - Datenbank- und Workflow-Optimierungen, bessere Skalierbarkeit, zuverlässigerer Betrieb
+* **Verbesserte Sicherheit** - Schutz vor Sicherheitslücken, aktuelle Patches, verbesserter Datenschutz
+* **Besserer Support** - Schnellere Problembehebung, Zugriff auf Fehlerbehebungen, Prioritäts-Support für aktuelle Versionen
+* **Verbesserte Leistung** - Datenbank- und Workflow-Optimierungen, bessere Skalierbarkeit, zuverlässigere Vorgänge
 * **Neue Funktionen** - Neueste Funktionen, verbesserte [!DNL CX Enterprise]-Integrationen, moderne Verbesserungen der Benutzeroberfläche
 
-Adobe empfiehlt dringend, die neueste Version auszuführen. Als Kunde von Managed Cloud Services werden Upgrades von Adobe mit minimaler Unterbrechung durchgeführt.
+Adobe empfiehlt dringend, die neueste Version auszuführen. Als Managed Cloud Services-Kunde werden Upgrades von Adobe mit minimaler Unterbrechung durchgeführt.
 
 **Verwandte Themen:**
 
-[Campaign-Versionen und -](upgrades.md) [&#x200B; | Neue Funktionen](whats-new.md) | [Kompatibilitätsmatrix](compatibility-matrix.md)
+[Campaign-Versionen und -Upgrades](upgrades.md) | [Neue Funktionen](whats-new.md) | [Kompatibilitätsmatrix](compatibility-matrix.md)
 
 +++
 
 +++ Wie sieht das Verfahren und der Zeitplan für ein Upgrade aus?
 
-Als Kunde von Managed Cloud Services verwaltet Adobe den gesamten Upgrade-Prozess mit minimalen Auswirkungen auf Ihren Betrieb.
+Als Managed Cloud Services-Kunde verwaltet Adobe den gesamten Upgrade-Prozess mit minimalen Auswirkungen auf Ihren Betrieb.
 
-**process:**
+**Prozess:**
 
 1. **Benachrichtigung** - Adobe benachrichtigt Sie Wochen im Voraus
-2. **Planung** - Planen Sie das Upgrade zum optimalen Zeitpunkt mit Ihrem Adobe-Support-Mitarbeiter
+2. **Planung** - Planen Sie das Upgrade zum optimalen Zeitpunkt bei Ihrem Adobe-Support-Mitarbeiter.
 3. **Vorbereitung** - Adobe bereitet Umgebung vor und validiert
 4. **Ausführung** - Adobe aktualisiert Infrastruktur mit minimaler Ausfallzeit
-5. **Validierung** - Testen nach einem Upgrade durch Adobe
-6. **Client-Konsolen-Upgrade** - Sie müssen Ihre Client-Konsolen aktualisieren, damit sie mit der Server-Version übereinstimmen.
+5. **Validierung** - Tests nach einem Upgrade durch Adobe
+6. **Upgrade der Client-Konsole** - Sie müssen Ihre Client-Konsolen aktualisieren, damit sie der Server-Version entsprechen.
 
 **Ihre Zuständigkeiten:**
 
 * Koordinieren der internen Stakeholder für die Zeitplanung
-* [Aktualisieren von Client-](connect.md#upgrade-ac-console) auf die neue Version
+* [Aktualisieren von Client-Konsolen](connect.md#upgrade-ac-console) auf die neue Version
 * Testen von Kampagnen und Workflows nach einem Upgrade
 * Probleme dem Adobe-Support melden
 
@@ -311,7 +311,7 @@ Adobe führt das Infrastruktur-Upgrade durch. Sie müssen keine technischen Akti
 
 **Verwandte Themen:**
 
-[Campaign-Versionen und -Upgrades](upgrades.md) | [Upgrade der Client-Konsole](connect.md#upgrade-ac-console) | [Versionshinweise](release-notes.md)
+[Campaign-Versionen und -Upgrades](upgrades.md) | [Aktualisieren der Client-Konsole](connect.md#upgrade-ac-console) | [Versionshinweise](release-notes.md)
 
 +++
 
@@ -325,7 +325,7 @@ Machen Sie sich mit den wichtigsten Unterschieden zwischen Campaign v8 und früh
 
 Campaign v8 basiert auf einer modernen Cloud-nativen Architektur mit erheblichen Verbesserungen:
 
-* **Nur Managed Cloud Services** - Vollständig von Adobe gehostet (keine On-Premise-/Hybrid-Optionen)
+* Nur **Managed Cloud Services** - Vollständig von Adobe gehostet (keine On-Premise-/Hybrid-Optionen)
 * **Überlegene Leistung** - Bis zu 20 Millionen Vorgänge/Stunde mit FFDA-Architektur (Full Federated Data Access)
 * **Neue Web-Benutzeroberfläche von Campaign** - Moderne, intuitive Benutzeroberfläche neben der klassischen Konsole
 * **Automatische Upgrades** - Immer die neueste Version ohne Ausfallzeiten
@@ -333,11 +333,11 @@ Campaign v8 basiert auf einer modernen Cloud-nativen Architektur mit erheblichen
 
 **Für Campaign Classic v7-Benutzer:** Erfahren Sie mehr über den [Wechsel von v7 zu v8](v7-to-v8.md) einschließlich Änderungen an der Architektur, nicht verfügbaren Funktionen und Überlegungen zur Migration.
 
-**Für Campaign Standard-Benutzer:** Entdecken Sie den [Umstellungspfad zu v8](acs-to-v8.md) und das [Migrationshandbuch zu Campaign Standard](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/acs-migration){target="_blank"}.
+**Für Campaign Standard-Benutzer:** Entdecken Sie den [Übergangspfad zu v8](acs-to-v8.md) und [Campaign Standard-Migrationshandbuch](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/acs-migration){target="_blank"}.
 
 **Verwandte Themen:**
 
-[Schlüsselfunktionen von Campaign v8](whats-new.md) | [Architektur von Campaign v8](../architecture/architecture.md) | [Funktionsmatrix](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/capability-matrix){target="_blank"} | [Leitplanken und Einschränkungen](ac-guardrails.md)
+[Wichtige Funktionen von Campaign v8](whats-new.md) | [Architektur von Campaign v8](../architecture/architecture.md) | [Funktionsmatrix](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/capability-matrix){target="_blank"} | [Leitplanken und Einschränkungen](ac-guardrails.md)
 
 +++
 
@@ -347,27 +347,27 @@ Campaign v8 ist die Adobe-Plattform, die sich ideal für Unternehmen eignet, die
 
 **Wichtigste Vorteile:**
 
-* **Für Campaign Standard-**: Vertraute Web-Benutzeroberfläche, Funktionsparität (dynamisches Reporting, REST-APIs, Landingpages), reibungslose Datenmigration
-* **Für Campaign Classic v7-**: Zwei Schnittstellen (Konsole + Web-Benutzeroberfläche), bessere Leistung, automatische Upgrades, verbesserte FFDA-Architektur
+* **Für Campaign Standard-Benutzer**: Verwandte Web-Benutzeroberfläche, Funktionsparität (dynamische Berichte, REST-APIs, Landingpages), reibungslose Datenmigration
+* **Für Campaign Classic v7-Benutzer**: Zwei Schnittstellen (Konsole + Web-Benutzeroberfläche), bessere Leistung, automatische Upgrades, verbesserte FFDA-Architektur
 
 **Ziehen Sie eine Migration in Betracht, wenn Sie:**
 
 * Sie verarbeiten große Datenmengen oder es treten Leistungsprobleme auf
 * Geringerer IT-Overhead und weniger Infrastrukturverwaltung
-* Integration von [!DNL CX Enterprise]/Plattform erforderlich
+* Integration von [!DNL CX Enterprise]/Platform erforderlich
 * Sie möchten zukunftssichere Technologie mit automatischen Updates
 
 **Nächste Schritte:** Wenden Sie sich an den Adobe-Support, um die Migrationsbereitschaft zu bewerten und auf die Migrationswerkzeuge zuzugreifen.
 
 **Verwandte Themen:**
 
-[Von Campaign Classic v7 zu v8](v7-to-v8.md) | [Handbuch zur Campaign Standard-Umstellung](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/acs-migration){target="_blank"} | [Funktionsmatrix](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/capability-matrix){target="_blank"}
+[Von Campaign Classic v7 zu v8](v7-to-v8.md) | [Handbuch zur Campaign Standard-Umstellung](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/acs-migration){target="_blank"} | [Funktionsmatrix](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/capability-matrix){target="_blank"}
 
 +++
 
 +++ Kann Campaign v8 in einer On-Premise- oder Hybridumgebung installiert werden?
 
-Nein. Campaign v8 ist ausschließlich als **Managed Cloud Service** verfügbar und wird vollständig von Adobe gehostet.
+Nein. Campaign v8 ist ausschließlich als **verwaltete Cloud Service** verfügbar, die vollständig von Adobe gehostet wird.
 
 **Die wichtigsten Vorteile von Managed Cloud Services:**
 
@@ -377,7 +377,7 @@ Nein. Campaign v8 ist ausschließlich als **Managed Cloud Service** verfügbar u
 * Kein Infrastruktur-Management oder IT-Overhead
 * Integrierte Hochverfügbarkeit und Notfallwiederherstellung
 
-Erfahren Sie mehr über [&#x200B; Architektur von Campaign v8 &#x200B;](../architecture/architecture.md) die [Unterschiede zwischen Campaign v8 und Classic v7](../start/v7-to-v8.md).
+Erfahren Sie mehr über die [Architektur von Campaign v8](../architecture/architecture.md) und die [Unterschiede zwischen Campaign v8 und Classic v7](../start/v7-to-v8.md).
 
 +++
 
@@ -394,7 +394,7 @@ Die Migration zu Adobe Managed Services bietet einen strategischen Weg von On-Pr
 
 **Erste Schritte:** Wenden Sie sich an Ihre Adobe-Support-Fachkraft, die Ihre Umgebung bewertet und einen detaillierten Migrationsplan mit Adobe Professional Services erstellt.
 
-Erfahren Sie mehr über [Migration zu Managed Services](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic-blogs/migrate-your-adobe-campaign-v7-onprem-hybrid-environment-to/ba-p/681605?profile.language=de){target="_blank"} einschließlich Herausforderungen, Best Practices und einer detaillierten Migrationsstrategie.
+Erfahren Sie mehr über die [Migration auf Managed Services](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic-blogs/migrate-your-adobe-campaign-v7-onprem-hybrid-environment-to/ba-p/681605){target="_blank"}, einschließlich Herausforderungen, Best Practices und einer detaillierten Migrations-Roadmap.
 
 +++
 
@@ -412,9 +412,9 @@ Campaign v8 bietet die meisten v7/Standard-Funktionen mit Verbesserungen, wobei 
 * Empfänger → **Profile** | Testadressen → **Testprofile** | Versandanalyse → **Versandvorbereitung**
 * Listen → **Zielgruppen** | E-Mail-Vorschau → **Inhalt simulieren**
 
-**In v8 nicht verfügbar:**
+**In Version 8 nicht verfügbar:**
 
-* On-Premise-/Hybrid-Bereitstellungen (nur Managed Cloud Services)
+* Hybrid-/On-Premise-Bereitstellungen (nur Managed Cloud Services)
 * Direkter Datenbankzugriff (APIs verwenden)
 * Manuelle Infrastrukturverwaltung (Adobe-verwaltet)
 
@@ -424,7 +424,7 @@ Campaign v8 bietet die meisten v7/Standard-Funktionen mit Verbesserungen, wobei 
 
 **Verwandte Themen:**
 
-[Funktionsmatrix](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/capability-matrix){target="_blank"} | Umstellungshandbuch [v7 zu v8](v7-to-v8.md) | [Wechsel von Campaign Standard zu v8](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/acs-migration){target="_blank"}
+[Funktionsmatrix](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/capability-matrix){target="_blank"} | [v7 zu v8-Umstellungshandbuch](v7-to-v8.md) | [Umstellungshandbuch von Campaign Standard zu v8](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/acs-migration){target="_blank"}
 
 +++
 
@@ -451,7 +451,7 @@ Bereiten Sie Ihre Datendatei (CSV/TXT, UTF-8-Kodierung) für den Dateiimport vor
 
 **Verwandte Themen:**
 
-[Datenimport-Handbuch](../start/import.md) | [wiederkehrender Import-Workflow](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/data-management/recurring-import-workflow.html?lang=de){target="_blank"} | [Aktivität zum Laden von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=de){target="_blank"}
+[Handbuch zum Datenimport](../start/import.md) | [Workflow für den wiederkehrenden Import](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/data-management/recurring-import-workflow.html?lang=de){target="_blank"} | [Aktivität zum Laden von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=de){target="_blank"}
 
 +++
 
@@ -479,25 +479,25 @@ Eine Liste ist eine statische Gruppe von Empfängern, die Sie in Sendungen ausw�
 
 **Drei Erstellungsmethoden:**
 
-* **Manuelle Erstellung:** Navigieren Sie zu **[!UICONTROL Profile und Zielgruppen >]** und klicken Sie auf **[!UICONTROL Erstellen]**. Hinzufügen von Empfängern aus einer Abfrage, einer individuellen Auswahl oder einem Ordner.
+* **Manuelle Erstellung:** Navigieren Sie zu **[!UICONTROL Profile und Zielgruppen > Listen]** und klicken Sie auf **[!UICONTROL Erstellen]**. Hinzufügen von Empfängern aus einer Abfrage, einer individuellen Auswahl oder einem Ordner.
 
-* **Workflow-Automatisierung:** Verwenden Sie die Aktivität **[!UICONTROL Listen-Update]**, um Listen automatisch aus Abfrageergebnissen oder importierten Daten zu erstellen und zu pflegen.
+* **Workflow-Automatisierung:** Verwenden Sie die Aktivität **[!UICONTROL Listen-Update]**, um Listen automatisch aus Abfrageergebnissen oder importierten Daten zu erstellen und zu verwalten.
 
-* **Beim Import:** beim Importieren von Profilen eine Liste, um sie als wiederverwendbare Gruppe zu speichern.
+* **Beim Import:** Beim Importieren von Profilen eine Liste erstellen, um sie als wiederverwendbare Gruppe zu speichern.
 
-**Tipp** Verwenden Sie Workflows für Listen, die regelmäßige Aktualisierungen erfordern, und für die manuelle Erstellung einer einmaligen Segmentierung.
+**Tipp:** Verwenden Sie Workflows für Listen, die regelmäßige Aktualisierungen erfordern, und für die manuelle Erstellung einer einmaligen Segmentierung.
 
 **Verwandte Themen:**
 
-[Zielgruppen erstellen](../audiences/create-audiences.md) | [Aktivität „Listen-Update“](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/list-update.html?lang=de){target="_blank"}
+[Zielgruppen erstellen](../audiences/create-audiences.md) | [Aktivität zur Listen-Aktualisierung](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/list-update.html){target="_blank"}
 
 +++
 
 +++ Wie kann ich eine Population vor dem Nachrichtenversand deduplizieren?
 
-Verwenden Sie die **[!UICONTROL Deduplizierung]** in einem Workflow, um doppelte Empfänger vor dem Versand zu entfernen. Platzieren Sie sie zwischen Ihren **[!UICONTROL Abfrage]**- und **[!UICONTROL Versand]**-Aktivitäten und wählen Sie dann Ihre Deduplizierungskriterien (normalerweise E-Mail-Adresse oder Empfänger-ID) und den beizubehaltenden Datensatz aus.
+Verwenden Sie die Aktivität **[!UICONTROL Deduplizierung]** in einem Workflow, um doppelte Empfänger vor dem Versand zu entfernen. Platzieren Sie sie zwischen Ihren **[!UICONTROL Abfrage]**- und **[!UICONTROL Versand]**-Aktivitäten und wählen Sie dann Ihre Deduplizierungskriterien (normalerweise E-Mail-Adresse oder Empfänger-ID) und den beizubehaltenden Datensatz aus.
 
-**Tipp:** Sie vor dem Versand immer deduplizieren, damit jede Person Ihre Nachricht nur einmal erhält.
+**Tipp:** Deduplizieren Sie die Nachricht immer vor dem Versand, um sicherzustellen, dass jede Person Ihre Nachricht nur einmal erhält.
 
 Weitere Informationen zur Aktivität [Deduplizierung](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/deduplication.html?lang=de){target="_blank"}
 
@@ -507,9 +507,9 @@ Weitere Informationen zur Aktivität [Deduplizierung](https://experienceleague.a
 
 Campaign verfolgt Newsletter-Abonnements automatisch über Informations-Services. An Abonnenten richten:
 
-* Verwenden Sie eine **[!UICONTROL Abfrage]**-Aktivität und filtern Sie nach **[!UICONTROL Abonnements]** > wählen Sie Ihren Newsletter-Service aus.
-* Sprechen Sie Abonnentinnen und Abonnenten direkt aus Ihrem Versand an, indem Sie **[!UICONTROL An > Abonnentinnen und Abonnenten eines Informationsdienstes auswählen]**
-* Erstellen von Abonnentenlisten mit der Workflow **[!UICONTROL Aktivität „Abonnement]**
+* Verwenden Sie eine **[!UICONTROL Abfrage]**-Aktivität und filtern Sie nach **[!UICONTROL Abonnements]** > wählen Sie Ihren Newsletter-Service aus
+* Targeting von Abonnentinnen und Abonnenten direkt aus Ihrem Versand, indem Sie **[!UICONTROL An > Abonnentinnen und Abonnenten eines Informationsdienstes]** auswählen
+* Erstellen von Abonnentenlisten mit der Workflow-Aktivität **[!UICONTROL Abonnement-Services]**
 
 Campaign verfolgt den Verlauf von An-/Abmeldungen und verwaltet die An-/Abmeldung automatisch.
 
@@ -521,16 +521,16 @@ Campaign verfolgt den Verlauf von An-/Abmeldungen und verwaltet die An-/Abmeldun
 
 +++ Was sind die Best Practices beim Ausschließen von Profilen aus einer Zielpopulation?
 
-Verwenden Sie die **[!UICONTROL Ausschluss]**-Aktivität in einem Workflow, um unerwünschte Profile aus Ihrer Zielgruppe zu entfernen. Platzieren Sie sie nach Ihren Zielgruppenbestimmungsaktivitäten und definieren Sie, welche Population ausgeschlossen werden soll.
+Verwenden Sie die Aktivität **[!UICONTROL Ausschluss]** in einem Workflow, um unerwünschte Profile aus Ihrer Zielgruppe zu entfernen. Platzieren Sie sie nach Ihren Zielgruppenbestimmungsaktivitäten und definieren Sie, welche Population ausgeschlossen werden soll.
 
-Weitere Informationen zur [Ausschlussaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/exclusion.html?lang=de){target="_blank"}
+Weitere Informationen zur [Ausschlussaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/exclusion.html){target="_blank"}
 
 +++
 
 
 ## Nachrichtendesign {#design}
 
-Erfahren Sie, wie Sie in Campaign v8 effektive Marketing-Nachrichten entwerfen, einschließlich E-Mail-Vorlagen, Personalisierungstechniken und mehrsprachiger Inhalte. Gestalten Sie Ihre Nachrichten in der Client-Konsole oder verwenden Sie den modernen **E-Mail-Designer** in der Web-Benutzeroberfläche von Campaign, um die visuelle Bearbeitung zu verbessern.
+Erfahren Sie, wie Sie in Campaign v8 effektive Marketing-Nachrichten entwerfen, einschließlich E-Mail-Vorlagen, Personalisierungstechniken und mehrsprachiger Inhalte. Gestalten Sie Ihre Nachrichten in der Client-Konsole oder verwenden Sie die moderne **E-Mail-Designer** in der Web-Benutzeroberfläche von Campaign, um die visuelle Bearbeitung zu verbessern.
 
 +++ Was sind die Best Practices für die Gestaltung von E-Mails in Campaign?
 
@@ -538,7 +538,7 @@ Wichtige Richtlinien: Stellen Sie ein responsives Design für Mobilgeräte siche
 
 **Verwandte Themen:**
 
-[E-Mail-Design](../send/email.md) | [Best Practices für den Versand](delivery-best-practices.md)
+[E-Mail-Design-Handbuch](../send/email.md) | [Best Practices für den Versand](delivery-best-practices.md)
 
 +++
 
@@ -554,9 +554,9 @@ Erfahren Sie, wie Sie [Versandvorlagen erstellen](../send/create-templates.md)
 
 Ja. Importieren Sie HTML-Inhalte per Direktkopie/Einfügen in den Inhaltseditor, über Ihren Computer hochgeladene Dateien oder über eine URL. Stellen Sie sicher, dass Ihre HTML E-Mail-kompatiblen Code (HTML 4.0/XHTML) mit Inline-CSS verwendet und Bilder auf einem öffentlichen Server hosten. Campaign fügt importierten HTML automatisch Personalisierung und Tracking hinzu.
 
-**Tipp:** Um das Design von E-Mails zu optimieren, verwenden Sie die **E-Mail-Designer** in der Web-Benutzeroberfläche von Campaign. Diese bietet moderne Drag-and-Drop-Funktionen und integrierte responsive Vorlagen, anstatt unbearbeitetes HTML zu importieren.
+**Tipp:** Um das Design von E-Mails zu optimieren, verwenden Sie in der Web-Benutzeroberfläche von Campaign die **E-Mail-Designer**. Diese bietet moderne Drag-and-Drop-Funktionen und integrierte responsive Vorlagen, anstatt unbearbeitetes HTML zu importieren.
 
-Erfahren Sie, wie [HTML-Inhalte importieren](../send/defining-the-email-content.md)
+Erfahren Sie, wie Sie [HTML-Inhalte importieren](../send/defining-the-email-content.md)
 
 +++
 
@@ -564,7 +564,7 @@ Erfahren Sie, wie [HTML-Inhalte importieren](../send/defining-the-email-content.
 
 Ja. Verwenden Sie die Informations-Services von Campaign, um Newsletter-Abonnements zu verwalten. Zu den wichtigsten Funktionen gehören die automatische Handhabung von Opt-in/Opt-out, Abonnement-Tracking, Compliance-Management (DSGVO, CAN-SPAM), Unterstützung für mehrere Newsletter, Web-Integration für Anmeldeformulare und zielgerichteter Versand an Abonnenten.
 
-Erfahren Sie, wie [Abonnements verwalten](../start/subscriptions.md)
+Erfahren Sie, wie Sie [Abonnements verwalten](../start/subscriptions.md)
 
 +++
 
@@ -575,9 +575,9 @@ Campaign bietet Personalisierungsfunktionen, mit denen basierend auf Empfängerd
 **Personalization-Optionen:**
 
 * **Personalisierungsfelder** - Empfängerdaten einfügen (z. B. `"Hello {{firstName}}")`
-* **Gestaltungsbausteine** - Verwenden vordefinierter oder benutzerdefinierter Inhaltsbausteine
-* **Bedingter Inhalt** - Unterschiedlicher Inhalt wird basierend auf Empfängerkriterien angezeigt
-* **Verhaltensdaten** - Nutzen Sie den Browser-Verlauf, Kaufmuster oder Interaktionsmetriken
+* **Gestaltungsbausteine** - Vordefinierte oder benutzerdefinierte Inhaltsbausteine verwenden
+* **Bedingter Inhalt** - Unterschiedlichen Inhalt basierend auf Empfängerkriterien anzeigen
+* **Verhaltensdaten** - Nutzen Sie Browserverlauf, Kaufmuster oder Interaktionsmetriken
 
 Testen Sie die Personalisierung vor dem Senden, um zu überprüfen, ob Zusammenführungsfelder und die bedingte Logik ordnungsgemäß funktionieren.
 
@@ -595,10 +595,10 @@ Personalisierte Betreffzeilen erhöhen die Öffnungsraten erheblich. Mit Campaig
 
 * **Standardfelder** - Vornamen, Nachnamen, Speicherort einfügen: `"<%@ firstName %>, exclusive offer for you"`
 * **Bedingter Inhalt** - Unterschiedliche Themen nach Segment: `"<% if (recipient.gender == 'F') { %>Special offer just for you<% } else { %>Exclusive deal inside<% } %>"`
-* **Dynamische Daten** - Schließen Sie Kaufverlauf, Treuepunkte oder Kontoinformationen ein
-* **Emojis** - Optisch ansprechend (zuerst über E-Mail-Clients hinweg testen)
+* **Dynamische Daten** - beinhalten Kaufverlauf, Treuepunkte oder Kontoinformationen
+* **Emojis** - Visuelle Attraktivität hinzufügen (zuerst über E-Mail-Clients hinweg testen)
 
-**Best Practices:** Sie weniger als 50 Zeichen ein, testen Sie Personalisierungs-Token vor dem Versand, verwenden Sie A/B-Tests zur Optimierung, vermeiden Sie Spam-Trigger-Wörter, schließen Sie ein Wertversprechen oder eine Dringlichkeit ein.
+**Best Practices:** Unter 50 Zeichen aufbewahren, Personalisierungs-Token vor dem Versand testen, A/B-Tests zur Optimierung verwenden, Spam-Trigger-Wörter vermeiden, Wertversprechen oder Dringlichkeit einschließen.
 
 **Verwandte Themen:**
 
@@ -616,7 +616,7 @@ Die Client-Konsole unterstützt auch mehrsprachige Inhalte mit bedingten Inhalte
 
 **Verwandte Themen:**
 
-[Mehrsprachige Sendungen (Web-Benutzeroberfläche)](https://experienceleague.adobe.com/de/docs/campaign-web/v8/msg/multilingual){target="_blank"} | [Bedingte Inhalte (Client-Konsole)](../send/conditions.md)
+[Mehrsprachige Sendungen (Web-Benutzeroberfläche)](https://experienceleague.adobe.com/en/docs/campaign-web/v8/msg/multilingual){target="_blank"} | [Bedingte Inhalte (Client-Konsole)](../send/conditions.md)
 
 +++
 
@@ -624,13 +624,13 @@ Die Client-Konsole unterstützt auch mehrsprachige Inhalte mit bedingten Inhalte
 
 Ja. Web-Anwendungen von Campaign unterstützen die Lokalisierung in mehreren Sprachen. Definieren Sie Übersetzungen für alle Formularelemente (Beschriftungen, Schaltflächen, Meldungen, Fehlertext), mit automatischer Spracherkennung basierend auf Empfängerprofil- oder Browser-Einstellungen. Innerhalb einer einzelnen Webanwendung werden mehrere Sprachversionen unterstützt, wobei bei Bedarf auf eine Standardsprache zurückgegriffen wird.
 
-Weitere Informationen über [Lokalisierung von Web-Anwendungen](../dev/webapps.md)
+Weitere Informationen zur Lokalisierung von [Web-Anwendungen](../dev/webapps.md)
 
 +++
 
 +++ Kann ich KI-gestützte Inhalte in meinen E-Mails verwenden?
 
-Ja, aber **nur über die Campaign Web-Benutzeroberfläche**. Der KI-Assistent unterstützt Microsoft Azure OpenAI und Adobe Firefly und hilft beim Erstellen professioneller, markenkonsistenter Inhalte für E-Mail, SMS und Push-Benachrichtigungen.
+Ja, aber **nur über die Campaign-Web-Benutzeroberfläche**. Der KI-Assistent unterstützt Microsoft Azure OpenAI und Adobe Firefly und hilft beim Erstellen professioneller, markenkonsistenter Inhalte für E-Mail, SMS und Push-Benachrichtigungen.
 
 **Schlüsselfunktionen:**
 
@@ -640,11 +640,11 @@ Ja, aber **nur über die Campaign Web-Benutzeroberfläche**. Der KI-Assistent un
 * Hochladen von Marken-Assets und Abrufen der Bewertung bei der Markenausrichtung
 * Vorhandenen Inhalt als Referenz verwenden und Stilreferenzbilder hochladen
 
-**Hinweis:** KI-Assistent ist ausschließlich in der Web-Benutzeroberfläche von Campaign verfügbar und unterstützt derzeit nur Englisch. Benutzer benötigen entsprechende Berechtigungen und müssen einer Benutzervereinbarung zustimmen.
+**Hinweis:** Der KI-Assistent ist ausschließlich in der Web-Benutzeroberfläche von Campaign verfügbar und unterstützt derzeit nur Englisch. Benutzer benötigen entsprechende Berechtigungen und müssen einer Benutzervereinbarung zustimmen.
 
 **Verwandte Themen:**
 
-[KI-Assistent - Übersicht](https://experienceleague.adobe.com/de/docs/campaign-web/v8/content/ai-assistant/generative-gs){target="_blank"} | [Anwendungsfälle des KI-Assistenten](https://experienceleague.adobe.com/de/docs/campaign-web/v8/content/ai-assistant/generative-uc){target="_blank"} | [Markenausrichtung](https://experienceleague.adobe.com/de/docs/campaign-web/v8/content/ai-assistant/ai-assistant/brands-score){target="_blank"}
+[Überblick über den KI-Assistenten](https://experienceleague.adobe.com/en/docs/campaign-web/v8/content/ai-assistant/generative-gs){target="_blank"} | [Anwendungsfälle des KI-Assistenten](https://experienceleague.adobe.com/en/docs/campaign-web/v8/content/ai-assistant/generative-uc){target="_blank"} | [Markenausrichtung](https://experienceleague.adobe.com/en/docs/campaign-web/v8/content/ai-assistant/ai-assistant/brands-score){target="_blank"}
 
 +++
 
@@ -656,7 +656,7 @@ Erfahren Sie mehr über Best Practices zum Testen, Validieren, Senden und Tracki
 
 Die Zustellbarkeit von E-Mails, ein wichtiger Faktor für den Erfolg jedes Marketing-Programms, unterliegt ständig wechselnden Kriterien und Regeln. Eine effektive Navigation in dieser digitalen Welt erfordert eine regelmäßige Abstimmung Ihrer E-Mail-Strategie unter Berücksichtigung der wichtigsten Trends mit Blick auf die Zustellbarkeit, um Ihre Zielgruppen optimal zu erreichen.
 
-Lesen Sie dieses Handbuch, um mehr über [Best Practices für die Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/introduction.html?lang=de){target="_blank"} zu erfahren
+Lesen Sie dieses Handbuch, um [Best Practices für die Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/introduction.html?lang=de){target="_blank"} kennenzulernen
 
 In [diesem Handbuch](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/general-resources.html?lang=de){target="_blank"} erfahren Sie, wie Sie in Campaign eine hohe Zustellbarkeit gewährleisten.
 
@@ -668,15 +668,15 @@ In [diesem Handbuch](https://experienceleague.adobe.com/docs/deliverability-lear
 
 +++ Wie weiß ich, dass mein Versand fehlerfrei durchgeführt wird?
 
-**Vor dem Versand** Versandanalyse durchführen, Testsendungen durchführen, Warnungen überprüfen, Zielgruppenanzahl überprüfen.
+**Vor dem Versand:** Versandanalyse durchführen, Testsendungen durchführen, Warnungen überprüfen, Zielgruppenanzahl überprüfen.
 
-**Während/nach dem Versand:** Überwachen des Versand-Dashboards (gesendet, zugestellt, Bounces, Fehler), Überprüfen der Versandlogs, Verfolgen der Erfolgs-/Bounce-Raten, Überprüfen der Quarantäneadressen.
+**Während/nach dem Versand:** Überwachen Sie das Versand-Dashboard (gesendet, zugestellt, Bounces, Fehler), überprüfen Sie die Versandlogs, verfolgen Sie die Erfolgs-/Bounce-Raten, überprüfen Sie die Quarantäneadressen.
 
-**Best Practices:** Richten Sie Warnhinweise ein, verwenden Sie Schübe für große Volumina, testen Sie zuerst mit kleinen Volumina, bereinigen Sie die Empfängerdatenbank regelmäßig, überwachen Sie die Reputation des Absenders.
+**Best Practices:** Richten Sie Warnhinweise ein, verwenden Sie Wellen für große Volumina, testen Sie zuerst mit kleinen Volumes, bereinigen Sie die Empfängerdatenbank regelmäßig, überwachen Sie die Reputation des Absenders.
 
 **Verwandte Themen:**
 
-[Verfolgen und Überwachen von Sendungen](../send/tracking.md) | [Best Practices für den Versand](delivery-best-practices.md)
+[Sendungen verfolgen und überwachen](../send/tracking.md) | [Best Practices für den Versand](delivery-best-practices.md)
 
 +++
 
@@ -696,7 +696,7 @@ Testsendungen sind Testnachrichten, die Ihren Versand validieren, bevor Sie ihn 
 
 Testsendungen helfen dabei, Fehler zu erkennen, bevor sie Tausende von Empfängern erreichen, ermöglichen die Genehmigung durch Stakeholder und testen die Posteingangsplatzierung. Führen Sie Testsendungen an mehrere E-Mail-Clients und -Geräte durch und holen Sie sich immer die Genehmigung ein, bevor die Produktion gesendet wird.
 
-Weitere Informationen finden Sie im [Korrekturabzüge und Vorschau-Handbuch](../send/preview-and-proof.md)
+Weitere Informationen finden Sie im Handbuch [Testsendungen und Vorschauen](../send/preview-and-proof.md)
 
 +++
 
@@ -704,14 +704,14 @@ Weitere Informationen finden Sie im [Korrekturabzüge und Vorschau-Handbuch](../
 
 Testadressen sind spezielle Empfängerinnen und Empfänger, die automatisch zu jedem Versand hinzugefügt werden, um ihn zu testen, zu prüfen und zu überwachen - ohne dass sie Ihren Zielgruppenkriterien entsprechen. Nützlich für die laufende Überwachung, Tests der Posteingangsplatzierung, Direkt-Mail-Validierung und die Sichtbarkeit für Stakeholder.
 
-**Die wichtigsten Unterschiede zu Testsendungen:**
+**Wichtige Unterschiede zu Korrekturabzügen:**
 
-* **Testadressen**: Die Testadressen werden automatisch zum Versandvolumen in der Produktion hinzugefügt.
-* **Testsendungen** - Testsendungen vor der Produktion, werden nicht zum Volumen gezählt, sondern zur Validierung verwendet
+* **Testadressen**: werden automatisch zu Produktionssendungen hinzugefügt und auf das Versandvolumen angerechnet.
+* **Testsendungen** - Testsendungen vor der Produktion werden nicht zum Volumen gezählt, sondern zur Validierung verwendet
 
 Testadressen verwalten in **[!UICONTROL Ressourcen > Kampagnen-Management > Testadressen]**. Halten Sie Listen klein, um eine Beeinträchtigung der Versandmetriken zu vermeiden.
 
-Weitere Informationen finden Sie im [Handbuch zu Testadressen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/delivery-control.html?lang=de){target="_blank"}
+Weitere Informationen finden Sie im [Handbuch zu Testadressen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/delivery-control.html){target="_blank"}
 
 +++
 
@@ -719,13 +719,13 @@ Weitere Informationen finden Sie im [Handbuch zu Testadressen](https://experienc
 
 Campaign bietet Validierungs-Workflows, um sicherzustellen, dass Nachrichten vor dem Versand den Qualitätsstandards entsprechen. Konfigurieren von Validierungen für Inhalt, Zielgruppe, Extraktion (Briefpost) und Budget auf Kampagnen- oder Versandebene.
 
-**Setup:**
+**Einrichtung:**
 
-Erstellen Sie Benutzergruppen unter **[!UICONTROL Administration > Zugriffsverwaltung > Benutzergruppen]** und weisen Sie dann in den Kampagnen- oder Versandeigenschaften Validierungsgruppen zu. Campaign sendet Benachrichtigungs-E-Mails an Validierungsverantwortliche, die Änderungen genehmigen, ablehnen oder anfordern können.
+Erstellen Sie Benutzergruppen in **[!UICONTROL Administration > Zugriffsverwaltung > Benutzergruppen]** und weisen Sie dann in den Kampagnen- oder Versandeigenschaften Validierungsgruppen zu. Campaign sendet Benachrichtigungs-E-Mails an Validierungsverantwortliche, die Änderungen genehmigen, ablehnen oder anfordern können.
 
 **Für eigenständige Sendungen (nicht in einer Kampagne):**
 
-Verwenden **Testsendungen als Genehmigungsprozess**. Führen Sie Testsendungen zur Validierung an Ihre Genehmigungsgruppe durch und senden Sie nach der Vornahme von Änderungen immer einen neuen Testversand, um sicherzustellen, dass die Verantwortlichen die neueste Version überprüfen.
+**Korrekturabzüge als Genehmigungsprozess verwenden**. Führen Sie Testsendungen zur Validierung an Ihre Genehmigungsgruppe durch und senden Sie nach der Vornahme von Änderungen immer einen neuen Testversand, um sicherzustellen, dass die Verantwortlichen die neueste Version überprüfen.
 
 **Verwandte Themen:**
 
@@ -739,11 +739,11 @@ Ja! Mit Campaign können Sie A/B-Tests (auch als Split-Tests bezeichnet) durchf�
 
 **Was Sie testen können:**
 
-* **Betreffzeilen** - Vergleichen Sie Öffnungsraten in verschiedenen Themen
-* **Inhaltsvarianten** - Testen verschiedener Layouts, Aktionsaufrufe oder Bilder
-* **Absenderinformationen** - Absendername oder Absenderadresse prüfen
+* **Betreffzeilen** - Öffnungsraten verschiedener Betreffzeilen vergleichen
+* **Inhaltsvarianten** - Unterschiedliche Layouts, Aktionsaufrufe oder Bilder testen
+* **Absenderinformationen** - Absendername oder Absenderadresse-Auswirkung testen
 * **Versandzeit** - Ermitteln der optimalen Versandfenster
-* **Personalization-Strategien** - Vergleich von personalisierten und allgemeinen Inhalten
+* **Personalization-Strategien** - Vergleichen personalisierter und allgemeiner Inhalte
 
 **Funktionsweise:**
 
@@ -752,11 +752,11 @@ Ja! Mit Campaign können Sie A/B-Tests (auch als Split-Tests bezeichnet) durchf�
 3. Campaign sendet Varianten, um Segmente zu testen, und verfolgt die Leistung
 4. Die erfolgreichste Variante wird automatisch an die verbleibende Zielgruppe gesendet (oder Sie wählen den Gewinner manuell aus).
 
-**Verfügbar in:** Sowohl die Campaign Web-Benutzeroberfläche als auch die Client-Konsole. Die Web-Benutzeroberfläche bietet eine einfachere Einrichtung mit visuellem Vergleich.
+**Verfügbar in:** Sowohl in der Campaign Web-Benutzeroberfläche als auch in der Client-Konsole. Die Web-Benutzeroberfläche bietet eine einfachere Einrichtung mit visuellem Vergleich.
 
 **Verwandte Themen:**
 
-[Versandanalyse](../send/delivery-analysis.md) | [Sendungen durchführen und verfolgen](../send/send.md)
+[Versandanalyse](../send/delivery-analysis.md) | [Sendungen senden und verfolgen](../send/send.md)
 
 +++
 
@@ -787,7 +787,7 @@ Aktivieren Sie in den Versandeigenschaften das Senden von Wellen und definieren 
 
 Verwenden Sie Wellen für große Kampagnen, überwachen Sie die Leistung der ersten Welle, bevor Sie fortfahren, und lassen Sie ausreichend Zeit zwischen den Wellen, um Bounces und Opt-outs zu verarbeiten.
 
-Erfahren Sie, wie [Wellenversand konfigurieren](../send/configure-and-send.md#sending-using-multiple-waves)
+Erfahren Sie, wie Sie [das Senden von Schüben konfigurieren](../send/configure-and-send.md#sending-using-multiple-waves)
 
 +++
 
@@ -797,9 +797,9 @@ Mit Campaign können Sie Sendungen für den zukünftigen Versand planen, um Vers
 
 **Planungsoptionen:**
 
-* **Versandeigenschaften** - Sofort senden, für ein bestimmtes Datum/eine bestimmte Uhrzeit planen oder nach Stunden/Tagen verschieben
-* **Kampagnenebene** - Koordinieren aller Sendungen innerhalb einer Kampagne
-* **Workflow-Planungsaktivität** - Für wiederkehrende Sendungen, komplexe Muster und ereignisausgelöste Kampagnen
+* **Versandeigenschaften**: Sofort senden, für ein bestimmtes Datum/eine bestimmte Uhrzeit planen oder nach Stunden/Tagen verschieben
+* **Kampagnenebene** - Alle Sendungen innerhalb einer Kampagne koordinieren
+* **Workflow-Planungsaktivität** - Für wiederkehrende Sendungen, komplexe Muster und ereignisgesteuerte Kampagnen
 
 Campaign unterstützt auch die Optimierung des Kontaktdatums (beste Versandzeit pro Empfänger) und die Anpassung der Zeitzone (gleiche lokale Zeit für alle Empfänger).
 
@@ -809,7 +809,7 @@ Erfahren Sie, wie Sie [den Versand planen](../send/configure-and-send.md#schedul
 
 +++ Kann ich zu E-Mails einen Anhang hinzufügen?
 
-Ja. Campaign unterstützt statische Anhänge (dieselbe Datei für alle Empfänger) und personalisierte Anhänge (je nach Empfänger unterschiedliche Dateien basierend auf Profildaten). Fügen Sie Anlagen im **[!UICONTROL Anlagen]** Ihrer Versandeigenschaften hinzu.
+Ja. Campaign unterstützt statische Anhänge (dieselbe Datei für alle Empfänger) und personalisierte Anhänge (je nach Empfänger unterschiedliche Dateien basierend auf Profildaten). Fügen Sie Anlagen im Abschnitt **[!UICONTROL Anhänge]** Ihrer Versandeigenschaften hinzu.
 
 **Wichtige Überlegungen:**
 
@@ -820,32 +820,32 @@ Ja. Campaign unterstützt statische Anhänge (dieselbe Datei für alle Empfänge
 
 Sichere Dateiformate verwenden (PDF, JPEG, PNG, DOCX) und Testadressen testen, bevor die Produktion gesendet wird.
 
-Weitere Informationen finden Sie im [Handbuch zu E-Mail-Anhängen](../send/email.md)
+Weitere Informationen finden Sie im Handbuch zu [E-Mail-Anhängen](../send/email.md)
 
 +++
 
 +++ Wie kann ich getrackte Links in einem E-Mail-Versand konfigurieren?
 
-Campaign konvertiert automatisch alle URLs in Ihrer E-Mail in getrackte Links, um die Empfängerinteraktion zu überwachen. Rufen Sie den **[!UICONTROL Tracking]** in Ihrem Versand auf, um die Tracking-Einstellungen für jeden Link zu konfigurieren.
+Campaign konvertiert automatisch alle URLs in Ihrer E-Mail in getrackte Links, um die Empfängerinteraktion zu überwachen. Rufen Sie den Abschnitt **[!UICONTROL Tracking]** in Ihrem Versand auf, um die Tracking-Einstellungen für jeden Link zu konfigurieren.
 
 **Konfigurationsoptionen:**
 
-* **Tracking aktivieren/deaktivieren** - Tracking pro Link steuern
+* **Tracking aktivieren/deaktivieren** - Tracking pro Link kontrollieren
 * **Link-Kennzeichnungen** - Fügen Sie beschreibende Namen für das Reporting hinzu (z. B. „Jetzt CTA kaufen„)
-* **Link-Kategorien** - Gruppieren von Links nach Typ für die aggregierte Analyse
+* **Link-Kategorien** - Verknüpfungen für die aggregierte Analyse nach Typ gruppieren
 * **Tracking-Typ** - Klicks, Öffnungen oder beides verfolgen
 
 Campaign verfolgt Inhalts-Links, Mirrorseiten-Links und Abmelde-Links und kann ein optionales Tracking-Pixel für E-Mail-Öffnungen enthalten. Verwenden Sie aussagekräftige Bezeichnungen und Kategorien, um das Reporting zu vereinfachen und leistungsstarke Inhalte schnell zu identifizieren.
 
 **Verwandte Themen:**
 
-[Linktracking-Handbuch](../send/tracking.md) | [Tracking-Best Practices](../send/send.md)
+[Handbuch zur Link-Überwachung](../send/tracking.md) | [Best Practices für das Tracking](../send/send.md)
 
 +++
 
 +++ Wo kann ich auf Versand- und Trackinglogs zugreifen?
 
-Zugreifen auf Versand- und Trackinglogs direkt über jedes Versand-Dashboard. Klicken Sie in der Client-Konsole **[!UICONTROL unten auf]** Registerkarte „Versand“. Navigieren Sie in der Web-Benutzeroberfläche von Campaign zum Abschnitt **[!UICONTROL Protokolle]** .
+Zugreifen auf Versand- und Trackinglogs direkt über jedes Versand-Dashboard. Klicken Sie in der Client-Konsole unten auf die Registerkarte **[!UICONTROL Versand]**. Navigieren Sie in der Web-Benutzeroberfläche von Campaign zum Abschnitt **[!UICONTROL Protokolle]**.
 
 **Verfügbare Protokolle:**
 
@@ -858,26 +858,26 @@ Verwenden Sie diese Protokolle, um Versandprobleme zu beheben, die Interaktion z
 
 **Verwandte Themen:**
 
-[Versand-Monitoring](../send/send.md) | [Tracking-Handbuch](../send/tracking.md)
+[Versand-Monitoring](../send/send.md) | [Tracking-Anleitung](../send/tracking.md)
 
 +++
 
 +++ Wo finde ich Versandberichte?
 
-Campaign bietet umfassende integrierte Berichte, um die Versandleistung, die Interaktion mit Empfängern und die Effektivität der Kampagne zu analysieren. Greifen Sie auf Berichte über die **[!UICONTROL Berichte]** in jedem Versand, über das Kampagnen-Dashboard oder über das globale Menü **[!UICONTROL Berichte]** für die kampagnenübergreifende Analyse zu.
+Campaign bietet umfassende integrierte Berichte, um die Versandleistung, die Interaktion mit Empfängern und die Effektivität der Kampagne zu analysieren. Greifen Sie über die Registerkarte **[!UICONTROL Berichte]** in jedem Versand, über das Kampagnen-Dashboard oder über das globale Menü **[!UICONTROL Berichte]** für die kampagnenübergreifende Analyse auf Berichte zu.
 
 **Zu den wichtigsten Berichten gehören:**
 
-* **Versandzusammenfassung** - Versandstatistiken, Öffnungen, Klicks, Bounces und Abmeldungen
+* **Versandzusammenfassung** - Versandstatistiken, Öffnungen, Klicks, Bounces und Abmeldungen senden
 * **Klicks** - Visuelle Heatmap der Link-Performance
 * **Tracking-Indikatoren** - Klickraten und Interaktionsmetriken
-* **Fehler** - Bounce-Analyse mit Fehlerursachen
+* **Fehler bei Sendungen** - Bounce-Analyse mit Fehlerursachen
 
 Berichte sind sowohl in der Client-Konsole als auch in der Campaign Web-Benutzeroberfläche mit modernen Visualisierungen verfügbar.
 
 **Verwandte Themen:**
 
-[Integrierte Versandberichte](../reporting/delivery-reports.md) | [Kampagnenberichte](../reporting/gs-reporting.md)
+[Native Versandberichte](../reporting/delivery-reports.md) | [Kampagnenberichte](../reporting/gs-reporting.md)
 
 +++
 
@@ -887,11 +887,11 @@ Campaign verwaltet automatisch eine Quarantäneliste, um die Reputation Ihrer Ab
 
 **Warum Adressen unter Quarantäne gestellt werden:**
 
-* **Hardbounces** - Ständige Versandfehler (ungültige E-Mail-Adresse, Domain existiert nicht, Postfach gelöscht)
+* **Hardbounces** - Ständige Versandfehler (ungültige E-Mail-Adresse, Domain nicht vorhanden, Postfach gelöscht)
 * **Schwellenwert für Softbounces** - Wiederholte temporäre Fehler (Postfach voll, Server vorübergehend nicht verfügbar), die den Fehlerschwellenwert überschreiten
-* **Spam-Beschwerden** - Empfänger, die Ihre E-Mails als Spam markieren
+* **Beschwerden wegen Spam** - Empfänger, die Ihre E-Mails als Spam markieren
 * **Ungültige Adressen** - Adressen mit Syntaxfehlern oder fehlgeschlagener Validierung
-* **Auf die Blockierungsliste gesetzt** - Empfänger, die sich per Opt-out abgemeldet haben oder einen Ausschluss beantragt haben
+* **Auf die Blockierungsliste gesetzt** - Empfänger, die sich abgemeldet haben oder einen Ausschluss beantragt haben
 
 **Funktionsweise der Quarantäne:**
 
@@ -921,11 +921,11 @@ So bieten Workflows beispielsweise die Möglichkeit, Dateien von einem Server he
 
 Ein Workflow kann auch die Benachrichtigung eines oder mehrerer Benutzer umfassen, die eine Auswahl treffen und Prozesse genehmigen können. Auf diese Weise ist es möglich, eine Versandaktion zu erstellen, einem oder mehreren Benutzern eine Aufgabe zuzuweisen, Inhalte zu bearbeiten, Zielgruppen festzulegen und Testsendungen zu validieren, bevor der Versand gestartet wird.
 
-[Weitere Informationen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/about-workflows.html?lang=de){target="_blank"} über Workflows. Informationen über [Best Practices bei Workflows finden Sie hier](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"}.
+[Weitere Informationen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/about-workflows.html?lang=de){target="_blank"} zu Workflows. Informationen über [Best Practices bei Workflows finden Sie hier](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"}.
 
 **Verwandte Themen:**
 
-[Erste Schritte mit Workflows](../config/workflows.md) | [Erstellen des ersten Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"} | [Workflow-Anwendungsfälle](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/about-workflow-use-cases.html?lang=de){target="_blank"} | [Überwachen der Workflow-Ausführung](https://experienceleague.adobe.com/docs/campaign/automation/workflows/monitoring-workflows/monitor-workflow-execution.html?lang=de){target="_blank"}
+[Erste Schritte mit Workflows](../config/workflows.md) | [Erstellen des ersten Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"} | [Anwendungsfälle für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/about-workflow-use-cases.html){target="_blank"} | [Überwachen der Workflow-Ausführung](https://experienceleague.adobe.com/docs/campaign/automation/workflows/monitoring-workflows/monitor-workflow-execution.html?lang=de){target="_blank"}
 
 +++
 
@@ -937,7 +937,7 @@ Ja. Campaign bietet mehrere Überwachungs-Tools: Workflow-Dashboard (Echtzeitsta
 
 **Verwandte Themen:**
 
-[Überwachen der Workflow-Ausführung](https://experienceleague.adobe.com/de/docs/campaign/automation/workflows/monitoring-workflows/monitor-workflow-execution){target="_blank"} | [Best Practices für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/workflow-best-practices.html?lang=de){target="_blank"}
+[Workflow-Ausführung überwachen](https://experienceleague.adobe.com/en/docs/campaign/automation/workflows/monitoring-workflows/monitor-workflow-execution){target="_blank"} | [Best Practices für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/workflow-best-practices.html?lang=de){target="_blank"}
 
 +++
 
@@ -947,16 +947,16 @@ Erstellen von Workflows zur Automatisierung von Marketing-Prozessen in Campaign:
 
 1. **Neuen Workflow erstellen** - Navigieren Sie zu **[!UICONTROL Profile und Zielgruppen > Vorgänge > Zielgruppen-Workflows]** oder **[!UICONTROL Administration > Produktion > Technische Workflows]** und klicken Sie auf **[!UICONTROL Erstellen]**
 1. **Aktivitäten hinzufügen** - Ziehen und Ablegen von Aktivitäten aus der Palette (Zielgruppenbestimmung, Flusskontrolle, Aktionsaktivitäten)
-1. **Aktivitäten konfigurieren** - Doppelklicken Sie auf jede Aktivität, um Parameter festzulegen und die Logik zu definieren
-1. **Aktivitäten verbinden** - Verknüpfen von Aktivitäten mit Transitionen, um den Ausführungsfluss zu definieren
-1. **Testen und Validieren** - Verwenden Sie das Workflow-Diagramm, um die Logik zu überprüfen, und testen Sie dann mit einem kleinen Datensatz.
-1. **Ausführen** - Startet den Workflow manuell oder plant ihn für die automatische Ausführung
+1. **Aktivitäten konfigurieren** - Doppelklicken Sie auf jede Aktivität, um Parameter festzulegen und Logik zu definieren
+1. **Aktivitäten verbinden** - Aktivitäten mit Transitionen verknüpfen, um den Ausführungsfluss zu definieren
+1. **Testen und Validieren** - Verwenden Sie das Workflow-Diagramm, um die Logik zu überprüfen, und testen Sie sie dann mit einem kleinen Datensatz.
+1. **Ausführen** - Workflow manuell starten oder für automatische Ausführung planen
 
 Häufige Workflow-Muster: Datenimport, Zielgruppensegmentierung, Versand, Datenanreicherung und kanalübergreifende Orchestrierung.
 
 **Verwandte Themen:**
 
-[Workflow erstellen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"} | [Workflow-Aktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/about-activities.html?lang=de){target="_blank"} | [Best Practices für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/workflow-best-practices.html?lang=de){target="_blank"} [Anwendungsfälle für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/about-workflow-use-cases.html?lang=de){target="_blank"}
+[Workflow erstellen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"} | [Workflow-Aktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/about-activities.html){target="_blank"} | [Best Practices für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/workflow-best-practices.html?lang=de){target="_blank"} | [Anwendungsfälle für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/about-workflow-use-cases.html){target="_blank"}
 
 +++
 
@@ -964,39 +964,39 @@ Häufige Workflow-Muster: Datenimport, Zielgruppensegmentierung, Versand, Datena
 
 Verwenden Sie Workflows mit der Aktivität **Planung**, um Kampagnen zu automatisieren, die nach einem regulären Zeitplan ausgeführt werden - täglich, wöchentlich, monatlich oder in benutzerdefinierten Intervallen. Ideal für Begrüßungs-E-Mails, Geburtstagsnachrichten, Newsletter-Sendungen, Erinnerungen an Transaktionsabbrüche und regelmäßige Berichte.
 
-**Setup-Muster:**
+**Einrichtungsmuster:**
 
-1. **Planung** - Definieren der Häufigkeit (z. B. „Jeden Montag um 9 Uhr„)
-2. **Abfrage** - Zielgruppe mit dynamischen Kriterien auswählen
+1. **Planung** - Häufigkeit definieren (z. B. „Jeden Montag um 9 Uhr„)
+2. **Abfrage** - Select-Zielgruppe mit dynamischen Kriterien
 3. **Anreicherung** (optional) - Personalisierungsdaten hinzufügen
-4. **Versand**: Konfigurieren Ihrer Nachricht (E-Mail, SMS, Push)
+4. **Versand** - Konfigurieren der Nachricht (E-Mail, SMS, Push)
 5. **Ende** - Workflow wird abgeschlossen und wartet auf die nächste geplante Ausführung
 
 **Häufige automatisierte Kampagnen:**
 
 * **Willkommensreihe** - Täglicher Workflow zum Senden von Onboarding-E-Mails an neue Abonnenten
-* **Geburtstags-E** - Täglicher Check für Empfänger mit Geburtstagen, Senden personalisierter Nachricht
-* **Rückgewinnung** - Wöchentliches Targeting inaktiver Benutzer mit Win-Back-Angeboten
+* **Geburtstags-E-Mails** - Tägliche Prüfung auf Empfänger mit Geburtstagen, Versand einer personalisierten Nachricht
+* **Erneute Interaktion** - Wöchentliches Targeting von inaktiven Benutzern mit Win-Back-Angeboten
 * **Newsletter** - Geplante wöchentliche oder monatliche Inhaltsverteilung
 * **Warenkorbabbruch** - Stündlicher Workflow zur Identifizierung und Meldung von Warenkorbabbrüchen
 
-**Tipp:** Verwenden Sie den **wiederkehrender Versand**-Typ in Workflows, um jede Ausführung separat zu verfolgen und historische Berichte zu verwalten.
+**Tipp:** Verwenden Sie den Typ **Wiederkehrender Versand** in Workflows, um jede Ausführung separat zu verfolgen und historische Berichte zu verwalten.
 
 **Verwandte Themen:**
 
-[Planungsaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/scheduler.html?lang=de){target="_blank"} | [Wiederkehrende Sendungen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/sending-a-birthday-email.html?lang=de){target="_blank"} | [Kampagnenautomatisierung](https://experienceleague.adobe.com/docs/campaign/automation/home.html?lang=de){target="_blank"}
+[Planungsaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/scheduler.html?lang=de){target="_blank"} | [Wiederkehrende Sendungen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/sending-a-birthday-email.html){target="_blank"} | [Kampagnenautomatisierung](https://experienceleague.adobe.com/docs/campaign/automation/home.html?lang=de){target="_blank"}
 
 +++
 
 +++ Wie kann ich Daten in Campaign importieren?
 
-**Methoden:**-Importassistent (einmalige CSV/TXT), Workflow-basierter Import (**[!UICONTROL Laden (Datei)]** Aktivität für komplexe/wiederkehrende Importe mit Umwandlungen), REST-APIs (programmgesteuerte/Echtzeit-Synchronisierung).
+**Methoden:** Import-Assistent (einmalige CSV/TXT), Workflow-basierter Import (**[!UICONTROL Laden (Datei)]** für komplexe/wiederkehrende Importe mit Umwandlungen), REST-APIs (programmgesteuerte/Echtzeit-Synchronisierung).
 
-**Best Practices:** Testen Sie mit kleinen Beispielen, verwenden Sie UTF-8-Kodierung, ordnen Sie Felder korrekt zu, wenden Sie Deduplizierung an, planen Sie große Importe außerhalb der Spitzenzeiten.
+**Best Practices:** Testen Sie mit kleinen Beispielen, verwenden Sie UTF-8-Codierung, ordnen Sie Felder korrekt zu, wenden Sie Deduplizierung an, planen Sie große Importe außerhalb der Spitzenzeiten.
 
 **Verwandte Themen:**
 
-[Best Practices beim Import](../start/import.md) | [Aktivität zum Laden von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=de){target="_blank"} | [Workflow für den wiederkehrenden Import](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/data-management/recurring-import-workflow.html?lang=de){target="_blank"}
+[Best Practices für den Import](../start/import.md) | [Aktivität zum Laden von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=de){target="_blank"} | [Workflow für den wiederkehrenden Import](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/data-management/recurring-import-workflow.html?lang=de){target="_blank"}
 
 +++
 
@@ -1006,19 +1006,19 @@ Die Datenqualität ist für eine erfolgreiche Kampagnenausführung von entscheid
 
 **Schritte zur Datenvalidierung:**
 
-1. **Validierung vor dem Import** - Überprüfen des Dateiformats, der Codierung (UTF-8), der Spaltenzuordnung und des Vorhandenseins erforderlicher Felder
-2. **Deduplizierung** - Verwenden Sie **[!UICONTROL Deduplizierung]** Aktivität, um Duplikate per E-Mail, ID oder benutzerdefinierter Schlüssel zu identifizieren und zu verarbeiten
-3. **Datenanreicherung** - Verwenden der Aktivität **[!UICONTROL Anreicherung]** um fehlende Daten aus bestehenden Campaign-Tabellen hinzuzufügen
-4. **Formatstandardisierung** - Normalisieren von Telefonnummern, E-Mail-Adressen, Datumsangaben, Ländercodes mithilfe von JavaScript oder Anreicherung
+1. **Validierung vor dem Import** - Überprüfen des Dateiformats, der Codierung (UTF-8), der Spaltenzuordnung, der erforderlichen Felder
+2. **Deduplizierung** - Verwenden Sie die Aktivität **[!UICONTROL Deduplizierung]**, um Duplikate per E-Mail, ID oder benutzerdefinierter Schlüssel zu identifizieren und zu verarbeiten
+3. **Datenanreicherung** - Verwenden Sie die Aktivität **[!UICONTROL Anreicherung]**, um fehlende Daten aus vorhandenen Campaign-Tabellen hinzuzufügen
+4. **Standardisierung des Formats** - Normalisieren von Telefonnummern, E-Mail-Adressen, Datumsangaben, Ländercodes mithilfe von JavaScript oder Anreicherung
 5. **Validierungsregeln** - Anwenden von Einschränkungen (gültiges E-Mail-Format, Pflichtfelder, Wertebereiche)
 
 **Häufige Probleme und Fehlerbehebungen:**
 
-* **Zeichenkodierungsfehler** → Verwenden Sie immer UTF-8-Kodierung
+* **Zeichenkodierungsfehler** → immer UTF-8-Kodierung verwenden
 * **Datumsformat stimmt nicht überein** → Standardisieren im Format JJJJ-MM-TT
-* **Ungültige E-**-Adressen→ Verwenden Sie Validierungsregeln oder JavaScript zum Filtern
-* **Datensätze duplizieren** Deduplizierungsaktivität → vor Aktualisierungen immer einschließen
-* **Erforderliche Felder fehlen** → Standardwerte festlegen oder unvollständige Datensätze ablehnen
+* **Ungültige E-Mail-Adressen** → Verwenden von Validierungsregeln oder JavaScript zum Filtern
+* **Doppelte Datensätze** enthalten → Deduplizierungsaktivität immer vor Aktualisierungen
+* **Fehlende Pflichtfelder** → Standardwerte festlegen oder unvollständige Datensätze ablehnen
 
 **Best Practice:** Erstellen Sie eine wiederverwendbare Workflow-Vorlage „Datenqualität“ mit standardmäßigen Validierungs- und Bereinigungsaktivitäten, die Sie auf alle Importe anwenden können.
 
@@ -1034,27 +1034,27 @@ Workflows automatisieren Marketing-Prozesse, darunter:
 
 **Daten-Management:** Importieren/Laden von Daten, Bereinigung, Anreicherung, Listenverwaltung\
 **Kampagnenautomatisierung:** Begrüßungsserie, Geburtstagskampagnen, Rückgewinnung, Warenkorbabbruch\
-**Erweitertes Targeting** A/B-Tests, dynamische Segmentierung, Lead-Scoring, kanalübergreifende Orchestrierung\
-**Überwachung:** Workflow-/Versandüberwachung, Warnhinweise, Datenbankwartung\
-**Integration:** CRM-Synchronisierung, API-Integrationen, ereignisgesteuerte Workflows
+**Erweitertes Targeting:** A/B-Tests, dynamische Segmentierung, Lead-Bewertung, kanalübergreifende Orchestrierung\
+**Monitoring:** Workflow-/Versandüberwachung, Warnhinweise, Datenbankwartung\
+**Integration:** CRM-Synchronisierung, API-Integrationen, ereignisausgelöste Workflows
 
 **Verwandte Themen:**
 
-[Bibliothek mit Anwendungsfällen für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/about-workflow-use-cases.html?lang=de){target="_blank"} | [Workflow erstellen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"} | [Best Practices für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/workflow-best-practices.html?lang=de){target="_blank"}
+[Anwendungsfallbibliothek für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/about-workflow-use-cases.html){target="_blank"} | [Workflow erstellen](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/build-a-workflow.html?lang=de){target="_blank"} | [Best Practices für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/introduction/workflow-best-practices.html?lang=de){target="_blank"}
 
 +++
 
 +++ Wie kann ich Daten in Campaign mit einem Workflow aktualisieren?
 
-Verwenden **[!UICONTROL Aktivität „Daten aktualisieren]** für Massendatenbankvorgänge: Einfügen (neue Datensätze hinzufügen), Aktualisieren (vorhandenes ändern), Einfügen oder Aktualisieren (upsert), Löschen (übereinstimmende Datensätze entfernen).
+Verwenden der Aktivität **[!UICONTROL Daten-Update]** für Massendatenbankvorgänge: Einfügen (neue Datensätze hinzufügen), Aktualisieren (vorhandenes ändern), Einfügen oder Aktualisieren (upsert), Löschen (übereinstimmende Datensätze entfernen).
 
-**Häufige Verwendungszwecke** Aktualisieren von Profilattributen, Synchronisieren mit externen Systemen, Verwalten von Listenmitgliedschaften, Bereinigen/Deduplizieren von Daten, Anwenden von Massenstatusänderungen.
+**Häufige Verwendungszwecke:** Aktualisieren von Profilattributen, Synchronisieren mit externen Systemen, Verwalten von Listenmitgliedschaften, Bereinigen/Deduplizieren von Daten, Anwenden von Massenstatusänderungen.
 
 Konfigurieren Sie Abstimmschlüssel für eine genaue Übereinstimmung und wählen Sie Aktualisierungsoptionen aus.
 
 **Verwandte Themen:**
 
-[Datenaktivität aktualisieren](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html?lang=de){target="_blank"} | [Datenverwaltungsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/about-action-activities.html?lang=de){target="_blank"}
+[Datenaktivität aktualisieren](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html?lang=de){target="_blank"} | [Datenverwaltungsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/about-action-activities.html){target="_blank"}
 
 +++
 
@@ -1062,11 +1062,11 @@ Konfigurieren Sie Abstimmschlüssel für eine genaue Übereinstimmung und wähle
 
 Datenverwaltungsaktivitäten ermöglichen komplexe Operationen: Anreicherung (Hinzufügen von Daten aus verwandten Tabellen), Aufspaltung (Segmentpopulationen), Deduplizierung (Entfernen von Duplikaten), Datenaktualisierung (Massenvorgänge), Dimensionsänderung (Wechsel der Zielgruppendimensionen), Schnittmenge/Vereinigung/Ausschluss (Kombinieren/Filtern von Populationen).
 
-**Häufige Verwendungszwecke** Anreicherung mit Kauf-/Verhaltensdaten, Segmentierung von Zielgruppen, Entfernen von Duplikaten, Integrieren externer Datenbanken (FDA), Erstellen komplexer Abfragen für mehrere Tabellen.
+**Häufige Verwendungszwecke:** Anreicherung mit Kauf-/Verhaltensdaten, Segmentierung von Zielgruppen, Entfernen von Duplikaten, Integrieren externer Datenbanken (FDA), Erstellen komplexer Abfragen für mehrere Tabellen.
 
 **Verwandte Themen:**
 
-[Datenverwaltungsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/about-targeting-activities.html?lang=de){target="_blank"} | [Anreicherungsaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html?lang=de){target="_blank"}
+[Datenverwaltungsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/about-targeting-activities.html){target="_blank"} | [Anreicherungsaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/enrichment.html?lang=de){target="_blank"}
 
 +++
 
@@ -1078,19 +1078,19 @@ Ja. Automatisierte Workflows erstellen: Abfrage (Zielgruppe) → Anreicherung (P
 
 **Verwandte Themen:**
 
-[Handbuch zu Personalization](../send/personalize.md) | [Anwendungsfälle von Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/send-a-birthday-email.html?lang=de){target="_blank"}
+[Handbuch zu Personalization](../send/personalize.md) | [Anwendungsfälle für Workflows](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/send-a-birthday-email.html?lang=de){target="_blank"}
 
 +++
 
 +++ Wie kann ich eine Zielgruppe mit einem Workflow in Teilmengen unterteilen?
 
-Verwenden Sie **[!UICONTROL Split]**-Aktivität, um Populationen aufzuteilen: Filterbedingungen (Alter, Standort, VIP-Status), prozentuale Verteilung (A/B-Tests), Limitdatensätze (erste N, oberste X %), Datengruppierung (eine Untergruppe pro Wert).
+Verwenden Sie die Aktivität **[!UICONTROL Aufspaltung]**, um Populationen aufzuteilen: Filterbedingungen (Alter, Standort, VIP-Status), prozentuale Verteilung (A/B-Tests), Limitdatensätze (erste N, oberste X %), Datengruppierung (eine Teilmenge pro Wert).
 
-**Häufig verwendet:** A/B-Tests, Routing mit Kanalvoreinstellungen, progressiver Rollout, segmentspezifisches Messaging, Lastenausgleich. Jede Teilmenge fließt zu separaten Transitionen für unterschiedliche Verarbeitungsvorgänge.
+**Häufige Verwendungszwecke:** A/B-Tests, Routing mit Kanalvoreinstellungen, progressiver Rollout, segmentspezifisches Messaging, Lastenausgleich. Jede Teilmenge fließt zu separaten Transitionen für unterschiedliche Verarbeitungsvorgänge.
 
 **Verwandte Themen:**
 
-[Aufspaltungsaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html?lang=de){target="_blank"} | [A/B-Test-Handbuch](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/a-b-testing.html?lang=de){target="_blank"}
+[Aufspaltungsaktivität](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/split.html?lang=de){target="_blank"} | [Handbuch zu A/B-Tests](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/a-b-testing.html){target="_blank"}
 
 +++
 
@@ -1098,23 +1098,23 @@ Verwenden Sie **[!UICONTROL Split]**-Aktivität, um Populationen aufzuteilen: Fi
 
 Ja. Workflow: Laden (Datei) → Anreicherung (optional) → Abstimmung (Übereinstimmungsschlüssel wie E-Mail/ID) → Daten aktualisieren (übereinstimmende Datensätze aktualisieren, neue einfügen, wenn keine Übereinstimmung vorliegt).
 
-**Häufige Verwendungszwecke** Aktualisieren von Profilattributen aus dem CRM, Aktualisieren des Abonnementstatus, Synchronisieren von Treuepunkten, Aktualisieren der Opt-in-/Opt-out-Voreinstellungen.
+**Häufige Verwendungszwecke:** Aktualisieren von Profilattributen aus dem CRM, Aktualisieren des Abonnementstatus, Synchronisieren von Treuepunkten, Aktualisieren der Opt-in-/Opt-out-Voreinstellungen.
 
-**Best Practices:** Verwenden eindeutiger Kennungen, Validieren der Daten zuerst, Testen mit Beispielen, Planen regelmäßiger Aktualisierungen.
+**Best Practices:** Verwenden Sie eindeutige Kennungen, validieren Sie zuerst die Daten, testen Sie sie mit Beispielen, planen Sie regelmäßige Aktualisierungen.
 
 **Verwandte Themen:**
 
-[Datenimport-Handbuch](../start/import.md) | [Aktivität zum Laden von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=de){target="_blank"} | [Aktivität zum Aktualisieren von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html?lang=de){target="_blank"}
+[Handbuch zum Datenimport](../start/import.md) | [Aktivität zum Laden von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/data-loading-file.html?lang=de){target="_blank"} | [Aktivität zum Aktualisieren von Daten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/update-data.html?lang=de){target="_blank"}
 
 +++
 
 +++ Wie kann ich neue Empfänger identifizieren und ansprechen?
 
-Abfrage **[!UICONTROL Erstellungsdatum]**, um innerhalb eines bestimmten Zeitraums hinzugefügte Empfänger auszuwählen.
+Abfrage des Feldes **[!UICONTROL Erstellungsdatum]** zur Auswahl der innerhalb eines bestimmten Zeitraums hinzugefügten Empfänger.
 
-**Automatisierter Begrüßungs-Workflow:** Planung (täglich ausgeführt) → Abfrage (neue Empfänger auswählen) → Deduplizierung (optional) → Versand (Willkommensnachricht) → Daten aktualisieren (als „willkommen“ markieren).
+**Automatisierter Willkommens-Workflow:** Planung (täglich ausgeführt) → Abfrage (neue Empfänger auswählen) → Deduplizierung (optional) → Versand (Willkommensnachricht) → Daten aktualisieren (als „willkommen“ markieren).
 
-**Erweitert:** Verwenden Sie Aggregatfunktionen, um kürzlich hinzugefügte Komponenten dynamisch zu identifizieren.
+**Erweitert:** Verwenden Sie Aggregatfunktionen, um aktuelle Ergänzungen dynamisch zu identifizieren.
 
 **Verwandte Themen:**
 
@@ -1127,7 +1127,7 @@ Abfrage **[!UICONTROL Erstellungsdatum]**, um innerhalb eines bestimmten Zeitrau
 Vier Aktivitätskategorien:
 
 **Zielgruppenbestimmung:** Abfrage, Aufspaltung, Deduplizierung, Anreicherung, Schnittmenge, Vereinigung, Ausschluss (Zielgruppe definieren/verfeinern)\
-**Flusssteuerung:**, Warten, Testen, Verzweigung, UND-Verknüpfung, ODER-Verknüpfung, Springen (Logik/Timing verwalten)\
+**Flusssteuerung:** Planung, Warten, Testen, Verzweigung, UND-Verknüpfung, ODER-Verknüpfung, Springen (Logik/Timing verwalten)\
 **Aktion:** Versand, Daten-Update, Laden/Extrahieren von Daten, JavaScript-Code (Vorgänge ausführen)\
 **Ereignis:** Externes Signal, Datei-Wächter, HTTP-Übertragung (Reaktion auf Trigger)
 
@@ -1135,16 +1135,16 @@ Ziehen Sie aus der Palette, doppelklicken Sie zum Konfigurieren, verbinden Sie s
 
 **Verwandte Themen:**
 
-[Zielgruppenbestimmungsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/targeting-activities.html?lang=de){target="_blank"} | [Flusskontrolle](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/flow-control-activities.html?lang=de){target="_blank"} | [Aktionsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/action-activities.html?lang=de){target="_blank"}
+[Zielgruppenbestimmungsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/targeting-activities.html?lang=de){target="_blank"} | [Fluss-Steuerung](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/flow-control-activities/flow-control-activities.html?lang=de){target="_blank"} | [Aktionsaktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/action-activities/action-activities.html?lang=de){target="_blank"}
 
 +++
 
 +++ Was sind die Best Practices für Workflows?
 
-**Design:** Namen löschen, Beschriftungen/Beschreibungen hinzufügen, verwandte Aktivitäten gruppieren, komplexe Prozesse in kleinere Workflows aufteilen\
+**Design:** Löschen Sie Namen, fügen Sie Bezeichnungen/Beschreibungen hinzu, gruppieren Sie verwandte Aktivitäten, unterteilen Sie komplexe Prozesse in kleinere Workflows\
 **Leistung:** Begrenzung der Abfragegrößen, Verwendung temporärer Tabellen, Planung von Nebenzeiten, Vermeidung übermäßiger Schleifen\
 **Fehlerbehandlung:** Fehlerpfade hinzufügen, Warnhinweise konfigurieren, mit Beispielen testen, Protokolle überprüfen\
-**Wartung:** Archivieren veralteter Workflows, Versionskontrolle, Begrenzung der Komplexität (&lt;20 Aktivitäten), Verwenden von Vorlagen\
+**Wartung:** Veraltete Workflows archivieren, Versionskontrolle, Komplexität begrenzen (&lt;20 Aktivitäten), Vorlagen verwenden\
 **Sicherheit:** Berechtigungen anwenden, temporäre Daten bereinigen, Variablen ohne hartcodierte Werte verwenden
 
 **Verwandte Themen:**
@@ -1159,7 +1159,7 @@ Konfigurieren Sie Ihre Campaign-Instanz mit den richtigen Einstellungen, Integra
 
 +++ Kann ich die Sprache der Benutzeroberfläche von Campaign ändern?
 
-Es hängt davon ab, welche Benutzeroberfläche Sie verwenden. Die Sprache **Client-**) ist fest, aber die **Campaign Web-Benutzeroberfläche** ermöglicht es einzelnen Benutzern, ihre Spracheinstellungen zu ändern.
+Es hängt davon ab, welche Benutzeroberfläche Sie verwenden. Die Sprache der **Client-Konsole** ist fest, aber die **Campaign Web-Benutzeroberfläche** ermöglicht es einzelnen Benutzern, ihre Spracheinstellungen zu ändern.
 
 **Client-Konsole (Desktop-Programm):**
 
@@ -1168,7 +1168,7 @@ Es hängt davon ab, welche Benutzeroberfläche Sie verwenden. Die Sprache **Clie
 * Jede Campaign-Instanz wird in einer einzigen Sprache ausgeführt
 * Bei englischen Installationen können Sie zwischen Englisch (USA) oder Englisch (Großbritannien) wählen (sie unterscheiden sich in Datums- und Uhrzeitformaten)
 
-**Campaign Web-Benutzeroberfläche:**
+**Web-Benutzeroberfläche von Campaign:**
 
 * Benutzer können die Sprache ihrer Benutzeroberfläche über ihre Profilvoreinstellungen selbstständig ändern
 * Mehrere Sprachen werden mit gebietsschemaspezifischer Formatierung für Daten, Uhrzeiten und Zahlen unterstützt
@@ -1177,7 +1177,7 @@ Es hängt davon ab, welche Benutzeroberfläche Sie verwenden. Die Sprache **Clie
 
 **Verwandte Themen:**
 
-[Sprache in der Web-Benutzeroberfläche von Campaign ändern](https://experienceleague.adobe.com/de/docs/campaign-web/v8/start/connect-to-campaign#language-pref){target="_blank"} | [Erste Schritte mit der Campaign-Client-Konsole](connect.md)
+[Sprache in der Web-Benutzeroberfläche von Campaign ändern](https://experienceleague.adobe.com/en/docs/campaign-web/v8/start/connect-to-campaign#language-pref){target="_blank"} | [Erste Schritte mit der Campaign-Client-Konsole](connect.md)
 
 +++
 
@@ -1188,12 +1188,12 @@ Das Campaign Control Panel ist eine Web-basierte Verwaltungsoberfläche, mit der
 **Schlüsselfunktionen:**
 
 * **Subdomain-Verwaltung** - Subdomains delegieren und verwalten, SSL-Zertifikate überwachen
-* **Speicherüberwachung** - Verfolgen Sie die Datenbanknutzung und vermeiden Sie Speicherprobleme.
-* **SFTP-**: Überwachen des SFTP-Speichers, Verwalten von IP-Zulassungslisten und SSH-Schlüsseln
+* **Speicherüberwachung** - Verfolgen der Datenbanknutzung und Verhindern von Speicherproblemen
+* **SFTP-Verwaltung** - Überwachen des SFTP-Speichers, Verwalten von IP-Zulassungslisten und SSH-Schlüsseln
 * **Instanzeinstellungen** - IP-Zulassungslisten konfigurieren, URL-Berechtigungen verwalten, Instanzdetails überprüfen
 * **Überwachung aktiver Profile** - Verfolgen der aktiven Profilnutzung anhand von Berechtigungen
 * **Leistungsüberwachung** - Überwachen der Datenbank- und Workflow-Leistung
-* **E-Mail** Zustellbarkeit: Konfigurieren von DMARC-, BIMI- und anderen Authentifizierungsdatensätzen
+* **E-Mail-Zustellbarkeit** - DMARC-, BIMI- und andere Authentifizierungsdatensätze konfigurieren
 
 **Zugriffsanforderungen:**
 
@@ -1203,7 +1203,7 @@ Das Campaign Control Panel ist eine Web-basierte Verwaltungsoberfläche, mit der
 
 **Zusätzliche Ressourcen:**
 
-[Control Panel-Dokumentation](https://experienceleague.adobe.com/de/docs/control-panel/using/control-panel-home){target="_blank"} | [Tutorial-Videos zum Control Panel](https://experienceleague.adobe.com/de/docs/control-panel-learn/tutorials/control-panel-overview){target="_blank"}
+[Dokumentation zum Control Panel](https://experienceleague.adobe.com/de/docs/control-panel/using/control-panel-home){target="_blank"} | [Anleitungsvideos zum Control Panel](https://experienceleague.adobe.com/de/docs/control-panel-learn/tutorials/control-panel-overview){target="_blank"}
 
 +++
 
@@ -1211,13 +1211,13 @@ Das Campaign Control Panel ist eine Web-basierte Verwaltungsoberfläche, mit der
 
 Adobe Campaign v8 bietet die Möglichkeit, alle aktuellen Einstellungen für administrative und privilegierte Konten der obersten Ebene mit empfohlenen sicheren Standardeinstellungen zu vergleichen.
 
-* **Aktuelle Einstellungen (volle Sichtbarkeit):** Alle Einstellungen für administrative und berechtigte Konten können unter **[!UICONTROL Administration]** > **[!UICONTROL Zugriffsverwaltung]** (Client-Konsole oder Campaign Web-Benutzeroberfläche) überprüft werden: **[!UICONTROL Benutzer]**, **[!UICONTROL Benutzergruppen]** **[!UICONTROL spezifische Berechtigungen]** (z. B. ADMINISTRATION, GENEHMIGUNGSADMINISTRATION) und Berechtigungen auf Ordnerebene. Produktadministratoren können auch Einstellungen auf Instanzebene im [Campaign Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"} überprüfen (IP-Adresse, URL-Berechtigungen, Instanzdetails und mehr).
-* **Empfohlene sichere Standardwerte:** Die [Sicherheitsrichtlinien](../config/security.md) definieren die empfohlene sichere Baseline für administrative und berechtigte Konten. Es wird empfohlen, ausreichende Sicherheitsgruppen zu erstellen, geeignete Zugriffsrechte pro Benutzer zuzuweisen und die Verwendung des Admin-Benutzers und der Admin-Gruppe zu beschränken. Informationen zu Netzwerk- und Verschlüsselungs-Härtung finden Sie [&#x200B; „Erweitertes Sicherheits](../config/enhanced-security.md)Add-on“.
-* **Vergleich:** Administratoren vergleichen ihre aktuelle Konfiguration mit diesen dokumentierten Empfehlungen, um Lücken zu identifizieren und sichere Standardeinstellungen zu gewährleisten.
+* **Aktuelle Einstellungen (volle Sichtbarkeit):** Alle Einstellungen für administrative und privilegierte Konten können in **[!UICONTROL Administration]** > **[!UICONTROL Zugriffsverwaltung]** (Client-Konsole oder Campaign Web-Benutzeroberfläche) überprüft werden: **[!UICONTROL Benutzer]**, **[!UICONTROL Benutzergruppen]**, **[!UICONTROL Spezifische Berechtigungen]** (z. B. ADMINISTRATION, GENEHMIGUNGSADMINISTRATION) und Berechtigungen auf Ordnerebene. Produktadministratoren können die Einstellungen auf Instanzebene auch im [Control Panel von Campaign](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"} überprüfen (IP-Zulassungsliste, URL-Berechtigungen, Instanzdetails und mehr).
+* **Empfohlene sichere Standardwerte:** Die [Sicherheitsrichtlinien](../config/security.md) definieren die empfohlene sichere Baseline für administrative und berechtigte Konten. Es wird empfohlen, ausreichende Sicherheitsgruppen zu erstellen, geeignete Zugriffsrechte pro Benutzer zuzuweisen und die Verwendung des Admin-Benutzers und der Admin-Gruppe zu beschränken. Informationen zu Netzwerk- und Verschlüsselungshärtung finden Sie gegebenenfalls auch im [Add-on für erweiterte Sicherheit](../config/enhanced-security.md).
+* **Vergleich:** Administratoren vergleichen ihre aktuelle Konfiguration mit diesen dokumentierten Empfehlungen, um Lücken zu identifizieren und sichere Standardwerte zu verwenden.
 
 **Verwandte Themen:**
 
-[Erste Schritte mit Berechtigungen](gs-permissions.md) | [Sicherheitsrichtlinien](../config/security.md) | [Add-on für erweiterte Sicherheit](../config/enhanced-security.md)
+[Erste Schritte mit Berechtigungen](gs-permissions.md) | [Sicherheitsrichtlinien](../config/security.md) | [Erweitertes Sicherheits-Add-on](../config/enhanced-security.md)
 
 +++
 
@@ -1237,11 +1237,11 @@ Campaign v8 bietet ein umfassendes Tracking zur Überwachung der Empfängerinter
 
 **Was Sie verfolgen können:**
 
-* **E-Mail wird geöffnet** - Über Tracking-Pixel (1 x 1 transparentes Bild)
+* **E-Mail-Öffnungen** - Über Tracking-Pixel (1 x 1 transparentes Bild)
 * **Link-Klicks** - Alle URLs werden automatisch in getrackte Links konvertiert
 * **Abmeldungen** - Opt-out-Linktracking
 * **Mirrorseitenansichten** - Wenn Empfänger die Web-Version anzeigen
-* **Benutzerdefinierte Parameter** - Hinzufügen von Tracking-Daten zu URLs für erweiterte Analysen
+* **Benutzerdefinierte Parameter** - Tracking-Daten zu URLs für erweiterte Analysen hinzufügen
 
 **Wichtige Konfigurationsschritte:**
 
@@ -1250,11 +1250,11 @@ Campaign v8 bietet ein umfassendes Tracking zur Überwachung der Empfängerinter
 3. Automatisches Einrichten des Trackings für einzelne Links oder alle Links
 4. Definieren des Tracking-Gültigkeitszeitraums und der Protokollaufbewahrung
 
-**Best Practice:** Testen Sie Tracking immer mit Testsendungen, bevor Sie es an Ihre Hauptzielgruppe senden. So stellen Sie sicher, dass Links ordnungsgemäß funktionieren und Daten erfasst werden.
+**Best Practice:** Testen Sie das Tracking immer mit Testsendungen, bevor Sie es an Ihre Hauptzielgruppe senden, um sicherzustellen, dass Links ordnungsgemäß funktionieren und Daten erfasst werden.
 
 **Verwandte Themen:**
 
-[Verfolgen und Überwachen von Sendungen](../send/tracking.md) | [Konfigurieren von getrackten Links](../send/tracked-links.md) | [Tracking testen](../send/testing-tracking.md)
+[Sendungen verfolgen und überwachen](../send/tracking.md) | [Getrackte Links konfigurieren](../send/tracked-links.md) | [Tracking testen](../send/testing-tracking.md)
 
 +++
 
@@ -1264,11 +1264,11 @@ Die Zustellbarkeit der E-Mails hängt von der technischen Konfiguration, der Qua
 
 **Wesentliche Konfigurationsschritte:**
 
-* **Domain-Authentifizierung** - Richten Sie SPF-, DKIM- und DMARC-Einträge ein, um Ihre Versand-Domain zu überprüfen
-* **IP-Warming** - Erhöhen Sie das Versandvolumen bei neuen IPs schrittweise, um die Reputation zu verbessern
+* **Domain-Authentifizierung** - Richten Sie SPF-, DKIM- und DMARC-Einträge ein, um Ihre Versand-Domain zu verifizieren
+* **IP-Warming** - Erhöhen Sie das Versandvolumen auf neuen IPs schrittweise, um die Reputation zu verbessern
 * **Absenderkonfiguration** - Verwenden Sie konsistente, erkennbare Absenderadressen und -namen
 * **Bounce-Verwaltung** - Konfigurieren von Quarantäneregeln zur automatischen Verarbeitung von Hard- und Softbounces
-* **Feedback Loops** - Richten Sie die Behandlung von Beschwerden ein, um Spam-Berichte zu verwalten
+* **Feedback Loops** - Richten Sie die Behandlung von Beschwerden ein, um Spam-Berichte zu verwalten.
 
 **Best Practices für Inhalte:**
 
@@ -1278,7 +1278,7 @@ Die Zustellbarkeit der E-Mails hängt von der technischen Konfiguration, der Qua
 * Abmelde-Link immer angeben
 * Vermeiden Sie Spam-Trigger und übermäßige Großschreibung
 
-**Monitoring** Verwenden Sie die Zustellbarkeitsberichte von Campaign, um Bounce-Raten, Beschwerderaten und die Platzierung im Posteingang zu verfolgen. Für Campaign v8 bietet Adobe eine Zustellbarkeitsoptimierung auf Infrastrukturebene.
+**Monitoring:** Verwenden Sie die Zustellbarkeitsberichte von Campaign, um Bounce-Raten, Beschwerderaten und die Platzierung im Posteingang zu verfolgen. Für Campaign v8 bietet Adobe eine Zustellbarkeitsoptimierung auf Infrastrukturebene.
 
 **Verwandte Themen:**
 
@@ -1304,7 +1304,7 @@ Campaign v8 unterstützt Federated Data Access (FDA)-Verbindungen zu wichtigen U
 
 Unterstützte Datenbankversionen und Verbindungsanforderungen variieren. Überprüfen Sie die [Kompatibilitätsmatrix](compatibility-matrix.md) für Ihre Campaign v8-Version, um die Unterstützung für bestimmte Datenbanken zu bestätigen und eine ordnungsgemäße Lizenzierung für FDA-Connectoren sicherzustellen.
 
-Siehe [Konfigurieren von FDA-Verbindungen](../connect/fda.md)
+Siehe [FDA-Verbindungen konfigurieren](../connect/fda.md)
 
 +++
 
@@ -1312,11 +1312,11 @@ Siehe [Konfigurieren von FDA-Verbindungen](../connect/fda.md)
 
 Ja. Campaign bietet native CRM-Connectoren für die bidirektionale Synchronisation mit wichtigen CRM-Systemen. Synchronisiert Kontaktdaten, Leads, Konten, Versandlogs, Tracking-Daten und Interaktionsmetriken. Unterstützt geplante, manuelle und Echtzeit-Synchronisierungsmodi (über API).
 
-Verwenden Sie den CRM-Connector-Assistenten von Campaign, um Felder zuzuordnen, Tabellen auszuwählen und die Synchronisierung zu planen. Überprüfen Sie [Kompatibilitätsmatrix](compatibility-matrix.md) auf unterstützte CRM-Versionen.
+Verwenden Sie den CRM-Connector-Assistenten von Campaign, um Felder zuzuordnen, Tabellen auszuwählen und die Synchronisierung zu planen. Überprüfen Sie die [Kompatibilitätsmatrix](compatibility-matrix.md) auf unterstützte CRM-Versionen.
 
 **Verwandte Themen:**
 
-[CRM-Connector-Konfiguration](../connect/crm.md) | [Workflow-CRM-Aktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/crm-connector.html?lang=de){target="_blank"}
+[CRM-Connector-Konfiguration](../connect/crm.md) | [Workflow-CRM-Aktivitäten](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/crm-connector.html){target="_blank"}
 
 +++
 
@@ -1357,7 +1357,7 @@ Schließen Sie die Client-Konsole und entfernen Sie dann manuell die lokalen Cac
 
 Der Adobe-Support kann den richtigen Cache-Speicherort für Ihre Version und Ihr Betriebssystem überprüfen und Sie durch eine sichere manuelle Bereinigung führen.
 
-Weitere Informationen finden Sie unter [Installieren und Konfigurieren der Client-Konsole](connect.md)
+Weitere Informationen finden Sie unter [Client-Konsole installieren und konfigurieren](connect.md)
 
 +++
 
@@ -1403,8 +1403,8 @@ Ja. Das flexible Datenmodell von Campaign ermöglicht es Ihnen, integrierte Sche
 
 * **Felder zu vorhandenen Tabellen hinzufügen** - Empfängertabelle um Treuepunkte, benutzerdefinierte Voreinstellungen und externe IDs erweitern
 * **Neue benutzerdefinierte Tabellen erstellen** - Produkte, Transaktionen, Treuestufen, benutzerdefinierte Entitäten speichern
-* **Definieren von Beziehungen** - Verknüpfen benutzerdefinierter Tabellen mit vorhandenen Campaign-Tabellen
-* **Formulare erweitern** - Aktualisieren der Benutzeroberfläche zum Anzeigen und Bearbeiten benutzerdefinierter Felder
+* **Beziehungen definieren** - Benutzerdefinierte Tabellen mit vorhandenen Campaign-Tabellen verknüpfen
+* **Formulare erweitern** - Benutzeroberfläche aktualisieren, um benutzerdefinierte Felder anzuzeigen und zu bearbeiten
 
 **Häufige Anwendungsfälle:**
 
@@ -1431,15 +1431,15 @@ Campaign bietet je nach Bedarf und technischem Know-how verschiedene Reporting-O
 **Berichtsoptionen:**
 
 * **Integrierte Berichte** - Einsatzbereite Versand-, Kampagnen- und Tracking-Berichte, die über die Registerkarte **[!UICONTROL Berichte]** zugänglich sind
-* **Deskriptive Analyse** - Schnelle statistische Berichte zu beliebigen Daten mit einer assistentengesteuerten Oberfläche
-* **Benutzerspezifische Berichte** - Erweiterte Berichte, die von technischen Anwendern mit dem Reporting-Editor erstellt wurden
+* **Deskriptive Analyse** - Schnelle statistische Berichte zu allen Daten mit einer assistentengesteuerten Oberfläche
+* **Benutzerdefinierte Berichte** - Erweiterte Berichte, die von technischen Anwendern mit dem Reporting-Editor erstellt wurden
 * **Cubes** - Mehrdimensionale Datenexploration und Pivot-Tabellenanalyse
 
-**Wichtig:** Campaign wurde für die Berichterstellung zu Marketing-Vorgängen entwickelt, nicht als spezielles Business Intelligence-Tool. Bei komplexen Analyseanforderungen sollten Sie die Integration mit Adobe Analytics oder dedizierten BI-Plattformen in Betracht ziehen.
+**Wichtig:** Campaign ist für das Reporting von Marketing-Vorgängen konzipiert, nicht als spezielles Business Intelligence-Tool. Bei komplexen Analyseanforderungen sollten Sie die Integration mit Adobe Analytics oder dedizierten BI-Plattformen in Betracht ziehen.
 
 **Verwandte Themen:**
 
-[Erste Schritte mit Reporting](../reporting/gs-reporting.md) | [Berichte der Web-Benutzeroberfläche von Campaign](https://experienceleague.adobe.com/de/docs/campaign-web/v8/reports/gs-reports){target="_blank"}
+[Erste Schritte mit Reporting](../reporting/gs-reporting.md) | [Berichte der Campaign Web-Benutzeroberfläche](https://experienceleague.adobe.com/en/docs/campaign-web/v8/reports/gs-reports){target="_blank"}
 
 +++
 
@@ -1455,11 +1455,11 @@ Mit dem deskriptiven Analyse-Tool von Campaign können Sie schnell statistische 
 * Versandstatistiken und Interaktionsmuster
 * Benutzerdefinierte Feldwerte und Metriken zur Datenqualität
 
-**Erstellen:** Wählen Sie eine Liste oder ein Abfrageergebnis aus → klicken Sie mit der rechten Maustaste auf → **[!UICONTROL Aktionen > Analysieren]** → wählen Sie den Analysetyp (qualitativ oder quantitativ) → konfigurieren Sie Anzeigeoptionen → Bericht erstellen.
+**So erstellen Sie:** Select Beliebige Liste oder Abfrageergebnisse → Klicken Sie mit der rechten Maustaste → **[!UICONTROL Aktionen > Analysieren]** → wählen Sie einen Analysetyp (qualitativ oder quantitativ) → konfigurieren Sie Anzeigeoptionen → Bericht erstellen.
 
-**Freigabe** Exportieren Sie Berichte nach Excel/PDF oder speichern Sie sie im Ordner **[!UICONTROL Berichte]**, um Team-Zugriff mit entsprechenden Berechtigungen zu erhalten.
+**Freigabe:** Exportieren Sie Berichte nach Excel/PDF oder speichern Sie sie im Ordner **[!UICONTROL Berichte]**, um Team-Zugriff mit entsprechenden Berechtigungen zu erhalten.
 
-Weitere Informationen über [deskriptive Analyse](../reporting/built-in-reports.md)
+Weitere Informationen zur [deskriptiven Analyse](../reporting/built-in-reports.md)
 
 +++
 
@@ -1474,7 +1474,7 @@ In der Client-Konsole haben Sie folgende Möglichkeiten:
 * Entwerfen bedingter Formatierung und dynamischer Inhalte
 * Zugriff auf das vollständige Campaign-Datenmodell und externe Datenbanken (FDA)
 
-Erfahren Sie, wie [&#x200B; benutzerdefinierte Berichte erstellen (Client-Konsole)](../reporting/custom-reports.md)
+Erfahren Sie, wie Sie [benutzerdefinierte Berichte erstellen (Client-Konsole)](../reporting/custom-reports.md)
 
 +++
 
@@ -1487,7 +1487,7 @@ Cubes sind mehrdimensionale Datenstrukturen, mit denen Business-Anwender Campaig
 * Die Daten werden automatisch aggregiert und basierend auf der Cube-Konfiguration berechnet
 * Ergebnisse können als Pivot-Tabellen, Diagramme oder nach Excel exportiert werden
 
-Erfahren Sie, wie [Daten mit Cubes erkunden](../reporting/gs-cubes.md)
+Erfahren Sie, wie Sie [Daten mit Cubes erkunden](../reporting/gs-cubes.md)
 
 +++
 
@@ -1508,14 +1508,14 @@ Ja! Campaign enthält ein Umfragemodul, mit dem Sie Online-Fragebögen erstellen
 
 **Erweiterte Analyse:**
 
-* Greifen Sie über die Registerkarte **[!UICONTROL Antworten“ auf]** Umfrageantworten zu und exportieren Sie Daten
-* Verwenden **[!UICONTROL Aktivität „Umfrageantworten]** in Workflows, um Empfänger anhand ihrer Antworten anzusprechen
+* Zugriff auf Umfrageantworten über die Registerkarte **[!UICONTROL Antworten]** und Exportieren von Daten
+* Verwenden Sie die Aktivität **[!UICONTROL Umfrageantworten]** in Workflows, um Empfänger anhand ihrer Antworten anzusprechen
 * Kombinieren von Umfragedaten mit anderen Campaign-Daten zur Segmentierung und Personalisierung
 * Erstellen benutzerdefinierter Berichte und Cubes für die mehrdimensionale Umfrageanalyse
 
 **Verwandte Themen:**
 
-[Erste Schritte mit Umfragen](https://experienceleague.adobe.com/de/docs/campaign-classic/using/online-surveys/about-surveys){target="_blank"} | [Umfrageberichte](https://experienceleague.adobe.com/de/docs/campaign-classic/using/online-surveys/publish-track-and-use-collected-data#reports-on-surveys){target="_blank"}
+[Erste Schritte mit Umfragen](https://experienceleague.adobe.com/en/docs/campaign-classic/using/online-surveys/about-surveys){target="_blank"} | [Umfrageberichte](https://experienceleague.adobe.com/en/docs/campaign-classic/using/online-surveys/publish-track-and-use-collected-data#reports-on-surveys){target="_blank"}
 
 +++
 
@@ -1526,10 +1526,10 @@ Kontrollieren Sie die Sichtbarkeit von Berichten über Ordnerberechtigungen und 
 **Zugriffssteuerungsmethoden:**
 
 * **Ordnerberechtigungen** - Platzieren von Berichten in Ordnern mit geeignetem Zugriff für Benutzergruppen
-* **Spezifische Berechtigungen** - Zuweisen von Rechten zum Anzeigen, Erstellen oder Ändern von Berichten
+* **Spezifische Berechtigungen** - Weisen Sie Rechte zum Anzeigen, Erstellen oder Ändern von Berichten zu
 * **Anzeigekontext** - Festlegen, wo Berichte angezeigt werden (Berichtsordner, Kampagnen-Registerkarten, Versandbildschirme)
 
-**Setup** Bericht in einem bestimmten Ordner speichern → Ordnerzugriff für Benutzergruppen konfigurieren → Berichteigenschaften und Anzeigekontext definieren.
+**Setup:** Bericht in bestimmten Ordner speichern → Ordnerzugriff für Benutzergruppen konfigurieren → Berichteigenschaften und Anzeigekontext definieren.
 
 **Verwandte Themen:**
 
@@ -1549,10 +1549,10 @@ Ja, Campaign unterstützt mehrere Exportformate für Berichte sowohl der Client-
 * **OpenDocument (.ods)** - Open-Source-Tabellenformat
 * **XML** - Für Systemintegrationen und automatisierte Verarbeitung
 
-**So exportieren Sie:**
+**Exportieren:**
 
 * **Client-Konsole:** Bericht öffnen → auf die Schaltfläche **[!UICONTROL Exportieren]** klicken → Format auswählen → Datei speichern
-* **Web-Benutzeroberfläche:** Dashboard öffnen → auf das Exportsymbol klicken → Format auswählen → Herunterladen
+* **Web-Benutzeroberfläche:** Dashboard öffnen → auf das Exportsymbol klicken → Select-Format → Herunterladen
 * **Automatisierte Exporte:** Planen Sie regelmäßige Exporte mithilfe von Workflows mit Exportaktivitäten
 
 **Best Practices:**
@@ -1564,7 +1564,7 @@ Ja, Campaign unterstützt mehrere Exportformate für Berichte sowohl der Client-
 
 **Verwandte Themen:**
 
-[Benutzerdefinierte Berichte](../reporting/custom-reports.md) | [Berichte der Web-Benutzeroberfläche von Campaign](https://experienceleague.adobe.com/de/docs/campaign-web/v8/reports/gs-reports){target="_blank"}
+[Benutzerdefinierte Berichte](../reporting/custom-reports.md) | [Berichte der Campaign Web-Benutzeroberfläche](https://experienceleague.adobe.com/en/docs/campaign-web/v8/reports/gs-reports){target="_blank"}
 
 +++
 
@@ -1576,7 +1576,7 @@ Zugreifen auf technische Informationen für Entwickler, einschließlich Datenmod
 
 Das Datenmodell von Campaign ist eine schemabasierte relationale Datenbankstruktur, die aus integrierten Tabellen (Empfängerinnen und Empfänger, Sendungen, Kampagnen) besteht, die für Ihre Geschäftsanforderungen erweitert werden können.
 
-**Schlüsselkonzepte:** (XML-Definitionen), integrierte Tabellen, Links (Beziehungen), Auflistungen (Wertelisten), Erweiterungen (benutzerdefinierte Felder/Tabellen).
+**Schlüsselkonzepte:** Schemata (XML-Definitionen), integrierte Tabellen, Links (Beziehungen), Auflistungen (Wertelisten), Erweiterungen (benutzerdefinierte Felder/Tabellen).
 
 **Hauptschemata:** Empfänger (`nms:recipient`), Versand (`nms:delivery`), Workflow (`xtk:workflow`), Kampagne (`nms:operation`), Trackinglogs.
 
@@ -1584,7 +1584,7 @@ Das Verständnis des Datenmodells ist für Workflows, Abfragen, Schemaerweiterun
 
 **Verwandte Themen:**
 
-[Campaign-Datenmodell](../dev/datamodel.md) | [Best Practices für Datenmodelle](../dev/datamodel-best-practices.md)
+[Campaign-Datenmodell](../dev/datamodel.md) | Best Practices für [Datenmodelle](../dev/datamodel-best-practices.md)
 
 +++
 
@@ -1592,14 +1592,14 @@ Das Verständnis des Datenmodells ist für Workflows, Abfragen, Schemaerweiterun
 
 Schemata definieren die Datenstruktur von Campaign im XML-Format und geben die Tabellenstruktur, die Feldeigenschaften, Beziehungen, Indizes und die Zugriffssteuerung an.
 
-**Arbeiten mit Schemata:**
+**Mit Schemata arbeiten:**
 
 * **Anzeigen:** Zugriff über **[!UICONTROL Administration > Konfiguration > Datenschemata]**
 * **Erweitern:** Erstellen Sie Erweiterungsschemata (z. B. `cus:recipient`), um benutzerdefinierte Felder hinzuzufügen, ohne die Kernschemata zu ändern
-* **Erstellen** Erstellen neuer Tabellen für geschäftsspezifische Daten
-* **Aktualisieren** Änderungen über &quot;**[!UICONTROL &quot; > „Erweitert“ > „Datenbankstruktur aktualisieren“]**
+* **Erstellen:** Erstellen neuer Tabellen für geschäftsspezifische Daten
+* **Aktualisieren:** Änderungen über **[!UICONTROL Tools > Erweitert > Datenbankstruktur aktualisieren]** anwenden
 
-**Häufige Verwendungszwecke** Hinzufügen benutzerdefinierter Felder zur Empfängertabelle, Erstellen benutzerdefinierter Tabellen, Definieren von Beziehungen und Implementieren geschäftsspezifischer Modelle.
+**Häufige Verwendungszwecke:** Hinzufügen benutzerdefinierter Felder zur Empfängertabelle, Erstellen benutzerdefinierter Tabellen, Definieren von Beziehungen, Implementieren geschäftsspezifischer Modelle.
 
 **Wichtig:** Nie integrierte Schemata direkt ändern. Verwenden Sie immer Erweiterungsschemata, um die Upgrade-Kompatibilität zu gewährleisten.
 
@@ -1613,9 +1613,9 @@ Schemata definieren die Datenstruktur von Campaign im XML-Format und geben die T
 
 Verwenden Sie beim Targeting von B2B-Konten, separaten Abonnentendaten, externen Systemen oder Mehrmarkenarchitekturen eine benutzerdefinierte Empfängertabelle anstelle der standardmäßigen Empfängertabelle.
 
-**Implementierung:** Sie ein benutzerdefiniertes Schema mit Pflichtfeldern (E-Mail, Primärschlüssel, Ausschlüsse) → konfigurieren Sie Zielgruppen-Mappings → aktualisieren Sie Versandvorlagen → passen Sie Workflows/Abfragen an.
+**Implementierung:** Benutzerdefiniertes Schema mit Pflichtfeldern (E-Mail, Primärschlüssel, Ausschlüsse) erstellen → Zielgruppen-Mappings konfigurieren → Versandvorlagen aktualisieren → Workflows/Abfragen anpassen.
 
-**Wichtige Überlegungen:** müssen die erforderlichen Versandfelder enthalten, Workflows/Formulare müssen angepasst und vor der Produktionsmigration getestet werden.
+**Wichtige Überlegungen:** Muss erforderliche Versandfelder enthalten, Workflows/Formulare müssen angepasst werden, und kritische Tests müssen vor der Produktionsmigration durchgeführt werden.
 
 **Best Practice:** Erweitern Sie zuerst die standardmäßige Empfängertabelle. Verwenden Sie benutzerdefinierte Tabellen nur, wenn dies aufgrund der zusätzlichen Komplexität wirklich erforderlich ist.
 
@@ -1638,7 +1638,7 @@ Der Abfrage-Editor von Campaign erstellt Datenbankabfragen visuell ohne SQL, die
 * Zuerst mit kleinen Proben testen
 * Komplexe Dokumentabfragen
 
-**Häufige Muster:** Versandöffner ansprechen, inaktive Kontakte suchen, nach Verhalten segmentieren, frühere Empfänger ausschließen.
+**Häufige Muster:** Versandöffner auswählen, inaktive Kontakte suchen, nach Verhalten segmentieren, frühere Empfänger ausschließen.
 
 **Zugriff:** **[!UICONTROL Tools > Generischer Abfrage-Editor]** für die Ad-hoc-Untersuchung.
 
@@ -1650,11 +1650,11 @@ Der Abfrage-Editor von Campaign erstellt Datenbankabfragen visuell ohne SQL, die
 
 +++ Wie kann ich Daten-Packages importieren?
 
-Package-Import über **[!UICONTROL Tools > Erweitert > Package-Import]** in der Client-Konsole. Pakete enthalten Campaign-Konfigurationen (Schemata, Workflows, Typologien) und Daten für die Bereitstellung zwischen Instanzen.
+Pakete über **[!UICONTROL Tools > Erweitert > Package importieren]** in der Client-Konsole importieren. Pakete enthalten Campaign-Konfigurationen (Schemata, Workflows, Typologien) und Daten für die Bereitstellung zwischen Instanzen.
 
 **Pakettypen:** Benutzerpaket (benutzerdefinierte Konfigurationen), Plattformpaket (von Adobe bereitgestellt), Datenpaket (tatsächliche Daten).
 
-**Best Practices:** Testen Sie zuerst in der Entwicklungsumgebung, sichern Sie sie vor dem Import, exportieren Sie aus derselben/älteren Version.
+**Best Practices:** Testen Sie zuerst in der Entwicklungsumgebung, sichern Sie sie vor dem Import, exportieren Sie sie aus derselben/älteren Version.
 
 Weitere Informationen finden Sie unter [Arbeiten mit Datenpaketen](../dev/packages.md)
 
@@ -1679,21 +1679,21 @@ Mit Campaign-APIs können Sie Workflows programmgesteuert steuern: Starten, Paus
 
 **Befehle:** `{"method":"start"}`, `{"method":"pause"}`, `{"method":"resume"}`, `{"method":"stop"}`
 
-**Anwendungsfälle:** Erstellen von Überwachungs-Dashboards, Implementieren automatisierter Warnhinweise, Orchestrierung aus externen Zeitplänen, Erstellen von Abhängigkeiten über Instanzen hinweg, Generieren benutzerdefinierter Berichte.
+**Anwendungsfälle:** Erstellen Sie Überwachungs-Dashboards, implementieren Sie automatisierte Warnhinweise, koordinieren Sie Warnungen von externen Zeitplänen aus, erstellen Sie Abhängigkeiten über Instanzen hinweg, generieren Sie benutzerdefinierte Berichte.
 
-**Best Practice:** Kombinieren Sie API-Überwachung mit Audit-Protokoll für eine umfassende Governance.
+**Best Practice:** Kombinieren Sie die API-Überwachung mit dem Audit-Protokoll, um eine umfassende Governance zu gewährleisten.
 
-Siehe [Steuern von Workflows über API](../dev/api/controlling-a-workflow.md)
+Siehe [Workflows über API steuern](../dev/api/controlling-a-workflow.md)
 
 +++
 
 +++ Wie kann ich die Datenbankstruktur aktualisieren?
 
-Nach dem Ändern von Schemata (Hinzufügen von Feldern, Erstellen von Tabellen, Ändern von Datentypen), aktualisieren Sie die physische Datenbankstruktur über **[!UICONTROL Tools > Erweitert > Datenbankstruktur aktualisieren]** um Änderungen anzuwenden.
+Nachdem Sie Schemata geändert haben (Felder hinzufügen, Tabellen erstellen, Datentypen ändern), aktualisieren Sie die physische Datenbankstruktur über **[!UICONTROL Tools > Erweitert > Datenbankstruktur aktualisieren]**, um Änderungen anzuwenden.
 
-**Bei Bedarf:** Hinzufügen von Feldern, Erstellen/Erweitern von Tabellen, Ändern von Feldeigenschaften, Hinzufügen/Entfernen von Links, Erstellen von Indizes.
+**Bei Bedarf:** Felder hinzufügen, Tabellen erstellen/erweitern, Feldeigenschaften ändern, Links hinzufügen/entfernen, Indizes erstellen.
 
-**Wichtig:** Sie zuerst die Sicherung, testen Sie sie in der Entwicklungsumgebung, planen Sie Ausfallzeiten für große Änderungen, stimmen Sie sich mit der Adobe-Unterstützung (Managed Cloud Services) ab und beachten Sie, dass einige Änderungen Datenverlust verursachen können.
+**Wichtig:** Sichern Sie zuerst, testen Sie es in der Entwicklungsphase, planen Sie Ausfallzeiten für große Änderungen, stimmen Sie sich mit dem Adobe-Support (Managed Cloud Services) ab, beachten Sie, dass einige Änderungen Datenverlust verursachen können.
 
 
 **Verwandte Themen:**
@@ -1712,7 +1712,7 @@ Campaign unterstützt Sie bei der Einhaltung von Datenschutzbestimmungen (DSGVO,
 
 Als Datenverantwortlicher sind Sie dafür verantwortlich, Anfragen von betroffenen Personen zu bearbeiten, Einverständnisdatensätze aufzubewahren und eine transparente Datennutzung sicherzustellen.
 
-Weitere Informationen zu [Datenschutzverwaltung](../start/privacy.md)
+Weitere Informationen zur [Datenschutzverwaltung](../start/privacy.md)
 
 +++
 
@@ -1720,7 +1720,7 @@ Weitere Informationen zu [Datenschutzverwaltung](../start/privacy.md)
 
 Campaign bietet Tools für die Einhaltung von Datenschutzbestimmungen, aber die rechtliche Verantwortung liegt bei Ihnen. Arbeiten Sie mit einem Rechtsbeistand für Ihr Datenschutzprogramm zusammen.
 
-**Grundlegende Maßnahmen:**
+**Wesentliche Aktionen:**
 
 * Einrichten von Prozessen für die Bearbeitung von Anfragen betroffener Personen (Zugriff, Löschung)
 * Implementieren der Einverständnisverwaltung mit Zeitstempeln und Umfangsverfolgung
@@ -1730,7 +1730,7 @@ Campaign bietet Tools für die Einhaltung von Datenschutzbestimmungen, aber die 
 
 Campaign bietet Privacy Core Service-Integration, Einverständnisverfolgung, automatisierte Löschungs-Workflows und Audit-Trails für die Einhaltung der Vorschriften.
 
-Weitere Informationen zu [Datenschutzverwaltung](../start/privacy.md)
+Weitere Informationen zur [Datenschutzverwaltung](../start/privacy.md)
 
 +++
 
@@ -1738,7 +1738,7 @@ Weitere Informationen zu [Datenschutzverwaltung](../start/privacy.md)
 
 Eine gültige Einwilligung erfordert eine aktive, spezifische, informierte und widerrufliche Zustimmung. Benutzende müssen explizit handeln - keine vorab markierten Kästchen oder Schweigen als Zustimmung. Getrennte Einverständnisse für verschiedene Zwecke (entbündelt), klare Erläuterungen geben und Datensätze mit Zeitstempeln verwalten.
 
-**Best Practices:** Bereitstellung granularer Opt-in-Optionen, regelmäßige Aktualisierung des Einverständnisses, Erleichterung des Zugriffs auf Präferenzzentren und Einverständniserklärung als Grundlage für Vertrauen.
+**Best Practices:** Stellen Sie granulare Opt-in-Optionen bereit, aktualisieren Sie das Einverständnis regelmäßig, erleichtern Sie den Zugriff auf Präferenzzentren und legen Sie Einverständnisse als Grundlage für den Aufbau von Vertrauen fest.
 
 **Technische Implementierung in Campaign:**
 
@@ -1754,7 +1754,7 @@ Konsultieren Sie den Rechtsbeistand, um sicherzustellen, dass Ihre Implementieru
 
 **Verwandte Themen:**
 
-[Anmeldedienste](../start/subscriptions.md) | [Datenschutz und Einverständnis](../start/privacy.md) | [Datenschutzverwaltung](../start/privacy.md)
+[Abonnement-Services](../start/subscriptions.md) | [Datenschutz und Einverständnis](../start/privacy.md) | [Datenschutzverwaltung](../start/privacy.md)
 
 +++
 
@@ -1762,13 +1762,13 @@ Konsultieren Sie den Rechtsbeistand, um sicherzustellen, dass Ihre Implementieru
 
 Campaign löscht automatisch alle mit einer betroffenen Person verknüpften Daten: Empfängerprofil, Versand- und Trackinglogs, benutzerdefinierte Daten mit Eigentümerbeziehungen und Abonnementverlauf.
 
-**Funktionsweise:** Campaign löscht alle Daten, bei denen die Relation zum Empfänger in der Schemadefinition `integrity="own"` ist, und stellt so eine kaskadierende Löschung über verwandte Tabellen hinweg sicher.
+**Funktionsweise:** Campaign löscht alle Daten, bei denen die Relation zum Empfänger `integrity="own"` in der Schemadefinition enthält, um eine kaskadierende Löschung über verwandte Tabellen hinweg sicherzustellen.
 
 Sie können den Löschbereich anpassen, indem Sie die Link-Integrität in Schemata ändern, aber zuerst einen Rechtsbeistand konsultieren. Das Löschen ist dauerhaft und kann nicht rückgängig gemacht werden.
 
 **Verwandte Themen:**
 
-[Datenschutzverwaltung](../start/privacy.md) | [Schema links](../dev/schemas.md)
+[Datenschutzverwaltung](../start/privacy.md) | [Schema-Links](../dev/schemas.md)
 
 +++
 
@@ -1788,13 +1788,13 @@ Insgesamt bleiben Versandstatistiken und Leistungsmetriken intakt, während einz
 
 Sie müssen Daten aus allen Quellsystemen löschen, nicht nur aus Campaign. Daten fließen häufig aus externen Systemen (CRM, E-Commerce, Data Warehouses).
 
-**Erforderliche Aktionen** Identifizieren aller Datenquellen, Löschen aus Quellsystemen, Hinzufügen zu Ausschluss-/Unterdrückungslisten, Aktualisieren von Import-Workflows unter Berücksichtigung von Löschkennzeichnungen und Dokumentieren des Prozesses.
+**Erforderliche Aktionen:** Identifizieren aller Datenquellen, Löschen aus Quellsystemen, Hinzufügen zu Ausschluss-/Unterdrückungslisten, Aktualisieren von Import-Workflows unter Berücksichtigung von Löschkennzeichnungen und Dokumentieren des Prozesses.
 
 Als Datenverantwortlicher sind Sie für die vollständige Entfernung von Daten in Ihrem gesamten Technologie-Ökosystem verantwortlich.
 
 **Verwandte Themen:**
 
-[Datenschutzverwaltung](../start/privacy.md) | [Import-Workflows](../config/workflows.md)
+[Datenschutzverwaltung](../start/privacy.md) | [Workflows importieren](../config/workflows.md)
 
 +++
 
@@ -1818,9 +1818,9 @@ Du findest nicht, was du suchst? Im Folgenden finden Sie zusätzliche Ressourcen
 
 Tauschen Sie sich mit anderen Campaign-Benutzern und Adobe-Experten aus, um Informationen auszutauschen und Antworten zu erhalten.
 
-* **[Adobe Campaign-Community](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community?profile.language=de){target="_blank"}** - Stellen Sie Fragen, teilen Sie Lösungen mit anderen und treten Sie in die Campaign-Community ein
-* **[Experience League-](https://experienceleaguecommunities.adobe.com/?lang=de){target="_blank"}**: Durchsuchen Sie Diskussionen über alle Adobe-Produkte hinweg.
-* **[Campaign Community Office Hours](https://experienceleague.adobe.com/de){target="_blank"}** - Nehmen Sie an Live-Sessions mit Adobe-Experten teil.
+* **[Adobe Campaign-Community](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic/ct-p/adobe-campaign-classic-community){target="_blank"}** - Stellen Sie Fragen, geben Sie Lösungen frei und treten Sie mit der Campaign-Community in Kontakt
+* **[Experience League-Foren](https://experienceleaguecommunities.adobe.com/){target="_blank"}** - Diskussionen über alle Adobe-Produkte hinweg durchsuchen
+* **[Office Hours der Campaign-Community](https://experienceleague.adobe.com/){target="_blank"}** - Nehmen Sie an Live-Sessions mit Adobe-Experten teil
 
 ### Dokumentation und Lernen
 
@@ -1835,7 +1835,7 @@ Zugriff auf umfassende Handbücher, Tutorials und Schulungsmaterialien.
 
 Hier finden Sie ausführliche technische Dokumentationen und Entwicklerressourcen.
 
-* **[Campaign-](https://experienceleague.adobe.com/de/tools/campaign-api){target="_blank"}**: Vollständige API-Referenzdokumentation
+* **[Campaign-APIs](https://experienceleague.adobe.com/de/tools/campaign-api){target="_blank"}** - Vollständige API-Referenzdokumentation
 * **[Kompatibilitätsmatrix](compatibility-matrix.md)** - Unterstützte Systeme und Versionen
 * **[Häufig gestellte Fragen zu Versionen und Upgrades](upgrades.md)** - Überprüfen Sie Ihre Version und erfahren Sie mehr über Upgrades
 
@@ -1846,19 +1846,19 @@ Erhalten Sie Hilfe vom Support-Team von Adobe und verwalten Sie Ihre Instanz.
 * **[Adobe Admin Console](https://adminconsole.adobe.com/){target="_blank"}** - Support-Fälle protokollieren und Benutzer verwalten
 * **[Adobe-Kundenunterstützung](https://helpx.adobe.com/de/enterprise/using/support-for-experience-cloud.html){target="_blank"}** - Kontaktieren Sie das Support-Team
 * **[Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"}** - Einstellungen der Campaign-Instanz verwalten
-* **[Systemstatus](https://status.adobe.com/de-de/){target="_blank"}** - Überprüfen des Adobe Services-Status
+* **[Systemstatus](https://status.adobe.com/){target="_blank"}** - Überprüfen Sie den Adobe Services-Status
 
 ### Schulung und Zertifizierung
 
 Erweitern Sie Ihre Kenntnisse mit offiziellen Adobe-Schulungs- und Zertifizierungsprogrammen.
 
-* **[Experience League-Hilfe](https://experienceleague.adobe.com/de/browse/campaign/campaign-v8){target="_blank"}** - Hilferessourcen für Campaign v8 (Web-Benutzeroberfläche und Client-Konsole)
+* **[Experience League-Hilfe](https://experienceleague.adobe.com/en/browse/campaign/campaign-v8){target="_blank"}** - Hilferessourcen für Campaign v8 (Web-Benutzeroberfläche und Client-Konsole)
 * **[Adobe Digital Learning Services](https://learning.adobe.com/){target="_blank"}** - Offizielle, von Kursleitern geführte Kurse und Kurse zum Selbststudium
-* **[Adobe Campaign-Zertifizierung](https://experienceleague.adobe.com/docs/certification/program/overview.html?lang=de){target="_blank"}** - Validieren Sie Ihr Fachwissen mit einer professionellen Zertifizierung.
-* **[Experience League-Lernpfade](https://experienceleague.adobe.com/de?lang=de#dashboard/learning){target="_blank"}** - Geführte Journey
+* **[Adobe Campaign-Zertifizierung](https://experienceleague.adobe.com/docs/certification/program/overview.html){target="_blank"}** - Validieren Sie Ihr Fachwissen mit einer professionellen Zertifizierung.
+* **[Experience League-Lernpfade](https://experienceleague.adobe.com/?lang=de#dashboard/learning){target="_blank"}** - Geführte Lernpläne von Journey
 
 ### Weitere hilfreiche Ressourcen
 
-* **[Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/campaign-classic-home.html?lang=de){target="_blank"}** - Referenz für Benutzer von Classic v7
-* **[Dokumentation zur Web-Benutzeroberfläche von Campaign](https://experienceleague.adobe.com/de/docs/campaign-web/v8/campaign-web-home){target="_blank"}** - Handbuch für die neue Web-Benutzeroberfläche
+* **[Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/campaign-classic-home.html?lang=de){target="_blank"}** - Referenz für Classic v7-Benutzer
+* **[Dokumentation zur Web-Benutzeroberfläche von Campaign](https://experienceleague.adobe.com/de/docs/campaign-web/v8/campaign-web-home){target="_blank"}** - Handbuch zur neuen Web-Benutzeroberfläche
 * **[Best Practices für die Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/introduction.html?lang=de){target="_blank"}** - Optimieren des E-Mail-Versands

@@ -98,11 +98,11 @@ Die regelmäßige Wartung Ihrer Sendungen ist für eine optimale Plattformleistu
 
 +++ **Hier finden Sie einige Best Practices**
 
-* **Fehlgeschlagene und nicht benötigte Sendungen entfernen**: Behalten Sie Sendungen in der Instanz nicht im Status „Fehlgeschlagen“ bei, da dies temporäre Tabellen verwaltet und die Leistung beeinträchtigt. Entfernen Sie regelmäßig Sendungen, die nicht mehr benötigt werden, um Systemressourcen freizugeben.
+* **Fehlgeschlagene und nicht benötigte Sendungen entfernen**: Behalten Sie keine Sendungen in der Instanz im Status „Fehlgeschlagen“ bei, da dies temporäre Tabellen verwaltet und die Leistung beeinträchtigt. Entfernen Sie regelmäßig Sendungen, die nicht mehr benötigt werden, um Systemressourcen freizugeben.
 
-* **Inaktive Empfänger bereinigen**: Inaktive Empfänger der letzten 12 Monate sollten aus der Datenbank entfernt werden, um die Adressqualität zu gewährleisten. ISPs deaktivieren Adressen nach einer gewissen Zeit der Inaktivität, und Bounce Messages werden an die Absender gesendet, um sie über diesen neuen Status zu informieren. Regelmäßige Listenbereinigung verbessert die Zustellbarkeit und reduziert Kosten.
+* **Inaktive Empfänger bereinigen**: Inaktive Empfänger der letzten 12 Monate sollten aus der Datenbank entfernt werden, um die Qualität der Adresse zu gewährleisten. ISPs deaktivieren Adressen nach einer gewissen Zeit der Inaktivität, und Bounce Messages werden an die Absender gesendet, um sie über diesen neuen Status zu informieren. Regelmäßige Listenbereinigung verbessert die Zustellbarkeit und reduziert Kosten.
 
-* **Große Sendungen umsichtig planen**: Planen Sie keine großen Sendungen gemeinsam. Stimmen Sie die Planung der Sendungen mit den anderen Mitgliedern Ihres Teams ab, um die Last gleichmäßig auf das System zu verteilen. Wenn mehrere große Sendungen gleichzeitig durchgeführt werden, kann sich dies auf die Gesamtleistung der Plattform auswirken.
+* **Große Sendungen mit Bedacht planen**: Große Sendungen sollten nicht gemeinsam geplant werden. Stimmen Sie die Planung der Sendungen mit den anderen Mitgliedern Ihres Teams ab, um die Last gleichmäßig auf das System zu verteilen. Wenn mehrere große Sendungen gleichzeitig durchgeführt werden, kann sich dies auf die Gesamtleistung der Plattform auswirken.
 
 +++
 
@@ -153,27 +153,27 @@ In den Eigenschaften der Vorlage können Sie auf der Registerkarte **[!UICONTROL
 
 Um beispielsweise den ausgehenden Traffic besser zu steuern, können Sie festlegen, welche IP-Adressen verwendet werden können, indem Sie für jede Subdomain eine Affinität definieren und für jede Affinität eine Typologie erstellen. Die Affinitäten werden in der Konfigurationsdatei der Instanz bestimmt. Wenden Sie sich an Ihre bzw. Ihren Adobe Campaign-Admin.
 
-Weitere Informationen zu Typologien finden Sie unter [&#x200B; mit Kampagnentypologien](../../automation/campaign-opt/campaign-typologies.md).
+Weitere Informationen zu Typologien finden Sie unter [Erste Schritte mit Kampagnentypologien](../../automation/campaign-opt/campaign-typologies.md).
 
 ## Optimieren von Inhalten {#optimize-content}
 
 ### Erstellen personalisierter Inhalte {#perso-content}
 
-Um Ihre Nachrichten zu personalisieren, können Sie die Empfängerdaten verwenden, die in der Datenbank gespeichert oder über Tracking, Landingpages, Abonnements usw. erfasst wurden. Die Personalization-Grundlagen werden unter [Erste Schritte mit der Personalisierung](../send/personalize.md) beschrieben.
+Um Ihre Nachrichten zu personalisieren, können Sie die Empfängerdaten verwenden, die in der Datenbank gespeichert oder über Tracking, Landingpages, Abonnements usw. erfasst wurden. Die Personalization-Grundlagen werden in [Erste Schritte mit der Personalisierung](../send/personalize.md) beschrieben.
 
 +++ **Hier finden Sie einige Best Practices**
 
 * Überprüfen Sie Ihre Personalisierungseinstellungen – Stellen Sie sicher, dass Ihr Nachrichteninhalt korrekt aufgebaut ist, um Fehler zu vermeiden, die oft bei der Personalisierung auftreten. Ein Personalisierungs-Tag in Adobe Campaign präsentiert sich stets in folgender Form: `<%=table.field%>`. Die falsche Verwendung von Parametern in Gestaltungsbausteinen kann Probleme verursachen. Variablen in JavaScript sollten beispielsweise wie folgt verwendet werden:
 
-  &grave;&grave;
+  ``
   <%
   var brand = "xxx"
   %>
-  &grave;&grave;
+  ``
 
   Weitere Informationen zu Gestaltungsbausteinen finden Sie unter [Verwenden von Gestaltungsbausteinen](../send/personalization-blocks.md).
 
-* Bereiten Sie Personalisierungsdaten vor – Sie können die Personalisierungsdaten in einem Workflow vorbereiten, um die Analyse der Versandvorbereitung zu verbessern. Dies sollte insbesondere verwendet werden, wenn die Personalisierungsdaten aus einer externen Tabelle über Federated Data Access (FDA) stammen. Diese Option wird unter &quot;[&#x200B; der Personalisierung“ &#x200B;](../send/personalization-data.md#optimize-personalization)
+* Bereiten Sie Personalisierungsdaten vor – Sie können die Personalisierungsdaten in einem Workflow vorbereiten, um die Analyse der Versandvorbereitung zu verbessern. Dies sollte insbesondere verwendet werden, wenn die Personalisierungsdaten aus einer externen Tabelle über Federated Data Access (FDA) stammen. Diese Option wird unter [Personalisierung optimieren](../send/personalization-data.md#optimize-personalization) beschrieben
 +++
 
 ### Erstellen optimierter Inhalte {#build-optimized-content}
@@ -275,7 +275,7 @@ To avoid common formatting errors, check the following elements:
 
 * Usage of **authorized characters** in emails: the list of valid characters for email addresses is defined in the "XtkEmail_Characters" option. Learn how to access Campaign options [in this section](../architecture/campaign-options.md). To correctly handle special characters, Adobe Campaign needs to be installed in Unicode.
 
-* Configuration of **Email Authentication**: make sure that the email headers contain the DKIM signature. DKIM (Domain Keys Identified Mail) authentication allows the receiving email server to verify that a message was indeed sent by the person or entity it claims it was sent by, and whether the message content was altered in between the time it was originally sent (and DKIM "signed") and the time it was received. This standard typically uses the domain in the From or Sender header. For more on this, refer to the [Adobe Deliverability Best Practice Guide](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=de#authentication).
+* Configuration of **Email Authentication**: make sure that the email headers contain the DKIM signature. DKIM (Domain Keys Identified Mail) authentication allows the receiving email server to verify that a message was indeed sent by the person or entity it claims it was sent by, and whether the message content was altered in between the time it was originally sent (and DKIM "signed") and the time it was received. This standard typically uses the domain in the From or Sender header. For more on this, refer to the [Adobe Deliverability Best Practice Guide](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html#authentication).
 -->
 
 ## Verwalten von Bildern {#manage-images}

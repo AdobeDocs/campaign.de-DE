@@ -54,13 +54,13 @@ Sie können die integrierte Vorlage auch **duplizieren**, um ihre Konfiguration 
 1. Definieren Sie auf der Registerkarte **Bearbeiten** die Eigenschaften der Vorlage.
 1. Wählen Sie den Link **Erweiterte Kampagnenparameter...**, um einen Workflow zu Ihrer Kampagnenvorlage hinzuzufügen.
 
-   ![Registerkarte „Neue Kampagnenvorlage bearbeiten“ mit hervorgehobenem Link „Erweiterte Kampagnenparameter“.](assets/campaign-template-parameters.png)
+   ![Registerkarte „Bearbeiten“ der neuen Kampagnenvorlage mit hervorgehobenem Link „Erweiterte Kampagnenparameter“.](assets/campaign-template-parameters.png)
 
-1. Ändern Sie den Wert für **Zielgruppenbestimmungen und Workflows** auf **Ja** und bestätigen Sie diesen. Erfahren Sie, wie Sie in [Typologie von Modulen“ Funktionen &#x200B;](#typology-of-enabled-modules).
+1. Ändern Sie den Wert für **Zielgruppenbestimmungen und Workflows** auf **Ja** und bestätigen Sie diesen. Erfahren Sie, wie Sie in der [Typologie von Modulen](#typology-of-enabled-modules) Funktionen hinzufügen.
 1. Die Registerkarte **Zielgruppenbestimmungen und Workflows** wird zur Vorlage hinzugefügt. Klicken Sie auf **Workflow hinzufügen...**, geben Sie einen **Titel** ein und klicken Sie auf **OK**.
 1. Erstellen Sie Ihren Workflow entsprechend Ihren Anforderungen.
 
-   ![Registerkarte Zielgruppenbestimmungen und Workflows der Vorlage mit einem Workflow, der Abfrage und Liste lesen enthält, die zum E-Mail-Versand führen.](assets/campaign-template-create-wf.png)
+   Registerkarte ![Zielgruppenbestimmungen und Workflows der Vorlage mit einem Workflow, der Abfrage und Liste lesen enthält, die zum E-Mail-Versand führen.](assets/campaign-template-create-wf.png)
 
 1. Klicken Sie auf **Speichern**. Ihre Vorlage kann jetzt zur Erstellung einer neuen Kampagne verwendet werden.
 
@@ -70,7 +70,7 @@ Die unterschiedlichen Registerkarten und Unterregisterkarten der Kampagnenvorlag
 
 Über den Link **[!UICONTROL Erweiterte Kampagnenparameter...]** können Sie Aufträge für die auf dieser Vorlage basierenden Kampagnen aktivieren und deaktivieren. Wählen Sie die Funktionen aus, die Sie in den über diese Vorlage erstellten Kampagnen aktivieren möchten.
 
-![Registerkarte „Erweiterte Einstellungen - Konfiguration“ mit einer Liste aller Funktionen mit den Werten „Ja“ oder „Nein“; „Ausgaben und Ziele“ ist „Nein“.](assets/campaign-template-select-modules.png)
+![Registerkarte „Erweiterte Einstellungen - Konfiguration“ mit einer Liste aller Funktionen mit dem Wert „Ja“ oder „Nein“. Ausgaben und Ziele sind „Nein“.](assets/campaign-template-select-modules.png)
 
 Wenn keine Funktion ausgewählt ist, werden die den Prozess betreffenden Elemente (Menüs, Symbole, Optionen, Registerkarten, Unterregisterkarten usw.) nicht in der Benutzeroberfläche der Vorlage oder in den auf dieser Vorlage basierenden Kampagnen angezeigt. Die Registerkarten auf der linken Seite der Kampagnendetails und die verfügbaren Registerkarten entsprechen den in der Vorlage ausgewählten Funktionen. Wenn zum Beispiel die Funktion **Ausgaben und Ziele** nicht aktiviert ist, wird die entsprechende Registerkarte **[!UICONTROL Budget]** in Kampagnen, die auf dieser Vorlage basieren, nicht angezeigt.
 
@@ -90,18 +90,18 @@ Im Kampagnen-Dashboard werden zudem Verknüpfungen zu den Konfigurationsfenstern
 
   Folgende Funktionen stehen zur Verfügung:
 
-  ![Registerkarte „Bearbeiten“ der Kampagne mit den Abschnitten „Eigenschaften“, „Dokumente“ und „Audit“ und ohne „Budget“.](assets/campaign-template-edit-sample-1.png)
+  ![Registerkarte „Bearbeiten“ der Kampagne mit den Abschnitten „Eigenschaften“, „Dokumente“ und „Audit“ und ohne den Abschnitt „Budget“.](assets/campaign-template-edit-sample-1.png)
 
   Beachten Sie, dass die Registerkarte **[!UICONTROL Budget]** fehlt.
 
   Die erweiterten Einstellungen der Kampagne spiegeln diese Konfiguration ebenfalls wider.
 
-  ![Erweiterte Einstellungen in Campaign mit den Registerkarten „Kontrollpopulation“ und „Testadressen“ und „Keine Validierungen“.](assets/campaign-template-parameters-sample-1.png)
+  ![Erweiterte Einstellungen für Campaign mit den Registerkarten „Kontrollpopulation“ und „Testadressen“ und „Keine Validierungen“.](assets/campaign-template-parameters-sample-1.png)
 
   Beachten Sie, dass die Registerkarte **[!UICONTROL Genehmigungen]** nicht verfügbar ist.
 
 * Mit dieser Konfiguration:
-  ![Erweiterte Einstellungen: Genehmigungen, Zielgruppenbestimmungen und Workflows, Ausgaben und Ziele auf „Ja“ gesetzt; Andere Funktionen Nein.](assets/campaign-template-dashboard-sample-2.png)
+  ![Erweiterte Einstellungen: Genehmigungen, Zielgruppenbestimmungen und Workflows, Ausgaben und Ziele auf „Ja“ gesetzt; andere Funktionen Nr.](assets/campaign-template-dashboard-sample-2.png)
 
   Das Kampagnen-Dashboard zeigt Folgendes an:
 
@@ -117,7 +117,7 @@ Im Kampagnen-Dashboard werden zudem Verknüpfungen zu den Konfigurationsfenstern
 
   Die erweiterten Einstellungen der Kampagne spiegeln diese Konfiguration ebenfalls wider.
 
-  ![Erweiterte Einstellungen mit der Registerkarte Genehmigungen und Vorgangsvalidierungen und ohne die Registerkarten Kontrollpopulation oder Testadressen.](assets/campaign-template-parameters-sample-2.png)
+  ![Erweiterte Einstellungen mit der Registerkarte „Genehmigungen“ und den Registerkarten „Vorgangsvalidierungen“ und ohne die Registerkarten „Kontrollpopulation“ oder „Testadressen“.](assets/campaign-template-parameters-sample-2.png)
 
   Beachten Sie, dass die Registerkarte **[!UICONTROL Genehmigungen]** verfügbar ist, aber die Registerkarten **[!UICONTROL Kontrollpopulation]** und **[!UICONTROL Testadressen]** nicht aktiviert sind.
 
@@ -135,31 +135,31 @@ Im Kampagnen-Dashboard werden zudem Verknüpfungen zu den Konfigurationsfenstern
 
   Wenn dieses Modul ausgewählt wird, wird den erweiterten Einstellungen der Vorlage und den auf dieser Vorlage basierenden Kampagnen eine zusätzliche Registerkarte hinzugefügt. Die Konfiguration kann über die Vorlage oder einzeln für jede Kampagne definiert werden.
 
-  ![Erweiterte Einstellungen Registerkarte Testadressen mit einem Link Testadressen importieren und einer Liste von Testadressen.](assets/template-activate-2.png)
+  ![Registerkarte mit den erweiterten Einstellungen für Testadressen mit einem Link zur Eingabe von Testadressen und einer Liste von Testadressen.](assets/template-activate-2.png)
 
 * **Dokumente**
 
-  Wenn dieses Modul ausgewählt wird, wird eine zusätzliche Registerkarte zur Registerkarte **[!UICONTROL Bearbeiten]** der Vorlage und der auf dieser Vorlage basierenden Kampagnen hinzugefügt. Anhänge können für jede Kampagne in der Vorlage oder einzeln hinzugefügt werden. Weitere Informationen zu Dokumenten finden Sie unter [Sendungen von Marketing-Kampagnen](marketing-campaign-deliveries.md).
+  Wenn dieses Modul ausgewählt wird, wird eine zusätzliche Registerkarte zur Registerkarte **[!UICONTROL Bearbeiten]** der Vorlage und der auf dieser Vorlage basierenden Kampagnen hinzugefügt. Anhänge können für jede Kampagne in der Vorlage oder einzeln hinzugefügt werden. Weitere Informationen zu Dokumenten in [Sendungen von Marketing-Kampagnen](marketing-campaign-deliveries.md).
 
-  ![Dokumente auf der Registerkarte Bearbeiten , auf der die angehängten Dokumente aufgelistet sind, mit den Schaltflächen Hinzufügen, Löschen und Detail.](assets/template-activate-3.png)
+  ![Dokumentabschnitt der Registerkarte „Bearbeiten“, auf der angehängte Dokumente aufgelistet sind, mit den Schaltflächen „Hinzufügen“, „Löschen“ und „Detail“.](assets/template-activate-3.png)
 
 * **Versandentwurf**
 
   Wenn dieses Modul ausgewählt wird, wird dem Tab **[!UICONTROL Dokumente]** der Unter-Tab **[!UICONTROL Versandentwürfe]** hinzugefügt, um für die Kampagne unterschiedliche Versandentwürfe zu erstellen. Weitere Informationen zu Versandentwürfen finden Sie unter [Verwenden von Versandentwürfen](marketing-campaign-assets.md#delivery-outlines).
 
-  ![Unterregisterkarte Versandentwürfe des Abschnitts Dokumente mit einem Link Versandentwurf hinzufügen.](assets/template-activate-4.png)
+  ![Unterregisterkarte „Versandentwürfe“ des Abschnitts „Dokumente“ mit dem Link Versandentwurf hinzufügen.](assets/template-activate-4.png)
 
 * **Zielgruppenbestimmungen und Workflows**
 
   Wenn das Modul **[!UICONTROL Zielgruppenbestimmungen und Workflows]** ausgewählt wird, wird ein Tab zum Erstellen eines oder mehrerer Workflows für Kampagnen hinzugefügt, die auf dieser Vorlage basieren. Workflows können auch basierend auf dieser Vorlage einzeln für jede Kampagne konfiguriert werden.Erfahren Sie mehr über Kampagnen-Workflows in [Sendungen von Marketing-Kampagnen](marketing-campaign-deliveries.md).
 
-  ![Registerkarte Zielgruppenbestimmungen und Workflows mit einem Workflow: Abfrage und Liste lesen, Deduplizierung, dann Versand auf Mobilgeräten.](assets/template-activate-5.png)
+  Registerkarte ![Zielgruppenbestimmungen und Workflows mit einem Workflow: Abfrage und Liste lesen, Deduplizierung, dann Mobile-Versand.](assets/template-activate-5.png)
 
   Wenn dieses Modul aktiviert ist, wird die Registerkarte **[!UICONTROL Aufträge]** zu den erweiterten Einstellungen der Kampagne hinzugefügt, um die Reihenfolge der Prozessausführung zu definieren.
 
 * **Validierungen**
 
-  Wenn Sie die **[!UICONTROL Validierungen]** aktivieren, können Sie die zu genehmigenden Prozesse und die für die Genehmigungen zuständigen Personen auswählen. Weitere Informationen zu Validierungen finden Sie unter [Validierungsverantwortliche auswählen](marketing-campaign-approval.md#select-reviewers).
+  Wenn Sie die **[!UICONTROL Validierungen]** aktivieren, können Sie die zu genehmigenden Prozesse und die für die Genehmigungen zuständigen Personen auswählen. Weitere Informationen über Genehmigungen bei [Select-Reviewern](marketing-campaign-approval.md#select-reviewers).
 
   ![Registerkarte „Erweiterte Einstellungsgenehmigungen“ mit aktivierten Validierungen für Inhalt, Zielgruppe, Budget und Extraktion und zugewiesenen Validierern.](assets/template-activate-6.png)
 
@@ -174,16 +174,16 @@ Im Kampagnen-Dashboard werden zudem Verknüpfungen zu den Konfigurationsfenstern
 
 ## Vorlageneigenschaften {#template-properties}
 
-![Registerkarte „Kampagnenvorlage bearbeiten“ mit der Dropdown-Liste „Vorgangstyp“ geöffnet, auf der Eindeutig, Wiederkehrend und Periodisch angezeigt werden.](assets/template-op-type.png)
+![Registerkarte „Kampagnenvorlage bearbeiten“ mit geöffneter Dropdown-Liste „Vorgangstyp“, auf der Eindeutig, Wiederkehrend und Periodisch angezeigt werden.](assets/template-op-type.png)
 
 Bei der Erstellung einer Kampagnenvorlage ist die Angabe folgender Informationen notwendig:
 
 * Geben Sie den **Titel** der Vorlage ein: Der Titel ist obligatorisch und wird als Standardbtitel für alle auf dieser Vorlage basierenden Kampagnen verwendet.
 * Wählen Sie die **Kampagnenart** aus der Dropdown-Liste aus. Die in der Dropdown-Liste angebotenen Werte entsprechen den in der Aufzählung **[!UICONTROL natureOp]** gespeicherten Werten.
 
-  Erfahren Sie, wie Sie in Auflistungen verwalten auf [&#x200B; Auflistungen zugreifen &#x200B;](../../v8/config/enumerations.md) sie konfigurieren können.
+  Erfahren Sie, wie Sie in [Auflistungen verwalten](../../v8/config/enumerations.md) auf Ihre Auflistungen zugreifen und sie konfigurieren können.
 
-* Wählen Sie den **Kampagnentyp** aus: einmalig, wiederkehrend oder periodisch. Standardmäßig gelten Kampagnenvorlagen für einmalige Kampagnen. Wiederkehrende und periodische Kampagnen werden im Abschnitt [Erstellen wiederkehrender und periodischer Kampagnen“ &#x200B;](recurring-periodic-campaigns.md).
+* Wählen Sie den **Kampagnentyp** aus: einmalig, wiederkehrend oder periodisch. Standardmäßig gelten Kampagnenvorlagen für einmalige Kampagnen. Wiederkehrende und periodische Kampagnen werden im Abschnitt [Erstellen wiederkehrender und periodischer Kampagnen](recurring-periodic-campaigns.md) beschrieben.
 * Geben Sie die Dauer der Kampagne an. Dies ist der Zeitraum, über den sich die Kampagne erstrecken wird. Wenn Sie eine auf dieser Vorlage basierende Kampagne erstellen, werden das Start- und Enddatum der Kampagne automatisch ausgefüllt.
 
   Handelt es sich um eine wiederkehrende Kampagne, müssen Start- und Enddatum direkt in der Vorlage angegeben werden.
