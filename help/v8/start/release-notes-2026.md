@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 93a94426ceadb23bde7700e44a0f2251734083d3
 workflow-type: tm+mt
 source-wordcount: '2465'
 ht-degree: 10%
@@ -78,7 +78,7 @@ Verwenden Sie als Campaign-Admin das Control Panel, um der Zulassungsliste exter
 
 ### Adobe Analytics-Connector auf Analytics 2.0-API aktualisiert {#analytics-2-0-8-9-3}
 
-Adobe Analytics 1.4-APIs erreichen das Ende des Lebenszyklus [&#128279;](https://developer.adobe.com/analytics-apis/docs/1.4/guides/eol){target="_blank"}. Daher wurde der [Web Analytics-Connector](../connect/ac-aa.md) im Rahmen dieser Version auf die Analytics 2.0-API aktualisiert. Als gehosteter Kunde übernimmt Adobe diese Migration für Sie - es ist keine Konfiguration auf Ihrer Seite erforderlich.
+Adobe Analytics 1.4-APIs erreichen das Ende des Lebenszyklus ](https://developer.adobe.com/analytics-apis/docs/1.4/guides/eol){target="_blank"}. Daher wurde der [Web Analytics-Connector](../connect/ac-aa.md) im Rahmen dieser Version auf die Analytics 2.0-API aktualisiert. [Als gehosteter Kunde übernimmt Adobe diese Migration für Sie - es ist keine Konfiguration auf Ihrer Seite erforderlich.
 
 +++ Weitere Informationen zum Upgrade auf Analytics 2.0
 
@@ -155,14 +155,14 @@ Der **neue SMS-Versand-Connector** ist jetzt für alle Kunden (GA) verfügbar. W
 
 Diese Version enthält eine Reihe von Funktionen, die in der Web-Benutzeroberfläche von Campaign verfügbar sind:
 
-* [Mehrsprachige Versandfunktionen (GA)](https://experienceleague.adobe.com/docs/campaign-web/v8/msg/multilingual.html?lang=de){target="_blank"}
-* [Profilanreicherung in Transaktionsnachrichten (GA)](https://experienceleague.adobe.com/docs/campaign-web/v8/msg/transactional-messages/profile-enrichment.html?lang=de){target="_blank"}
-* [Adobe Experience Manager Live Copies und Sprachkopien](https://experienceleague.adobe.com/docs/campaign-web/v8/integrations/aem-multilingual.html?lang=de){target="_blank"}
-* [Inhaltsexperimente – A/B-Tests](https://experienceleague.adobe.com/docs/campaign-web/v8/msg/email/ab-testing.html?lang=de){target="_blank"}
-* [Aktivität „Versand (fortlaufend)“](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/continuous-delivery.html?lang=de){target="_blank"}
-* [Verwaltung der Kampagnenvalidierung](https://experienceleague.adobe.com/docs/campaign-web/v8/campaigns/campaign-approvals.html?lang=de){target="_blank"}
+* [Mehrsprachige Versandfunktionen (GA)](https://experienceleague.adobe.com/docs/campaign-web/v8/msg/multilingual.html){target="_blank"}
+* [Profilanreicherung in Transaktionsnachrichten (GA)](https://experienceleague.adobe.com/docs/campaign-web/v8/msg/transactional-messages/profile-enrichment.html){target="_blank"}
+* [Adobe Experience Manager Live Copies und Sprachkopien](https://experienceleague.adobe.com/docs/campaign-web/v8/integrations/aem-multilingual.html){target="_blank"}
+* [Inhaltsexperimente – A/B-Tests](https://experienceleague.adobe.com/docs/campaign-web/v8/msg/email/ab-testing.html){target="_blank"}
+* [Aktivität „Versand (fortlaufend)“](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/continuous-delivery.html){target="_blank"}
+* [Verwaltung der Kampagnenvalidierung](https://experienceleague.adobe.com/docs/campaign-web/v8/campaigns/campaign-approvals.html){target="_blank"}
 
-Siehe Versionshinweise für die Campaign-Web-Benutzeroberfläche [&#128279;](https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de){target="_blank"}
+Siehe Versionshinweise für die Campaign-Web-Benutzeroberfläche [](https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de){target="_blank"}
 
 ### Sonstige Änderungen {#changes-8-9-1}
 
