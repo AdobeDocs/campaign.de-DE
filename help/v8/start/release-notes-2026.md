@@ -78,7 +78,7 @@ Verwenden Sie als Campaign-Admin das Control Panel, um der Zulassungsliste exter
 
 ### Adobe Analytics-Connector auf Analytics 2.0-API aktualisiert {#analytics-2-0-8-9-3}
 
-Adobe Analytics 1.4-APIs erreichen das Ende des Lebenszyklus ](https://developer.adobe.com/analytics-apis/docs/1.4/guides/eol){target="_blank"}. Daher wurde der [Web Analytics-Connector](../connect/ac-aa.md) im Rahmen dieser Version auf die Analytics 2.0-API aktualisiert. [Als gehosteter Kunde übernimmt Adobe diese Migration für Sie - es ist keine Konfiguration auf Ihrer Seite erforderlich.
+Adobe Analytics 1.4-APIs erreichen das Ende des Lebenszyklus [&#128279;](https://developer.adobe.com/analytics-apis/docs/1.4/guides/eol){target="_blank"}. Daher wurde der [Web Analytics-Connector](../connect/ac-aa.md) im Rahmen dieser Version auf die Analytics 2.0-API aktualisiert. Als gehosteter Kunde übernimmt Adobe diese Migration für Sie - es ist keine Konfiguration auf Ihrer Seite erforderlich.
 
 +++ Weitere Informationen zum Upgrade auf Analytics 2.0
 
@@ -162,7 +162,7 @@ Diese Version enthält eine Reihe von Funktionen, die in der Web-Benutzeroberfl�
 * [Aktivität „Versand (fortlaufend)“](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/continuous-delivery.html){target="_blank"}
 * [Verwaltung der Kampagnenvalidierung](https://experienceleague.adobe.com/docs/campaign-web/v8/campaigns/campaign-approvals.html){target="_blank"}
 
-Siehe Versionshinweise für die Campaign-Web-Benutzeroberfläche [](https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de){target="_blank"}
+Siehe Versionshinweise für die Campaign-Web-Benutzeroberfläche [&#128279;](https://experienceleague.adobe.com/docs/campaign-web/v8/release-notes/release-notes.html?lang=de){target="_blank"}
 
 ### Sonstige Änderungen {#changes-8-9-1}
 
