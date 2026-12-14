@@ -5,10 +5,10 @@ user-guide-description: Produktdokumentation zu Adobe Campaign v8 (Client-Konsol
 title: Dokumentation zu Adobe Campaign v8
 description: Dokumentation zu Campaign v8
 breadcrumb-title: Dokumentation zu Campaign v8
-source-git-commit: 0e565f6ff87e1b345e6a171422fb18a47814c31d
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1280'
-ht-degree: 85%
+source-wordcount: '1386'
+ht-degree: 86%
 ---
 
 # Dokumentation zu Adobe Campaign v8 (Konsole) {#campaign-v8}
@@ -29,7 +29,7 @@ ht-degree: 85%
   + {hide-from-toc}[Bekannte Probleme](start/known-issues.md)
   + [Kompatibilitätsmatrix](start/compatibility-matrix.md)
   + {hide-from-toc}[Aktualisierungen der Dokumentation](start/documentation-updates.md)
-+ Jetzt loslegen {#new}
++ Erste Schritte {#new}
   + [Erste Schritte mit Adobe Campaign](start/get-started.md)
   + [Wichtigste Funktionen](start/whats-new.md)
   + [Arbeiten mit KI](start/ai-features.md)
@@ -93,6 +93,23 @@ ht-degree: 85%
     + [Personalisierte Gutscheine](send/personalized-coupons.md)
     + [Erstellen von personalisierten PDF-Dokumenten](send/generating-personalized-pdf-documents.md)
     + [Personalisieren der Emoticon-Liste](send/customizing-emoticon-list.md)
+    + {hide-from-toc}[Anweisungen zur Vorab-Bearbeitung](delivery/pre-processing-instructions.md)
+  + Verwenden von Testadressen {#using-seed-addresses}
+    + [Anwendungsfall: Auswählen von Testadressen nach Kriterien](delivery/use-case-selecting-seed-addresses-on-criteria.md)
+    + [Anwendungsfall: Konfigurieren der Feld-Ersetzung](delivery/use-case-configuring-the-field-substitution.md)
+  + A/B-Tests {#a-b-testing}
+    + [Erste Schritte mit A/B-Tests](delivery/get-started-a-b-testing.md)
+    + [A/B-Tests konfigurieren](delivery/configuring-a-b-testing.md)
+    + Anwendungsbeispiel {#use-case}
+      + [Über dieses Anwendungsbeispiel](delivery/a-b-testing-use-case.md)
+      + [Zielgruppen-Workflow erstellen](delivery/a-b-testing-uc-targeting-workflow.md)
+      + [Konfigurieren des Populationsmusters](delivery/a-b-testing-uc-population-samples.md)
+      + [Versandvorlagen erstellen](delivery/a-b-testing-uc-delivery-templates.md)
+      + [Sendungen konfigurieren](delivery/a-b-testing-uc-configuring-deliveries.md)
+      + [Skript erstellen](delivery/a-b-testing-uc-script.md)
+      + [Endgültigen Versand definieren](delivery/a-b-testing-uc-final-delivery.md)
+      + [Workflow starten](delivery/a-b-testing-uc-start-workflow.md)
+      + [Ergebnis analysieren](delivery/a-b-testing-uc-analyzing.md)
   + Validieren und Senden des Versands {#validate}
     + [Vorschau und Testsendungen](send/preview-and-proof.md)
     + [Versandanalyse](send/delivery-analysis.md)
@@ -116,6 +133,20 @@ ht-degree: 85%
       + [Erfassen und Verarbeiten von Ereignissen](send/event-processing.md)
       + [Funktionsweise der Ereignisbeschreibung](send/event-description.md)
       + [Senden und Überwachen von Nachrichten](send/delivery-execution.md)
+  + Services und Abonnements {#subscriptions-and-referrals}
+    + [Abonnements verwalten](delivery/managing-subscriptions.md)
+    + [Virales und Social-Media-Marketing](delivery/viral-and-social-marketing.md)
+  + Content-Management-Modul {#content-management}
+    + [Über Content-Management](delivery/about-content-management.md)
+    + [Ressourcen und Grundlagen des Content-Manager-Moduls](delivery/content-manager-resources-and-principles.md)
+    + [Anwendungsbeispiel: Verwenden des Content-Managements](delivery/use-case-creating-content-management.md)
+    + [Datenschemata](delivery/data-schemas.md)
+    + [Eingabeformulare](delivery/input-forms.md)
+    + [Formatierung](delivery/formatting.md)
+    + [Veröffentlichungsvorlagen](delivery/publication-templates.md)
+    + [Inhaltsvorlage verwenden](delivery/using-a-content-template.md)
+    + [Inhalte anreichern](delivery/enriching-content.md)
+    + [Automatisieren über Workflows](delivery/automating-via-workflows.md)
 + Profile und Zielgruppen {#audience}
   + [Erste Schritte mit Profilen und Zielgruppen](audiences/gs-audiences.md)
   + [Verwenden von Zielgruppen](start/audiences.md)

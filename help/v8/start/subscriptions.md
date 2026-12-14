@@ -25,52 +25,52 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '564'
-ht-degree: 73%
+source-wordcount: '528'
+ht-degree: 72%
 ---
 # Verwaltung von Abonnements und Abmeldungen {#optin-optout}
 
 Mit Adobe Campaign können Sie Informations-Services wie Newsletter erstellen und überwachen und die Abonnements/Abmeldungen für diese verwalten. Dabei können mehrere Services parallel definiert werden, z. B. spezialisierte Newsletter für bestimmte Kategorien, Themen oder Bereiche einer Website, Abonnements zu verschiedenen Arten von Warnmeldungen und Echtzeitbenachrichtigungen.
 
-In der Dokumentation zu [Campaign Classic v7 erfahren Sie, wie Sie einen Informations-Service erstellen, Newsletter versenden und Opt-in- und Opt-out-Anfragen verwalten](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=de){target="_blank"}
+In [diesem Abschnitt](../delivery/managing-subscriptions.md) erfahren Sie, wie Sie einen Informations-Service erstellen, Newsletter versenden und Opt-in- und Opt-out-Anfragen verwalten.
 
 Folgende Optionen stehen zum Anmelden (Opt-in) eines Profils für einen Service zur Verfügung:
 
 * Service manuell dem Empfängerprofil hinzufügen: Klicken Sie auf der Registerkarte **[!UICONTROL Abonnements]** des Empfängerprofils auf **[!UICONTROL Hinzufügen]** und wählen Sie den gewünschten Service aus.
 
-  ![Registerkarte „Abonnements“ eines Empfängerprofils mit geöffnetem Dialogfeld „Services auswählen“ unter „Hinzufügen“](assets/subscribe-to-a-service.png)
+  Registerkarte ![Abonnements eines Empfängerprofils mit dem Select. Das Dialogfeld „Services“ wurde über Hinzufügen geöffnet](assets/subscribe-to-a-service.png)
 
   Weitere Informationen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=de#deliveries-tab){target="_blank"}
 
 * Eine Gruppe von Empfängern automatisch für einen Service anmelden: Die Empfängerliste kann aus einem Filtervorgang, einer Gruppe, einem Ordner, einem Import oder einer direkten manuellen Auswahl erstellt werden. Um diese Empfänger anzumelden, wählen Sie die Profile aus und klicken Sie mit der rechten Maustaste. Wählen Sie **[!UICONTROL Aktionen > Auswahl für einen Dienst anmelden...]**.
 
-  ![Kontextmenü ausgewählter Empfänger mit Aktionen > Auswahl für einen Dienst anmelden](assets/subscribe-selection.png)
+  ![Kontextmenü für ausgewählte Empfänger mit Aktionen > Auswahl für einen Dienst anmelden](assets/subscribe-selection.png)
 
   Wählen Sie den betreffenden Dienst aus und starten Sie den Vorgang.
 
-  ![Assistent zur Dienstabonnementauswahl, Schritt zur Dienstauswahl, mit der Option Bestätigungsnachricht senden](assets/subscribe-confirm.png)
+  ![Assistent für das Abonnement von Services, Schritt zur Auswahl von Services mit der Option zum Senden einer Bestätigungsnachricht](assets/subscribe-confirm.png)
 
   Weitere Informationen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/getting-started/profile-management/editing-a-profile.html?lang=de#deliveries-tab){target="_blank"}
 
 
 * Importieren Sie Empfängerinnen und Empfänger und abonnieren Sie sie automatisch für einen Informationsdienst. Wählen Sie dazu im letzten Schritt des Importassistenten den betreffenden Service aus.
 
-  Weitere Informationen finden [&#x200B; unter „Verwenden der Import- und Exportassistenten](import.md#step-5---additional-step-when-importing-recipients).
+  Weitere Informationen finden Sie unter [Verwenden der Import- und Exportassistenten](import.md#step-5---additional-step-when-importing-recipients).
 
-* Empfänger melden sich persönlich über ein Webformular an.
+* Empfangende melden sich persönlich über ein Web-Formular an.
 
-  ![Workflow für Newsletter-Abonnement-Webanwendungen: Vorausfüllen, Abonnement, Speicherung und Beenden](assets/opt-in-webapp.png)
+  Workflow für die ![Newsletter-Abonnement-Webanwendung: Vorausfüllen, Abonnement, Speicherung und Ende](assets/opt-in-webapp.png)
 
   Campaign verfügt über ein standardmäßiges Web-Formular zur Opt-in-Verwaltung. Sie können es personalisieren und die Profildaten zuordnen.
 
-  ![Seiteneditor des Abonnement-Web-Formulars mit Namen, E-Mail, Telefon, Kontrollkästchen für das Einverständnis und der Schaltfläche „Abonnieren“](assets/web-app.png)
+  ![Seiteneditor des Abonnement-Web-Formulars mit Namen, E-Mail, Telefon, Kontrollkästchen für das Einverständnis und der Schaltfläche „Ich abonniere“](assets/web-app.png)
 
-  Weitere Informationen finden Sie unter [Erstellen eines Abonnementformulars mit doppeltem Opt-in](../dev/web/use-cases-web-forms.md#create-a-subscription--form-with-double-opt-in).
+  Weitere Informationen finden Sie unter [Abonnement-Formular mit doppeltem Opt-in erstellen](../dev/web/use-cases-web-forms.md#create-a-subscription--form-with-double-opt-in).
 
 
-* Erstellen Sie einen Zielgruppen-Workflow und verwenden Sie eine **[!UICONTROL Abonnement-]**).
+* Zielgruppen-Workflow erstellen und **[!UICONTROL Abonnement-Service]**-Aktivität verwenden.
 
   ![Workflow mit „Liste lesen“, „Abfrage“ und „Datei-Wächter“ für Deduplizierungs- und Abonnement-Services](assets/wf-subscription.png)
 
@@ -89,7 +89,7 @@ Folgende Optionen stehen zum Abmelden (Opt-out) eines Profils von einem Service 
 * Bestimmen Sie eine maximale Dauer für den Informations-Service: Bei Ablauf der Dauer werden Empfänger automatisch abgemeldet. Dieser Zeitraum wird auf der Registerkarte &quot;Bearbeiten&quot; der Service-Eigenschaften angegeben. Sie wird in Tagen definiert.
 * Richten Sie einen Abmelde-Workflow für eine Population ein.
 
-Weitere Informationen finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/managing-subscriptions.html?lang=de#unsubscribing-a-recipient-from-a-service){target="_blank"}.
+Weiterführende Informationen finden Sie in diesem [Abschnitt](../delivery/managing-subscriptions.md#unsubscribing-a-recipient-from-a-service).
 
 
 >[!CAUTION]
@@ -99,5 +99,5 @@ Weitere Informationen finden Sie in der [Dokumentation zu Campaign Classic v7](h
 <!--
 You can also enable your delivery recipients to forward messages to a friend. To do this, insert the relevant links into your delivery. You may then track this sharing process as well as the number of visits to the concerned pages.
 
-For more on this capability, refer to [Campaign Classic v7 documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/sending-messages/subscriptions-and-referrals/viral-and-social-marketing.html?lang=de#viral-marketing--forward-to-a-friend){target="_blank"}
+For more on this capability, refer to [this section](../delivery/viral-and-social-marketing.md#viral-marketing--forward-to-a-friend)
 -->
