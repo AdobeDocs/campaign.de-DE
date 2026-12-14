@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 41941dd7d8b2bbfa5bfbb16d209c1bd1d9642072
 workflow-type: tm+mt
-source-wordcount: '1552'
+source-wordcount: '1550'
 ht-degree: 76%
 ---
 # Erstellen und Veröffentlichen einer Vorlagen für Transaktionsnachrichten{#template-transactional-messages}
@@ -50,16 +50,16 @@ Gehen Sie wie folgt vor, um eine Nachrichtenvorlage zu erstellen:
 1. Wechseln Sie zum Knoten **[!UICONTROL Message Center > Transaktionsnachrichten-Vorlagen]** im Adobe Campaign-Navigationsbaum.
 1. Klicken Sie mit der rechten Maustaste in die Liste der Vorlagen und wählen Sie **[!UICONTROL Neu]** im Kontextmenü aus oder klicken Sie direkt auf die Schaltfläche **[!UICONTROL Neu]** oberhalb der Liste.
 
-   ![Schaltfläche „Neu“ in der Liste der Transaktionsnachrichten-Vorlagen, mit der eine Nachrichtenvorlage erstellt wird](assets/messagecenter_create_model_001.png)
+   ![Neue Schaltfläche in der Liste der Transaktionsnachrichten-Vorlagen, mit der eine Nachrichtenvorlage erstellt wird](assets/messagecenter_create_model_001.png)
 
 1. Wählen Sie im Versand-Assistenten die Versandvorlage aus, die dem gewünschten Kommunikationskanal entspricht.
 
-   ![Versandvorlagenliste mit Android-, Briefpost-, E-Mail-, iOS- und mobilen Transaktionsnachrichtenvorlagen](assets/messagecenter_create_model_002.png)
+   ![Liste der Versandvorlagen mit Android-, Briefpost-, E-Mail-, iOS- und mobilen Transaktionsnachrichtenvorlagen](assets/messagecenter_create_model_002.png)
 
 1. Ändern Sie bei Bedarf den Titel.
 1. Wählen Sie den Ereignistyp aus, der der zu sendenden Nachricht entspricht. Ereignistypen, die zur Verarbeitung durch Adobe Campaign bestimmt sind, müssen zuvor erstellt werden. [Weitere Informationen](../send/transactional.md#create-event-types)
 
-   ![Dropdown-Liste „Ereignistyp“ im neuen Fenster „Transaktionsnachrichten-Versand“ mit den Ereignistypen „Kauf“ und „Befehl“](assets/messagecenter_create_model_003.png)
+   ![Dropdown-Liste „Ereignistyp“ im Fenster „Neuer Versand von Transaktionsnachrichten“ mit den Ereignistypen „Kauf“ und „Befehl“](assets/messagecenter_create_model_003.png)
 
    >[!CAUTION]
    >
@@ -95,7 +95,7 @@ Gehen Sie wie folgt vor, um Personalisierungsfelder in einen E-Mail-Nachrichteni
 
 1. Geben Sie den Tag unter Verwendung der folgenden Syntax ein: **element name**.@**attribute name**, wie unten gezeigt.
 
-   ![Ereignispersonalisierungs-Tags im HTML-Inhalt unter Verwendung des Elementnamens und der Attributsyntax, wobei ein Tag unterstrichen ist](assets/messagecenter_create_custo_2.png)
+   ![Ereignispersonalisierungs-Tags im HTML-Inhalt unter Verwendung des Elementnamens und der Attributsyntax, ein Tag unterstrichen](assets/messagecenter_create_custo_2.png)
 
 ## Testen der Transaktionsnachrichtenvorlage {#test-message-template}
 
@@ -111,11 +111,11 @@ Mit einer Testadresse können Sie eine Vorschau Ihrer Nachricht anzeigen, einen 
 
 1. Externe Kennung eingeben: In diesem optionalen Feld können Sie einen Geschäftsschlüssel eingeben (eindeutige Kennung, Name und E-Mail usw.), den alle Anwendungen auf Ihrer Website gemeinsam verwenden und zur Identifikation von Profilen nutzen. Wenn dieses Feld auch in der Adobe Campaign-Marketing-Datenbank vorhanden ist, können Sie ein Ereignis mit einem Profil in der Datenbank abstimmen.
 
-   ![Dialogfeld Testadresse mit ausgefüllten Feldern Titel, E-Mail und Externe Kennung](assets/messagecenter_create_seed_2.png)
+   ![Dialogfeld für Testadressen mit ausgefüllten Feldern für Titel, E-Mail und externe Kennung](assets/messagecenter_create_seed_2.png)
 
-1. Fügen Sie Testdaten ein. [Weitere Informationen zu Personalisierungsdaten finden Sie in der Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/de/docs/campaign-classic/using/transactional-messaging/message-templates/testing-message-templates#personalization-datal){target="_blank"}.
+1. Fügen Sie Testdaten ein. [Weitere Informationen zu Personalisierungsdaten finden Sie in der Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}.
 
-   ![Dialogfeld mit Testdaten im Abschnitt Inhalt, als XML für den Ereigniskontext geschrieben](assets/messagecenter_create_custo_3.png)
+   ![Dialogfeld der Testadresse mit Testdaten im Abschnitt Inhalt, in XML für den Ereigniskontext geschrieben](assets/messagecenter_create_custo_3.png)
 
 1. Klicken Sie auf **[!UICONTROL OK]**, um die Erstellung der Testadresse zu bestätigen.
 
@@ -150,7 +150,7 @@ Nach der Erstellung einer oder mehrerer Testadressen sowie des Nachrichteninhalt
 
 1. Klicken Sie in der Nachrichtenvorlage auf die Registerkarte **[!UICONTROL Vorschau]** und wählen Sie dann in der Dropdown-Liste eine **[!UICONTROL Testadresse]** aus.
 
-   ![Registerkarte Vorschau mit geöffnetem Menü Personalisierung testen und ausgewählter Testadresse](assets/messagecenter_preview_1.png)
+   ![Registerkarte „Vorschau“ mit geöffnetem Menü „Personalisierung testen“ und ausgewählter Testadresse](assets/messagecenter_preview_1.png)
 
 1. Wählen Sie eine der vorab erstellten Testadressen aus, um die personalisierte Nachrichtenvorschau zu erzeugen.
 
@@ -162,7 +162,7 @@ Mithilfe von Testadressen haben Sie die Möglichkeit, vor dem eigentlichen Versa
 
 Das Senden eines Testversands erfolgt nach demselben Verfahren wie bei jedem Versand.
 
-Weitere Informationen zu Testsendungen finden Sie unter [Durchführen eines Testversands](../send/preview-and-proof.md#proofs-send).
+Weitere Informationen zu Testsendungen finden Sie unter [Testversand durchführen](../send/preview-and-proof.md#proofs-send).
 
 Um jedoch einen Testversand einer Transaktionsnachricht zu senden, müssen Sie die folgenden Vorgänge ausführen:
 
@@ -175,15 +175,15 @@ Gehen Sie zur Durchführung des Testversands wie folgt vor:
 1. Analysieren Sie den Versand.
 1. Korrigieren Sie eventuelle Fehler und bestätigen Sie den Versand.
 
-   ![Das Dialogfeld „Testversand durchführen“ mit der Schaltfläche „Versandvorbereitung abgeschlossen“ und den zu sendenden Nachrichten bestätigen](assets/messagecenter_send_proof_001.png)
+   ![Durchführen der Versandvorbereitung in einem Testversanddialogfeld mit den zu sendenden Nachrichten und Schaltfläche „Versand bestätigen“](assets/messagecenter_send_proof_001.png)
 
 1. Stellen Sie sicher, dass die Nachricht an die Testadresse geschickt wurde und der Inhalt Ihren Konfigurationen entspricht.
 
-   ![Erhaltene Korrekturabzugs-E-Mail mit Personalisierungswerten aus den Testadressdaten unterstrichen](assets/messagecenter_send_proof_002.png)
+   ![Erhaltene Korrekturabzugs-E-Mail mit Personalisierungswerten aus den Daten der Testadresse unterstrichen](assets/messagecenter_send_proof_002.png)
 
 Die Testsendungen können im Tab **[!UICONTROL Verfolgung]** jeder Vorlage eingesehen werden.
 
-![Registerkarte Audit der Vorlage, auf der die gesendeten Testsendungen mit den zu sendenden Nachrichten, verarbeiteten Nachrichten und Erfolgszahlen aufgelistet sind](assets/messagecenter_send_proof_003.png)
+![Registerkarte „Audit“ der Vorlage, auf der die gesendeten Testsendungen mit den zu sendenden Nachrichten, verarbeiteten Nachrichten und der Erfolgsanzahl aufgelistet sind](assets/messagecenter_send_proof_003.png)
 
 #### Wechsel von [!DNL Campaign Classic] v7 {#transition-from-v7}
 
@@ -217,7 +217,7 @@ Publication lets you automatically create two message templates on the execution
 1. Wählen Sie die Vorlage aus, die Sie veröffentlichen möchten<!--on your execution instances-->.
 1. Klicken Sie auf **[!UICONTROL Veröffentlichen]**.
 
-   ![Veröffentlichen des Vorlagendialogfelds mit Prozess abgeschlossen und Protokoll der Veröffentlichung, nachdem auf Veröffentlichen geklickt wurde](assets/messagecenter_publish_template.png)
+   ![Das Veröffentlichen des Vorlagendialogfelds mit Prozess abgeschlossen und das Protokoll der Veröffentlichung, nachdem auf Veröffentlichen geklickt wurde](assets/messagecenter_publish_template.png)
 
 Nach Abschluss der Veröffentlichung werden die beiden Nachrichtenvorlagen, die auf die Echtzeit- und Batch-Ereignisse angewendet werden, im Ordner **[!UICONTROL Administration > Produktion > Message Center-Ausführung > Standard > Transaktionsnachrichten-Vorlagen]** erstellt.
 
@@ -250,7 +250,7 @@ Gehen Sie wie folgt vor, um die Veröffentlichung einer Transaktionsnachrichten-
 1. Klicken Sie auf **[!UICONTROL Veröffentlichung aufheben]**.
 1. Klicken Sie auf **[!UICONTROL Starten]**.
 
-![Rückgängigmachen der Veröffentlichung des Vorlagendialogfelds mit der Schaltfläche „Start“, geöffnet über die Schaltfläche „Veröffentlichung rückgängig machen“ einer veröffentlichten Vorlage](assets/message-center-unpublish.png)
+![Veröffentlichung des Vorlagendialogfelds mit der Schaltfläche „Start“ rückgängig machen, geöffnet über die Schaltfläche „Veröffentlichung rückgängig machen“ einer veröffentlichten Vorlage](assets/message-center-unpublish.png)
 
 Der Status der Transaktionsnachrichten-Vorlage ändert sich von **[!UICONTROL Veröffentlicht]** in **[!UICONTROL In Bearbeitung]**.
 
@@ -262,4 +262,4 @@ Nach Abschluss der Aufhebung der Veröffentlichung:
 
 * Nachdem die Veröffentlichung einer Vorlage aufgehoben wurde, können Sie sie löschen<!-- from the control instance-->.
 
-  Wählen Sie dazu die gewünschte Vorlage aus der Liste aus und klicken **[!UICONTROL oben rechts]** Bildschirm auf die Schaltfläche „Löschen“.
+  Wählen Sie dazu die gewünschte Vorlage aus der Liste aus und klicken Sie oben rechts im Bildschirm auf die Schaltfläche **[!UICONTROL Löschen]**.

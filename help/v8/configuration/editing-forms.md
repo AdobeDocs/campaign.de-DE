@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
 workflow-type: tm+mt
-source-wordcount: '1094'
+source-wordcount: '1078'
 ht-degree: 3%
 ---
 # Bearbeiten von Formularen{#editing-forms}
@@ -41,14 +41,14 @@ ht-degree: 3%
 
 Marketer und Operatoren verwenden Eingabeformulare, um Datensätze zu erstellen, zu ändern und in der Vorschau anzuzeigen. Forms zeigt eine visuelle Darstellung von Informationen an.
 
-Struktur, Formatierung und Steuerelemente von Formularen finden Sie unter [Formulare](../dev/forms.md).
+Struktur, Formatierung und Steuerelemente von Eingabeformularen finden Sie unter [Eingabeformulare](../dev/forms.md).
 
 Sie können Formulare erstellen und ändern:
 
 * Sie können die werkseitigen Eingabeformulare ändern, die standardmäßig bereitgestellt werden. Die werkseitigen Eingabeformulare basieren auf den werkseitigen Datenschemata.
 * Sie können benutzerdefinierte Eingabeformulare erstellen, die auf von Ihnen definierten Datenschemata basieren.
 
-Forms sind Entitäten `xtk:form` Typs. Sie können die Struktur des Eingabeformulars im `xtk:form`-Schema anzeigen. Um dieses Schema anzuzeigen, wählen Sie **[!UICONTROL Administration]** > **[!UICONTROL Konfiguration]** > **[!UICONTROL Datenschemata]** aus dem Menü aus. Weitere Informationen über [Formularstruktur](../dev/forms.md).
+Forms sind Entitäten des Typs `xtk:form`. Sie können die Struktur des Eingabeformulars im Schema `xtk:form` anzeigen. Um dieses Schema anzuzeigen, wählen Sie **[!UICONTROL Administration]** > **[!UICONTROL Konfiguration]** > **[!UICONTROL Datenschemata]** aus dem Menü aus. Weitere Informationen zur [Formularstruktur](../dev/forms.md).
 
 Um auf Eingabeformulare zuzugreifen, wählen Sie **[!UICONTROL Administration] > [!UICONTROL Konfiguration] > [!UICONTROL Eingabeformulare]** aus dem Menü:
 
@@ -60,7 +60,7 @@ Um Formulare zu entwerfen, bearbeiten Sie den XML-Inhalt im XML-Editor:
 
 [Weitere Informationen](../dev/forms.md#formatting)
 
-Um ein Formular in der Vorschau anzuzeigen, klicken Sie auf die **[!UICONTROL Vorschau]**:
+Um ein Formular in der Vorschau anzuzeigen, klicken Sie auf die Registerkarte **[!UICONTROL Vorschau]**:
 
 ![](assets/d_ncs_integration_form_preview.png)
 
@@ -76,7 +76,7 @@ Sie können verschiedene Arten von Eingabeformularen erstellen. Der Formulartyp 
 
 * Content-Management
 
-  Verwenden Sie diesen Formulartyp für das Content-Management. Siehe diesen [Anwendungsfall](https://experienceleague.adobe.com/de/docs/campaign-classic/using/sending-messages/content-management/use-case-creating-content-management){target="_blank"}.
+  Verwenden Sie diesen Formulartyp für das Content-Management. Siehe diesen [Anwendungsfall](../delivery/use-case-creating-content-management.md).
 
   ![](assets/d_ncs_content_form13.png)
 
@@ -108,11 +108,11 @@ Sie können verschiedene Arten von Eingabeformularen erstellen. Der Formulartyp 
 
 Um Bilder zu finden, wählen Sie **[!UICONTROL Administration]** > **[!UICONTROL Konfiguration]** > **[!UICONTROL Bilder]** aus dem Menü aus.
 
-Um ein Bild mit einem Element im Formular zu verknüpfen, z. B. mit einem Symbol, können Sie einen Verweis auf ein Bild hinzufügen. Verwenden Sie das `img`-Attribut beispielsweise im `<container>`.
+Um ein Bild mit einem Element im Formular zu verknüpfen, z. B. mit einem Symbol, können Sie einen Verweis auf ein Bild hinzufügen. Verwenden Sie das Attribut `img` beispielsweise im Element `<container>`.
 
 Syntax: `img="`*`namespace`*`:`*`filename`*`.`*`extension`*`"`
 
-Dieses Beispiel zeigt Verweise auf die `book.png` und `detail.png` Bilder aus dem `ncm` Namespace:
+Dieses Beispiel zeigt Verweise auf die Bilder `book.png` und `detail.png` aus dem Namespace `ncm`:
 
 ```xml
 <container img="ncm:book.png" label="General">
@@ -133,7 +133,7 @@ Diese Bilder werden für Symbole verwendet, auf die Benutzer klicken, um in eine
 Gehen Sie wie folgt vor, um ein Formular zu erstellen:
 
 1. Wählen Sie im Menü **[!UICONTROL Administration]** > **[!UICONTROL Konfiguration]** > **[!UICONTROL Formulare]**.
-1. Klicken Sie **[!UICONTROL oben rechts in]** Liste auf „Neu“.
+1. Klicken Sie oben rechts in der Liste auf die Schaltfläche **[!UICONTROL Neu]**.
 
    ![](assets/input-form-create-1.png)
 
@@ -141,7 +141,7 @@ Gehen Sie wie folgt vor, um ein Formular zu erstellen:
 
    * Geben Sie den Formularnamen und den Namespace an.
 
-     Der Formularname und der Namespace können mit dem zugehörigen Datenschema übereinstimmen.  Dieses Beispiel zeigt ein Formular für das `cus:order` Datenschema:
+     Der Formularname und der Namespace können mit dem zugehörigen Datenschema übereinstimmen.  Dieses Beispiel zeigt ein Formular für das Datenschema `cus:order`:
 
      ```xml
      <form entitySchema="xtk:form" img="xtk:form.png" label="Order" name="order" namespace="cus" type="iconbox" xtkschema="xtk:form">
@@ -149,7 +149,7 @@ Gehen Sie wie folgt vor, um ein Formular zu erstellen:
      </form>
      ```
 
-     Alternativ können Sie das Datenschema explizit im `entity-schema` angeben.
+     Alternativ können Sie das Datenschema explizit im Attribut `entity-schema` angeben.
 
      ```xml
      <form entity-schema="cus:stockLine" entitySchema="xtk:form" img="xtk:form.png" label="Stock order" name="stockOrder" namespace="cus" xtkschema="xtk:form">
@@ -162,15 +162,15 @@ Gehen Sie wie folgt vor, um ein Formular zu erstellen:
 
      ![](assets/input-form-create-2.png)
 
-     Wenn Sie ein mehrseitiges Formular entwerfen, können Sie den Formulartyp im `<form>` auslassen und den Typ in einem Container angeben.
+     Wenn Sie ein mehrseitiges Formular entwerfen, können Sie den Formulartyp im Element `<form>` weglassen und den Typ in einem Container angeben.
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
 1. Fügen Sie die Formularelemente ein.
 
-   Um beispielsweise ein Eingabefeld einzufügen, verwenden Sie das `<input>`. Legen Sie das `xpath`-Attribut als XPath-Ausdruck auf den Feldverweis fest. [Weitere Informationen](../dev/schema-structure.md#reference-with-xpath)
+   Um beispielsweise ein Eingabefeld einzufügen, verwenden Sie das Element `<input>`. Legen Sie das Attribut `xpath` auf den Feldverweis als XPath-Ausdruck fest. [Weitere Informationen](../dev/schema-structure.md#reference-with-xpath)
 
-   Dieses Beispiel zeigt Eingabefelder, die auf dem `nms:recipient` basieren.
+   Dieses Beispiel zeigt Eingabefelder, die auf dem Schema `nms:recipient` basieren.
 
    ```xml
    <input xpath="@firstName"/>
@@ -179,11 +179,11 @@ Gehen Sie wie folgt vor, um ein Formular zu erstellen:
 
 1. Wenn das Formular auf einem bestimmten Schematyp basiert, können Sie die Felder für dieses Schema nachschlagen:
 
-   1. Klicken Sie **[!UICONTROL Einfügen]** > **[!UICONTROL Dokumentfelder]**.
+   1. Klicken Sie auf **[!UICONTROL Einfügen]** > **[!UICONTROL Dokumentfelder]**.
 
       ![](assets/input-form-create-4.png)
 
-   1. Wählen Sie das Feld aus und klicken Sie auf **[!UICONTROL OK]**.
+   1. Select das Feld aus und klicken Sie auf **[!UICONTROL OK]**.
 
       ![](assets/input-form-create-5.png)
 
@@ -201,7 +201,7 @@ Gehen Sie wie folgt vor, um ein Formular zu erstellen:
    | Kontrollkästchen | `type="checkbox"` |
    | Baum bearbeiten | `type="tree"` |
 
-   Lesen Sie mehr über [Eingabefeld mit Speicherliste](../dev/forms.md#memory-list-controls).
+   Weitere Informationen zu [Speicherlisten-Steuerelementen](../dev/forms.md#memory-list-controls).
 
 1. Definieren Sie optional den Zugriff auf die Felder:
 
@@ -248,7 +248,7 @@ Gehen Sie wie folgt vor, um ein Factory-Formular zu ändern:
 1. Ändern des werkseitigen Eingabeformulars:
 
    1. Wählen Sie im Menü **[!UICONTROL Administration]** > **[!UICONTROL Konfiguration]** > **[!UICONTROL Formulare]**.
-   1. Wählen Sie ein Eingabeformular aus und ändern Sie es.
+   1. Select erstellt ein Eingabeformular und ändert es.
 
    Sie können Factory-Datenschemata erweitern, aber nicht Factory-Eingabeformulare. Es wird empfohlen, die werkseitigen Eingabeformulare direkt zu ändern, ohne sie neu zu erstellen. Bei Software-Upgrades werden Ihre Änderungen in den werkseitigen Eingabeformularen mit den Upgrades zusammengeführt. Wenn die automatische Zusammenführung fehlschlägt, können Sie die Konflikte auflösen.
 
@@ -263,7 +263,7 @@ Sie können Validierungssteuerelemente in Formulare einbeziehen.
 Sie können die obligatorischen Informationen überprüfen:
 
 * Verwenden Sie das Attribut `required="true"` für die erforderlichen Felder.
-* Verwenden Sie den Knoten `<leave>` , um diese Felder zu überprüfen und Fehlermeldungen anzuzeigen.
+* Verwenden Sie den Knoten `<leave>`, um diese Felder zu überprüfen und Fehlermeldungen anzuzeigen.
 
 In diesem Beispiel ist die E-Mail-Adresse erforderlich und eine Fehlermeldung wird angezeigt, wenn der Benutzer diese Informationen nicht bereitgestellt hat:
 
@@ -276,7 +276,7 @@ In diesem Beispiel ist die E-Mail-Adresse erforderlich und eine Fehlermeldung wi
 </leave>
 ```
 
-Lesen Sie mehr über [Ausdrucksfelder](../dev/forms.md#expression-field) und [Formularkontext](../dev/forms.md#context-of-forms).
+Weitere Informationen zu [Ausdrucksfeldern](../dev/forms.md#expression-field) und [Formularkontext](../dev/forms.md#context-of-forms).
 
 ### Validieren von Werten
 
@@ -298,13 +298,13 @@ Sie können JavaScript SOAP-Aufrufe verwenden, um Formulardaten in der Konsole z
    }
    ```
 
-   In diesem Beispiel trägt die Funktion den Namen `checkValue`. Mit dieser Funktion wird der `recipient` Datentyp im `nms`-Namespace überprüft. Der zu überprüfende Wert wird protokolliert. Wenn der Wert ungültig ist, wird eine Fehlermeldung protokolliert. Wenn der Wert gültig ist, wird der Wert 1 zurückgegeben.
+   In diesem Beispiel trägt die Funktion den Namen `checkValue`. Diese Funktion wird verwendet, um den Datentyp `recipient` im Namespace `nms` zu überprüfen. Der zu überprüfende Wert wird protokolliert. Wenn der Wert ungültig ist, wird eine Fehlermeldung protokolliert. Wenn der Wert gültig ist, wird der Wert 1 zurückgegeben.
 
    Sie können den zurückgegebenen Wert verwenden, um das Formular zu ändern.
 
-1. Fügen Sie im Formular das `<soapCall>` Element zum `<leave>` Element hinzu.
+1. Fügen Sie im Formular das Element `<soapCall>` zum Element `<leave>` hinzu.
 
-   In diesem Beispiel wird ein SOAP-Aufruf verwendet, um die `@valueToCheck` Zeichenfolge zu validieren:
+   In diesem Beispiel wird ein SOAP-Aufruf verwendet, um die Zeichenfolge `@valueToCheck` zu validieren:
 
    ```xml
    <form name="recipient" (…)>
@@ -317,14 +317,14 @@ Sie können JavaScript SOAP-Aufrufe verwenden, um Formulardaten in der Konsole z
    </form>
    ```
 
-   In diesem Beispiel werden die `checkValue`-Methode und der `nms:recipient`-Service verwendet:
+   In diesem Beispiel werden die Methode `checkValue` und der Service `nms:recipient` verwendet:
 
    * Der Service ist der Namespace und der Datentyp.
    * Die Methode ist der Funktionsname. Beim Namen wird zwischen Groß- und Kleinschreibung unterschieden.
 
    Der Aufruf erfolgt synchron.
 
-   Alle Ausnahmen werden angezeigt. Wenn Sie das `<leave>` verwenden, können Benutzer das Formular erst speichern, nachdem die eingegebenen Informationen validiert wurden.
+   Alle Ausnahmen werden angezeigt. Wenn Sie das Element `<leave>` verwenden, können Benutzer das Formular erst speichern, nachdem die eingegebenen Informationen validiert wurden.
 
 Dieses Beispiel zeigt, wie Sie Service-Aufrufe in Formularen durchführen können:
 
@@ -337,4 +337,4 @@ Dieses Beispiel zeigt, wie Sie Service-Aufrufe in Formularen durchführen könne
 </enter>
 ```
 
-In diesem Beispiel ist die Eingabe eine ID, bei der es sich um einen Primärschlüssel handelt. Wenn Benutzende das Formular für diese ID ausfüllen, wird ein SOAP-Aufruf mit dieser ID als Eingabeparameter durchgeführt. Die Ausgabe ist ein boolescher Wert, der in dieses Feld geschrieben wird: `/tmp/@count`. Sie können diesen booleschen Wert im Formular verwenden. Weitere Informationen über [Formularkontext](../dev/forms.md#context-of-forms).
+In diesem Beispiel ist die Eingabe eine ID, bei der es sich um einen Primärschlüssel handelt. Wenn Benutzende das Formular für diese ID ausfüllen, wird ein SOAP-Aufruf mit dieser ID als Eingabeparameter durchgeführt. Die Ausgabe ist ein boolescher Wert, der in dieses Feld geschrieben wird: `/tmp/@count`. Sie können diesen booleschen Wert im Formular verwenden. Weitere Informationen zum [Formularkontext](../dev/forms.md#context-of-forms).
