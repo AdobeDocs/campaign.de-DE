@@ -590,7 +590,7 @@ Im Formular wird das Bildauswahlfeld mit folgender Syntax deklariert:
 
 >[!NOTE]
 >
->Konfiguration und Verwendung **[!UICONTROL öffentlicher Ressourcen]** werden in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"} beschrieben.
+>Konfiguration und Verwendung **[!UICONTROL öffentlicher Ressourcen]** werden in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"} beschrieben.
 
 ## Datumsangaben {#date-display}
 
