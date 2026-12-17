@@ -36,7 +36,7 @@ ht-degree: 38%
 
 Werfen Sie einen Blick auf die neuesten Verbesserungen im Produkt und in der Dokumentation von Adobe Campaign v8 (Client-Konsole). Eine umfassende Liste der Funktionen, Verbesserungen und Fehlerbehebungen finden Sie in den detaillierten [Versionshinweisen](start/release-notes.md). Aktuelle Informationen zu den neuesten Änderungen in unserer Dokumentation finden Sie auf der [Seite mit den Dokumentationsaktualisierungen](start/documentation-updates.md).
 
-Weitere Informationen zu On-Premise- und Hybridbereitstellungen von Campaign Classic v7 finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
+Weitere Informationen zu On-Premise- und Hybridbereitstellungen von Campaign Classic v7 finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/de/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
 
 >[!BEGINTABS]
 
