@@ -25,16 +25,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: dcaf4715ba4db2f22764577c250136627442ba5c
 workflow-type: tm+mt
-source-wordcount: '504'
-ht-degree: 43%
+source-wordcount: '576'
+ht-degree: 38%
 ---
 # Dokumentation zu Adobe Campaign v8 (Konsole) {#campaign-documentation}
 
 ## Neue Funktionen
 
 Werfen Sie einen Blick auf die neuesten Verbesserungen im Produkt und in der Dokumentation von Adobe Campaign v8 (Client-Konsole). Eine umfassende Liste der Funktionen, Verbesserungen und Fehlerbehebungen finden Sie in den detaillierten [Versionshinweisen](start/release-notes.md). Aktuelle Informationen zu den neuesten Änderungen in unserer Dokumentation finden Sie auf der [Seite mit den Dokumentationsaktualisierungen](start/documentation-updates.md).
+
+Weitere Informationen zu On-Premise- und Hybridbereitstellungen von Campaign Classic v7 finden Sie in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/de/docs/campaign-classic/using/campaign-classic-home){target="_blank"}.
 
 >[!BEGINTABS]
 
@@ -43,6 +45,13 @@ Werfen Sie einen Blick auf die neuesten Verbesserungen im Produkt und in der Dok
 Die neueste Version von Adobe Campaign ist jetzt verfügbar. Weitere Informationen finden Sie in den Versionshinweisen .
 
 [![Bild](assets/do-not-localize/learn-more-button.svg)](start/release-notes.md)
+
+
+>[!TAB Mitarbeiter in Campaign v8]
+
+Sie können jetzt **Adobe Coworker** mit Campaign v8 verwenden. Fragen Sie in der Alltagssprache nach Kampagnen, Workflows und Sendungen, erstellen und überwachen Sie Workflows, erstellen und aktualisieren Sie Sendungen und untersuchen Sie Ihr Datenmodell mit Ihrer Genehmigung vor jeder Änderung.
+
+[![Bild](assets/do-not-localize/learn-more-button.svg)](start/coworker.md)
 
 
 >[!TAB Neue Campaign Web-Benutzeroberfläche]
@@ -98,7 +107,7 @@ Some important changes to the Android Firebase Cloud Messaging (FCM) service wil
     <td>
       <img src="assets/do-not-localize/icon-start.svg" width="35px">
     <br/>
-      <strong>Erste Schritte</strong><br/><a href="start/campaign-ui.md">Benutzeroberfläche</a> - <a href="start/ac-components.md">Komponenten und Prozesse</a> - <a href="start/v7-to-v8.md">Von Classic v7 zu v8</a> - <a href="start/campaign-faq-comprehensive.md">FAQ</a>
+      <strong>Erste Schritte</strong><br/><a href="start/campaign-ui.md">Benutzeroberfläche</a> - <a href="start/ac-components.md">Komponenten und Prozesse</a> - <a href="start/v7-to-v8.md">Von Classic v7 zu v8</a> - <a href="start/campaign-faq-comprehensive.md">Häufig gestellte Fragen</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-experience.svg" width="35px">
@@ -125,12 +134,12 @@ Some important changes to the Android Firebase Cloud Messaging (FCM) service wil
     <td>
       <img src="assets/do-not-localize/icon-dev.svg" width="35px">
     <br/>
-      <strong>Entwicklungsressourcen</strong><br/><a href="dev/datamodel.md">Campaign v8-Datenmodell</a> - <a href="dev/schemas.md">Schemata</a> - <a href="dev/api.md">APIs</a>
+      <strong>Entwicklerressourcen</strong><br/><a href="dev/datamodel.md">Datenmodell von Campaign v8</a> - <a href="dev/schemas.md">Schemata</a> - <a href="dev/api.md">APIs</a>
     </td>
   </tr>
 </table>
 
 ## Zusätzliche Ressourcen
 
-[Adobe Campaign v8-Produktbeschreibung](https://helpx.adobe.com/de/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"} - [Dokumentation zur Adobe Campaign-Web-Benutzeroberfläche](https://experienceleague.adobe.com/docs/campaign-web/v8/campaign-web-home.html?lang=de){target="_blank"} - [Tutorials](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/overview.html?lang=de){target="_blank"} - [[!DNL Adobe Campaign] Automatisierungshandbuch](https://experienceleague.adobe.com/docs/campaign/automation/home.html?lang=de){target="_blank"} - [Control Panel für Campaign v8](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/key-features.html?lang=de){target="_blank"} - [E-Mail-Tracking-Pixel und CNIL-Anleitung](../v8/start/cnil-pixel-tracking.md)
+[Adobe Campaign v8-Produktbeschreibung](https://helpx.adobe.com/de/legal/product-descriptions/adobe-campaign-managed-cloud-services.html){target="_blank"} - [Dokumentation zur Adobe Campaign-Web-Benutzeroberfläche](https://experienceleague.adobe.com/docs/campaign-web/v8/campaign-web-home.html?lang=de){target="_blank"} - [Tutorials](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/overview.html?lang=de){target="_blank"} - [[!DNL Adobe Campaign] Automatisierungshandbuch](https://experienceleague.adobe.com/docs/campaign/automation/home.html?lang=de){target="_blank"} - [Control Panel für Campaign v8](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/key-features.html?lang=de){target="_blank"} - [E-Mail-Tracking-Pixel und CNIL-Anleitungen](../v8/start/cnil-pixel-tracking.md)
 
