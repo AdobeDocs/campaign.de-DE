@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 100%
+source-wordcount: '859'
+ht-degree: 95%
 ---
 # Konfigurieren des Zugriffs auf den Bericht{#configuring-access-to-the-report}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Anzeigekontext und die Zugriffsberechtigung festlegen, einen Link zu einem Bericht erstellen, ihn in der Vorschau anzeigen und veröffentlichen können, damit Sie ihn für andere Benutzer freigeben und in der Liste der verfügbaren Berichte anzeigen können.
+
+>[!ENDSHADEBOX]
 
 ## Anzeigekontext von Berichten {#report-display-context}
 
@@ -135,7 +139,7 @@ Bevor Sie Ihren Bericht veröffentlichen, stellen Sie im Tab **[!UICONTROL Vorsc
 
 Wählen Sie entsprechend den Anzeigeparametern des Berichts zwischen den Optionen **[!UICONTROL Global]** und **[!UICONTROL Auswahl]**.
 
-Diese beiden Optionen werden entsprechend den Anzeigeeinstellungen des Berichts ausgewählt. Wenn der gewählte Anzeigeparameter **[!UICONTROL Global]** ist, wählen Sie die gleichnamige Vorschauoption.**** Wenn die Anzeigeeinstellungen **[!UICONTROL Einzelauswahl]** oder **[!UICONTROL Mehrfachauswahl]**, die **[!UICONTROL Auswahl]** Die Vorschauoption muss ausgewählt sein.
+Diese beiden Optionen werden entsprechend den Anzeigeeinstellungen des Berichts ausgewählt. Wenn der gewählte Anzeigeparameter **[!UICONTROL Global]** ist, wählen Sie die gleichnamige Vorschauoption.**&#x200B;** Wenn die Anzeigeeinstellungen **[!UICONTROL Einzelauswahl]** oder **[!UICONTROL Mehrfachauswahl]**, die **[!UICONTROL Auswahl]** Die Vorschauoption muss ausgewählt sein.
 
 Weitere Informationen hierzu finden Sie unter [Anzeigekontext von Berichten](#report-display-context).
 

@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '491'
-ht-degree: 72%
+source-wordcount: '528'
+ht-degree: 67%
 ---
 # Wozu dienen Campaign Standard-APIs {#why-using-campaign-standard-apis}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Campaign Standard-APIs die Integration vorhandener Systeme mit der Campaign-Plattform ermöglichen, sodass Sie reale Probleme in Echtzeit lösen können, und wie Sie vordefinierte API-Anfragen in Postman importieren können.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign Standard bietet APIs, die es ermöglichen, bestehende Systeme mit der Campaign-Plattform zu integrieren, um Probleme in Echtzeit zu lösen.
 
@@ -48,7 +54,7 @@ Diese werden mit folgenden Elementen erstellt:
 
    ![Alternativtext](assets/apis_uc1.png)
 
-1. Benutzerdefinierte Aktionen, die je nach Kontrollkästchen ausgeführt werden. Wenn ein Kunde „E-Mail-Sonderangebote“ auswählt, wird ihm im Vergleich zum normalen Registrierungsprozess eine andere benutzerdefinierte E-Mail mit einem Geschenkgutschein gesendet.
+1. Benutzerdefinierte Aktionen, die je nach Kontrollkästchen ausgeführt werden. Wenn ein Kunde „E-Mail-Sonderangebote“ auswählt, wird ihm eine andere benutzerdefinierte E-Mail mit einem Geschenkgutschein als beim normalen Registrierungsprozess gesendet.
 
    ![Alternativtext](assets/apis_uc2.png)
 
@@ -72,7 +78,7 @@ In den folgenden Schritten wird ein Anwendungsfall schrittweise beschrieben, in 
 
    ![Alternativtext](assets/postman_collection.png)
 
-1. Wählen Sie die Anfrage **Profil erstellen** und aktualisieren Sie dann die POST-Anfrage sowie den Tab **Kopfzeilen** mit Ihren eigenen Daten (&lt;ORGANISATION>, &lt;API_KEY>, &lt;ACCESS_TOKEN>). Weitere Informationen hierzu finden Sie unter [&#x200B; des API-Zugriffs](setting-up-api-access.md).
+1. Wählen Sie die Anfrage **Profil erstellen** und aktualisieren Sie dann die POST-Anfrage sowie den Tab **Kopfzeilen** mit Ihren eigenen Daten (&lt;ORGANISATION>, &lt;API_KEY>, &lt;ACCESS_TOKEN>). Weitere Informationen hierzu finden Sie unter [Einrichten des API-Zugriffs](setting-up-api-access.md).
 
    ![Alternativtext](assets/postman_uc1.png)
 

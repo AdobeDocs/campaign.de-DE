@@ -29,14 +29,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 61%
+source-wordcount: '212'
+ht-degree: 51%
 ---
 # Simulationsverfolgung{#simulation-tracking}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Simulationsergebnisse auf der Registerkarte „Ergebnisse“ und im Bericht „Aufschlüsselung der Angebote nach Rang“ analysieren und exportieren können, um eine Aufschlüsselung der Vorschläge nach Rang und Empfänger zu erhalten.
+
+>[!ENDSHADEBOX]
 
 Sobald die Simulation abgeschlossen ist, können Sie das Ergebnis über die Registerkarte **[!UICONTROL Ergebnisse]** analysieren, die zum Simulationsfenster hinzugefügt wird, und den Bericht **[!UICONTROL Aufschlüsselung der Angebote nach Rang]**, der über das Simulations-Dashboard verfügbar ist.
 

@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1425'
-ht-degree: 97%
+source-wordcount: '1454'
+ht-degree: 95%
 ---
 # Best Practices bei Workflows{#workflow-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Workflows organisieren, benennen und überwachen, Aktivitäten einrichten, Workflows aktualisieren und die Ausführung planen können, um die Workflow-Leistung von Campaign zu optimieren und Ihr Workflow-Design zu verbessern.
+
+>[!ENDSHADEBOX]
 
 Im Folgenden finden Sie allgemeine Richtlinien zur Optimierung der Workflow-Performance von Campaign, zur Verbesserung Ihres Workflow-Designs und zur Auswahl der richtigen Einstellungen.
 
@@ -95,7 +101,7 @@ Der Aktivitätsname ist im Tab **[!UICONTROL Erweitert]** verfügbar. Behalten S
 * Beginnen Sie Ihren Workflow stets mit der Aktivität **[!UICONTROL Beginn]** oder **[!UICONTROL Planung]**. Bei Bedarf können Sie auch die Aktivität **[!UICONTROL Externes Signal]** hinzufügen.
 * Pro Workflow-Verzweigung darf nur eine einzige **&#x200B;**&#x200B;Planung verwendet werden. Wenn dieselbe Verzweigung eines Workflows mehrere Planungen enthält, die miteinander verknüpft sind, steigt die Anzahl der auszuführenden Aufgaben exponentiell an, wodurch die Datenbank überlastet würde. Diese Regel gilt auch für alle Aktivitäten mit einem Tab **[!UICONTROL Planung &amp; Verlauf]**. Weitere Informationen zur [Planung](scheduler.md).
 
-  ![Korrektes Layout mit einer Planung pro Verzweigung, im Vergleich zu zwei Planungen in einer Verzweigung, die als nicht zulässig markiert sind.](assets/wf-scheduler.png)
+  ![Korrigieren Sie das Layout mit einer Planung pro Verzweigung, im Vergleich zu zwei Planungen in einer Verzweigung, die als nicht zulässig markiert sind.](assets/wf-scheduler.png)
 
 * Verwenden Sie Aktivitäten des Typs **[!UICONTROL Ende]** für jeden Workflow. Auf diese Weise wird temporärer Speicherplatz in Adobe Campaign freigesetzt, der für Berechnungen in Workflows verwendet wird. Weitere Informationen finden Sie unter [Start und Ende](start-and-end.md).
 
@@ -158,4 +164,4 @@ Die folgenden Best Practices sollten zusätzlich bei der Planung der Ausführung
 
 Vermeiden Sie in einer Produktionsumgebung die Ausführung von Workflows in der Engine. Wenn die Option **[!UICONTROL In der Engine ausführen]** in den **[!UICONTROL Workflow-Eigenschaften]** aktiviert ist, hat dieser Workflow Priorität und alle anderen Workflows werden von der Workflow-Engine angehalten, bis dieser beendet ist.
 
-![Registerkarte „Ausführung“ der Workflow-Eigenschaften mit der Option „In der Engine ausführen“ (nicht in der Produktion verwenden).](assets/wf-execute-in-engine.png)
+![Registerkarte „Ausführung“ der Workflow-Eigenschaften mit aktivierter Option „In der Engine ausführen“ (nicht in der Produktion verwenden).](assets/wf-execute-in-engine.png)

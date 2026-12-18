@@ -41,12 +41,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb7df02bc6f9c72d4037c53f2b976d5afb224b33
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3332'
-ht-degree: 57%
+source-wordcount: '3364'
+ht-degree: 56%
 ---
 # Best Practices für die Campaign-Sicherheit {#ac-security}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Sicherheitscheckliste verwenden, Datenschutz und Tracking handhaben und Richtlinien zur Zugriffsverwaltung und Kodierung anwenden, damit Sie Ihre Konfiguration an empfohlenen sicheren Standardwerten ausrichten können.
+
+>[!ENDSHADEBOX]
 
 Bei Adobe hat die Sicherheit Ihres digitalen Erlebnisses höchste Priorität. Sicherheitsmaßnahmen sind tief in unsere internen Prozesse und Tools rund um die Entwicklung und den Betrieb von Software implementiert und werden von unseren Teams über alle Funktionsbereiche hinweg strikt befolgt, um Sicherheitsvorfällen vorzubeugen bzw. diese schnellstmöglich zu erkennen und zu beheben.
 
@@ -61,13 +67,13 @@ Darüber hinaus arbeiten wir mit unseren Partnern sowie mit führenden Sicherhei
 
 Verwenden Sie diese Checkliste, um Ihre Konfiguration an den empfohlenen sicheren Standardwerten auszurichten:
 
-* [Zugriffsverwaltung](#access-management): Sicherheitsgruppen erstellen, entsprechende Rechte zuweisen, Admin-Verwendung einschränken, einen Benutzer pro Benutzer verwenden, regelmäßig überprüfen
-* [Authentifizierung und Sitzung](#authentication-and-session): Verwenden von Adobe IMS, starke Identitätsrichtlinie, Sitzungs-Timeout
+* [Zugriffsverwaltung](#access-management): Erstellen Sie Sicherheitsgruppen, weisen Sie entsprechende Rechte zu, beschränken Sie die Admin-Nutzung, einen Benutzer pro Benutzer, überprüfen Sie sie regelmäßig
+* [Authentifizierung und Sitzung](#authentication-and-session): Adobe IMS verwenden, starke Identitätsrichtlinie, Sitzungs-Timeout
 * [Instanz- und Netzwerksicherheit](#instance-and-network-security): IP-Zulassungsliste, URL-Berechtigungen, GPG-Schlüssel über das Control Panel
-* [Daten- und PII-](#data-and-pii-protection): HTTPS, Einschränkung der PII-Ansicht, Einschränkung von Passwörtern, Schutz sensibler Seiten
+* [Daten- und PII-Schutz](#data-and-pii-protection): HTTPS, Einschränkung der PII-Ansicht, Einschränkung von Passwörtern, Schutz sensibler Seiten
 * [Kodierungsrichtlinien](#coding-guidelines): Keine hartcodierten Geheimnisse, Eingabe validieren, parametrisierte SQL, Captchas
 * [Datenbeschränkung](#data-restriction): Beschränken des Zugriffs auf Passwort- und Geheimnisfelder in externen Konten
-* [Betrieb und Compliance](#operational-and-compliance): Mit dieser Grundlinie regelmäßig vergleichen und Audit-Protokoll verwenden
+* [Betriebsbereitschaft und Compliance](#operational-and-compliance): Mit dieser Grundlinie regelmäßig vergleichen und Audit-Protokoll verwenden
 
 ### Wo Sie diese Anleitung finden {#public-guidance}
 
@@ -82,7 +88,7 @@ Adobe Campaign bietet derzeit keine empfohlenen sicheren Konfigurationsanleitung
 
 ## Datenschutz
 
-Um den Datenschutz korrekt zu handhaben und personenbezogene Daten korrekt zu verwalten, müssen Sie die für die Region(en) geltenden Gesetze einhalten, in denen Sie tätig sind. Die Funktionen von Adobe Campaign helfen Ihnen bei der Einhaltung der unter [Verwalten von Datenschutzanfragen in Campaign](../start/privacy.md) aufgeführten Vorschriften
+Um den Datenschutz korrekt zu handhaben und personenbezogene Daten korrekt zu verwalten, müssen Sie die für die Region(en) geltenden Gesetze einhalten, in denen Sie tätig sind. Mit den Funktionen von Adobe Campaign können Sie die unter [Verwalten von Datenschutzanfragen in Campaign](../start/privacy.md) aufgeführten Vorschriften einhalten
 
 ### Adobe Experience Cloud – Datenschutz {#experience-cloud-privacy}
 
@@ -101,7 +107,7 @@ Adobe Campaign ist Teil der Adobe Experience Cloud-Lösungen. Die Art und Weise,
   * Adobe Experience Cloud-Lösungen verwenden Cookies und ähnliche Technologien, wie Webbeacons (auch als Tags oder Pixel bezeichnet), um die Erfassung von Informationen zu ermöglichen. Weitere Informationen zu Cookies und Tracking-Funktionen mit Adobe Campaign finden Sie unter [Tracking-Funktionen](#tracking-capabilities).
   * Sie können Adobe Experience Cloud-Technologien auch in Ihren mobilen Apps verwenden. Weitere Informationen zu mobilen Sendungen mit Campaign finden Sie unter [SMS-Kanal](../send/sms/sms-channel.md) und „Mobile-App-Kanal“.
 
-* **Die Datenschutzentscheidungen Ihrer Benutzer bezüglich Ihrer Verwendung von Adobe Experience Cloud**
+* **Die Datenschutzoptionen Ihrer Benutzer bezüglich Ihrer Verwendung von Adobe Experience Cloud**
 
   Adobe bittet Sie, die Datenschutzrichtlinien Ihrer Kundinnen und Kunden bereitzustellen, in denen Folgendes beschrieben wird:
 
@@ -116,7 +122,7 @@ Bei der Verwaltung des Datenschutzes ist es wichtig zu definieren, welche Daten 
 * **Personenbezogene Daten** sind Informationen, die eine lebende Person direkt oder indirekt identifizieren können.
 * **Vertrauliche personenbezogene Daten** sind Informationen zu Rasse, politischen Ansichten, religiösen Überzeugungen, kriminellem Hintergrund, genetischen Informationen, Gesundheitsdaten, sexuellen Vorlieben, biometrischen Informationen sowie zur Gewerkschaftsmitgliedschaft.
 
-Bei der Integration von Campaign mit anderen [!DNL Adobe CX Enterprise]-Lösungen, bei denen Zielgruppen von einem System in ein anderes übertragen werden können, z. B. [Adobe Analytics](../connect/ac-aa.md), [Experience Cloud Audiences](../start/shared-audiences.md), Campaign Standard, oder mit anderen Lösungen über [CRM-](../../automation/workflow/crm-connector.md)müssen Sie besonders auf den Schutz personenbezogener Daten achten.
+Bei der Integration von Campaign mit anderen [!DNL Adobe CX Enterprise]-Lösungen, bei denen Zielgruppen von einem System in ein anderes übertragen werden können, z. B. [Adobe Analytics](../connect/ac-aa.md), [Experience Cloud-Zielgruppen](../start/shared-audiences.md), Campaign Standard oder mit anderen Lösungen über den [CRM-Connector](../../automation/workflow/crm-connector.md), müssen Sie besonders auf den Schutz personenbezogener Daten achten.
 
 Die [wichtigsten Rechtsvorschriften](#privacy-regulations) beziehen sich auf die verschiedenen Einheiten, die Daten wie folgt verwalten:
 
@@ -142,7 +148,7 @@ Die Personas in unserem Beispiel haben folgende Rollen:
 
 * **Adobe Campaign** ist der **Auftragsverarbeiter**.
 
-![Ablauf der Datenschutzanfrage: Laura sendet eine Anfrage, Anne fragt Adobe Campaign ab, die Ergebnisse werden zurückgegeben, und Anne antwortet auf Laura](assets/privacy-gdpr-flow.png)
+![Ablauf der Datenschutzanfrage: Laura sendet eine Anfrage, Anne fragt Adobe Campaign ab, Ergebnisse werden zurückgegeben, und Anne antwortet auf Laura](assets/privacy-gdpr-flow.png)
 
 Dies ist das übliche Verfahren für ein derartiges Szenario:
 
@@ -168,15 +174,15 @@ Mit Adobe Campaign können Sie Daten, einschließlich personenbezogener und vert
 Die Datenschutzverwaltung bezieht sich auf alle Prozesse und Tools, die Ihnen bei der Einhaltung von Datenschutzbestimmungen (DSGVO, CCPA usw.) helfen.
 
 Adobe Campaign bietet Ihnen verschiedene Funktionen zur Datenschutzverwaltung:
-* Einverständnisverwaltung, Datenbeibehaltung und Benutzerrollen. Siehe [Einverständnis, Datenbeibehaltung und Rollen](#consent).
+* Einverständnisverwaltung, Datenbeibehaltung und Benutzerrollen. Siehe [Einverständnis, Bindung und Rollen](#consent).
 * Datenschutzanfragen (Recht auf Zugriff und Recht auf Vergessenwerden). Siehe [Datenschutzanfragen](#privacy-requests).
-* Abmeldung (Opt-out) vom Verkauf von personenbezogenen Daten (CCPA-spezifisch). Siehe [Opt-out aus dem Verkauf personenbezogener Daten (CCPA)](../start/privacy-ccpa.md).
+* Abmeldung (Opt-out) vom Verkauf von personenbezogenen Daten (CCPA-spezifisch). Siehe [Opt-out vom Verkauf personenbezogener Daten (CCPA)](../start/privacy-ccpa.md).
 
-Die fünf Hauptfunktionen, die Adobe Campaign bietet, um die Einhaltung von Datenschutzbestimmungen sicherzustellen, sind **Recht auf Zugriff**, **Recht auf Löschen**, **Einverständnisverwaltung** **Datenspeicherung** und **Rights Management**.
+Die fünf Hauptfunktionen, die Adobe Campaign bietet, um die Einhaltung der Datenschutzbestimmungen sicherzustellen, sind **Recht auf Zugriff**, **Recht auf Löschung**, **Einverständnisverwaltung**, **Datenaufbewahrung** und **Rechteverwaltung**.
 
-![Abbildung der fünf wichtigsten Datenschutzfunktionen von Adobe Campaign: Recht auf Zugriff, Recht auf Löschung, Einverständnisverwaltung, Datenspeicherung und Rechteverwaltung.](assets/privacy-gdpr-use-cases.png)
+![Abbildung der fünf wichtigsten Datenschutzfunktionen von Adobe Campaign: Recht auf Zugriff, Recht auf Löschung, Einverständnisverwaltung, Datenaufbewahrung und Rechteverwaltung.](assets/privacy-gdpr-use-cases.png)
 
-Die wichtigsten Datenschutzfunktionen in Campaign und ein Beispiel der beteiligten Personas werden unter &quot;[&#x200B; und Personas“ &#x200B;](#personal-data).
+Die wichtigsten Datenschutzfunktionen in Campaign und ein Beispiel der beteiligten Personas werden in [Persönliche Daten und Personas](#personal-data) vorgestellt.
 
 ### Vorschriften zur Datenschutzverwaltung {#privacy-regulations}
 
@@ -186,7 +192,7 @@ Die Funktionen von Adobe Campaign helfen Ihnen bei der Einhaltung der folgenden 
 * Der **CCPA** (California Consumer Privacy Act) gibt in Kalifornien ansässigen Personen neue Rechte in Bezug auf ihre personenbezogenen Daten und verpflichtet bestimmte in Kalifornien tätige Unternehmen zur Einhaltung von Datenschutzvorschriften.
 * Der **PDPA** (Personal Data Protection Act) ist das neue Datenschutzgesetz, in dem die Anforderungen an den Datenschutz in Thailand harmonisiert und neu geregelt werden.
 * Der **LGPD** (Lei Geral de Proteção de Dados) gilt für alle Unternehmen, die in Brasilien personenbezogene Daten sammeln oder verarbeiten.
-* **CASL** (Kanadisches Anti-Spam-Gesetz) umfasst alle Nachrichten, die nach oder aus Kanada gesendet werden, jedoch keine Nachrichten, die durch Kanada geleitet werden.
+* **CASL** (Kanadisches Anti-Spam-Gesetz) deckt alle Nachrichten ab, die nach oder aus Kanada gesendet werden, umfasst jedoch keine Nachrichten, die durch Kanada geleitet werden.
 * Der **VCDPA** (Virginia Consumer Data Protection Act) und **CPA** (Colorado Privacy Act) gelten für alle Unternehmen, die in diesen Bundesstaaten geschäftlich tätig sind oder Personen mit Wohnsitz in diesen Staaten ansprechen.
 
 Alle diese Verordnungen gelten für Adobe Campaign-Kundinnen und -Kunden, die über Daten von betroffenen Personen mit Wohnsitz in den oben genannten Regionen oder Ländern verfügen.
@@ -228,9 +234,9 @@ Adobe Campaign bietet zusätzliche Funktionen, mit denen Sie sich als Datenveran
 
 * Das **Recht auf Vergessenwerden** (Löschanfrage) berechtigt die betroffene Person dazu, vom Datenverantwortlichen die Löschung ihrer personenbezogenen Daten zu verlangen.
 
-Die Anfragen **Zugriff** und **Löschen** werden unter [Verwalten von Datenschutzanfragen in Campaign](../start/privacy.md) aufgeführt.
+Die **Zugriffs-** und **Löschanfragen** werden unter [Datenschutzanfragen in Campaign verwalten](../start/privacy.md) beschrieben.
 
-Die Implementierungsschritte zum Erstellen dieser Anfragen werden unter [Verwalten von Datenschutzanfragen in Campaign“ &#x200B;](../start/privacy.md).
+Die Implementierungsschritte zum Erstellen dieser Anfragen werden im Abschnitt [Verwalten von Datenschutzanfragen in Campaign](../start/privacy.md) beschrieben.
 
 ## Tracking-Funktionen {#tracking-capabilities}
 
@@ -241,7 +247,7 @@ Dank der Tracking-Funktionen können Sie mit Adobe Campaign die Navigation Ihrer
 * Ein **Sitzungs**-Cookie: Das **nlid**-Cookie enthält die Kennung der an den Kontakt gesendeten E-Mail (**broadlogId**) und die Kennung der Nachrichtenvorlage (**deliveryId**). Er wird gesetzt, sobald der Kontakt eine in einer mit Adobe Campaign gesendeten E-Mail enthaltene URL anklickt, und ermöglicht, das Webverhalten des Kontakts zu verfolgen. Dieses Sitzungs-Cookie wird automatisch beim Schließen des Browsers gelöscht. Der Kontakt hat die Möglichkeit, das Setzen des Cookies zu verbieten, indem er seine Browser-Einstellungen dementsprechend ändert.
 
 * Zwei **dauerhafte** Cookies:
-  * Das **UUID**-Cookie (Universal Unique IDentifier) wird von [!DNL CX Enterprise] Lösungen gemeinsam genutzt. Es wird einmal gesetzt, bis es beim Generieren eines neuen Werts aus dem Clientbrowser verschwindet. Dieses Cookie ermöglicht es Ihnen, die Benutzer zu identifizieren, die mit den [!DNL CX Enterprise] Lösungen interagieren, wenn sie eine Website besuchen. Es kann von einer Landingpage (um unbekannte Kundenaktivitäten einem Empfänger zuzuordnen) oder von einem Versand hinterlegt werden. Eine Beschreibung dieses Cookies finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-mc.html?lang=de#ec-cookies).
+  * Das Cookie **UUID** (Universal Unique IDentifier) wird von [!DNL CX Enterprise] Lösungen gemeinsam genutzt. Es wird einmal gesetzt, bis es beim Generieren eines neuen Werts aus dem Clientbrowser verschwindet. Mit diesem Cookie können Sie die Benutzer identifizieren, die mit den [!DNL CX Enterprise]-Lösungen interagieren, wenn sie eine Website besuchen. Es kann von einer Landingpage (um unbekannte Kundenaktivitäten einem Empfänger zuzuordnen) oder von einem Versand hinterlegt werden. Eine Beschreibung dieses Cookies finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/core-services/interface/ec-cookies/cookies-mc.html?lang=de#ec-cookies).
   * Das **nllastdelid**-Cookie (eingeführt in Campaign Classic 20.3) ist ein dauerhaftes Cookie, das die **deliveryId** des letzten Versands enthält, von dem aus der Benutzer auf den Link geklickt hat. Dieses Cookie wird (wenn das Sitzungs-Cookie fehlt) zur Identifizierung der zu verwendenden Tracking-Tabelle verwendet.
 
 Vorschriften wie die EU-Datenschutz-Grundverordnung (DSGVO) besagen, dass Unternehmen die Zustimmung der Website-Benutzer benötigen, bevor sie Cookies installieren.
@@ -250,7 +256,7 @@ Vorschriften wie die EU-Datenschutz-Grundverordnung (DSGVO) besagen, dass Untern
 
 ### Nachrichten-Tracking {#message-tracking}
 
-Mit Adobe Campaign können Sie die gesendeten E-Mails und das Verhalten Ihrer Versandempfänger verfolgen: Öffnungen, Klicks auf Links, Abmeldungen usw. Weitere Informationen hierzu finden Sie unter [Über Nachrichten](../start/gs-message.md).
+Mit Adobe Campaign können Sie die gesendeten E-Mails und das Verhalten Ihrer Versandempfänger verfolgen: Öffnungen, Klicks auf Links, Abmeldungen usw. Weitere Informationen hierzu finden Sie unter [Informationen zu Nachrichten](../start/gs-message.md).
 
 Fügen Sie zu diesem Zweck getrackte Links zu Ihren Nachrichten hinzu, um die Wirkung Ihres Versands und das Verhalten Ihrer Empfängerinnen und Empfänger auf der Registerkarte „Tracking“ des Versand-Dashboards zu messen. Tracking-Daten werden im Bericht zu Trackingindikatoren interpretiert. Weitere Informationen zum Tracking finden Sie unter [Erste Schritte mit dem Nachrichten-Tracking](../send/tracking.md).
 
@@ -258,16 +264,16 @@ Fügen Sie zu diesem Zweck getrackte Links zu Ihren Nachrichten hinzu, um die Wi
 
 >[!AVAILABILITY]
 >
->Webtracking ist in Campaign v8 nicht verfügbar. Weitere Informationen zu nicht verfügbaren Funktionen finden Sie unter [Nicht verfügbare Funktionen](../start/v7-to-v8.md#gs-unavailable-features).
+>Webtracking ist in Campaign v8 nicht verfügbar. Erfahren Sie mehr über nicht verfügbare Funktionen in [Nicht verfügbare Funktionen](../start/v7-to-v8.md#gs-unavailable-features).
 
 ## Daten- und Datenschutz {#data-and-pii-protection}
 
 Die Datenschutzkonfiguration und entsprechende Härtungsmaßnahmen sind zentrale Bestandteile der Optimierung der Sicherheit. Befolgen Sie die folgenden Best Practices:
 
 * **HTTPS für alle Endpunkte verwenden** - Stellen Sie sicher, dass alle von Campaign verwendeten Endpunkte (Tracking, Mirrorseite, Web-Anwendungen, APIs) über HTTPS bereitgestellt werden.
-* **PII-Ansicht beschränken** - Verwenden Sie [PII-Ansichtsbeschränkung](../dev/restrict-pi-view.md), damit nur autorisierte Benutzende sensible Felder (z. B. E-Mail, Telefon) in Schemata und Bildschirmen sehen können.
-* **Zugriff auf verschlüsselte Kennwörter beschränken** - Beschränken des Zugriffs auf Passwort- und Geheimnisfelder in externen Konten und anderen Schemata, sodass nur Administratoren oder eine minimale Gruppe von Benutzern sie anzeigen können. Siehe [Dateneinschränkung](#data-restriction) unten.
-* **Schutz sensibler Seiten** - Beschränken des Zugriffs auf Mirrorseiten, Web-Anwendungen und Landingpages, die personenbezogene Daten anzeigen oder erfassen; Verwenden von Benutzer- und Ordnerberechtigungen und gegebenenfalls Captchas und Einverständnis.
+* **PII-Ansicht einschränken** - Verwenden Sie die [PII-Ansichtsbeschränkung](../dev/restrict-pi-view.md), damit nur autorisierte Benutzende sensible Felder (z. B. E-Mail, Telefon) in Schemata und Bildschirmen sehen können.
+* **Zugriff auf verschlüsselte Kennwörter beschränken** - Zugriff auf Passwort- und Geheimnisfelder in externen Konten und anderen Schemata einschränken, sodass nur Administratoren oder ein minimaler Satz von Benutzern sie anzeigen können. Siehe [Dateneinschränkung](#data-restriction) weiter unten.
+* **Vertrauliche Seiten schützen** - Beschränken des Zugriffs auf Mirrorseiten, Web-Anwendungen und Landingpages, die personenbezogene Daten anzeigen oder erfassen; Verwenden von Benutzer- und Ordnerberechtigungen und gegebenenfalls Captchas und Einverständnis.
 
 >[!NOTE]
 >
@@ -278,27 +284,27 @@ Die Datenschutzkonfiguration und entsprechende Härtungsmaßnahmen sind zentrale
 Die Zugriffsverwaltung ist ein wichtiger Bestandteil des Sicherheits-Managements. Im Folgenden finden Sie die wichtigsten Best Practices:
 
 * **ausreichend Sicherheitsgruppen erstellen** - Benutzergruppen definieren, die mit den Rollen übereinstimmen, und nur die Rechte zuweisen, die jede Rolle benötigt.
-* **Überprüfen, ob jeder Benutzer über die entsprechenden Zugriffsrechte verfügt** - Wenden Sie das Prinzip der geringsten Rechte an. Gewähren Sie standardmäßig keine ADMINISTRATIONS- oder anderen allgemeinen Rechte.
+* **Sicherstellen, dass jeder Benutzer über die entsprechenden Zugriffsrechte verfügt** - Wenden Sie das Prinzip der geringsten Rechte an. Gewähren Sie standardmäßig keine ADMINISTRATIONS- oder anderen allgemeinen Rechte.
 * **Verwenden Sie nicht den Admin-Operator und vermeiden Sie zu viele Operatoren in der Admin-Gruppe** - Geben Sie das integrierte Admin-Konto nicht frei. Erstellen Sie für Rechenschaftspflicht und Audit einen Operator pro physischem Benutzer.
 * **Ein Benutzer pro physischem Benutzer** - Geben Sie keine Konten frei. Erstellen Sie pro Person einen Campaign-Benutzer (Adobe ID), damit Audit-Protokolle zugeordnet werden können.
-* **Spezifische Berechtigungen mit hohen Berechtigungen beschränken** - Gewähren Sie **ADMINISTRATION**, **PROGRAM EXECUTION** (createProcess) und **SQL** nur einer kleinen Anzahl vertrauenswürdiger Operatoren. Dokumentieren Sie, wer diese Berechtigungen hat und warum.
-* **Zugriff regelmäßig überprüfen** - Überprüfen Sie Benutzer, Benutzergruppen und Ordnerberechtigungen regelmäßig. Entfernen oder reduzieren Sie den Zugriff, wenn sich die Rollen ändern oder Personen die Seite verlassen.
-* **Produktprofile konsistent verwenden** - Weisen Sie in Admin Console vorzugsweise Benutzende Produktprofilen (Benutzergruppen) zu. Achten Sie auf eine konsistente Benennung (z. B. `campaign - <instance> - <group>`). Siehe [Erste Schritte mit Berechtigungen](../start/gs-permissions.md).
-* **Zugriff auf das Control**: In Campaign v8 können Produktprofile oder spezifische Berechtigungen, deren Name „Admin“ enthält, Zugriff auf das Campaign Control Panel gewähren. Verwenden Sie „admin“ nicht in Profil- oder Gruppennamen, es sei denn, diese Benutzer sollten Zugriff auf das Control Panel haben.
+* **Spezifische Berechtigungen mit hoher Berechtigung einschränken** - Gewähren Sie **ADMINISTRATION**, **PROGRAMMAUSFÜHRUNG** (createProcess) und **SQL** nur einer kleinen Anzahl vertrauenswürdiger Benutzer. Dokumentieren Sie, wer sie hat und warum.
+* **Zugriff regelmäßig überprüfen** - Überprüfen Sie Benutzer, Benutzergruppen und Ordnerberechtigungen regelmäßig. Entfernen oder verringern Sie den Zugriff, wenn sich die Rollen ändern oder Personen die Seite verlassen.
+* **Produktprofile konsistent verwenden** - Weisen Sie in Admin Console vorzugsweise Benutzende Produktprofilen (Benutzergruppen) zu; halten Sie die Benennung konsistent (z. B. `campaign - <instance> - <group>`). Siehe [Erste Schritte mit Berechtigungen](../start/gs-permissions.md).
+* **Zugriff auf das Control Panel** - In Campaign v8 können Produktprofile oder spezifische Berechtigungen, deren Name „Admin“ enthält, Zugriff auf das Campaign Control Panel gewähren. Verwenden Sie „admin“ nicht in Profil- oder Gruppennamen, es sei denn, diese Benutzer sollten Zugriff auf das Control Panel haben.
 
 Weitere Informationen zu Berechtigungen finden Sie unter [Erste Schritte mit Berechtigungen in Campaign v8](../start/gs-permissions.md).
 
 ## Authentifizierung und Sitzung {#authentication-and-session}
 
-* **Adobe IMS verwenden** - Alle Benutzer sollten sich mit ihrer Adobe ID (IMS) anmelden. Verlassen Sie sich nicht auf ältere Anmelde-/Kennworte für tägliche Benutzer.
-* **Starke Identitäts- und Passwortrichtlinie erforderlich** - Verwenden Sie Admin Console oder Ihren Identitätsanbieter für MFA- und Passwortrichtlinien, um sicherzustellen, dass nur autorisierte Benutzende Campaign-Produktprofilen zugewiesen werden.
-* **Sitzungs-Timeout konfigurieren** Legen Sie, sofern konfigurierbar (z. B. in der Client-Konsole), einen angemessenen Sitzungs-Timeout fest und sperren Sie den Bildschirm, wenn Sie die Workstation verlassen.
+* **Adobe IMS verwenden** - Alle Benutzer sollten sich mit ihrer Adobe ID (IMS) anmelden. Verlassen Sie sich bei täglichen Benutzerinnen und Benutzern nicht auf ältere Anmelde-/Kennworte.
+* **Zuverlässige Identitäts- und Kennwortrichtlinie** - Verwenden Sie Admin Console oder Ihren Identitätsanbieter für MFA- und Kennwortrichtlinien, und stellen Sie sicher, dass den Campaign-Produktprofilen nur autorisierte Benutzer zugewiesen werden.
+* **Sitzungs-Timeout konfigurieren** - Legen Sie, sofern konfigurierbar (z. B. Client-Konsole), einen angemessenen Sitzungs-Timeout fest und sperren Sie den Bildschirm, wenn Sie die Workstation verlassen.
 
 ## Instanz- und Netzwerksicherheit {#instance-and-network-security}
 
 Verwenden Sie als Produktadministrator von Campaign v8 das [Campaign Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"}, um die Sicherheit auf Instanzebene zu verwalten:
 
-* **IP-**: Verwalten Sie die IP-Zulassungsliste für den Zugriff auf Instanzen, beschränken Sie sie auf bekannte Netzwerke (z. B. Office, VPN) und vermeiden Sie nach Möglichkeit zu große Bereiche.
+* **IP-Zulassungsliste** - Verwalten Sie die IP-Zulassungsliste für den Zugriff auf Instanzen. Beschränken Sie sich auf bekannte Netzwerke (z. B. Office, VPN) und vermeiden Sie nach Möglichkeit zu große Bereiche.
 * **URL-Berechtigungen** - Beschränken Sie URL-Berechtigungen auf die Domains, die Ihre Instanz aufrufen muss (APIs, Tracking, externe Dienste), um das Risiko des Missbrauchs Server-seitiger Anfragen zu reduzieren.
 * **GPG-Schlüssel** - Wenn Sie Verschlüsselung für Dateiübertragungen oder andere Anwendungsfälle verwenden, verwalten Sie GPG-Schlüssel über das Control Panel und drehen Sie sie entsprechend Ihrer Sicherheitsrichtlinie.
 
@@ -309,9 +315,9 @@ Bei Entwicklungsaufgaben in Adobe Campaign (Workflows, JavaScript, JSSP usw.) so
 * **Skripterstellung** - Versuchen Sie, unformatiertes SQL zu vermeiden. Verwenden Sie parametrisierte Funktionen anstelle der Verkettung von Zeichenfolgen. Vermeiden Sie SQL-Injection, indem Sie nur die SQL-Funktionen hinzufügen, die Sie zur Zulassungsliste benötigen.
 * **Datenmodell sichern** - Verwenden Sie spezifische Berechtigungen, um Benutzeraktionen einzuschränken und Systemfilter hinzuzufügen (sysFilter).
 * **Hinzufügen von Captchas in Web-Anwendungen** - Hinzufügen von Captchas zu öffentlichen Landingpages und Abonnementseiten.
-* **Geheimnisse nicht fest kodieren** - Kennwörter, API-Schlüssel oder Token in Workflows, JavaScript oder JSSP nicht fest kodieren, sondern externe Konten oder sichere Konfigurationen verwenden.
+* **Geheimnisse nicht hartcodieren** - Kennwörter, API-Schlüssel oder Token in Workflows, JavaScript oder JSSP nicht hartcodieren; externe Konten verwenden oder sichere Konfiguration.
 * **Eingabe validieren und bereinigen** - Benutzereingaben in Web-Anwendungen und Workflow-Parametern überprüfen und bereinigen, um Injektions- und XSS-Risiken zu reduzieren.
-* **Zulassungsliste für SQL verwenden** - Wenn eine SQL- oder Skriptausführung erforderlich ist, die Zulassungsliste für zulässige SQL-Funktionen verwenden und das Erstellen von Abfragen aus Benutzereingaben über eine Zeichenfolgenverkettung vermeiden.
+* **Zulassungsliste für SQL verwenden** - Wenn die Ausführung von SQL oder Skripts erforderlich ist, die Zulassungsliste für zulässige SQL-Funktionen verwenden und das Erstellen von Abfragen aus Benutzereingaben über eine Zeichenfolgenverkettung vermeiden.
 
 Weitere Informationen finden Sie in der [Dokumentation zu Adobe Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/security-privacy/scripting-coding-guidelines.html?lang=de#installing-campaign-classic){target="_blank"}.
 
@@ -330,7 +336,7 @@ Wenn Sie personalisierte Links zu Ihrem Inhalt hinzufügen, achten Sie darauf, d
 
 Sie müssen sicherstellen, dass keine authentifizierten Benutzer mit unzureichender Berechtigung auf die verschlüsselten Passwörter zugreifen können. Dazu können Sie den Zugriff entweder auf Passwortfelder oder auf die gesamte Entität einschränken.
 
-Mit dieser Einschränkung können Sie Passwortfelder entfernen, das externe Konto jedoch für alle Benutzer über die Benutzeroberfläche zugänglich machen. Weitere Informationen finden Sie unter [Anzeige von personenbezogenen Daten &#x200B;](../dev/restrict-pi-view.md).
+Mit dieser Einschränkung können Sie Passwortfelder entfernen, das externe Konto jedoch für alle Benutzer über die Benutzeroberfläche zugänglich machen. Weitere Informationen finden Sie unter [Anzeige von personenbezogenen Daten einschränken](../dev/restrict-pi-view.md).
 
 1. Gehen Sie zu **[!UICONTROL Administration]** > **[!UICONTROL Konfigurieren]** > **[!UICONTROL Datenschemata]**.
 
@@ -390,5 +396,5 @@ Mit dieser Einschränkung können Sie Passwortfelder entfernen, das externe Kont
 
 ## Betrieb und Compliance {#operational-and-compliance}
 
-* **Mit sicherer Grundlinie vergleichen** - Vergleichen Sie regelmäßig Ihre Benutzergruppen, spezifischen Berechtigungen und Ordnerberechtigungen mit den Empfehlungen auf dieser Seite (und ggf. mit dem Add-on [Erweiterte Sicherheit](enhanced-security.md)), um die empfohlenen sicheren Standardwerte einzuhalten.
-* **Verwenden des Audit-Protokolls** - Nutzen Sie das Audit-Protokoll von Campaign für wichtige Änderungen (z. B. Workflows, Sendungen, Schlüsselkonfiguration); bewahren Sie Protokolle auf und überprüfen Sie sie, wie es Ihre Compliance- und Aufbewahrungsrichtlinie erfordert.
+* **Mit sicherer Grundlinie vergleichen** - Vergleichen Sie regelmäßig Ihre Benutzergruppen, spezifischen Berechtigungen und Ordnerberechtigungen mit den Empfehlungen auf dieser Seite (und gegebenenfalls mit dem [Add-on für erweiterte Sicherheit](enhanced-security.md)), um die empfohlenen sicheren Standardeinstellungen zu berücksichtigen.
+* **Audit-Protokoll verwenden** - Nutzen Sie das Audit-Protokoll von Campaign für wichtige Änderungen (z. B. Workflows, Sendungen, Schlüsselkonfiguration); speichern und überprüfen Sie Protokolle nach Bedarf gemäß Ihrer Compliance- und Aufbewahrungsrichtlinie.

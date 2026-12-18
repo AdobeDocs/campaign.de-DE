@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '648'
-ht-degree: 78%
+source-wordcount: '685'
+ht-degree: 74%
 ---
 # Hinzufügen eines berechneten Felds vom Typ &quot;Aufzählung&quot; {#adding-an-enumeration-type-calculated-field}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einer Abfrage ein berechnetes Feld vom Typ „Auflistungen“ hinzufügen und fehlende Auflistungswerte mit einer Warnung oder einem Fehler behandeln, damit Sie das Abfrageergebnis leichter lesen können.
+
+>[!ENDSHADEBOX]
 
 Hier möchten wir eine Abfrage mit einem berechneten Feld vom Typ **[!UICONTROL Auflistungen]** erstellen. Dieses Feld generiert eine zusätzliche Spalte im Datenvorschaufenster. In dieser Spalte werden die numerischen Werte angegeben, die als Ergebnis für jede Empfängerin bzw. jeden Empfänger (0, 1 und 2) zurückgegeben werden. Jedem Wert in der neuen Spalte wird ein Geschlecht zugewiesen: „Männlich“ für „1“, „Weiblich“ für „2“ oder „Nicht angegeben“, wenn der Wert „0“ ist.
 
@@ -56,7 +62,7 @@ Gehen Sie wie folgt vor:
 1. Wählen Sie dann im **[!UICONTROL Datenfilter]**-Fenster die Option **[!UICONTROL Filterbedingungen]**.
 1. Konfigurieren Sie im Fenster **[!UICONTROL Zielelement]** eine Bedingung, die als Ergebnis alle deutschsprachigen Empfänger ausgibt.
 
-   ![Fenster des Zielelements mit der Filterbedingung Sprache (@language) gleich EN.](assets/query_editor_nveau_74.png)
+   ![Fenster des Zielelements mit der Filterbedingungssprache (@language) gleich EN.](assets/query_editor_nveau_74.png)
 
 1. Klicken Sie dann im Fenster **[!UICONTROL Datenformatierung]** auf die Schaltfläche **[!UICONTROL Berechnetes Feld hinzufügen]**.
 
@@ -66,7 +72,7 @@ Gehen Sie wie folgt vor:
 
    Definieren Sie die Spalte, auf die sich das neue berechnete Feld beziehen soll. Wählen Sie hierzu aus der Dropdown-Liste des Felds **[!UICONTROL Quellspalte]** die Spalte **[!UICONTROL Geschlecht]** aus. Die Zielwerte beziehen sich auf diese Spalte **[!UICONTROL Geschlecht]**.
 
-   ![Berechnete Felddefinition, bei der für den Typ „Auflistungen“ und für die Source-Spalte „Geschlecht“ festgelegt ist.](assets/query_editor_nveau_76.png)
+   ![Berechnete Felddefinition mit Typ auf „Auflistungen“ und Source-Spaltensatz auf „Geschlecht“.](assets/query_editor_nveau_76.png)
 
    Definieren Sie **Quellwert** und **Zielwert**. Der Zielwert erleichtert die Lesbarkeit des Abfrageergebnisses. Diese Abfrage sollte das Empfängergeschlecht zurückgeben. Das Ergebnis ist entweder 0, 1 oder 2.
 
@@ -79,7 +85,7 @@ Gehen Sie wie folgt vor:
 
    klicken Sie auf **[!UICONTROL OK]**, um die Konfiguration des berechneten Felds abzuschließen.
 
-   ![Auflistungswerte, die die Quelle 0, 1 und 2 mit „Nicht angegeben“, „Männlich“ und „Weiblich“ zuordnen. Quellwert bleibt ausgewählt.](assets/query_editor_nveau_77.png)
+   ![Auflistungswerte, die die Quelle 0, 1 und 2 mit „Nicht angegeben“, „Männlich“ und „Weiblich“, zuordnen. Quellwert bleibt ausgewählt.](assets/query_editor_nveau_77.png)
 
 1. Klicken Sie im Fenster **[!UICONTROL Datenformatierung]** auf **[!UICONTROL Weiter]**.
 1. Nun können Sie die **[!UICONTROL Datenvorschau starten]**.
@@ -94,7 +100,7 @@ Gehen Sie wie folgt vor:
 
    Wenn Sie beispielsweise in der **[!UICONTROL Liste der Auflistungswerte]** Geschlecht „2“ nicht eingeben und die Funktion **[!UICONTROL Warnhinweis erzeugen und fortfahren]** des Felds **[!UICONTROL Andernfalls]** ausgewählt ist, erhalten Sie ein Warnprotokoll. Dieses Protokoll gibt an, dass Geschlecht „2“ (Weiblich) nicht eingegeben wurde. Dieser Hinweis wird im Bereich **[!UICONTROL Beim Export erzeugte Logs]** des Datenvorschaufensters angezeigt.
 
-   ![Datenvorschau mit einer gekennzeichneten Zeile für Geschlecht 2 und dem Auflistungswert 2 des Protokolls existiert für Spalte @gender nicht.](assets/query_editor_nveau_79.png)
+   ![Datenvorschau mit einer gekennzeichneten Zeile für Geschlecht 2 und dem Protokollauflistungswert 2 ist für Spalte @gender nicht vorhanden.](assets/query_editor_nveau_79.png)
 
    Nehmen wir ein anderes Beispiel und gehen wir davon aus, dass der Aufzählungswert „2“ nicht eingegeben wurde. Wählen Sie die Funktion **[!UICONTROL Fehler erzeugen und Zeile zurückweisen]** aus: Alle Empfangenden mit Geschlecht „2“ werden als Anomalien ausgegeben und die anderen Informationen in der Zeile (Vor- und Nachname usw.) werden nicht exportiert. Im Feld **[!UICONTROL Beim Export erzeugte Logs]** des Datenvorschaufensters wird eine entsprechende Fehlernachricht ausgegeben. Dieses Protokoll zeigt an, dass der Aufzählungswert „2“ nicht eingegeben wurde.
 

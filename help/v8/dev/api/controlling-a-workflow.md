@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '80'
-ht-degree: 72%
+source-wordcount: '113'
+ht-degree: 51%
 ---
 # Steuern eines Workflows {#controlling-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Workflow mit einer POST-Anfrage mit der Workflow-ID starten, pausieren, fortsetzen und stoppen können, damit Sie einen Workflow direkt über die REST-API steuern können.
+
+>[!ENDSHADEBOX]
 
 Sie können einen Workflow direkt über die REST-API steuern, indem Sie eine POST-Anfrage mit der Workflow-Kennung und dem erforderlichen Ausführungsbefehl verwenden:
 

@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: Developer
 level: Beginner
 exl-id: 911096e2-0307-46a8-873c-ee2248b8e3e8
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/mEif2EAPpb8XtjHY-eWxEfnRS-zdx5ezYI1Td9JPbG0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -22,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '494'
-ht-degree: 68%
+source-wordcount: '531'
+ht-degree: 64%
 ---
 # Erstellen eines Angebotskatalogs
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Angebotskategorien mit Eignungsdaten erstellen und eine Fallback-Kategorie hinzufügen, sodass der Empfänger mindestens ein Angebot aus dieser Kategorie erhält, wenn kein Angebot mit höherer Gewichtung verfügbar ist.
+
+>[!ENDSHADEBOX]
 
 Als **Angebotsverantwortlicher** sind Sie für die Erstellung des Angebotskatalogs zuständig.
 
@@ -37,7 +44,7 @@ Vor der Angebotserstellung ist die übergeordnete [Umgebung](interaction-env.md)
 
 ## Angebotskategorien erstellen{#creating-offer-categories}
 
-Angebote sind in Kategorien/Unterkategorien unterteilt. Kategorien werden in der **[!UICONTROL Design]**-Umgebung erstellt und automatisch in der **[!UICONTROL Live]**-Umgebung bereitgestellt, sobald die darin enthaltenen Angebote validiert wurden. Die **[!UICONTROL Design]**-Umgebung enthält eine Standardkategorie für den Empfang aller Angebote. Unterkategorien können erstellt werden, um den Katalogangeboten eine Hierarchie hinzuzufügen.
+Angebote sind in Kategorien/Unterkategorien unterteilt. Kategorien werden in der **[!UICONTROL Design]**-Umgebung erstellt und automatisch in der **[!UICONTROL Live]**-Umgebung bereitgestellt, sobald die darin enthaltenen Angebote genehmigt wurden. Die **[!UICONTROL Design]**-Umgebung enthält eine Standardkategorie für den Empfang aller Angebote. Unterkategorien können erstellt werden, um den Katalogangeboten eine Hierarchie hinzuzufügen.
 
 Für jede Kategorie können Sie eine **Gültigkeit** definieren. Dies ist der Zeitraum, in dem die in der Kategorie enthaltenen Angebote ihrer Zielgruppe unterbreitet werden können. Sie können außerdem die Gewichtung einer Kategorie anpassen, um der Angebotsunterbreitung Priorität einzuräumen.
 
@@ -45,15 +52,15 @@ Gehen Sie wie folgt vor, um eine neue Kategorie zu erstellen:
 
 1. Navigieren Sie zum Ordner **[!UICONTROL Angebotskatalog]**.
 
-   ![Explorer-Baumstruktur mit dem Angebotskatalogordner, der unter Angebote - Design und Umgebung - Empfänger ausgewählt ist](assets/offer_cat_create_001.png)
+   ![Explorer-Baumstruktur mit ausgewähltem Angebotskatalogordner unter Angebote - Design und Umgebung - Empfänger](assets/offer_cat_create_001.png)
 
 1. Klicken Sie mit der rechten Maustaste und wählen Sie im Kontextmenü die Option **[!UICONTROL Neuen Angebotskategorie-Ordner erstellen]** aus.
 
-   ![Kontextmenü im Angebotskatalog mit hervorgehobener Option „Neuen Angebotskategorieordner erstellen“](assets/offer_cat_create_002.png)
+   ![Kontextmenü im Angebotskatalog mit hervorgehobener Option „Neuen Ordner der Angebotskategorie erstellen“](assets/offer_cat_create_002.png)
 
 1. Benennen Sie die Kategorie. Der Titel kann später auch über den **[!UICONTROL Allgemein]**-Tab der Kategorie geändert werden.
 
-   ![Neuer Kategorieordner mit dem Namen Neobank - Persönliches Banking in der Angebotskatalogstruktur, bereit zum Umbenennen](assets/offer_cat_create_003.png)
+   ![Neuer Kategorieordner mit dem Namen Neobank - Persönliches Banking in der Angebotskatalogstruktur, kann umbenannt werden](assets/offer_cat_create_003.png)
 
    >[!NOTE]
    >
@@ -63,7 +70,7 @@ Gehen Sie wie folgt vor, um eine neue Kategorie zu erstellen:
 
    * im Tab **[!UICONTROL Eignung]** Daten für die Verwendung zuzuweisen.
 
-     ![Registerkarte Eignung mit den Feldern Startdatum und Enddatum, öffnen Sie einen Kalender und klicken Sie auf den Link Abfrage bearbeiten für Zielfilter](assets/offer_cat_create_004.png)
+     ![Registerkarte „Eignung“ mit den Feldern „Startdatum“ und „Enddatum“, einem geöffneten Kalender und dem Link „Abfrage bearbeiten“ für Zielfilter](assets/offer_cat_create_004.png)
 
    * **[!UICONTROL Bearbeiten Sie die Abfrage]**, um Filter auf die Angebots-Zielgruppe anzuwenden.
 

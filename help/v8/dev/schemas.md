@@ -5,6 +5,7 @@ feature: Schema Extension, Configuration, Data Model
 role: Developer
 level: Intermediate, Experienced
 exl-id: 87af72fe-6c84-4d9a-afed-015900890cce
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/6mA-RBg1EohscNSZkxXng-e3ya4ePoAG66meI1zRVwE'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1383'
-ht-degree: 86%
+source-wordcount: '1417'
+ht-degree: 84%
 ---
 # Arbeiten mit Schemata{#gs-ac-schemas}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Schema identifizieren, Auflistungen, Schlüssel, Attribute und Links definieren und die Datenbankstruktur aktualisieren, damit Sie definieren können, wie Datenobjekte mit zugrunde liegenden Datenbanktabellen verknüpft werden.
+
+>[!ENDSHADEBOX]
 
 Die physische und logische Struktur der in der Anwendung übertragenen Daten wird in XML beschrieben. Sie folgt einer Adobe Campaign-spezifischen Grammatik namens **Schema**.
 
@@ -125,7 +132,7 @@ Bestimmte Namespaces sind für Beschreibungen der Systementitäten reserviert, d
 * **temp**: für temporäre Schemata reserviert
 * **crm**: für CRM-Connector-Integration reserviert
 
-Der Identifizierungsschlüssel eines Schemas ist eine Zeichenfolge, die den Namespace und den Namen enthält, getrennt durch einen Doppelpunkt (z. B. **nms:recipient**.
+Der Identifizierungsschlüssel eines Schemas ist eine Zeichenfolge, die den Namespace und den Namen enthält, getrennt durch einen Doppelpunkt (z. B.: **nms:recipient**).
 
 ## Campaign-Schemata erstellen und erweitern {#create-or-extend-schemas}
 
@@ -137,7 +144,7 @@ Um einen völlig neuen Datentyp hinzuzufügen, der in Adobe Campaign nicht vorha
 
 Weiterführende Informationen hierzu finden Sie unter [Erstellen eines neuen Schemas](create-schema.md).
 
-![Assistent zur Erstellung von Datenschemata, Schritt Schematyp mit hervorgehobener Option „Neue Tabelle“ und „Erweiterung eines Schemas“.](assets/schemaextension_1.png)
+![Assistent zur Erstellung von Datenschemata, Schritt „Schematyp“, mit hervorgehobener Option „Neue Tabelle“ und „Erweiterung eines Schemas“.](assets/schemaextension_1.png)
 
 
 Im Anschluss an die Erstellung oder Erweiterung eines Schemas für Ihre Arbeit sollten Sie dessen XML-Inhaltselemente in der im Folgenden aufgeführten Reihenfolge definieren.
@@ -221,13 +228,13 @@ In diesem Beispiel erstellen wir nicht anhand der Attribute **@autopk** oder **@
 >
 >Beim Anlegen eines neuen Schemas oder bei einer Schema-Erweiterung müssen Sie für das gesamte Schema den gleichen Wert für die Primärschlüsselsequenz (@pkSequence) beibehalten.
 
-Weitere Informationen zu Schlüsseln finden Sie unter [Campaign-Datenbankzuordnung](database-mapping.md).
+Erfahren Sie mehr über Schlüssel in der [Campaign-Datenbankzuordnung](database-mapping.md).
 
 ## Attribute (Felder) {#attributes--fields-}
 
 Mit Attributen können Sie die Felder definieren, aus denen Ihr Datenobjekt besteht. Klicken Sie in der Symbolleiste zur Schemabearbeitung auf **[!UICONTROL Einfügen]**, um leere Attributvorlagen an der Stelle in Ihrer XML abzulegen, an der sich Ihr Cursor befindet. Weitere Informationen finden Sie unter [Erstellen eines neuen Schemas in Campaign](create-schema.md).
 
-![Bearbeiten Sie den Schemaschritt, während das Menü Einfügen geöffnet ist, um ein Attribut wie Zeichenfolge, Boolesch, Ganzzahl oder Datum hinzuzufügen.](assets/schemaextension_2.png)
+![Bearbeiten Sie den Schemaschritt, während das Menü „Einfügen“ geöffnet ist, um ein Attribut wie „Zeichenfolge“, „Boolesch“, „Ganzzahl“ oder „Datum“ hinzuzufügen.](assets/schemaextension_2.png)
 
 Eine vollständige Liste der Attribute finden Sie im Abschnitt `<attribute>`-Element in der [Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/docs/campaign-classic/using/configuring-campaign-classic/schema-reference/elements-attributes/attribute.html?lang=de#content-model){target="_blank"}. Im Folgenden finden Sie einige der gebräuchlichsten Attribute: **@advanced**, **@dataPolicy**, **@default**, **@desc**, **@enum**, **@expr**, **@label**, **@length**, **@name**, **@notNull**, **@required**, **@ref**, **@xml**, **@type**.
 
@@ -311,7 +318,7 @@ Gehen Sie wie im nachfolgenden Beispiel vor, um Felder mit Bezug auf das Erstell
 
 Sobald Ihre Änderungen abgeschlossen und gespeichert sind, müssen alle Änderungen, die sich auf die SQL-Struktur auswirken können, auf die Datenbank angewendet werden. Verwenden Sie dazu den Assistenten für das Datenbank-Update.
 
-![Tools, Menü „Erweitert“ in der Konsole mit ausgewählter Option „Datenbankstruktur aktualisieren“ zum Anwenden von Schemaänderungen.](assets/schemaextension_3.png)
+![Tools, erweitertes Menü in der Konsole mit ausgewählter Option „Datenbankstruktur aktualisieren“ zum Anwenden von Schemaänderungen.](assets/schemaextension_3.png)
 
 Weitere Informationen hierzu finden Sie unter [Datenbankstruktur aktualisieren](update-database-structure.md).
 

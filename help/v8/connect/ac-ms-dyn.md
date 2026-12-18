@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1506'
-ht-degree: 89%
+source-wordcount: '1543'
+ht-degree: 87%
 ---
 # Arbeiten mit Campaign und Microsoft Dynamics 365{#crm-ms-dynamics}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Microsoft Dynamics 365 konfigurieren, das externe Campaign-Konto erstellen, zu synchronisierende Tabellen auswählen und Auflistungen synchronisieren, damit Sie Kontakte an Adobe Campaign übergeben und Kampagnenleistungsdaten freigeben können.
+
+>[!ENDSHADEBOX]
 
 Aktivieren Sie Ihre CRM-Daten für Cross-Channel-Kommunikation: Erfahren Sie, wie Sie Kontakte von **Microsoft Dynamics 365** an Adobe Campaign übertragen und Kampagnen-Performance-Daten (Sendungen, Öffnungen, Klicks und Bounces) von Adobe Campaign in Microsoft Dynamics 365 freigeben können.
 
@@ -158,7 +164,7 @@ Der Anwendungsbenutzer ist derjenige Benutzer, den die oben registrierte Anwendu
 **Schritt 3**: Anwendungsbenutzer in Dynamics CRM erstellen
 
 1. Navigieren Sie von [Microsoft Azure](https://portal.azure.com) zu **Einstellungen > Sicherheit > Benutzer**.
-1. Klicken Sie auf die Dropdown-Liste, wählen Sie **Anwendungsbenutzer** und klicken Sie auf **Neu**.
+1. Klicken Sie auf die Dropdown-Liste, wählen Sie **Anwendungsbenutzer** aus und klicken Sie auf **Neu**.
 1. Verwenden Sie denselben Benutzernamen wie für den Benutzer, der oben in Active Directory erstellt wurde.
 1. Weisen Sie die **Anwendungs-ID** für [die zuvor erstellte Anwendung zu](#get-client-id-microsoft).
 1. Klicken Sie auf **Rollen verwalten** und wählen Sie den Benutzer die Rolle **Systemadministrator** für aus.
@@ -186,10 +192,10 @@ Zunächst müssen Sie das externe Microsoft Dynamics 365-Konto erstellen.
    1. Um das externe Microsoft Dynamics CRM-Konto für die Verbindung mit Adobe Campaign mit einem **Zertifikat** zu konfigurieren, geben Sie die folgenden Details an:
 
       * **Server**: URL Ihres Microsoft CRM-Servers Um Ihre Microsoft CRM-Server-URL zu finden, rufen Sie Ihr Microsoft Dynamics CRM-Konto auf, klicken Sie dann auf Dynamics 365 und wählen Sie Ihre Anwendung aus. Ihre Server-URL finden Sie dann in der Adressleiste Ihres Browsers, z. B. https://myserver.crm.dynamics.com/.
-      * **Privater Schlüssel**: Kopieren Sie den base64-kodierten privaten Schlüssel und fügen Sie ihn wie unter [Generieren einer Microsoft Dynamics-Zertifikatschlüsselkennung und Schlüssel-ID“ &#x200B;](#config-certificate-key-id).
-      * **Schlüssel-ID**: Schlüssel, der auf der Registerkarte **Manifest** Ihrer Anwendung verfügbar ist, wie unter [Generieren einer Microsoft Dynamics-Zertifikatschlüsselkennung und Schlüssel-ID](#config-certificate-key-id) erläutert.
-      * **Benutzerdefinierte Schlüsselkennung**: Kennung, die auf der Registerkarte **Manifest** Ihrer Anwendung verfügbar ist, wie unter [Generieren einer Microsoft Dynamics-Zertifikatschlüsselkennung und Schlüssel-ID](#config-certificate-key-id) erläutert.
-      * **Client-ID**: Anwendungs-(Client-)ID, die Sie im Verwaltungsportal von Microsoft Azure finden, wie in [Abrufen der Dynamics 365-Client-ID](#get-client-id-microsoft) beschrieben.
+      * **Privater Schlüssel**: Kopieren Sie den base64-kodierten privaten Schlüssel und fügen Sie ihn wie unter [Microsoft Dynamics-Zertifikatschlüsselkennung und Schlüssel-ID generieren](#config-certificate-key-id) beschrieben ein.
+      * **Schlüssel-ID**: Der Schlüssel ist auf der Registerkarte **Manifest** Ihrer Anwendung verfügbar, wie unter [Microsoft Dynamics-Zertifikatschlüsselkennung und Schlüssel-ID generieren](#config-certificate-key-id) erläutert.
+      * **Benutzerdefinierte Schlüsselkennung**: Kennung, die auf der Registerkarte **Manifest** Ihrer Anwendung verfügbar ist, wie unter [Microsoft Dynamics-Zertifikatschlüsselkennung und Schlüssel-ID generieren](#config-certificate-key-id) erläutert.
+      * **Client-ID**: Anwendungs-(Client-)ID, die Sie über das Verwaltungsportal von Microsoft Azure finden, wie unter [Abrufen der Dynamics 365-Client-ID](#get-client-id-microsoft) beschrieben.
       * **CRM-Version**: Hier wählen Sie die CRM-Version &quot;Dynamics CRM 365&quot; aus.
 
 1. Wählen Sie die Option **Aktivieren** aus, um das Konto in Campaign zu aktivieren.
@@ -226,7 +232,7 @@ Um Daten zwischen Adobe Campaign und Microsoft CRM zu synchronisieren, müssen S
 
 Weitere Informationen zur Datensynchronisation finden Sie [auf dieser Seite](crm-data-sync.md).
 
-Weitere Informationen zur Auflistungsverwaltung in Campaign [auf dieser Seite](../config/enumerations.md).
+Weitere Informationen zur Auflistungsverwaltung in Campaign [&#x200B; finden Sie auf dieser Seite](../config/enumerations.md).
 
 ### Unterstützte Felddatentypen {#ms-dyn-supported-types}
 

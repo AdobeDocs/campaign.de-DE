@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '890'
-ht-degree: 94%
+source-wordcount: '927'
+ht-degree: 92%
 ---
 # Konfigurieren der Pipeline {#configuring-pipeline}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Adobe Developer-Projekt erstellen, die Pipeline-Option und den Verbraucherparameter konfigurieren und die Einrichtung validieren, sodass Trigger von Kampagnen-Workflows, die E-Mails senden, für die Zielgruppenbestimmung verwendet werden.
+
+>[!ENDSHADEBOX]
 
 Authentifizierungsparameter wie die Kunden-ID, der private Schlüssel und der Authentifizierungsendpunkt werden in den Konfigurationsdateien der Instanz konfiguriert.
 
@@ -60,7 +66,7 @@ Bevor Sie mit der Konfiguration beginnen, überprüfen Sie bitte, ob Folgendes v
 * Ein Entwicklerzugriff auf die Organisation
 * Eine gültige Trigger-Konfiguration in Adobe Analytics
 
-Authentifizierung ist erforderlich, da die Pipeline in der [!DNL Adobe CX Enterprise] gehostet wird. Es wird eine Authentifizierung verwendet, die über ein Adobe Developer-Projekt unterstützt wird.
+Eine Authentifizierung ist erforderlich, da die Pipeline in [!DNL Adobe CX Enterprise] gehostet wird. Es wird eine Authentifizierung verwendet, die über ein Adobe Developer-Projekt unterstützt wird.
 
 ## Schritt 1: Erstellen/Aktualisieren Ihres Adobe Developer-Projekts {#creating-adobe-io-project}
 
@@ -173,7 +179,7 @@ Legen Sie dazu das Element `<`pipelined`>` in der Konfigurationsdatei auf autost
 
 ### Neustart des Pipelined-Prozesses {#pipelined-process-restart}
 
-Ein Neustart des Pipeline-Prozesses ist erforderlich, damit die Änderungen wirksam werden. [Adobe-Kundenunterstützung kontaktieren](https://helpx.adobe.com/de/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"} um sie neu zu starten.
+Ein Neustart des Pipeline-Prozesses ist erforderlich, damit die Änderungen wirksam werden. Wenden Sie sich an die [Adobe-Kundenunterstützung](https://helpx.adobe.com/de/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"}, um sie neu zu starten.
 
 ## Schritt 4: Validierung {#step-validation}
 

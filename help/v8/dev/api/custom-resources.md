@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '177'
-ht-degree: 86%
+source-wordcount: '214'
+ht-degree: 71%
 ---
 # Benutzerdefinierte Ressourcen {#custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie über den profileAndServicesExt-Endpunkt auf benutzerdefinierte Ressourcen wie Kauf- oder Produkttabellen zugreifen können, die mit der Profiltabelle verknüpft sind, damit Sie die zurückgegebenen Ressourcen-URLs zur Durchführung von API-Aufgaben verwenden können.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign verfügt über ein vordefiniertes Datenmodell, bei dem Daten über verschiedene Ressourcen definiert werden. Sie können das bereitgestellte Datenmodell anreichern, indem Sie die Ressourcen erweitern, um eigene benutzerdefinierte Felder oder benutzerdefinierte Tabellen hinzuzufügen (z. B. Einkaufs- oder Produkttabellen).
 

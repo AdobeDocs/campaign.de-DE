@@ -31,16 +31,22 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2115'
-ht-degree: 84%
+source-wordcount: '2151'
+ht-degree: 83%
 ---
 # Allgemeine Berichte {#global-reports}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie globale Berichte über die Registerkarte „Berichte“ öffnen, Berichte wie Versanddurchsatz und Benutzeraktivitäten lesen und Abonnement-Tracking verwenden können, um Versandaktivitäten und Abonnements zu überwachen.
+
+>[!ENDSHADEBOX]
+
 Diese Berichte beziehen sich auf Aktivitäten im Zusammenhang mit Daten der gesamten Datenbank. Um das Berichts-Dashboard anzuzeigen, navigieren Sie zur Registerkarte **[!UICONTROL Berichte]**.
 
-![Registerkarte „Berichte“ auf der Adobe Campaign-Startseite, auf der das Dashboard Globale Berichte mit Berichtskacheln angezeigt wird](assets/reports-tab.png)
+![Registerkarte „Berichte“ auf der Adobe Campaign-Startseite, auf der das Dashboard „Globale Berichte“ mit Berichtskacheln angezeigt wird](assets/reports-tab.png)
 
 Um Berichte anzuzeigen, klicken Sie auf ihren Namen. Standardmäßig sind die folgenden Berichte verfügbar:
 
@@ -68,7 +74,7 @@ Um Berichte anzuzeigen, klicken Sie auf ihren Namen. Standardmäßig sind die fo
 
 Dieser Bericht enthält Informationen zum Versanddurchsatz der gesamten Plattform für einen bestimmten Zeitraum. Die Kriterien zur Messung der Versandgeschwindigkeit von Nachrichten sind die Anzahl der pro Stunde gesendeten Nachrichten und die Größe der Nachrichten (in Bits pro Sekunde). Im folgenden Beispiel zeigt das erste Diagramm die erfolgreichen Sendungen in Blau und die Anzahl der fehlerhaften Sendungen in Orange an.
 
-![Bericht zum Versanddurchsatz mit dem Zeitbereich „Parameter“, dem Link „Aktualisieren“ und Diagrammen mit Erfolgen und Fehlern pro Stunde](assets/report-toolbar.png)
+![Bericht zum Versanddurchsatz mit dem Zeitbereich der Parameter, dem Link zur Aktualisierung und Diagrammen mit Erfolgen und Fehlern pro Stunde](assets/report-toolbar.png)
 
 Sie können die angezeigten Werte konfigurieren, indem Sie die Zeitskala ändern: 1-Stunden-Ansicht, 3-Stunden-Ansicht, 24-Stunden-Ansicht usw. Klicken Sie auf **[!UICONTROL Aktualisieren]**, um Ihre Auswahl zu bestätigen.
 
@@ -143,7 +149,7 @@ Sie können jede Zeile der Wertetabelle öffnen, indem Sie auf das Symbol [+] kl
 
 >[!NOTE]
 >
->Die in diesem Bericht angezeigten Domain-Namen werden auf Cube-Ebene definiert. Um diese Werte zu ändern, bearbeiten Sie den **[!UICONTROL Versand-Logs (broadlogrcp)]** Cube. Weitere Informationen hierzu finden Sie unter [&#x200B; mit Adobe Campaign-Analyseberichten](gs-cubes.md). Die Kategorie **[!UICONTROL Sonstige]** enthält Domain-Namen, die nicht zu einer bestimmten Klasse gehören.
+>Die in diesem Bericht angezeigten Domain-Namen werden auf Cube-Ebene definiert. Um diese Werte zu ändern, bearbeiten Sie den Cube **[!UICONTROL Versandlogs (broadlogrcp)]**. Weitere Informationen hierzu finden Sie unter [Erste Schritte mit Adobe Campaign-Analyseberichten](gs-cubes.md). Die Kategorie **[!UICONTROL Sonstige]** enthält Domain-Namen, die nicht zu einer bestimmten Klasse gehören.
 
 ## Browser {#browsers}
 
@@ -169,7 +175,7 @@ Folgende Indikatoren werden angezeigt:
 
 In der Tabelle der allgemeinen Statistiken können Sie auf die Browser-Namen klicken, um für jeden Browser die Verwendungsstatistiken anzuzeigen.
 
-![Statistiken für einen Browser mit Verlaufskurve, Aufschlüsselung nach Versionen, Diagramm und globaler Rate und relativer Rate](assets/browser-report-info.png)
+![Statistiken für einen Browser mit Verlaufskurve, Aufschlüsselung nach Versionsdiagramm sowie globaler Rate und relativer Rate](assets/browser-report-info.png)
 
 Die Statistiken werden in Form von Kurven, Diagrammen und Tabellen dargestellt.
 
@@ -280,7 +286,7 @@ Mit diesem Bericht können Sie die Abonnements für Informationsdienste überwac
 
 Er kann für ein Abonnement angezeigt werden, indem Sie auf den Knoten **[!UICONTROL Profile und Zielgruppen > Dienste und Abonnements]** der Homepage oder des Explorers klicken. Wählen Sie das gewünschte Abonnement aus und klicken Sie dann auf die Registerkarte **[!UICONTROL Berichte]**. Der Bericht **[!UICONTROL Abonnement-Tracking]** ist standardmäßig verfügbar. Sie können damit die An- und Abmelde-Trends und die Treuerate über einen Zeitraum hinweg sehen. Die Darstellung dieser Daten kann über die Dropdown-Liste konfiguriert werden. Klicken Sie auf **[!UICONTROL Aktualisieren]**, um die ausgewählte Konfiguration zu validieren.
 
-Weitere Informationen finden Sie unter [Verwalten von Abonnements und Abmeldungen in Campaign](../start/subscriptions.md).
+Weitere Informationen finden Sie unter [Abonnements und Abmeldungen in Kampagne verwalten](../start/subscriptions.md).
 
 Die Zeile **[!UICONTROL Anzahl Anmeldungen bis heute]** gibt die Gesamtzahl aller Abonnenten zum aktuellen Zeitpunkt an.
 
@@ -291,7 +297,7 @@ In der Tabelle werden folgende Indikatoren dargestellt:
 * **[!UICONTROL Abonnenten]**: Anzahl der Abonnentinnen und Abonnenten insgesamt für den entsprechenden Zeitraum.
 * **[!UICONTROL Abonnements]**: Anzahl der Anmeldungen für den entsprechenden Zeitraum.
 * **[!UICONTROL Abmeldungen]**: Anzahl der Abmeldungen von Abonnements für den entsprechenden Zeitraum.
-* **[!UICONTROL Entwicklung]**: Anzahl der Abmeldungen abzüglich der Anzahl der Anmeldungen. Die Rate wird basierend auf der Gesamtzahl der Abonnentinnen und Abonnenten berechnet.
+* **[!UICONTROL Entwicklung]**: Anzahl der Abmeldungen abzüglich der Anzahl der Abonnements. Die Rate wird basierend auf der Gesamtzahl der Abonnentinnen und Abonnenten berechnet.
 * **[!UICONTROL Treue]**: Treuerate der Abonnentinnen und Abonnenten über den entsprechenden Zeitraum.
 
 **[!UICONTROL Kurven zur Anmeldeentwicklung]**
@@ -313,7 +319,7 @@ Folgende Indikatoren werden angezeigt:
 
   >[!NOTE]
   >
-  >Weiterführende Informationen zu Hard- und Softbounces finden Sie unter [Quarantäneverwaltung in Campaign](../send/quarantines.md).
+  >Weitere Informationen zu Hard- und Softbounces finden Sie unter [Quarantäneverwaltung in Campaign](../send/quarantines.md).
 
 * **[!UICONTROL Öffnungen]**: Prozentualer Anteil der angesprochenen Empfängerinnen und Empfänger, die mindestens einmal eine Nachricht geöffnet haben, im Vergleich zur Gesamtzahl der erfolgreich verarbeiteten Nachrichten.
 * **[!UICONTROL Klicks]**: Prozentualer Anteil der angesprochenen Empfängerinnen und Empfänger, die mindestens einmal in einem Versand geklickt haben, im Vergleich zur Anzahl der erfolgreich verarbeiteten Nachrichten.
@@ -325,7 +331,7 @@ Dieser Bericht zeigt die Aufschlüsselung von Öffnungen nach Betriebssystem, Ge
 
 Die Anzahl der Öffnungen entspricht der Gesamtzahl der geöffneten Nachrichten. E-Mails im Textformat werden nicht gezählt. Weitere Informationen zum Tracking von Öffnungen finden Sie unter [Tracking von Öffnungen](metrics-calculation.md#tracking-opens-).
 
-![Bericht zur Aufschlüsselung der Öffnungen mit Tortendiagrammen der Betriebssysteme, Geräte und Browser für alle Öffnungen und nur für Mobilgeräte](assets/user-agent-report.png)
+![Aufschlüsselung der Öffnungen in Berichten mit Tortendiagrammen der Betriebssysteme, Geräte und Browser für alle Öffnungen und nur für Mobilgeräte](assets/user-agent-report.png)
 
 >[!NOTE]
 >

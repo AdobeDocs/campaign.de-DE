@@ -23,20 +23,24 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '883'
-ht-degree: 69%
+source-wordcount: '924'
+ht-degree: 66%
 ---
 # E-Mail-Anreicherung mit benutzerdefinierten Datumsfeldern{#email-enrichment-with-custom-date-fields}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Empfänger mit einer Aufspaltungsaktivität ansprechen, benutzerdefinierte Datumsfelder mit der Anreicherungsaktivität hinzufügen und einen E-Mail-Versand so gestalten können, dass Sie sie als Gültigkeitsdaten in der E-Mail für ein spezielles Angebot verwenden können.
+
+>[!ENDSHADEBOX]
 
 In diesem Beispiel möchten wir Empfangenden, die im aktuellen Monat Geburtstag haben, eine E-Mail mit benutzerdefinierten Datenfeldern senden. Die E-Mail enthält einen Coupon, der eine Woche vor und nach dem Geburtstag gültig ist.
 
 Wir müssen mit einer Aktivität **[!UICONTROL Aufspaltung]** Empfangende aus einer Liste ansprechen, die diesen Monat Geburtstag haben. Danach wird mit der Aktivität **[!UICONTROL Anreicherung]** das benutzerdefinierte Datenfeld zur Angabe des Gültigkeitsdatums in der Angebots-E-Mail verwendet.
 
-![Workflow: Lesen der Liste, Aufspaltung in Teilmenge durch Anreicherung, dann E-Mail-Versand, und Ergänzung zum Ende.](assets/uc_enrichment.png)
+![Workflow: Liste lesen, mit Teilmenge aufteilen, um Anreicherung, dann E-Mail-Versand, und Ergänzung zum Ende.](assets/uc_enrichment.png)
 
 Gehen Sie wie folgt vor:
 
@@ -48,7 +52,7 @@ Gehen Sie wie folgt vor:
 1. Fügen Sie die Aktivität **[!UICONTROL Aufspaltung]** hinzu, um die Empfänger, die im aktuellen Monat Geburtstag haben, von den restlichen Empfängern zu trennen.
 1. Um Ihre Liste aufzuspalten, wählen Sie in der Kategorie **[!UICONTROL Filterung der Datensätze]** die Option **[!UICONTROL Filterbedingung für die Eingangspopulation hinzufügen]** aus. Klicken Sie danach auf **[!UICONTROL Bearbeiten]**.
 
-   ![Registerkarte „Teilmengen aufteilen“ mit hervorgehobener Filterbedingung für die eingehende Population hinzufügen und Link bearbeiten.](assets/uc_enrichment_2.png)
+   ![Registerkarte „Teilmengen aufteilen“ mit hervorgehobener Filterbedingung für eingehende Populationen hinzufügen und Link bearbeiten.](assets/uc_enrichment_2.png)
 
 1. Wählen Sie **[!UICONTROL Filterbedingungen]** aus und danach die Schaltfläche **[!UICONTROL Ausdruck bearbeiten]**, um nach dem Geburtstagsmonat zu filtern.
 
@@ -66,22 +70,22 @@ Gehen Sie wie folgt vor:
 
    Mit dem Ergebnis von **[!UICONTROL Komplement]** können Sie eine Versandaktivität hinzufügen oder eine Liste aktualisieren. In unserem Beispiel haben wir einfach die Aktivität **[!UICONTROL Ende]** hinzugefügt.
 
-   ![Registerkarte „Allgemein“ mit aktivierter Option „Komplement erzeugen“ im Abschnitt Ergebnisse aufteilen.](assets/uc_enrichment_6.png)
+   ![Registerkarte „Allgemein“ aufteilen, wobei die Option „Komplement erzeugen“ im Abschnitt „Ergebnisse“ aktiviert ist.](assets/uc_enrichment_6.png)
 
 Konfigurieren Sie anschließend die Aktivität **[!UICONTROL Anreicherung]**:
 
 1. Fügen Sie die Aktivität **[!UICONTROL Anreicherung]** nach Ihrer Teilmenge ein, um Ihre benutzerdefinierten Datumsfelder hinzuzufügen.
 
-   ![Workflow mit der Aktivität Anreicherung , die der Transition der Teilmenge der Aufspaltungsaktivität hinzugefügt wurde.](assets/uc_enrichment_7.png)
+   ![Workflow mit einer Anreicherungsaktivität wurde zur Transition der Teilmenge der Aufspaltungsaktivität hinzugefügt.](assets/uc_enrichment_7.png)
 
 1. Öffnen Sie die Aktivität **[!UICONTROL Anreicherung]**. Wählen Sie in der Kategorie **[!UICONTROL Zusatzinformationen]** die Option **[!UICONTROL Daten hinzufügen]** aus.
 
-   ![Aktivität „Anreicherung“ mit hervorgehobenem Link „Daten hinzufügen“ im Abschnitt „Ergänzende Informationen“.](assets/uc_enrichment_8.png)
+   ![Aktivität „Anreicherung“ mit hervorgehobenem Link „Daten hinzufügen“ im Abschnitt mit ergänzenden Informationen.](assets/uc_enrichment_8.png)
 
 1. Wählen Sie zuerst **[!UICONTROL Daten in Relation mit der Filterdimension]** und danach **[!UICONTROL Daten der Filterdimension]** aus.
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]**.
 
-   ![Daten zum Hinzufügen eines Fensters mit hervorgehobener Schaltfläche „Hinzufügen“ neben der Liste „Ausgabespalten“.](assets/uc_enrichment_9.png)
+   ![Daten zum Hinzufügen eines Fensters mit hervorgehobener Schaltfläche „Hinzufügen“ neben der Liste der Ausgabespalten.](assets/uc_enrichment_9.png)
 
 1. Fügen Sie einen **[!UICONTROL Titel]** hinzu. Wählen Sie dann in der Spalte **[!UICONTROL Ausdruck]** die Option **[!UICONTROL Ausdruck bearbeiten]** aus.
 
@@ -89,7 +93,7 @@ Konfigurieren Sie anschließend die Aktivität **[!UICONTROL Anreicherung]**:
 
 1. Zuerst muss die Woche vor dem Geburtstag als das **Gültigkeitsstartdatum** mit dem folgenden **[!UICONTROL Ausdruck]** ausgewählt werden: `SubDays([target/@birthDate], 7)`.
 
-   ![Ausgabespalten mit der Beschriftung Geburtsdatum und dem Ausdruck Geburtsdatum (Ziel/@birthDate).](assets/uc_enrichment_11.png)
+   ![Ausgabespalten mit der Beschriftung „Geburtsdatum“ und dem Ausdruck „Geburtsdatum“ (Ziel/@birthDate).](assets/uc_enrichment_11.png)
 
 1. Um danach das benutzerdefinierte Datumsfeld **Gültigkeitsenddatum** zu erstellen, mit dem die Woche nach dem Geburtstag ausgewählt wird, muss dieser **[!UICONTROL Ausdruck]** hinzugefügt werden: `AddDays([target/@birthDate], 7)`.
 
@@ -112,7 +116,7 @@ Nach der Aktivität **[!UICONTROL Anreicherung]** können Sie einen Versand hinz
 
    Starten Sie dann den Workflow, um Ihre ausgehende Transition mit den ausgewählten Daten anzureichern.
 
-   ![Registerkarte Validierungen der Versandeigenschaften mit aktivierter Option Versand vor Versand bestätigen .](assets/uc_enrichment_18.png)
+   ![Registerkarte „Validierungen“ der Versandeigenschaften mit der Option Versand vor Versand bestätigen.](assets/uc_enrichment_18.png)
 
 Sie können jetzt Ihre E-Mail-Nachricht mit den benutzerdefinierten Feldern gestalten, die Sie in der Aktivität **[!UICONTROL Anreicherung]** erstellt haben.
 
@@ -124,16 +128,16 @@ Sie können jetzt Ihre E-Mail-Nachricht mit den benutzerdefinierten Feldern gest
            formatDate(targetData.alias of your expression,"%2D.%2M")  %>
    ```
 
-1. Klicken Sie auf die Schaltfläche der Personalization-Symbolleiste mit einem Dropdown-Pfeil.![&#128279;](assets/uc_enrichment_16.png). Wählen Sie **[!UICONTROL Erweiterung des Zieldatensatzes]** und danach die zuvor erstellten benutzerdefinierten Gültigkeitsdaten mit der Aktivität **[!UICONTROL Anreicherung]** aus, um Ihre Erweiterung zum formatDate-Ausdruck hinzuzufügen.
+1. Klicken Sie auf die Schaltfläche in der Personalization-Symbolleiste mit einem Dropdown-Pfeil.![&#128279;](assets/uc_enrichment_16.png). Select **[!UICONTROL Erweiterung des Zieldatensatzes]** führte anschließend die zuvor erstellten benutzerdefinierten Gültigkeitsdaten mit der Aktivität **[!UICONTROL Anreicherung]** durch, um Ihre Erweiterung zum formatDate-Ausdruck hinzuzufügen.
 
    ![Untermenü-Erweiterung der Personalization-Menüs: Gültigkeitsstartdatum und Gültigkeitsenddatum der Liste.](assets/uc_enrichment_19.png)
 
 1. Konfigurieren Sie Ihren E-Mail-Inhalt nach Bedarf.
 
-   ![Versenden Sie E-Mail an HTML-Inhalte mit formatDate-Ausdrücken mithilfe der targetData-Felder für die Gültigkeitsdaten.](assets/uc_enrichment_17.png)
+   ![Senden Sie E-Mails an HTML-Inhalte mit formatDate-Ausdrücken, indem Sie targetData-Felder für die Gültigkeitsdaten verwenden.](assets/uc_enrichment_17.png)
 
 1. Sehen Sie sich Ihre E-Mail in der Vorschau an, um zu überprüfen, ob die benutzerdefinierten Datumsfelder korrekt konfiguriert wurden.
 
-   ![Registerkarte E-Mail-Vorschau mit ausgefüllter Geburtstagsnachricht mit den Gültigkeitsdaten 12/20 bis 01/03.](assets/uc_enrichment_20.png)
+   ![Registerkarte „E-Mail-Vorschau“, auf der die Geburtstagsnachricht mit den ausgefüllten Gültigkeitsdaten 12/20 bis 01/03 angezeigt wird.](assets/uc_enrichment_20.png)
 
 Ihre E-Mail ist jetzt bereit. Sie können mit dem Ausführen Ihrer Testsendungen beginnen und den Versand Ihrer Geburtstags-E-Mails bestätigen.

@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '120'
-ht-degree: 100%
+source-wordcount: '154'
+ht-degree: 77%
 ---
 # A/B-Tests: Definieren des endgültigen Versands {#step-6--defining-the-final-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die JavaScript-Code-Aktivität mit der verbleibenden Versandaktivität verbinden und den Workflow damit abschließen, damit Sie den vorbereiteten Versand validieren und den Versand starten können.
+
+>[!ENDSHADEBOX]
 
 Nachdem das Script zur Ermittlung des Gewinners des A/B-Tests erstellt wurde, können Sie die Parameter des endgültigen Versands definieren.
 

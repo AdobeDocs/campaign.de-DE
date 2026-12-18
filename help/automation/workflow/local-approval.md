@@ -28,16 +28,22 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '879'
-ht-degree: 80%
+source-wordcount: '918'
+ht-degree: 76%
 ---
 # Lokale Validierung{#local-approval}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die lokale Validierungsaktivität für Zielgruppenvalidierungsbenachrichtigungen und Versandreaktionen-Berichte konfigurieren und einen Workflow-Versand validieren, sodass Sie vor dem Versand einen Validierungsprozess für Empfänger einrichten können.
+
+>[!ENDSHADEBOX]
+
 Im Rahmen eines Zielgruppen-Workflows ermöglicht die Aktivität **[!UICONTROL Lokale Validierung]** die Formalisierung eines Validierungsprozesses, der die Überprüfung der ausgewählten Empfänger vor Absendung der Kampagne sicherstellt.
 
-![Lokale Validierungsaktivität mit Zielgruppenvalidierungs-Benachrichtigungsaktion, Validierungsverwaltung und Option „Komplement generieren“.](assets/local_validation_0.png)
+![Lokale Validierungsaktivität mit Zielgruppenvalidierungsbenachrichtigungsaktion, Validierungsverwaltung und Option „Komplement generieren“.](assets/local_validation_0.png)
 
 >[!CAUTION]
 >
@@ -90,11 +96,11 @@ In diesem Fall sind folgende Felder zu konfigurieren:
 
 In diesem Fall wird die **[!UICONTROL Lokale Validierung]** im Anschluss an die Versandaktion platziert:
 
-![Workflow mit der Aktivität Warten und lokale Validierung 2 , die nach der Versandaktivität platziert wird.](assets/local_validation_4.png)
+![Workflow mit einer Aktivität vom Typ „Warten“ und „Lokale Validierung 2“, die nach der Versandaktivität platziert wird.](assets/local_validation_4.png)
 
 Folgende Angaben sind erforderlich:
 
-![Lokale Validierung auf Versandfeedback-Bericht eingestellt, mit der in der Versandoption Transition angegebenen Option und der Vorlage.](assets/local_validation_workflow_4.png)
+![Die lokale Validierung ist auf den Versand-Feedback-Bericht eingestellt, wobei in der Versandoption „Transition“ und in der Vorlage der Wert angegeben ist.](assets/local_validation_workflow_4.png)
 
 * Wählen Sie die Option **[!UICONTROL In der Transition angegeben]** aus, wenn der Versand in einer vorangehenden Aktivität eingegeben wurde. Wählen Sie **[!UICONTROL Explizit]** aus, um den Versand in der lokalen Validierungsaktivität anzugeben.
 * Wählen Sie die Versandvorlage und den Betreff der Benachrichtigungs-E-Mail aus. Es gibt eine Standardvorlage: **[!UICONTROL Benachrichtigung bezüglich lokaler Validierungen]**.
@@ -111,7 +117,7 @@ Der Benutzerin bzw. dem Benutzer bieten sich zwei verschiedene Möglichkeiten, u
 
   Um den Versand zu genehmigen, klicken Sie auf den entsprechenden Link und melden sich bei der Adobe Campaign-Client-Konsole an.
 
-  ![E-Mail mit der Frage, ob die 574 Empfängerinnen und Empfänger genehmigt werden sollen, mit einem Link Hier klicken, um zu antworten.](assets/new-workflow-valid-webaccess.png)
+  ![E-Mail mit der Bitte, die 574 Empfänger zu genehmigen, mit einer Aufforderung zum Klicken hier, um zu antworten](assets/new-workflow-valid-webaccess.png).
 
   Kreuzen Sie die gewünschte Antwort an und klicken Sie auf **[!UICONTROL Unterbreiten]**.
 
@@ -121,7 +127,7 @@ Der Benutzerin bzw. dem Benutzer bieten sich zwei verschiedene Möglichkeiten, u
 
   Im Navigationsbaum enthält der Knoten **[!UICONTROL Administration > Betreibung > Automatisch erstellte Objekte > Ausstehende Validierungen]** die Liste der aktuell von der verbundenen validierenden Person zu prüfenden Aufgaben. Die Liste sollte eine Zeile anzeigen. Doppelklicken Sie auf diese Zeile, um zu reagieren. Das folgende Fenster wird angezeigt:
 
-![Knoten „Ausstehende Genehmigungen“ in der Client-Konsole und im Fenster „Aufgabengenehmigung“ mit aktiviertem Ja und der Schaltfläche „Genehmigen“.](assets/new-workflow-7.png)
+![Knoten „Ausstehende Genehmigungen“ in der Client-Konsole und im Fenster „Aufgabengenehmigung“ mit ausgewähltem Ja und der Schaltfläche „Genehmigen“.](assets/new-workflow-7.png)
 
 Wählen Sie **Ja** aus und klicken Sie dann auf **[!UICONTROL Validieren]**. Eine Nachricht informiert Sie darüber, dass Ihre Antwort gespeichert wurde.
 

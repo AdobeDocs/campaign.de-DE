@@ -30,14 +30,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '632'
-ht-degree: 93%
+source-wordcount: '666'
+ht-degree: 94%
 ---
 # Import und Export von Zielgruppen{#importing-and-exporting-audiences}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Audiences aus Audience Manager in Adobe Campaign importieren und eine Campaign-Audience mit einem Workflow exportieren, damit Sie Ihre neue Audience nach der Synchronisierung finden und verwenden können.
+
+>[!ENDSHADEBOX]
 
 ## Zielgruppe importieren {#importing-an-audience}
 
@@ -48,7 +52,7 @@ Der Import von Zielgruppen/Segmenten aus Audience Manager in Adobe Campaign erfo
 
    ![](assets/aam_import_audience.png)
 
-1. Klicken Sie dann im sich öffnenden Fenster **[!UICONTROL Freigegebene Zielgruppe auswählen]**, um auf die Liste der von anderen [!DNL Adobe CX Enterprise]-Lösungen freigegebenen Zielgruppen/Segmente zugreifen zu können.
+1. Klicken Sie im sich öffnenden Fenster auf **[!UICONTROL Freigegebene Zielgruppe auswählen]**, um zur Liste der freigegebenen Zielgruppen/Segmente aus den anderen [!DNL Adobe CX Enterprise]-Lösungen zu wechseln.
 1. Wählen Sie eine Zielgruppe aus und bestätigen Sie. Die Informationen zur Zielgruppe werden automatisch ausgefüllt.
 
    Um freigegebene Zielgruppen importieren zu können, sollte Ihnen das Produkt **[!UICONTROL Audience Library]** in der Admin Console zugewiesen worden sein. Außerdem sollten Sie in Audience Manager Administratorrechte besitzen. Weiterführende Informationen dazu finden Sie im [Handbuch zur Admin Console](https://helpx.adobe.com/de/enterprise/managing/user-guide.html).
@@ -99,7 +103,7 @@ Der Export von Zielgruppen aus Adobe Campaign in Audience Manager erfolgt mithil
 
 Die Zielgruppe wird dann exportiert. Die Aktivität „Zielgruppe speichern“ hat zwei ausgehende Transitionen. Die Haupttransition enthält die Empfängerinnen und Empfänger, die erfolgreich exportiert wurden. Die zusätzliche Transition enthält die Empfangenden, die keiner Besucher-ID oder deklarierten ID zugeordnet werden konnten.
 
-Die Synchronisation zwischen Lösungen dauert 24 bis 36 Stunden. Nach diesem Zeitraum können Sie Ihre neue Zielgruppe finden und in anderen [!DNL CX Enterprise]-Lösungen wiederverwenden. Weiterführende Informationen zur Verwendung einer in Adobe Campaign freigegebenen Zielgruppe finden Sie in dieser [Dokumentation](https://experienceleague.adobe.com/de/docs/core-services/interface/services/audiences/create){target="_blank"}.
+Die Synchronisation zwischen Lösungen dauert 24 bis 36 Stunden. Danach ist Ihre neue Zielgruppe verfügbar und kann in anderen [!DNL CX Enterprise]-Lösungen wiederverwendet werden. Weiterführende Informationen zur Verwendung einer in Adobe Campaign freigegebenen Zielgruppe finden Sie in dieser [Dokumentation](https://experienceleague.adobe.com/de/docs/core-services/interface/services/audiences/create){target="_blank"}.
 
 >[!NOTE]
 >

@@ -20,12 +20,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1362'
-ht-degree: 68%
+source-wordcount: '1395'
+ht-degree: 66%
 ---
 # Erstellen und Konfigurieren von Kampagnenvorlagen {#campaign-templates}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Kampagnenvorlage erstellen, Module auswählen und Vorlageneigenschaften eingeben, damit Sie die Funktionen aktivieren können, die Sie in den auf Grundlage dieser Vorlage erstellten Kampagnen benötigen.
+
+>[!ENDSHADEBOX]
 
 Alle Marketing-Kampagnen basieren auf einer Vorlage, in der die Hauptmerkmale und -funktionen gespeichert sind. Campaign verfügt über eine integrierte Vorlage zum Erstellen von Kampagnen. Für diese Vorlage sind alle Funktionen aktiviert: Dokumente, Testadressen, Validierungen, Versandentwürfe usw.
 

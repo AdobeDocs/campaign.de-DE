@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '782'
-ht-degree: 95%
+source-wordcount: '815'
+ht-degree: 91%
 ---
 # Steuern der Nachrichteninhalte{#control-message-content}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Regeln für den Nachrichteninhalt für die Absenderadresse, die Personalisierung, den Abmelde-Link, das Inbox Rendering und SpamAssassin befolgen, damit Sie Ihre E-Mail-Zustellbarkeitsrate verbessern können.
+
+>[!ENDSHADEBOX]
 
 Um sicherzustellen, dass Ihre E-Mails Ihre Empfänger erreichen und um Ihre E-Mail-Zustellrate zu verbessern, müssen sie eine Reihe von Regeln beachten. Andernfalls kann der Inhalt bestimmter Nachrichten als Spam eingestuft werden. Adobe Campaign stellt Ihnen mehrere Tools zur Verfügung, die Ihnen ermöglichen, Ihre Inhalte entsprechend diesen Regeln zu erstellen.
 
@@ -46,13 +52,13 @@ Bestimmte ISPs überprüfen die Gültigkeit der Absenderadresse (**[!UICONTROL V
 
 Sie müssen sicherstellen, dass auf Instanzebene (Menü **[!UICONTROL Tools > Erweitert > Bereitstellungsassistent…]**) oder in den am häufigsten verwendeten Szenarien eine korrekte Adresse angegeben ist.
 
-Weitere Informationen zur Bestimmung der Absenderadresse finden Sie auf dieser [Seite](defining-the-email-content.md#sender).
+Weiterführende Informationen zur Bestimmung der Absenderadresse finden Sie auf dieser [Seite](defining-the-email-content.md#sender).
 
 ## Personalisierung {#personalization}
 
 Um das Nutzererlebnis zu verbessern und Empfängerinnen und Empfänger dazu zu bewegen, Ihre E-Mail zu öffnen, ermöglicht Adobe Campaign Ihnen, Ihre Nachrichten zu personalisieren.
 
-Weitere Informationen zur Verwendung von Personalisierungsfeldern in Adobe Campaign finden Sie unter [Hinzufügen von Personalisierungsfeldern](personalization-fields.md).
+Weitere Informationen zur Verwendung von Personalisierungsfeldern in Adobe Campaign finden Sie unter [Personalisierungsfelder hinzufügen](personalization-fields.md).
 
 ## Ausschluss-Link und -Formular {#opt-out}
 

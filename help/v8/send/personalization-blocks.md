@@ -24,16 +24,22 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '773'
-ht-degree: 80%
+source-wordcount: '802'
+ht-degree: 77%
 ---
 # Verwenden von Gestaltungsbausteinen{#personalization-blocks}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie integrierte Gestaltungsbausteine einfügen und benutzerdefinierte erstellen können, damit Sie Ihren Sendungen dynamische Inhalte mit einem bestimmten Rendering hinzufügen können.
+
+>[!ENDSHADEBOX]
+
 Gestaltungsbausteine sind dynamische Inhalte, die ein spezifisches Rendering enthalten, das Sie in Ihre Sendungen einfügen können. Sie können zum Beispiel ein Logo, eine Grußnachricht oder einen Link zur Mirrorseite hinzufügen.
 
-Um auf personalisierte Inhaltsbausteine zuzugreifen, navigieren Sie zum Knoten **[!UICONTROL Ressourcen > Kampagnen-Management > Gestaltungsbausteine]** des Explorers. Integrierte Gestaltungsbausteine werden unter [Integrierte Gestaltungsbausteine“ &#x200B;](#ootb-personalization-blocks).
+Um auf personalisierte Inhaltsbausteine zuzugreifen, navigieren Sie zum Knoten **[!UICONTROL Ressourcen > Kampagnen-Management > Gestaltungsbausteine]** des Explorers. Integrierte Gestaltungsbausteine werden in [Integrierten Gestaltungsbausteinen](#ootb-personalization-blocks) aufgeführt.
 
 Sie können auch neue Bausteine definieren, um die Personalisierung Ihrer Sendungen zu optimieren. [Weitere Informationen](#create-custom-personalization-blocks).
 
@@ -44,7 +50,7 @@ Gehen Sie folgendermaßen vor, um Gestaltungsbausteine in eine Nachricht einzuf�
 1. Klicken Sie im Inhaltseditor des Versand-Assistenten auf das Personalisierungssymbol und wählen Sie danach das Menü **[!UICONTROL Einfügen]** aus.
 1. Wählen Sie einen Gestaltungsbaustein aus der Liste aus oder klicken Sie auf das Menü **[!UICONTROL Sonstige...]**, um auf die vollständige Liste zuzugreifen.
 
-   ![Untermenü in das Personalisierungsmenü einbeziehen, in dem Bausteine wie „Link zur Mirrorseite“ aufgelistet werden, mit „Sonstige…“ am Ende](assets/perso-content-block.png)
+   ![Untermenü in das Personalisierungsmenü einbeziehen, in dem Bausteine wie Mirrorseiten-Link aufgeführt sind, mit Sonstige… am Ende](assets/perso-content-block.png)
 
 1. Der Gestaltungsbaustein wird dann als Skript eingefügt. Er wird automatisch an das Profil der Empfängerin bzw. des Empfängers angepasst, wenn die Personalisierung generiert wird.
 1. Navigieren Sie zur Registerkarte **[!UICONTROL Vorschau]** und wählen Sie eine Person aus, um den Inhalt dieses Bausteins für eine bestimmte Empfängerin oder einen bestimmten Empfänger anzuzeigen.
@@ -61,12 +67,12 @@ Integrierte Gestaltungsbausteine sind:
 * **[!UICONTROL Logo einfügen]**: Fügt ein Logo ein, das in den Instanzeinstellungen definiert ist.
 * **[!UICONTROL Mirrorseiten-Link]**: Hiermit wird ein Link zur [Mirrorseite](mirror-page.md) eingefügt. Das Standardformat lautet: „Wenn diese Nachricht nicht richtig angezeigt wird, bitte hier klicken“.
 * **[!UICONTROL Mirrorseiten-URL]**: Hiermit wird die URL der Mirrorseite eingefügt, damit Versand-Designerinnen und -Designer den Link prüfen können.
-* **[!UICONTROL Annahme-URL eines Angebots im Einzelmodus]**: Hiermit wird eine URL eingefügt, die es ermöglicht, ein Angebot auf &quot;**[!UICONTROL &quot;]** setzen. (Dieser Baustein ist verfügbar, wenn das Interaction-Modul aktiviert ist)
+* **[!UICONTROL Annahme-URL eines Angebots im Einzelmodus]**: Hiermit wird eine URL eingefügt, die es ermöglicht, ein Angebot auf **[!UICONTROL Angenommen]** zu setzen. (Dieser Baustein ist verfügbar, wenn das Interaction-Modul aktiviert ist)
 * **[!UICONTROL Anmeldebestätigung]**: Hiermit wird ein Link eingefügt, mit dem die Anmeldung bestätigt werden kann.
 * **[!UICONTROL Anmelde-Link]**: Hiermit wird ein Anmelde-Link eingefügt. Dieser Link wird in den Instanzeinstellungen definiert. Der Standardinhalt lautet: „Klicken Sie hier, um sich zu registrieren.“
 * **[!UICONTROL Anmelde-Link (mit Werber)]**: Hiermit wird ein Anmelde-Link eingefügt, über den der Besucher bzw. die Besucherin sowie der Versand identifiziert werden können. Dieser Link wird in den Instanzeinstellungen definiert.
 * **[!UICONTROL Anmeldungsseiten-URL]**: Hiermit wird eine Abonnement-URL eingefügt
-* **[!UICONTROL Stil der Inhalts-E]** Mails und **[!UICONTROL Stil der Benachrichtigungen]**: Hiermit wird Code erstellt, mit dem eine E-Mail mit vordefinierten HTML-Stilen formatiert wird.
+* **[!UICONTROL Stil der Inhalts-E-Mails]** und **[!UICONTROL Stil der Benachrichtigungen]**: Hiermit wird Code erstellt, mit dem eine E-Mail mit vordefinierten HTML-Stilen formatiert wird.
 * **[!UICONTROL Abmelde-Link]**: Fügt einen Link ein, der es ermöglicht, das Abo aller Sendungen zu kündigen (Blockierungsliste). Der standardmäßig verknüpfte Inhalt ist: „Sie erhalten diese Nachricht, da Sie mit ***Name Ihres Unternehmens*** oder einem Tochterunternehmen in Kontakt standen. Um keine Nachrichten mehr von ***Name Ihres Unternehmens*** zu erhalten, klicken Sie hier.“
 
 ## Erstellen von benutzerdefinierten Gestaltungsbausteinen {#create-custom-personalization-blocks}
@@ -91,8 +97,8 @@ Gehen Sie wie folgt vor, um einen Gestaltungsbaustein zu erstellen:
    * Geben Sie den Titel des Bausteins ein. Dieser Titel wird im Einfügefenster des Personalisierungsfelds angezeigt.
    * Wählen Sie einen **Versand**-Inhaltstyp aus.
    * Aktivieren Sie die Option **[!UICONTROL Im Personalisierungsmenü anzeigen]**, um den Baustein über das Einfügen-Symbol der Personalisierungsfelder verfügbar zu machen.
-   * Aktivieren Sie bei Bedarf die Option **[!UICONTROL Der Inhalt des Bausteins ist formatabhängig]**, um zwei verschiedene Bausteine für HTML- und Text-E-Mails zu definieren.
-   * Geben Sie den Inhalt (in HTML, Text, JavaScript usw.) ein und klicken Sie auf **[!UICONTROL Speichern]**.
+   * Aktivieren Sie bei Bedarf die Option **[!UICONTROL Der Inhalt des Gestaltungsbausteins ist formatabhängig]**, um zwei verschiedene Bausteine für HTML- und Text-E-Mails zu definieren.
+   * Geben Sie den Inhalt (in HTML, Text, JavaScript usw.) des Gestaltungsbausteins und klicken Sie auf **[!UICONTROL Speichern]**.
 
 Nach der Speicherung ist der neue Gestaltungsbaustein im Versand-Editor verfügbar.
 

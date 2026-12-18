@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '588'
-ht-degree: 76%
+source-wordcount: '624'
+ht-degree: 72%
 ---
 # Abfrage der Empfängertabelle {#querying-recipient-table}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Ausgabespalten auswählen, die Ergebnisse sortieren, Filterbedingungen kombinieren und das Abfrageergebnis im generischen Abfrage-Editor in der Vorschau anzeigen, damit Sie die Empfänger abrufen können, die mehrere Bedingungen erfüllen.
+
+>[!ENDSHADEBOX]
 
 In diesem Beispiel werden die Namen und E-Mail-Adressen der Empfänger gesucht, deren E-Mail-Domain &quot;web.de&quot; ist und die nicht in Berlin wohnen.
 
@@ -55,7 +59,7 @@ Gehen Sie wie folgt vor:
 1. Klicken Sie auf **[!UICONTROL Tools > Generischer Abfrage-Editor…]** und wählen Sie die Tabele **Empfänger** (**nms:recipient**). Klicken Sie nun auf **[!UICONTROL Weiter]**.
 1. Wählen Sie: **[!UICONTROL Nachname]**, **[!UICONTROL Vorname]**, **[!UICONTROL E-Mail]**, **[!UICONTROL Ort]** und **[!UICONTROL Kundennummer]**. Diese Felder werden zu **[!UICONTROL Ausgabespalten]**. Klicken Sie nun auf **[!UICONTROL Weiter]**.
 
-   ![Daten zum Extrahieren des Schritts mit den Feldern E-Mail, Nachname, Vorname, Stadt und Kontonummer in den Ausgabespalten](assets/query_editor_03.png)
+   ![Daten, um den Schritt mit den Feldern E-Mail, Nachname, Vorname, Stadt und Kontonummer in den Ausgabespalten zu extrahieren](assets/query_editor_03.png)
 
 1. Sortieren Sie die Spalten, um sie in der richtigen Reihenfolge anzuzeigen. Hier möchten wir die Kundennummer in absteigender und die Namen in alphabetischer Reihenfolge sortieren. Klicken Sie nun auf **[!UICONTROL Weiter]**.
 
@@ -66,7 +70,7 @@ Gehen Sie wie folgt vor:
 
    Definieren Sie die folgende Filterbedingung: Empfangende, deren E-Mail-Domain gleich „orange.co.uk“ ist. Wählen Sie also **E-Mail-Domain (@domain)** in der Spalte **[!UICONTROL Ausdruck]**, **gleich** in der Spalte **[!UICONTROL Operator]** und geben Sie „orange.co.uk“ in der Spalte **[!UICONTROL Wert]** ein.
 
-   ![Target-Element-Schritt mit dem E-Mail-Domain-Filter (@domain) gleich orange.co.uk und der Abfragezusammenfassung](assets/query_editor_05.png)
+   ![Schritt des Target-Elements mit der E-Mail-Domain (@domain) des Filters orange.co.uk und der Abfragezusammenfassung](assets/query_editor_05.png)
 
 1. Bei Bedarf können Sie auf die Schaltfläche **[!UICONTROL Werteverteilung]** klicken, um eine Verteilung basierend auf der E-Mail-Domain interessierter Personen anzuzeigen. Für jede E-Mail-Domain in der Datenbank ist ein Prozentsatz verfügbar. Andere Domains als „orange.co.uk“ werden angezeigt, bis der Filter angewendet wird.
 
@@ -74,19 +78,19 @@ Gehen Sie wie folgt vor:
 
 1. Klicken Sie nun auf **[!UICONTROL Vorschau]**, um die Ergebnisse der Abfrage zum bisherigen Zeitpunkt anzusehen. Es werden nur Empfänger angezeigt, deren E-Mail-Domain &quot;web.de&quot; ist.
 
-   ![Registerkarte „Target-Element - Vorschau“, auf der nur Empfänger mit einer orange.co.uk-E-Mail-Adresse aufgelistet sind](assets/query_editor_nveau_17.png)
+   ![Registerkarte für die Vorschau des Zielelements, auf der nur Empfänger mit einer orange.co.uk-E-Mail-Adresse aufgelistet sind](assets/query_editor_nveau_17.png)
 
 1. Ändern Sie die Abfrage, um nur die Empfänger anzuzeigen, die nicht in Berlin wohnen.
 
    Wählen Sie **[!UICONTROL Ort (location/@city)]** in der Spalte **[!UICONTROL Ausdruck]**, den Operator **[!UICONTROL ungleich]** und geben Sie **[!UICONTROL Berlin]** in der Spalte **[!UICONTROL Wert]** ein.
 
-   ![Target-Element-Schritt mit der Bedingung Stadt (Standort/@city) ungleich London zum Filter hinzugefügt](assets/query_editor_08.png)
+   ![Schritt des Zielelements mit der Bedingung „Stadt (Standort/@city) ungleich „London“ zum Filter hinzugefügt](assets/query_editor_08.png)
 
 1. Dadurch gelangen Sie zum Fenster **[!UICONTROL Datenformatierung]**. Überprüfen Sie die Spaltenreihenfolge. Verschieben Sie die Spalte „Ort“ nach oben unter die Spalte „Kundennummer“.
 
    Entfernen Sie das Kreuz aus der &quot;Vorname&quot;-Checkbox, um dieses Feld im Ergebnis nicht anzuzeigen.
 
-   ![Datenformatierungsschritt, bei dem die Spaltenreihenfolge und die Spalte Vorname deaktiviert sind](assets/query_editor_nveau_15.png)
+   ![Datenformatierungsschritt mit deaktivierter Spaltenreihenfolge und Vornamenspalte](assets/query_editor_nveau_15.png)
 
 1. Klicken Sie im Fenster **[!UICONTROL Datenvorschau]** auf **[!UICONTROL Datenvorschau starten]**. Diese Funktion berechnet das Ergebnis der Abfrage.
 
@@ -94,7 +98,7 @@ Gehen Sie wie folgt vor:
 
    Das Ergebnis zeigt alle Empfangenden mit der E-Mail-Domain „orange.co.uk“, die nicht in London leben. Die Spalte „Vorname“ wird nicht angezeigt, da sie im vorherigen Schritt deaktiviert wurde. Die Kundennummern werden in absteigender Reihenfolge sortiert.
 
-   ![Datenvorschau mit der Registerkarte Spaltenergebnisse , auf der Kontonummer, Ort, E-Mail-Adresse und Nachname des Abfrageergebnisses angezeigt werden](assets/query_editor_nveau_12.png)
+   ![Datenvorschau mit der Registerkarte „Spaltenergebnisse“, auf der Kontonummer, Ort, E-Mail und Nachname des Abfrageergebnisses angezeigt werden](assets/query_editor_nveau_12.png)
 
    Im Tab **[!UICONTROL XML-Ergebnis]** können Sie das Ergebnis im XML-Format einsehen.
 
@@ -102,4 +106,4 @@ Gehen Sie wie folgt vor:
 
    Auf der Registerkarte **[!UICONTROL Erzeugte SQL-Abfragen]** wird das Abfrageergebnis im SQL-Format angezeigt.
 
-   ![Datenvorschau mit der Registerkarte Erzeugte SQL-Abfragen, auf der die SELECT-Anweisung der Abfrage angezeigt wird](assets/query_editor_nveau_14.png)
+   ![Datenvorschau mit der Registerkarte „Erzeugte SQL-Abfragen“, auf der die SELECT-Anweisung der Abfrage angezeigt wird](assets/query_editor_nveau_14.png)

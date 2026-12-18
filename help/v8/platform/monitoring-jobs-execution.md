@@ -32,14 +32,18 @@ subfeature_v2:
     internal-label: Access management
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '192'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 82%
 ---
 # Überwachen der Ausführung von Aufträgen {#monitoring-job-execution}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Protokollmeldungen und zurückgewiesenen Datensätze eines Auftrags lesen und dessen Status überprüfen können, damit Sie die Ausführung Ihrer Import- und Exportaufträge direkt über die Liste der Import-/Exportaufträge verfolgen können.
+
+>[!ENDSHADEBOX]
 
 Sie können die Ausführung von Import- und Exportaufträgen direkt über die Liste der Import-/Exportaufträge verfolgen.
 

@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 1526048d-9f02-4853-948f-8fb618670dbd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/A1EyDmVc2Y7okJFeFT7lsckZm8-IFDD-XFIqpb-Q7v8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '809'
-ht-degree: 86%
+source-wordcount: '840'
+ht-degree: 83%
 ---
 # Versandanalyse {#analyze-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Versandanalyse starten, ihre Ergebnisse lesen und die Analyseeinstellungen und Validierungsmodi konfigurieren, damit Sie die Analyse ohne Risiko starten oder abbrechen können.
+
+>[!ENDSHADEBOX]
 
 Die Analyse ist der Versandvorbereitungsschritt. Sie kann gestartet werden, sobald Ihre Zielgruppe definiert wurde und der Nachrichteninhalt bereit ist und getestet wurde. Bei der Versandanalyse wird die Zielpopulation berechnet und der Versandinhalt vorbereitet. Sobald sie abgeschlossen ist, ist der Versand startbereit.
 
@@ -41,7 +48,7 @@ Stellen Sie zur Vorbereitung des Versands sicher, dass der Versandinhalt und die
 1. Klicken Sie im Versandfenster auf die Schaltfläche **[!UICONTROL Senden]**.
 1. Wählen Sie **[!UICONTROL Sendungen schnellstmöglich abschicken]** aus, um die Zielgruppe-Berechnung und Inhaltsvorbereitung für einen sofortigen Versand durchzuführen. Sie können den Versand auch auf einen späteren Zeitpunkt verschieben oder eine Schätzung der Population abrufen, ohne den Inhalt vorzubereiten.
 
-   ![Senden an die Hauptzielgruppe des Versands, Auswahl von „Versand so bald wie möglich“ und Schaltfläche „Analysieren“](assets/delivery-analysis-start.png)
+   ![Senden an die Hauptzielgruppe des Versands, wobei „Versand so bald wie möglich“ ausgewählt ist, plus Schaltfläche „Analysieren“](assets/delivery-analysis-start.png)
 
 1. Klicken Sie auf **[!UICONTROL Analysieren]**, um die Analyse manuell zu starten. Die Fortschrittsleiste zeigt den Fortschritt der Analyse an.
 
@@ -72,7 +79,7 @@ Stellen Sie zur Vorbereitung des Versands sicher, dass der Versandinhalt und die
    * Ein gelbes Symbol steht für einen nicht kritischen Verarbeitungsfehler.
    * Ein rotes Symbol steht für einen kritischen Fehler, der die Durchführung des Versands verhindert.
 
-   ![Analyseergebnisse: Vorbereitung abgeschlossen, 22 zu sendende Nachrichten, Protokoll mit Warnung und die Schaltfläche Versand bestätigen](assets/delivery-analysis-results.png){width="800"}
+   ![Analyseergebnisse: Vorbereitung abgeschlossen, 22 zu sendende Nachrichten, Protokoll mit Warnung und Schaltfläche „Versand bestätigen“](assets/delivery-analysis-results.png){width="800"}
 
 1. Klicken Sie auf **[!UICONTROL Schließen]**, um Fehler (falls vorhanden) zu korrigieren. Nachdem Sie die Änderungen vorgenommen haben, starten Sie die Analyse neu, indem Sie auf **[!UICONTROL Analysieren]** klicken.
 
@@ -88,7 +95,7 @@ Stellen Sie zur Vorbereitung des Versands sicher, dass der Versandinhalt und die
 
 Navigieren Sie zur Registerkarte **[!UICONTROL Analyse]** in den Versandeigenschaften, um die Einstellungen für die Nachrichtenvorbereitung während der Analysephase zu definieren.
 
-![Registerkarte „Analyse“ der Versandeigenschaften mit Beschriftungs- und Code-Optionen, Validierungsmodus auf „Manuell“ und FFDA-Einstellungen](assets/delivery-properties-analysis-tab.png){width="800"}
+![Registerkarte „Analyse“ der Versandeigenschaften mit Titel- und Code-Optionen, dem auf „Manuell“ gesetzten Validierungsmodus und den FFDA-Einstellungen](assets/delivery-properties-analysis-tab.png){width="800"}
 
 Folgende Optionen stehen zur Verfügung:
 
@@ -108,4 +115,4 @@ Folgende Optionen stehen zur Verfügung:
 
 * **[!UICONTROL Auftrag in einem separaten Prozess starten]**: Mit dieser Option können Sie die Versandanalyse in einem separaten Prozess durchführen. Standardmäßig verwendet die Analysefunktion den Prozess des Adobe Campaign-Anwendungs-Servers (nlserver web). Durch Ankreuzen dieser Option stellen Sie sicher, dass die Analyse selbst im Falle eines Problems mit dem Anwendungs-Server vollständig durchgeführt wird.
 * **[!UICONTROL Zielbestimmungs- und Personalisierungsabfragen im Protokoll speichern]**: Mit dieser Option werden in der Analysephase die SQL-Abfrage-Logs in das Versandprotokoll geschrieben.
-* **[!UICONTROL Personalisierungsscripts beim Versand ignorieren]**: Mit dieser Option werden im HTML-Inhalt enthaltene JavaScript-Anweisungen nicht interpretiert. Sie werden so, wie sie sind, in den bereitgestellten Inhalten angezeigt. Diese Anweisungen werden mit dem Tag `<%=` eingeführt.
+* **[!UICONTROL Personalisierungsscripts beim Versand ignorieren]**: Mit dieser Option können Sie die im HTML-Inhalt enthaltene Interpretation von JavaScript-Anweisungen umgehen. Sie werden so, wie sie sind, in den bereitgestellten Inhalten angezeigt. Diese Anweisungen werden mit dem Tag `<%=` eingeführt.

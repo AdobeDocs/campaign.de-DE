@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '207'
-ht-degree: 93%
+source-wordcount: '242'
+ht-degree: 79%
 ---
 # Warten{#wait}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Verzögerung der Warteaktivität von einigen Sekunden auf mehrere Monate festlegen und die Dauer in der Einheit Ihrer Wahl eingeben können, ohne die Ausführung anderer Aufgaben zu blockieren.
+
+>[!ENDSHADEBOX]
 
 Eine **Warten**-Aktivität aktiviert ihre Transition nach einer Zeitverzögerung von einigen Sekunden bis zu mehreren Monaten. Diese Aktivität blockiert nicht die Ausführung weiterer Aufgaben. Der Workflow kann Aufgaben parallel zur wartenden Aufgabe ausführen.
 

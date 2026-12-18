@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '515'
-ht-degree: 82%
+source-wordcount: '558'
+ht-degree: 76%
 ---
 # Verlinken auf die Mirrorseite {#mirror-page}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie der Mirrorseite einen Link hinzufügen, seine Erstellung verwalten und ihn auf einen Empfänger überprüfen können, damit Benutzer Ihre E-Mail online einsehen können, wenn in ihrem Posteingang Rendering-Probleme oder beschädigte Bilder auftreten.
+
+>[!ENDSHADEBOX]
 
 ## Über die Mirrorseite {#about-mirror-page}
 
@@ -51,7 +57,7 @@ Es empfiehlt sich, einen Link zur Mirrorseite einzufügen. Dieser Link kann beis
 
 In Adobe Campaign können Sie einen Link zur Mirrorseite in den E-Mail-Inhalt einfügen, indem Sie den dedizierten **Gestaltungsbaustein** verwenden. Der integrierte Gestaltungsbaustein **Link zur Mirrorseite** fügt den folgenden Code in Ihren E-Mail-Inhalt ein: `<%@ include view='MirrorPage' %>`.
 
-![Personalisierungsmenü des E-Mail-Editors mit der Option Einfügen und dann Link zur Mirrorseite ausgewählt](assets/mirror-page-insert.png){width="800"}
+![Personalisierungsmenü des E-Mail-Editors mit der Option „Einschließen“ und dann „Link zur Mirrorseite“ ausgewählt](assets/mirror-page-insert.png){width="800"}
 
 
 Weitere Informationen zum Einfügen von Gestaltungsinhaltsbausteinen finden Sie unter [Gestaltungsbausteine](personalization-blocks.md).
@@ -65,13 +71,13 @@ Sie können den Erzeugungsmodus der E-Mail-Mirrorseite steuern. Optionen sind in
 1. Navigieren Sie zur Registerkarte **[!UICONTROL Gültigkeit]** in den E-Mail-Eigenschaften.
 1. Überprüfen Sie im Abschnitt **Verwaltung der Mirrorseite** die Dropdown-Liste **[!UICONTROL Modus]**.
 
-![Registerkarte „Gültigkeit“ mit der Dropdown-Liste „Verwaltungsmodus der Mirrorseite“ mit vier Generierungsoptionen](assets/mirror-page-generation.png){width="800"}
+![Registerkarte „Gültigkeit“ mit der Dropdown-Liste „Mirrorseitenverwaltungsmodus“, in der vier Generierungsoptionen aufgelistet sind](assets/mirror-page-generation.png){width="800"}
 
 Zusätzlich zum Standardmodus stehen die folgenden Optionen zur Verfügung:
 
 * **[!UICONTROL Mirrorseitenerzeugung forcieren]**: Verwenden Sie diesen Modus, um die Mirrorseite selbst dann zu erzeugen, wenn im Versand kein Link zur Mirrorseite eingefügt wurde.
 * **[!UICONTROL Keine Mirrorseite erzeugen]**: Verwenden Sie diesen Modus, um das Erzeugen einer Mirrorseite zu vermeiden, selbst wenn der Link im Versand vorhanden ist.
-* **[!UICONTROL Von der Nachrichtenkennung aus zugängliche Mirrorseite erzeugen]**: Wenn der Mirrorseiten-Link nicht im E-Mail-Inhalt vorhanden ist, verwenden Sie diese Option, um den Zugriff auf den Inhalt der Mirrorseite im Versandlog-Fenster zu ermöglichen (siehe unten).
+* **[!UICONTROL Von der Nachrichtenkennung aus zugängliche Mirrorseite erzeugen]**: Wenn der Mirrorseiten-Link im E-Mail-Inhalt nicht vorhanden ist, verwenden Sie diese Option, um den Zugriff auf den Inhalt der Mirrorseite im Versandlog-Fenster zu ermöglichen (siehe unten).
 
 ## Überprüfen der Mirrorseite für eine Empfängerin oder einen Empfänger {#mirror-page-access}
 

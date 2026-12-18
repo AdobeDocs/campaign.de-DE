@@ -19,12 +19,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 78%
+source-wordcount: '365'
+ht-degree: 69%
 ---
 # SpamAssassin{#spamassassin}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Empfänger auf der Registerkarte „Vorschau“ auswählen und den Abschnitt Punkte / Regel / Beschreibung lesen können, damit Sie E-Mails bewerten und feststellen können, ob eine Nachricht möglicherweise als Spam eingestuft wird.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign kann für die Verwendung mit [SpamAssassin](https://spamassassin.apache.org){target="_blank"} konfiguriert werden, einem Drittanbieterdienst zum Filtern von E-Mail-Spam. Damit können Sie bei E-Mails bewerten, ob für eine Nachricht das Risiko besteht, dass sie von Anti-Spam-Tools der Empfangenden als Spam eingestuft wird.
 
@@ -46,13 +52,13 @@ SpamAssassin nutzt eine Vielzahl von Spam-Erkennungs-Methoden, darunter:
 
 Nachdem Sie Ihren E-Mail-Versand erstellt und seinen Inhalt definiert haben, folgen Sie den unten stehenden Schritten, um die Risiken auszuwerten.
 
-Weiterführende Informationen zum Erstellen und Entwerfen eines Versands finden Sie auf dieser [Seite](defining-the-email-content.md).
+Weiterführende Informationen zur Erstellung und Erstellung von Sendungen finden Sie auf dieser [Seite](defining-the-email-content.md).
 
 
 1. Gehen Sie zum Tab **[!UICONTROL Vorschau]**.
 1. Wählen Sie einen Empfänger aus, um Ihren Versand in der Vorschau zu betrachten.
 
-   ![Registerkarte Versandvorschau mit geöffneter Empfängerliste zur Auswahl eines Empfängers für die Anti-Spam-Prüfung](assets/s_tn_del_preview_spamassassin_recipient.png)
+   ![Registerkarte „Versandvorschau“ mit geöffneter Empfängerliste zur Auswahl eines Empfängers für die Anti-Spam-Prüfung](assets/s_tn_del_preview_spamassassin_recipient.png)
 
    >[!NOTE]
    >
@@ -60,13 +66,13 @@ Weiterführende Informationen zum Erstellen und Entwerfen eines Versands finden 
 
 1. Eine Warnmeldung gibt Auskunft über das Ergebnis des Tests. Wenn ein hohes Risiko erkannt wird, wird die folgende Warnmeldung angezeigt:
 
-   ![Warnung auf der Registerkarte „Vorschau“: Die Anti-Spam-Überprüfung hat mit dem Link Mehr ein hohes Risiko für diese E-Mail erkannt](assets/s_tn_del_preview_spamassassin_ko.png)
+   ![Warnung zur Registerkarte „Vorschau“: Die Anti-Spam-Überprüfung hat mit dem Link Mehr ein hohes Risiko für diese E-Mail erkannt](assets/s_tn_del_preview_spamassassin_ko.png)
 
 1. Wählen Sie den Link **[!UICONTROL Details...]** neben dem Warnhinweis aus.
 1. Wählen Sie den Tab **[!UICONTROL Anti-Spam-Prüfung]** aus.
 1. Gehen Sie zum Bereich **[!UICONTROL Punktzahl/Regel/Beschreibung]**, um sich die Gründe für das Risiko anzusehen.
 
-   ![Registerkarte „Anti-Spam-Überprüfung“ mit Spam-Punktzahl, maximal zulässiger Punktzahl und der Liste Punkte / Regel / Beschreibung](assets/s_tn_del_msg_spamassassin_ko.png)
+   ![Registerkarte für die Anti-Spam-Überprüfung mit Spam-Punktzahl, maximaler zulässiger Punktzahl und der Liste Punkte / Regel / Beschreibung](assets/s_tn_del_msg_spamassassin_ko.png)
 
 >[!NOTE]
 >

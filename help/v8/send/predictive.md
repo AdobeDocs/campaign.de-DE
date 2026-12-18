@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Customer journeys
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '817'
-ht-degree: 88%
+source-wordcount: '858'
+ht-degree: 84%
 ---
 # Sendezeitoptimierung und prädiktive Interaktionsbewertung{#optimize-message-delivery}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, was die prädiktiven Sendezeitoptimierungs- und prädiktiven Interaktionsbewertungsmodelle Managed Cloud Services-Kunden bieten, damit Sie optimale Sendezeiten und die Wahrscheinlichkeit vorhersagen können, dass ein Empfänger mit einer Nachricht interagiert oder sich abmeldet.
+
+>[!ENDSHADEBOX]
 
 Mit der auf KI und maschinellem Lernen basierenden Sendezeitoptimierung und der prädiktiven Interaktionsbewertung von Adobe Campaign können Öffnungsraten, optimale Sendezeiten und wahrscheinliche Abwanderung auf der Grundlage historischer Interaktionsmetriken analysiert und vorhergesagt werden.
 
@@ -81,7 +87,7 @@ Ausgabedetails:
 
 Die prädiktive Sendezeitoptimierung wird auf Profilebene gespeichert:
 
-![Schemastruktur der Empfänger mit den Feldern für die prädiktive Sendezeitoptimierung für optimale Klickzeit und Öffnen](assets/sto-schema.png)
+Schemastruktur ![Empfänger mit den Feldern für die prädiktive Sendezeitoptimierung für optimale Klickzeit und Öffnen](assets/sto-schema.png)
 
 
 >[!NOTE]

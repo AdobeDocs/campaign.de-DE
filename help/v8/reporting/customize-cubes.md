@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1873'
-ht-degree: 74%
+source-wordcount: '1907'
+ht-degree: 72%
 ---
 # Anpassen von Cubes{#cube-custom}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Werte mit der Datenklassierung gruppieren, Aggregate verwenden und Kennzahlen in Ihren Cubes definieren und anpassen können, damit Sie die Datenanzeige vereinfachen und große Datenmengen bearbeiten können.
+
+>[!ENDSHADEBOX]
 
 ## Daten klassieren {#data-binning}
 
@@ -40,15 +46,15 @@ Nutzen Sie die Datenklassierung, um die Anzeige der Daten zu vereinfachen, indem
 
 Insgesamt sind drei Klassierungstypen möglich:
 
-1. Verwenden manuell definierter Wertebereiche. Beispielsweise Alter, durchschnittlicher Warenkorb, Anzahl der geöffneten Sendungen usw. Weiterführende Informationen hierzu finden Sie unter [Klassen definieren](#defining-each-bin).
-1. Dynamisch, abhängig von den Werten einer [Auflistung](../config/enumerations.md): Nur die in der Auflistung enthaltenen Werte anzeigen, alle anderen Werte werden in „Sonstige“ gruppiert. Weitere Informationen hierzu finden Sie unter [Klassen dynamisch verwalten](#dynamically-managing-bins).
+1. Verwenden manuell definierter Wertebereiche. Beispielsweise Alter, durchschnittlicher Warenkorb, Anzahl der geöffneten Sendungen usw. Weitere Informationen hierzu finden Sie unter [Klassen definieren](#defining-each-bin).
+1. Abhängig von den Werten einer [Auflistung](../config/enumerations.md): zeigen Sie nur die in der Auflistung enthaltenen Werte an, alle anderen Werte werden in „Sonstige“ gruppiert. Weitere Informationen hierzu finden Sie unter [Klassen dynamisch verwalten](#dynamically-managing-bins).
 1. Verwenden von Wertebereichen, wobei alle anderen gruppiert werden. Beispielsweise 18- bis 25-Jährige, 26- bis 59-Jährige und andere. Weitere Informationen hierzu finden Sie unter [Wertebereiche anzeigen](#creating-value-ranges).
 
 Um die Klassierung zu aktivieren, kreuzen Sie die entsprechende Option bei der Erstellung der Dimension an.
 
 ![Dialogfeld für die Dimension-Erstellung mit aktivierter Option „Klassierung aktivieren“ unter „Klassierung konfigurieren“.](assets/cube-class.png)
 
-Sie können Klassen entweder manuell erstellen oder sie mit einer vorhandenen [Auflistung“ &#x200B;](../config/enumerations.md).
+Sie können Klassen entweder manuell erstellen oder sie mit einer vorhandenen [Auflistung](../config/enumerations.md) verknüpfen.
 
 Adobe Campaign bietet zudem einen Assistenten, um die Klassen automatisch zu erzeugen: Die Werte können in n Klassen verteilt oder nach den am häufigsten in der Datenbank vertretenen Werten gruppiert werden.
 
@@ -60,7 +66,7 @@ Um jede Klasse einzeln zu erstellen, aktivieren Sie die Option **[!UICONTROL Kla
 
 Klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]**, um eine neue Klasse zu erstellen, und listen Sie die in der Klasse zusammenzufassenden Werte auf.
 
-![Das Dialogfeld „Neuer Container“ mit einer Liste von Werten (Französisch und Italienisch) und die Schaltfläche Hinzufügen , um weitere Werte aufzulisten.](assets/cube-add-new-bin.png)
+![Dialogfeld „Neuer Container“ mit einer Liste von Werten (Französisch und Italienisch) und der Schaltfläche „Hinzufügen“, um weitere Werte aufzulisten.](assets/cube-add-new-bin.png)
 
 Im unten stehenden Beispiel werden Sprachen in drei Gruppen verteilt: Englisch-Deutsch-Niederländisch, Französisch-Italienisch-Spanisch und Sonstige.
 
@@ -83,7 +89,7 @@ Gehen Sie wie folgt vor, um diesen Klassierungstyp zu erstellen:
 
    Bei Aktualisierung der Aufzählungswerte werden die Klassen automatisch angepasst, ohne benutzerseitige Intervention.
 
-   Weitere Informationen zu Auflistungen finden Sie unter [Verwalten von Auflistungen](../config/enumerations.md).
+   Weitere Informationen zu Auflistungen finden Sie unter [Auflistungen verwalten](../config/enumerations.md).
 
 ### Erstellen von Wertebereichen {#create-value-ranges}
 
@@ -119,7 +125,7 @@ Auf diese Weise bietet Adobe Campaign eine Aufzählung von Domains, mithilfe der
 
 Es wird anhand der folgenden Vorlage erstellt:
 
-![Domains-Auflistung auf Reserviert bei Klassierung eingestellt, mit ihren Werten (AOL, Free, Gmail, Microsoft, Yahoo) und Domain-Aliassen.](assets/nmx_enum_domain.png)
+![Die Auflistung der Domains ist in der Klassierung auf Reserviert festgelegt, einschließlich der Werte (AOL, Free, Gmail, Microsoft, Yahoo) und Domain-Aliase.](assets/nmx_enum_domain.png)
 
 Um einen diese Auflistung verwendenden Bericht zu erstellen, müssen Sie zunächst einen die Dimension **[!UICONTROL E-Mail-Domain]** verwendenden Cube erstellen. Wählen Sie die Option **[!UICONTROL Klassierung aktivieren]** und dann **[!UICONTROL Klassen aus einer Aufzählung ableiten (dynamisch)]**. Wählen Sie anschließend die oben dargestellte Aufzählung **Domains (domain)** aus. Alle Werte, für die kein Alias definiert worden ist, werden unter dem Titel **Sonstige** gruppiert.
 
@@ -127,13 +133,13 @@ Erstellen Sie anschließend einen auf diesem Cube basierenden Bericht, um die We
 
 Dabei genügt es, die Aufzählung abzuändern, um den entsprechenden Bericht zu aktualisieren. Erstellen Sie beispielsweise den Wert **Adobe** und fügen Sie auf Aufzählungsniveau den Alias **adobe.com** hinzu: Der Bericht wird automatisch mit dem Wert „Adobe“ aktualisiert.
 
-![Hinzufügen des Alias neolane.com zur Auflistung Domains, wodurch dem Bericht eine Zeile „Neolane“ hinzugefügt wird.](assets/nmx_add_alias.png)
+![Alias neolane.com wird zur Auflistung der Domains hinzugefügt, wodurch dem Bericht eine Zeile „Neolane“ hinzugefügt wird.](assets/nmx_add_alias.png)
 
 Die Auflistung **[!UICONTROL Domains]** wird zur Erstellung nativer Berichte verwendet, in denen die Domain-Liste angezeigt wird. Um den Inhalt dieser Berichte anzupassen, können Sie diese Liste bearbeiten.
 
 Sie können weitere, der Klassierung vorbehaltene Aufzählungen erstellen und diese in anderen Cubes verwenden: Alle Alias-Werte werden in den im ersten Tab der Aufzählung definierten Klassen gruppiert.
 
-Weitere Informationen zu Auflistungen finden Sie unter [Einstellungen der Campaign-Benutzeroberfläche](../../v8/config/ui-settings.md).
+Weitere Informationen zu Auflistungen finden Sie in den [Einstellungen der Campaign-Benutzeroberfläche](../../v8/config/ui-settings.md).
 
 ## Aggregate in Cubes {#calculate-and-use-aggregates}
 
@@ -143,7 +149,7 @@ Aggregate sind bei der Bearbeitung großer Datenmengen nützlich. Sie werden aut
 
 Aggregate werden im entsprechenden Tab des Cubes definiert.
 
-![Registerkarte „Aggregate“ eines Cubes im Explorer, auf der die Cube-Aggregate mit der Schaltfläche Hinzufügen aufgelistet sind.](assets/cube-agregate.png)
+![Registerkarte „Aggregate“ eines Cubes im Explorer, auf der die Cube-Aggregate mit der Schaltfläche „Hinzufügen“ aufgelistet sind.](assets/cube-agregate.png)
 
 >[!NOTE]
 >
@@ -156,7 +162,7 @@ Gehen Sie wie folgt vor, um ein neues Aggregat zu erstellen:
 1. Wählen Sie eine Dimension und eine Ebene aus. Wiederholen Sie diesen Vorgang für alle zu berechnenden Dimensionen und Ebenen.
 1. Gehen Sie in den Tab **[!UICONTROL Workflow]**, um den Aggregations-Workflow zu erstellen.
 
-   * Die Aktivität **[!UICONTROL Planung]** ermöglicht es, die Aktualisierungshäufigkeit der Berechnungen zu bestimmen. Der Planer wird im Abschnitt [Konfigurieren der Planungsaktivität](../../automation/workflow/scheduler.md#configuring-scheduler-activity) beschrieben.
+   * Die Aktivität **[!UICONTROL Planung]** ermöglicht es, die Aktualisierungshäufigkeit der Berechnungen zu bestimmen. Die Planung wird im Abschnitt [Konfigurieren der Planungsaktivität](../../automation/workflow/scheduler.md#configuring-scheduler-activity) beschrieben.
    * Über die Aktivität **[!UICONTROL Aggregat-Update]** wird der anzuwendende Aktualisierungsmodus ausgewählt: vollständig oder teilweise.
 
      Standardmäßig wird bei jeder Berechnung eine vollständige Aktualisierung ausgeführt. Um eine partielle Aktualisierung zu aktivieren, wählen Sie die entsprechende Option aus und definieren Sie die Aktualisierungsbedingungen.
@@ -171,7 +177,7 @@ Gehen Sie wie folgt vor, um eine neue Kennzahl zu definieren:
 
 1. Klicken Sie auf die oberhalb der Kennzahlenliste gelegene Schaltfläche **[!UICONTROL Hinzufügen]** und wählen Sie den Kennzahlentyp und die Formel zur Berechnung der Kennzahl aus.
 
-   ![Dialog zur Erstellung von Kennzahlen mit geöffneter Benutzerliste: Anzahl, Summe, Minimum, Maximum, Durchschnitt und andere.](assets/cube-create-a-measure.png)
+   ![Dialog zur Erstellung von Kennzahlen, wobei die Benutzerliste geöffnet ist: Anzahl, Summe, Minimum, Maximum, Durchschnitt und andere.](assets/cube-create-a-measure.png)
 
 1. Wählen Sie je nach gewählter Funktion den Operator aus, auf den sich die Berechnung bezieht.
 
@@ -179,7 +185,7 @@ Gehen Sie wie folgt vor, um eine neue Kennzahl zu definieren:
 
 1. Der Link **[!UICONTROL Kennzahldaten filtern...]** ermöglicht es, das Berechnungsfeld auf bestimmte Daten zu beschränken.
 
-   ![Filterbedingungen einer Kennzahl, wobei die Operatorliste im BasketMusic-Ausdruck geöffnet ist.](assets/cube-create-measure-2.png)
+   ![Filterbedingungen einer Kennzahl, wobei die Operatorliste für den BasketMusic-Ausdruck geöffnet ist.](assets/cube-create-measure-2.png)
 
 1. Geben Sie den Titel der Kennzahl an und fügen Sie eine Beschreibung hinzu. Klicken Sie dann auf **[!UICONTROL Beenden]**, um die Erstellung abzuschließen.
 
@@ -197,7 +203,7 @@ Die im Cube berechneten Kennzahlen werden über die Schaltfläche **[!UICONTROL 
 
 Verschieben Sie die Zeilen, um die Anzeigereihenfolge zu ändern. Im nachstehenden Beispiel werden die auf Frankreich bezogenen Daten nach unten verschoben: Sie werden nun in der letzten Spalte angezeigt.
 
-![Konfigurieren Sie das Fenster Kennzahlen , in dem beim Ziehen der französischen Kennzahl an das Ende ihre letzte Spalte im Bericht verschoben wird.](assets/cube-in-report-settings.png)
+![Konfigurieren Sie das Fenster „Kennzahlen“, in dem die letzte Spalte des Berichts durch Ziehen der französischen Kennzahl an das Ende verschoben wird.](assets/cube-in-report-settings.png)
 
 ### Konfigurieren der Anzeige {#configuring-the-display}
 
@@ -207,7 +213,7 @@ Die Konfiguration der angezeigten Kennzahlen, Zeilen und Spalten kann für jede 
 
   Sie können bestimmen, ob die Kennzahlen in Zeilen oder Spalten angezeigt und ob ihre Titel ein- oder ausgeblendet werden sollen.
 
-![Dialogfeld für die Konfiguration der Pivot-Tabelle mit den Optionen Orientierungsliste (In Zeilen, In Spalten), Beschriftungen, Ausrichtung und Beschriftung](assets/cube-pivot-table-config-details.png)
+![Konfigurationsdialogfeld der Pivot-Tabelle mit den Optionen Orientierungsliste (In Zeilen, In Spalten), Beschriftungen, Ausrichtung und Beschriftung.](assets/cube-pivot-table-config-details.png)
 
 Mithilfe der Farbwahl können die wichtigsten Werte visuell hervorgehoben werden, um die Lesbarkeit der Daten zu verbessern.
 
@@ -217,7 +223,7 @@ Mithilfe der Farbwahl können die wichtigsten Werte visuell hervorgehoben werden
 
 Sie können für jede Kennzahl die anzuwendende Einheit und Formatierung festlegen.
 
-![Konfigurieren des Fensters „Kennzahlen“ mit Titel, Formatierung, Anzahl der Dezimalstellen, Einheiten- und Einheitenplatzierung für eine Kennzahl.](assets/cube-pivot-table-config-units.png)
+![Konfigurieren des Fensters für Kennzahlen mit Titel, Formatierung, Anzahl der Dezimalstellen, Einheiten- und Einheitenplatzierung für eine Kennzahl.](assets/cube-pivot-table-config-units.png)
 
 ## Freigeben des Berichts {#share-a-report}
 
@@ -239,7 +245,7 @@ Gehen Sie dazu wie folgt vor:
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Filter hinzufügen]**.
 
-   ![Berichtssymbolleiste mit dem hervorgehobenen Symbol Filter hinzufügen über der Pivot-Tabelle „Clients pro Unternehmen“.](assets/cube_add_filter.png)
+   ![Berichtssymbolleiste mit dem hervorgehobenen Symbol „Filter hinzufügen“ über der Pivot-Tabelle „Clients pro Unternehmen“.](assets/cube_add_filter.png)
 
 1. Wählen Sie die Dimension, auf die sich der Filter bezieht.
 
@@ -261,8 +267,8 @@ Filter können auch basierend auf einer Auswahl erstellt werden. Wählen Sie hie
 
 Um eine Zeile, Spalte oder Zelle auszuwählen, klicken Sie darauf. Um die Auswahl aufzuheben, klicken Sie erneut.
 
-![Bericht „Meine KUNDEN“ mit ausgewählter LONDON-Zeile und hervorgehobenem Filter auf dem Auswahlsymbol.](assets/cube_create_filter_from_selection.png)
+![Bericht „Meine KUNDEN“ mit ausgewählter LONDON-Zeile und hervorgehobenem Filter für das Auswahlsymbol.](assets/cube_create_filter_from_selection.png)
 
 Der Filter wird automatisch angewendet und in der Filterzone oberhalb des Berichts hinzugefügt.
 
-![Bericht wurde nach London gefiltert, wobei der Filter City = London im Filterbereich über dem Bericht angezeigt wurde.](assets/cube_create_filter_display.png)
+![Bericht nach London gefiltert, wobei der Filter City = London im Filterbereich über dem Bericht angezeigt wird.](assets/cube_create_filter_display.png)

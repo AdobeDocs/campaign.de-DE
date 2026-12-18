@@ -27,12 +27,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28e5e6528c79c340300168813d069e84477abf20
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1024'
-ht-degree: 76%
+source-wordcount: '1063'
+ht-degree: 73%
 ---
 # Erstellen von Briefpost-Sendungen
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Briefpost-Versand erstellen, dessen Zielgruppe und Dateiinhalt definieren und validieren, sodass Sie eine Extraktionsdatei für den Provider freigeben können, der Nachrichten an die Zielpopulationen sendet.
+
+>[!ENDSHADEBOX]
 
 Ein Briefpost-Versand erzeugt eine Extraktionsdatei, die die Daten der Zielpopulation enthält. Sie können diese Datei dann für den Provider freigeben, der Nachrichten an die Zielpopulationen sendet.
 
@@ -57,7 +63,7 @@ Gehen Sie wie folgt vor, um einen neuen Briefpost-Versand zu erstellen:
 1. Erstellen Sie einen neuen Versand, beispielsweise im Versand-Dashboard.
 1. Wählen Sie die Versandvorlage **Briefpost-Versand (Papier)** aus.
 
-   ![Dialogfeld „Neuer Versand“ mit der in der Liste ausgewählten Vorlage „Per Briefpost (Papier) versenden“](assets/direct_mail.png)
+   ![Dialogfeld für einen neuen Versand mit der in der Liste ausgewählten Vorlage „Per Briefpost (Papier) versenden“](assets/direct_mail.png)
 
 1. Geben Sie einen Titel, einen Code und eine Beschreibung für Ihren Versand ein. Weitere Informationen hierzu finden Sie unter [Versand erstellen](../start/create-message.md#create-the-delivery).
 1. Klicken Sie auf **Fortfahren**, um die Eingaben zu bestätigen und in das Fenster zur Nachrichtenkonfiguration zu gelangen.
@@ -66,7 +72,7 @@ Gehen Sie wie folgt vor, um einen neuen Briefpost-Versand zu erstellen:
 
 Die Empfängerprofile müssen mindestens ihren Namen und ihre Anschrift enthalten.
 
-Postanschriften sind berechnete Felder. Standardmäßig kann eine Anschrift bis zu sechs Zeilen haben: Die erste enthält den Vor- und Nachnamen der Empfängerin bzw. des Empfängers, die folgenden Zeilen die für die Zustellung erforderlichen Informationen (z. B. Straße und Zusätze) und die letzte Zeile Postleitzahl und Ort. Die Definition des standardmäßig berechneten Felds „postAddress“ kann im nms::recipient-Schema überprüft werden.
+Postanschriften sind berechnete Felder. Standardmäßig kann eine Anschrift bis zu sechs Zeilen haben: Die erste enthält den Vor- und Nachnamen der Empfängerin bzw. des Empfängers, die folgenden Zeilen die für die Zustellung erforderlichen Informationen (z. B. Straße und Zusätze) und die letzte Zeile Postleitzahl und Ort. Die Definition des standardmäßig berechneten Felds „postAddress“ kann im Schema nms:recipient überprüft werden.
 
 Eine Anschrift gilt als vollständig angegeben, wenn die Felder Name, Postleitzahl und Ort nicht leer sind. Empfängerinnen und Empfänger mit unvollständigen Adressen werden von Direkt-Mail-Sendungen ausgeschlossen.
 
@@ -94,7 +100,7 @@ Sie können eine personalisierte URL in die Extraktionsdatei einfügen. Weitere 
 
 >[!NOTE]
 >
->Dieser Assistent enthält die Schritte des Exportassistenten, die unter [Verwenden der Import- und Exportassistenten“ beschrieben &#x200B;](../start/import.md).
+>Dieser Assistent enthält die Schritte des Exportassistenten, die in [Verwenden der Import- und Exportassistenten](../start/import.md) beschrieben sind.
 
 ## Versand validieren{#validating}
 
@@ -104,11 +110,11 @@ Im Rahmen einer Marketing-Kampagne wird die Extraktionsdatei am Extraktionsdatum
 
 Allgemeine Konzepte zum Validieren eines Versands finden Sie unter [Vorbereiten und Validieren des Versands](../start/create-message.md#validate-the-delivery).
 
-Die Ausgabedatei eines Briefpost-Versands wird während der Versandanalyse generiert. Der Inhalt der Datei hängt von den ausgewählten Ausgabespalten ab (siehe diesen [Datei](#defining-the-direct-mail-content)).
+Die Ausgabedatei eines Briefpost-Versands wird während der Versandanalyse generiert. Der Inhalt der Datei hängt von den ausgewählten Ausgabespalten ab (siehe diese [Abschnittsdatei](#defining-the-direct-mail-content)).
 
 >[!NOTE]
 >
->Die Analysephase wird in diesem [&#x200B; beschrieben](delivery-analysis.md).
+>Die Analysephase wird in diesem [Abschnitt](delivery-analysis.md) beschrieben.
 
 Während der Analysephase wird die Datei generiert, es werden aber keine Empfängerinformationen (z. B. Versandlogs) aktualisiert. Sie können diesen Auftrag daher ohne Risiko abbrechen.
 
@@ -116,7 +122,7 @@ Prüfen Sie jetzt das Ergebnis der Analyse und den Inhalt der Ausgabedatei und k
 
 Mit der Absendebestätigung wird die Extraktion der Daten in die angegebene Datei gestartet.
 
-![Starten Sie das Dialogfeld zur Versandbestätigung mit OK und brechen Sie den Versand für Briefpost im Status Ausstehend ab](assets/s_ncs_user_postal_del_send_confirm_postal.png)
+![Versandbestätigungsdialog mit OK starten und für einen Briefpost-Versand im Status „Ausstehend“ abbrechen](assets/s_ncs_user_postal_del_send_confirm_postal.png)
 
 Nun können Sie den Assistenten schließen und die Versand-Logs auf der Registerkarte **[!UICONTROL Versand]** ansehen, auf die Sie über die Detailansicht des Versands zugreifen können.
 
@@ -141,4 +147,4 @@ Im Rahmen einer Marketing-Kampagne werden die Extraktionsdateien nach Erteilung 
 
 >[!NOTE]
 >
->Wenn Sie eine **[!UICONTROL Briefpost]**-Aktivität in einem Workflow verwenden, wird bei der ausgehenden Transition die Zielpopulation und nicht die generierte Extraktionsdatei verwendet. Um die Datei an einen Server zu senden, fügen Sie **[!UICONTROL Aktivität]** Datenextraktion“ nach der Aktivität **[!UICONTROL Briefpost]** und dann eine Aktivität **[!UICONTROL Dateiübertragung]** hinzu.
+>Wenn Sie eine **[!UICONTROL Briefpost]**-Aktivität in einem Workflow verwenden, wird bei der ausgehenden Transition die Zielpopulation und nicht die generierte Extraktionsdatei verwendet. Um die Datei an einen Server zu senden, fügen Sie nach der **[!UICONTROL Briefpost]**-Aktivität eine **[!UICONTROL Datenextraktion]** und dann eine **[!UICONTROL Dateiübertragung]** hinzu.

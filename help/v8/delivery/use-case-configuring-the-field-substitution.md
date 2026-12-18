@@ -30,14 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '475'
-ht-degree: 100%
+source-wordcount: '504'
+ht-degree: 94%
 ---
 # Anwendungsfall: Konfigurieren der Feld-Ersetzung{#use-case-configuring-the-field-substitution}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Ersetzung von Testadressen durch zufällige Felder konfigurieren können, indem Sie ihr Datenschema bearbeiten und Personalisierung einrichten, um bei der Erstellung des Versands Zeit zu sparen.
+
+>[!ENDSHADEBOX]
 
 Die zufällige Ersetzung von Werten bietet die Möglichkeit, fehlende Werte in Testadressen durch aus der Empfängertabelle stammende Werte zu ersetzen, falls diese in einem Versand benutzt werden (z. B. Name, Stadt usw.).
 

@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '626'
-ht-degree: 93%
+source-wordcount: '659'
+ht-degree: 88%
 ---
 # Diskussionsforen{#discussion-forums}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie auf ein Forum zugreifen und es posten können, abonnieren Sie es, damit Sie jedes Mal, wenn eine Nachricht veröffentlicht wird, eine Benachrichtigungs-E-Mail erhalten und Fehler beim Versand von Benachrichtigungen beheben können.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign-Benutzende können Diskussionsforen verwenden, um Informationen auszutauschen. Die folgenden Elemente verfügen jeweils über ein eigenes Forum: Pläne, Programme, Kampagnen, Marketing-Ressourcen, Simulationen, Lager. Jeder Benutzer hat auch ein persönliches Forum. Alle Diskussionen sind öffentlich, auch in persönlichen Foren.
 
@@ -49,7 +55,7 @@ Nachrichten und Antworten darauf werden chronologisch angezeigt, von neu nach al
 
 Um einen neuen Thread zu starten, klicken Sie auf die Schaltfläche **[!UICONTROL Diskussion hinzufügen]** in der oberen rechten Ecke. Das Feld **[!UICONTROL Diskussionsforum]** wird angezeigt (siehe unten).
 
-![Dialogfeld „Diskussionsforum“ mit Betreff, Nachricht, Benutzer zum Benachrichtigen, Anfügen eines Dokuments und Erstellen der Nachricht.](assets/mrm-forum-new-thread.png)
+![Dialog des Diskussionsforums mit Betreff, Nachricht, Benutzer zum Benachrichtigen, Anfügen eines Dokuments und Erstellen der Nachricht.](assets/mrm-forum-new-thread.png)
 
 
 Geben Sie den gewünschten Text im Feld **[!UICONTROL Nachricht]** und gegebenenfalls einen Diskussionstitel im Feld **[!UICONTROL Thema]** ein.

@@ -27,12 +27,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '910'
-ht-degree: 80%
+source-wordcount: '943'
+ht-degree: 78%
 ---
 # Sendungen für eine Marketing-Kampagne {#marketing-campaign-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Sendungen zu einer Kampagne hinzufügen, E-Mail- oder Mobilversand starten und Briefpost-Sendungen starten, damit Sie sie senden können, sobald die Genehmigungen erteilt wurden.
+
+>[!ENDSHADEBOX]
 
 Orchestrieren Sie Ihre kanalübergreifenden Sendungen in Ihren Kampagnen: Optimieren Sie mit Adobe Campaign Ihre Kommunikation durch personalisierte E-Mails, SMS, Push-Benachrichtigungen und In-App-Nachrichten. Sie können Rich Media wie Videos, Emojis oder GIFs verwenden und direkt integrieren.
 
@@ -50,7 +56,7 @@ Sie haben zwei Möglichkeiten, Sendungen zu Ihren Marketing-Kampagnen hinzuzufü
 
 * Über einen Kampagnen-Workflow auf der Registerkarte **[!UICONTROL Zielgruppenbestimmungen und Workflows]** durch Hinzufügen des Versands.
 
-  ![Registerkarte Zielgruppenbestimmungen und Workflows mit der Palette Sendungen und einem Workflow, der auf eine Versandaktivität endet.](assets/campaign-wf-delivery.png)
+  ![Registerkarte „Zielgruppenbestimmungen und Workflows“ mit der Palette „Sendungen“ und einem Workflow, der auf eine Versandaktivität endet.](assets/campaign-wf-delivery.png)
 
   Nach dem Start des Workflows wird der Versand zum Kampagnen-Dashboard hinzugefügt.
 
@@ -62,13 +68,13 @@ Ein Versand kann durchgeführt werden, sobald alle Validierungen erteilt wurden.
 
 * Informationen zu Sendungen per E-Mail oder über einen mobilen Kanal finden Sie unter [E-Mail- oder Mobilversand starten](#start-an-online-delivery)
 
-* Informationen zu Briefpost-Sendungen finden Sie unter [Briefpost-Versand starten](#start-an-offline-delivery)
+* Siehe [Briefpost-Versand starten](#start-an-offline-delivery)
 
 ### Starten eines E-Mail- oder Mobile-Versands {#start-an-online-delivery}
 
 Sobald alle Validierungsanfragen bestätigt wurden, erhält der Versand den Status **[!UICONTROL Bestätigung ausstehend]** und kann gestartet werden. Validierungsverantwortliche, die den Versand starten können, werden darüber informiert, dass ein Versand startbereit ist.
 
-![Versandzusammenfassung mit der Schaltfläche Versand bestätigen , die angezeigt wird, sobald alle Validierungen erteilt wurden und der Status „Ausstehend“ lautet.](assets/confirm-delivery.png)
+![Versandzusammenfassung mit der Schaltfläche „Versand bestätigen“, die angezeigt wird, sobald alle Validierungen erteilt wurden und der Status „Ausstehend“ lautet.](assets/confirm-delivery.png)
 
 Die Informationen werden auch auf dem Kampagnen-Dashboard angezeigt. Der Link **[!UICONTROL Absendung bestätigen]** ermöglicht es, den Versand zu beginnen.
 
@@ -76,7 +82,7 @@ Die Informationen werden auch auf dem Kampagnen-Dashboard angezeigt. Der Link **
 
 Die Validierung des Versands ist auf Administratoren sowie auf Benutzende oder Benutzergruppen beschränkt, die in den Versand- oder Kampagneneigenschaften ausdrücklich genannt werden. Wenn keine Benutzenden erstellt wurden, können Administratoren und der Kampagnenverantwortliche die Validierung vornehmen.
 
-![Registerkarte „Validierungen“ der Versandeigenschaften mit den Validierern für jede Validierung und für den Versandstart.](assets/select-delivery-reviewers.png)
+![Registerkarte mit den Validierungen der Versandeigenschaften, auf der die Validierungsverantwortlichen für jede Validierung und für den Start des Versands angezeigt werden.](assets/select-delivery-reviewers.png)
 
 Sie können jedoch auch zulassen, dass der/die Kampagnenverantwortliche den Versand bestätigt, selbst wenn in den Versand- oder Kampagneneigenschaften spezifische Validierungsverantwortliche definiert wurden. Erstellen Sie dazu als Administrator die Option **NmsCampaign_Activate_OwnerConfirmation** und legen Sie sie auf **1** fest. Die Verwaltung der Optionen erfolgt über den Ordner **[!UICONTROL Administration]** > **[!UICONTROL Plattform]** > **[!UICONTROL Optionen]** im Campaign-Explorer.
 
@@ -93,7 +99,7 @@ Gehen Sie wie folgt vor, um den Inhalt zu validieren und die Datei an den Provid
 
    Dieser Schritt ist nur verfügbar, wenn die Option **[!UICONTROL Testversandvalidierung aktivieren aktivieren (Briefpost)]** auf der Registerkarte **[!UICONTROL Genehmigungen]** der erweiterten Kampagnenparameter aktiviert wurde.
 
-   ![Fenster für die Testversandvalidierung mit der Option Testversandvalidierung aktivieren aktivieren (Briefpost) und einer Testversandgruppe.](assets/enable-proof-validation.png)
+   ![Fenster für die Testversandvalidierung mit der Option „Versand und Validierung von Testsendungen aktivieren (Briefpost) aktivieren“ und einer Testversandgruppe.](assets/enable-proof-validation.png)
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Testversand]**, um Testsendungen zu erstellen.
 
@@ -121,11 +127,11 @@ Die Dateiextraktion startet zwei Prozesse: Budgetberechnung und Bestandsberechnu
 
 * Die Lagerbestände werden im Knoten **[!UICONTROL Administration > Kampagnenverwaltung > Lager]** des Baums definiert.
 
-  ![Knoten „Lager“ im Campaign-Explorer mit dem Dashboard „Verkaufsflyer-Lager“ und den zugehörigen Lagerpositionen.](assets/campaign-stocks.png)
+  ![Knoten „Lager“ im Campaign-Explorer mit dem Dashboard „Verkaufsflyer“ und seinen Lagerpositionen.](assets/campaign-stocks.png)
 
   Kostenstrukturen im Knoten **[!UICONTROL Administration > Kampagnenverwaltung > Dienstleister]**.
 
-  ![Knoten „Dienstleister“ im Campaign-Explorer mit dem Blueprint-Dienstleister und seiner Liste von Dienstleistungen.](assets/campaign-service-providers.png)
+  ![Knoten „Dienstleister“ im Campaign-Explorer mit dem Blueprint-Anbieter und seiner Liste von Diensten.](assets/campaign-service-providers.png)
 
   Lagerpositionen werden im Bestandsabschnitt angezeigt. Um den Anfangsbestand zu definieren, öffnen Sie eine Lagerposition. Der Bestand verringert sich mit jedem Versand. Sie können eine Warnstufe und Benachrichtigungen definieren.
 

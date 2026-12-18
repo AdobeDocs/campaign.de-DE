@@ -24,12 +24,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '773'
-ht-degree: 82%
+source-wordcount: '814'
+ht-degree: 78%
 ---
 # Anwendungsfall: Überwachen Ihrer Workflows{#supervising-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Monitoring-Workflow mit einer JavaScript-Abfrage, einer Testaktivität und einer Versandvorlage erstellen, um Workflows zu überwachen, die ausgesetzt, angehalten oder fehlerhaft sind, und eine Nachricht an einen Verantwortlichen zu senden.
+
+>[!ENDSHADEBOX]
 
 Dieses Anwendungsbeispiel zeigt die Erstellung eines Workflows zur Überwachung einer Reihe von Workflows. Abgefragt werden Workflows mit den Status &quot;ausgesetzt&quot;, &quot;angehalten&quot; und &quot;fehlgeschlagen&quot;.
 
@@ -49,7 +55,7 @@ Um den Status einer Reihe von Workflows zu überwachen, sind folgende Schritte e
 >
 >Zusätzlich zum Workflow können Sie mit der **Campaign Workflow-Heatmap** die aktuell aktiven Workflows im Detail analysieren. Weitere Informationen hierzu finden Sie im [entsprechenden Abschnitt](heatmap.md).
 >
->Weitere Informationen zum „Überwachen **Ausführung von Workflows** finden Sie unter [Überwachen der Workflow-Ausführung](monitor-workflow-execution.md).
+>Weitere Informationen zum **Überwachen der Ausführung Ihrer Workflows** finden Sie unter [Überwachen der Ausführung des Workflows](monitor-workflow-execution.md).
 
 ## &#x200B;1. Schritt: Erstellung des Monitoring-Workflows {#step-1--creating-the-monitoring-workflow}
 
@@ -137,11 +143,11 @@ Mit der Aktivität „Testen“ kann festgelegen werdden, ob ein Versand versend
 
 Der Versand an die verantwortliche Person wird gestartet, **wenn wenigstens eine der drei Ereignisvariablen &quot;vars.strWorkflowError&quot;, &quot;vars.strWorkflowPaused&quot;, &quot;vars.strWorkflowStop&quot; nicht null ist**.
 
-![Testen Sie die Aktivität mit der Bedingung „True“, um zu überprüfen, ob die drei Workflow-Variablenlängen 0 und die Standardeinstellung „False“ sind](assets/uc_monitoring_workflow_test.png)
+![Testen Sie die Aktivität mit der Bedingung „True“, um sicherzustellen, dass die drei Workflow-Variablenlängen 0 und der Standardwert „False“ sind.](assets/uc_monitoring_workflow_test.png)
 
 Die Warteaktivität kann dahingehend konfiguriert werden, dass sie den Monitoring-Workflow in regelmäßigen Abständen neu startet. Im vorliegenden Beispiel **beträgt die Wartezeit eine Stunde**.
 
-![Warteaktivität mit dem Feld „Dauer“ auf 1 Stunde festgelegt](assets/uc_monitoring_workflow_attente.png)
+![Warteaktivität mit dem Feld „Dauer“ auf 1h](assets/uc_monitoring_workflow_attente.png) gesetzt
 
 ## &#x200B;4. Schritt: Vorbereitung des Versands {#step-4--preparing-the-delivery}
 
@@ -152,7 +158,7 @@ In der Vorlage müssen folgende Informationen gespeichert sein:
 * **E-Mail-Adresse der verantwortlichen Person**,
 * **HTML-Inhalt** mit der Möglichkeit, einen personalisierten Text einzufügen.
 
-  ![Registerkarte „Variablen“ der Versandvorlage mit den Textvariablen WF_STOP, WF_ERROR und WF_PAUSED](assets/uc_monitoring_workflow_variables_diffusion.png)
+  Registerkarte ![Variablen der Versandvorlage mit den Textvariablen WF_Stopp, WF_Error und WF_Paused](assets/uc_monitoring_workflow_variables_diffusion.png)
 
   Die drei deklarierten Variablen (WF_Stop, WF_Paused, WF_Error) entsprechen den drei Ereignisvariablen des Workflows.
 
@@ -162,7 +168,7 @@ In der Vorlage müssen folgende Informationen gespeichert sein:
 
   Die folgende Abbildung zeigt den Inhalt der Versandvorlage:
 
-  ![HTML-Inhalt der Versandvorlage mit Fehlern, angehaltenen und gestoppten Workflow-Überschriften und Variablen.WF_-Tags](assets/uc_monitoring_workflow_model_diffusion.png)
+  ![HTML-Inhalt der Versandvorlage mit Fehler, angehaltenen und gestoppten Workflow-Überschriften und Variablen.WF_ Tags](assets/uc_monitoring_workflow_model_diffusion.png)
 
 Nach Erstellung und Validierung der Versandvorlage ist die **Versandaktivität** zu konfigurieren.
 
@@ -176,11 +182,11 @@ Nach Erstellung und Validierung der Versandvorlage ist die **Versandaktivität**
 * Aktivieren Sie schließlich im Bereich &quot;Auszuführende Aktion&quot; die Option **Vorbereiten und Starten**.
 * Deaktivieren Sie die Option **Fehler verarbeiten**.
 
-  ![Versandaktivität mit Neu, basierend auf einer Vorlage erstellt, im Versand angegeben und Vorbereiten und starten ausgewählt](assets/uc_monitoring_workflow_optionmodel.png)
+  ![Versandaktivität mit Neu, basierend auf einer Vorlage erstellt, im Versand angegeben und Vorbereiten und Starten ausgewählt](assets/uc_monitoring_workflow_optionmodel.png)
 
 * Fügen Sie im **Script**-Tab der **Versandaktivität** unter Verwendung der Personalisierungsschaltfläche drei Variablen vom Typ **String** hinzu.
 
-  ![Registerkarte „Skript“ der Versandaktivität mit dem Personalisierungsmenü, das beim Versand geöffnet ist, und der Option „Sonstige“](assets/uc_monitoring_workflow_selectlinkvariables.png)
+  ![Registerkarte „Script“ der Versandaktivität mit dem Personalisierungsmenü, das beim Versand geöffnet ist, und der Option Sonstige](assets/uc_monitoring_workflow_selectlinkvariables.png)
 
   ![Fenster „Verfügbare Felder“ mit ausgewählten Variablen und hervorgehobenem Feld „Wert (Text)“](assets/uc_monitoring_workflow_linkvariables.png)
 

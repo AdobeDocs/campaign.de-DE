@@ -5,6 +5,7 @@ feature: Triggers
 role: Admin, User
 level: Beginner, Intermediate
 exl-id: a2ab85c3-ef5f-49fd-a6c4-2fd397c8d21b
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ngfwa9MAOa50OLoM-fqHX890vu4ef2D9P9P8LqsQAL8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: b9e04f5f065ed24dd10a6b0074218319cd4bd388
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 50%
+source-wordcount: '426'
+ht-degree: 46%
 ---
 # Verwenden von Campaign und Experience Cloud Triggers
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Trigger-Architektur und Voraussetzungen überprüfen, dann ein OAuth-Projekt erstellen, seine Anmeldeinformationen in Adobe Campaign hinzufügen und die Pipeline so konfigurieren, dass Sie Marketing-Aktionen kurz nach einer Benutzeraktion ausführen können.
+
+>[!ENDSHADEBOX]
 
 >[!NOTE]
 >
@@ -42,7 +49,7 @@ Sie können Experience Cloud Triggers verwenden, um Daten mithilfe der Pipeline 
 
 Trigger führen Marketing-Aktionen innerhalb eines kurzen Zeitraums nach der Aktion eines Benutzers aus. Die typische Reaktionszeit beträgt weniger als eine Stunde. Trigger ermöglichen agilere Integrationen, da die Konfiguration minimal ist und kein Drittanbieter beteiligt ist. Außerdem unterstützen sie hohes Traffic-Aufkommen, ohne die Leistung von Marketing-Aktivitäten zu beeinträchtigen: Beispielsweise kann die Integration eine Million Trigger pro Stunde verarbeiten.
 
-Entdecken Sie, wie [einen Experience Cloud-Trigger erstellen](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=de){target="_blank"} und kritische Verbraucherverhaltensweisen identifizieren, definieren und überwachen können.
+Entdecken Sie, wie Sie [einen Experience Cloud-Trigger erstellen](https://experienceleague.adobe.com/docs/experience-cloud/triggers/create.html?lang=de){target="_blank"}, und identifizieren, definieren und überwachen Sie kritische Verbraucherverhaltensweisen.
 
 ## Trigger-Architektur {#triggers-architecture}
 
@@ -56,9 +63,9 @@ Der Pipeline-Prozess meldet sich bei Adobe CX Enterprise mit einem Authentifizie
 
 Bevor Sie mit dieser Implementierung beginnen, stellen Sie sicher, dass Sie über Folgendes verfügen:
 
-* Eine gültige **Organisationskennung**: Die Organisations-ID ist die eindeutige Kennung innerhalb der Adobe CX Enterprise, die zum Beispiel für den Besucher-ID-Service und das IMS Single Sign-On (SSO) verwendet wird. [Weitere Informationen](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=de){target="_blank"}
+* Eine gültige **Organisationskennung**: Die Organisations-ID ist die eindeutige Kennung innerhalb der Adobe CX Enterprise, die zum Beispiel für den Besucher-ID-Dienst und das IMS Single Sign-On (SSO) verwendet wird. [Weitere Informationen](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=de){target="_blank"}
 * Ein **Entwicklerzugriff** auf Ihre Organisation. Der Systemadministrator der Organisation muss das Verfahren zum **Hinzufügen von Entwicklern zu einem einzelnen Produktprofil** befolgen, das [auf dieser Seite](https://helpx.adobe.com/de/enterprise/using/manage-developers.html){target="_blank"} beschrieben wird. Damit ermöglicht er den Entwicklerzugriff für das `Analytics - {tenantID}` Produktprofil des Adobe Analytics-Produkts, das mit Triggers verbunden ist.
 
 ## Implementierungsschritte {#implement}
 
-Um Campaign- und Experience Cloud-Trigger zu implementieren, erstellen Sie ein OAuth-Projekt, fügen Sie seine Anmeldeinformationen in Adobe Campaign hinzu und konfigurieren Sie die Pipeline. Die Konfigurationsschritte werden unter „Konfigurieren [&#x200B; Pipeline“ &#x200B;](../integrations/configuring-pipeline.md).
+Um Campaign- und Experience Cloud-Trigger zu implementieren, erstellen Sie ein OAuth-Projekt, fügen Sie seine Anmeldeinformationen in Adobe Campaign hinzu und konfigurieren Sie die Pipeline. Die Konfigurationsschritte werden im Abschnitt [Konfigurieren der Pipeline](../integrations/configuring-pipeline.md) beschrieben.

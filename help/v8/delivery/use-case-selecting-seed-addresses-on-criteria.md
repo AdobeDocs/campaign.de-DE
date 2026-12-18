@@ -30,13 +30,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '941'
-ht-degree: 100%
+source-wordcount: '976'
+ht-degree: 96%
 ---
 # Anwendungsfall: Auswählen von Testadressen nach Kriterien{#use-case-selecting-seed-addresses-on-criteria}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Datenschema für Testadressen erweitern, das Eingabeformular aktualisieren und eine dynamische Bedingung definieren, um Testadressen nach Kriterien auszuwählen und Zeit bei der Konfiguration und Aktualisierung von Adressen zu sparen.
+
+>[!ENDSHADEBOX]
 
 Der Link **[!UICONTROL Dynamische Bedingung bearbeiten...]** ermöglicht es, im Rahmen einer Kampagne oder einer Sendung die zu verwendenden Testadressen nach bestimmten Kriterien auszuwählen.
 
@@ -197,7 +202,7 @@ Sie können nun die dynamische Bedingung für die Testadressen-Auswahl definiere
 
    >[!NOTE]
    >
-   >Die zuvor vorgenommene Schemaerweiterung beruht auf dem Empfängerschema **recipient**. Dies gilt auch für die Auflistung, aus der die oben zu sehenden Werte stammen.****
+   >Die zuvor vorgenommene Schemaerweiterung beruht auf dem Empfängerschema **recipient**. Dies gilt auch für die Auflistung, aus der die oben zu sehenden Werte stammen.**&#x200B;**
 
 1. Bestätigen Sie die Aktion mit der Schaltfläche **[!UICONTROL OK]**.
 

@@ -7,14 +7,20 @@ product_v2:
     internal-label: Campaign
   - id: d0e9f0b2-1f2b-4134-9844-49cd4e950f27
     internal-label: Campaign v8
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1592'
+source-wordcount: '1628'
 ht-degree: 82%
 ---
 # Migrieren von Campaign-Benutzenden zum Adobe-Identitäts-Management-System (IMS) {#migrate-users-to-ims}
 
-Ab Campaign v8.6 wird der Authentifizierungsprozess für Campaign v8 verbessert. Alle Benutzer verwenden [Adobe Identity Management System (IMS](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} **only** für die Verbindung mit Campaign. Die Verbindung mit Benutzername/Kennwort (auch als native Authentifizierung bezeichnet) ist nicht mehr zulässig. Adobe empfiehlt, diese Migration in Campaign v8.5.2 durchzuführen, um eine reibungslose Migration zu Campaign v8.6 zu ermöglichen.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie feststellen können, ob Sie betroffen sind, die wichtigsten Migrationsschritte befolgen und E-Mails an native Benutzer bzw. Benutzerinnen hinzufügen, damit Ihre Umgebungen auf dem Adobe Identity Management-System sicher und standardisiert sind.
+
+>[!ENDSHADEBOX]
+
+Ab Campaign v8.6 wird der Authentifizierungsprozess für Campaign v8 verbessert. Alle Benutzer verwenden [Adobe Identity Management System (IMS)](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} **only** für die Verbindung mit Campaign. Die Verbindung mit Benutzername/Kennwort (auch als native Authentifizierung bezeichnet) ist nicht mehr zulässig. Adobe empfiehlt, diese Migration in Campaign v8.5.2 durchzuführen, um eine reibungslose Migration zu Campaign v8.6 zu ermöglichen.
 
 Wenn Sie als Kundin bzw. Kunde von Campaign Classic v7 Managed Services zu Campaign v8 migrieren, gilt dieses Verfahren ebenfalls für Sie.
 
@@ -24,7 +30,7 @@ In diesem Artikel werden die Schritte beschrieben, die zum Migrieren einer techn
 
 Mit Campaign v8 sollten sich alle regulären Anwenderinnen und Anwender bereits mit ihrer Adobe ID über das Adobe-Identitäts-Management-System (IMS) mit der Adobe Campaign Client-Konsole verbinden. Bei einigen älteren Konfigurationen waren jedoch noch Verbindungen mit Benutzername/Kennwort verfügbar. **Dies ist ab Campaign v8.6 nicht mehr zulässig.**
 
-Darüber hinaus ruft die Adobe Campaign-Client-Anwendung zur Verbesserung der Sicherheit und des Authentifizierungsprozesses die Campaign-APIs jetzt direkt über das technische IMS-Konto-Token auf. Die Migration für technische Benutzende wird in einem speziellen Artikel unter [Migration technischer Benutzender zur Adobe Developer-Konsole“ &#x200B;](ims-migration.md).
+Darüber hinaus ruft die Adobe Campaign-Client-Anwendung zur Verbesserung der Sicherheit und des Authentifizierungsprozesses die Campaign-APIs jetzt direkt über das technische IMS-Konto-Token auf. Die Migration für technische Benutzerinnen und Benutzer wird in einem speziellen Artikel beschrieben, der unter [Migration technischer Benutzerinnen und Benutzer zur Adobe Developer-Konsole](ims-migration.md) verfügbar ist.
 
 Diese Änderung gilt seit Campaign v8.5.2 und ist ab Campaign v8.6 **obligatorisch**.
 
@@ -32,7 +38,7 @@ Diese Änderung gilt seit Campaign v8.5.2 und ist ab Campaign v8.6 **obligatoris
 
 Wenn Benutzende Ihrer Organisation über ihr Login/Passwort eine Verbindung zur Campaign-Client-Konsole herstellen (auch bekannt als native Authentifizierung), sind Sie betroffen und müssen diese Benutzenden wie unten beschrieben zu Adobe IMS migrieren.
 
-Die Migration auf das [Adobe Identity Management System (IMS](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} ist eine Sicherheitsanforderung, um Ihre Umgebungen sicher und standardisiert zu gestalten, da die meisten anderen [!DNL Adobe CX Enterprise]-Lösungen und -Apps bereits auf IMS installiert sind.
+Die Migration zum [Identitäts-Management-System von Adobe (IMS)](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} ist eine Sicherheitsanforderung, um Ihre Umgebungen sicher und standardisiert zu gestalten, da die meisten anderen [!DNL Adobe CX Enterprise]-Lösungen und -Anwendungen bereits auf IMS basieren.
 
 >[!IMPORTANT]
 >
@@ -54,7 +60,7 @@ Die wichtigsten Schritte für diese Migration sind unten aufgeführt:
 
 1. Adobe aktualisiert Ihre Umgebungen auf Campaign v8.5.2.
 1. Nach dem Upgrade können Sie weiterhin neue Benutzende mit beiden Methoden erstellen, als native Benutzerin bzw. nativen Benutzer oder mit IMS.
-1. Ihre internen Campaign-Admins müssen allen nativen Benutzenden in der Campaign-Client-Konsole eindeutige E-Mails hinzufügen und nach Abschluss dieses Vorgangs Ihrem Adobe Transition Manager bestätigen, dass dies geschehen ist. Dieser Schritt wird unter [Hinzufügen von E-Mails für aktuelle native Benutzer?](#ims-migration-id) beschrieben.
+1. Ihre internen Campaign-Admins müssen allen nativen Benutzenden in der Campaign-Client-Konsole eindeutige E-Mails hinzufügen und nach Abschluss dieses Vorgangs Ihrem Adobe Transition Manager bestätigen, dass dies geschehen ist. Dieser Schritt wird in [Hinzufügen von E-Mails für aktuelle native Benutzer?](#ims-migration-id) beschrieben.
 1. Vereinbaren Sie mit Adobe einen Termin, an dem Adobe die automatisierte Migration für Ihre nicht-technischen Benutzenden und Produktprofile durchführen kann. Für diesen Schritt ist ein Zeitfenster von einer Stunde ohne Ausfallzeiten für Ihre Instanzen erforderlich.
 1. Ihre internen Campaign-Admins validieren diese Änderungen und geben sie frei. Nach dieser Migration dürfen Sie keinen weiteren Benutzenden mehr erstellen, die sich mit deren Login und Passwort authentifizieren.
 
@@ -66,13 +72,13 @@ Bestätigen Sie nach Abschluss der Migration diese Ihrem Adobe Transition Manage
 
 ### Wann kann ich die Migration starten? {#ims-migration-start}
 
-Eine Voraussetzung für die Migration auf das [Adobe Identity Management System (IMS)](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} ist die Aktualisierung Ihrer Umgebung auf Campaign v8.5.2.
+Eine Voraussetzung für die Migration auf das [Adobe Identity Management System (IMS)](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} ist ein Upgrade Ihrer Umgebung auf Campaign v8.5.2.
 
 Sie können die IMS-Migration in Ihrer Staging-Umgebung starten, sobald sie auf Campaign v8.5.2 aktualisiert wurde, und entsprechend für die Produktionsumgebung planen.
 
 ### Was passiert nach einem Build-Upgrade auf Campaign v8.5.2? {#ims-migration-after-upgrade}
 
-Nachdem Ihre Umgebungen auf Campaign v8.5.2 aktualisiert wurden, können Sie den Wechsel zum [Adobe Identity Management System (IMS) &#x200B;](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"}.
+Nachdem Ihre Umgebungen auf Campaign v8.5.2 aktualisiert wurden, können Sie den Wechsel zu [Adobe Identity Management System (IMS)](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} starten.
 
 Eine neue native Benutzererstellung ist weiterhin zulässig, bis die IMS-Migration abgeschlossen ist.
 
@@ -108,23 +114,23 @@ Gehen Sie wie folgt vor, um eine Massenaktualisierung Ihrer nativen Benutzenden 
 
    Weitere Informationen über die Aktivität **Abfrage** finden Sie auf [dieser Seite](../../automation/workflow/query.md).
 
-   Weitere Informationen über die Aktivität **Datenextraktion (Datei)** finden Sie unter [Datenextraktion (Datei)](../../automation/workflow/extraction-file.md)
+   Weitere Informationen zur Aktivität **Datenextraktion (Datei)** finden Sie unter [Datenextraktion (Datei)](../../automation/workflow/extraction-file.md)
 
 1. Aktualisieren Sie die CSV-Datei mit einer neuen Spalte, die die E-Mail-Adressen Ihrer Benutzenden enthält.
 
 1. Erstellen Sie einen Workflow zum Importieren aktualisierter Daten mit der Aktivität **Laden (Datei)** und der Aktivität **Daten aktualisieren** im Workflow.
 
-   ![Workflow „Benutzer aktualisieren“: Eine mit der Aktivität „Daten-Update“ verknüpfte Aktivität zum Laden (Datei) von Daten.](assets/update-operators-wf.png){width="70%"}
+   ![Workflow zum Aktualisieren von Benutzern: eine Aktivität zum Laden (Datei) von Daten, die mit einer Aktivität zum Aktualisieren von Daten verknüpft ist.](assets/update-operators-wf.png){width="70%"}
 
 1. Bearbeiten Sie die Aktivität **Laden (Datei)** und definieren Sie die Einstellungen zum Laden der aktualisierten CSV-Datei gemäß dem unten stehenden Beispiel.
 
-   ![Aktivitätseinstellungen für das Laden (Datei): Beispieldatei, Vorschau mit Titel, Name und E-Mail-Spalten und Dateiname.](assets/data-loading-activity.png){width="70%"}
+   ![Aktivitätseinstellungen für das Laden (Datei) von Daten: Beispieldatei, Vorschau mit Titel, Name und E-Mail-Spalten und Dateiname.](assets/data-loading-activity.png){width="70%"}
 
-   Weitere Informationen über die Aktivität **Laden (Datei)** finden Sie unter [Laden (Datei)](../../automation/workflow/data-loading-file.md)
+   Weitere Informationen zur Aktivität **Laden (Datei)** finden Sie unter [Laden (Datei)](../../automation/workflow/data-loading-file.md)
 
 1. Bearbeiten Sie die Aktivität **Daten aktualisieren** und definieren Sie die Einstellungen gemäß dem unten stehenden Beispiel. Beachten Sie, dass die **aktualisierte Dimension** in `Operators (xtk)` geändert wurde.
 
-   ![Aktualisieren der Datenaktivität mit Abstimmschlüsseln in der Dimension Operator, Aktualisieren der @email- und @name.](assets/update-data-activity.png){width="70%"}
+   ![Aktualisieren der Datenaktivität mit Abstimmschlüsseln in der Dimension Operator, wobei die Felder @email und @name aktualisiert werden.](assets/update-data-activity.png){width="70%"}
 
    Weitere Informationen über die Aktivität **Daten aktualisieren** finden Sie auf [dieser Seite](../../automation/workflow/update-data.md).
 
@@ -137,7 +143,7 @@ Gehen Sie wie folgt vor, um eine Massenaktualisierung Ihrer nativen Benutzenden 
 
 ### Wie meldet man sich über IMS bei Campaign an? {#ims-migration-log}
 
-Erfahren Sie in [Verbindung zu Campaign v8 herstellen](../../v8/start/connect.md) wie Sie eine Verbindung zu Campaign mit Ihrer Adobe ID herstellen.
+Erfahren Sie in [Verbindung zu Campaign v8 herstellen](../../v8/start/connect.md), wie Sie eine Verbindung zu Campaign mit Ihrer Adobe ID herstellen können.
 
 ### Wird es während dieser Migration zu Ausfallzeiten kommen? {#ims-migration-downtime}
 
@@ -153,7 +159,7 @@ Adobe empfiehlt dringend, dass alle Benutzenden während des Migrationsfensters 
 
 Diese Migration umfasst zwei Aspekte: die Migration von Endbenutzenden und die Migration von technischen Benutzenden (wird in APIs in Ihrem benutzerspezifischen Code verwendet).
 
-Wenn alle Benutzenden (Campaign-Benutzende) IMS verwenden, müssen Sie diese Migration nicht durchführen. Sie müssen jedoch weiterhin technische Benutzende migrieren, die Sie möglicherweise in benutzerdefiniertem Code verwendet haben. Weitere Informationen finden Sie unter [Migration technischer Benutzender zur Adobe Developer-Konsole](ims-migration.md).
+Wenn alle Benutzenden (Campaign-Benutzende) IMS verwenden, müssen Sie diese Migration nicht durchführen. Sie müssen jedoch weiterhin technische Benutzende migrieren, die Sie möglicherweise in benutzerdefiniertem Code verwendet haben. Weitere Informationen finden Sie unter [Migration technischer Benutzerinnen und Benutzer zur Adobe Developer-Konsole](ims-migration.md).
 
 Sobald diese Migration abgeschlossen ist, müssen Sie sich an Ihren Adobe Transition Manager wenden, damit Adobe die Migration abschließt.
 
@@ -165,7 +171,7 @@ Erfahren Sie, wie Sie den Authentifizierungstyp Ihrer Benutzenden in Campaign an
 
 1. Klicken Sie mit der rechten Maustaste auf die Kopfzeile und wählen Sie das Menü **Liste konfigurieren**.
 
-   ![Benutzerliste mit dem Kontextmenü und hervorgehobener Option „Liste konfigurieren“.](assets/ims_2.png)
+   Die Liste der ![Benutzenden, wobei das Kontextmenü geöffnet ist und die Option „Liste konfigurieren“ hervorgehoben ist.](assets/ims_2.png)
 
 1. Fügen Sie **Account deaktiviert** und **Authentifizierungstyp** als **Ausgabespalten** hinzu.
 

@@ -5,6 +5,7 @@ description: Erfahren Sie, wie Sie ein Angebot auf einer Web-Seite hinzufügen.
 feature: Interaction, Offers
 role: User, Admin
 exl-id: 1eb0775a-5da9-4a27-aa7b-339372748f9c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/KBMGNRM-vmeYoar4Bdr2uILvjiIBHA3KlkELyirtuvk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1591'
-ht-degree: 87%
+source-wordcount: '1630'
+ht-degree: 85%
 ---
 # Hinzufügen eines Angebots auf einer Web-Seite{#add-an-offer-in-web}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Angebotsmodul im HTML- oder XML-Modus und über SOAP aufrufen können, damit Sie Angebotsinhalte in einem Zielelement zurückgeben und Angebote für einen bestimmten Kontakt unterbreiten oder aktualisieren können.
+
+>[!ENDSHADEBOX]
 
 Um das Angebotsmodul auf einer Web-Seite aufzurufen, fügen Sie einen JavaScript-Aufruf direkt in die Seite ein. Dieser Aufruf gibt den Angebotsinhalt in einem Zielelement zurück.
 
@@ -107,7 +114,7 @@ Der Inhalt der Angebotsdarstellung wird durch das Angebotsmodul an die HTML-Seit
 
 ### Angebot für einen identifizierten Kontakt {#presenting-an-identified-offer}
 
-Um einem identifizierten Kontakt ein Angebot zu unterbreiten, läuft der Prozess ähnlich ab, wie in [&#x200B; Abschnitt beschrieben](#presenting-an-anonymous-offer).
+Um einem identifizierten Kontakt ein Angebot zu unterbreiten, läuft der Prozess ähnlich ab wie bei [&#x200B; in diesem Abschnitt](#presenting-an-anonymous-offer).
 
 Im Inhalt der Web-Seite müssen Sie das folgende Skript hinzufügen, das während des Aufrufs an das Modul den Kontakt identifiziert:
 
@@ -119,7 +126,7 @@ Im Inhalt der Web-Seite müssen Sie das folgende Skript hinzufügen, das währen
 
 1. Klicken Sie in der Platzierung, die von der Webseite aus aufgerufen werden soll, auf **[!UICONTROL Erweiterte Parameter]** und fügen Sie mindestens einen Identifikationsschlüssel hinzu.
 
-   ![Erweiterte Parameter Registerkarte Zielidentifizierung mit Schlüsselpfad-@email und dem Feld Nachname , das als zweiter Schlüssel hinzugefügt wird](assets/interaction_htmlmode_001.png)
+   ![Registerkarte für die Zielidentifizierung der erweiterten Parameter mit dem Schlüsselpfad @email und dem Feld „Nachname“, das als zweiter Schlüssel hinzugefügt wird](assets/interaction_htmlmode_001.png)
 
    Im vorliegenden Beispiel handelt es sich um einen zusammengesetzten Identifikationsschlüssel, da er sowohl auf die E-Mail-Adresse als auch auf den Namen des Kontakts Bezug nimmt.
 
@@ -141,7 +148,7 @@ Die Verwendung einer HTML-Rendering-Funktion bietet den Vorteil, das die HTML-Da
 1. Kreuzen Sie die Option **[!UICONTROL HTML-Rendering-Funktion überschreiben]** an.
 1. Geben Sie dann im Tab **[!UICONTROL HTML-Rendering]** die den in der Platzierung für den Angebotsinhalt definierten Feldern entsprechenden Variablen ein.
 
-   ![Dialogfeld „Platzierungsfunktionen bearbeiten“ auf der Registerkarte &quot;HTML-Rendering“ mit der Option &quot;HTML-Rendering-Funktion überschreiben“ und dem Skript](assets/interaction_htmlmode_002.png)
+   ![Dialogfeld „Platzierungsfunktionen bearbeiten“, Registerkarte &quot;HTML-Rendering“, mit der Option &quot;HTML-Rendering-Funktion überschreiben“ und dem Skript](assets/interaction_htmlmode_002.png)
 
    Im vorliegenden Beispiel wird das Angebot in Form eines Webseitenbanners unterbreitet. Es besteht aus einem anklickbaren Bild mit Untertitel, entsprechend den im Angebotsinhalt definierten Feldern.
 
@@ -186,7 +193,7 @@ Das folgende Anwendungsbeispiel beschreibt die in Adobe Campaign vorzunehmenden 
 
    Weitere Informationen zum Erstellen einer Umgebung finden Sie unter [Arbeiten mit Campaign Interaction-Umgebungen](interaction-env.md).
 
-   Weitere Informationen zur Erstellung von Platzierungen finden Sie unter [Campaign Interaction-Platzierungen](interaction-offer-spaces.md).
+   Weitere Informationen zur Erstellung von Platzierungen finden Sie unter [Platzierungen in Campaign Interaction](interaction-offer-spaces.md).
 
 1. **Erweitern des Angebotsschemas zur Hinzufügung neuer Felder**
 
@@ -227,7 +234,7 @@ Das folgende Anwendungsbeispiel beschreibt die in Adobe Campaign vorzunehmenden 
 
 1. **Erweitern des Angebotsformulars zur Hinzufügung neuer Felder und Änderung eines existierenden Felds**
 
-   Bearbeiten Sie das **Angebot (nms)** Eingabeformular.
+   Bearbeiten Sie das Eingabeformular für das **Angebot (nms)**.
 
    Fügen Sie im Abschnitt &quot;Views&quot; die zwei neuen Felder mit folgendem Inhalt ein:
 
@@ -256,7 +263,7 @@ Das folgende Anwendungsbeispiel beschreibt die in Adobe Campaign vorzunehmenden 
 
    Kommentieren Sie das Ziel-URL-Feld:
 
-   ![Angebotsdarstellungsformular-XML mit auskommentiertem Ziel-URL-Eingabeblock](assets/interaction_xmlmode_form_001.png)
+   ![Formular für die Angebotsdarstellung mit XML mit dem Ziel-URL-Eingabeblock mit Kommentaren](assets/interaction_xmlmode_form_001.png)
 
    >[!CAUTION]
    >
@@ -264,13 +271,13 @@ Das folgende Anwendungsbeispiel beschreibt die in Adobe Campaign vorzunehmenden 
 
    Im Formular der Angebotsdarstellungen schlagen sich die Änderungen wie folgt nieder:
 
-   ![Registerkarte „Angebotsinhalt“ mit leeren Feldern für Titel, Ziel-URL und Bild-URL oberhalb des HTML-Inhaltseditors](assets/interaction_xmlmode_form.png)
+   ![Registerkarte „Angebotsinhalt“ mit leeren Feldern für Titel, Ziel-URL und Bild-URL über dem HTML-Inhaltseditor](assets/interaction_xmlmode_form.png)
 
    Die Felder **[!UICONTROL Titel 2]** und **[!UICONTROL Preis]** wurden eingefügt und das Feld **[!UICONTROL Ziel-URL]** wird nicht mehr angezeigt.
 
 1. **Erstellen eines Angebots**
 
-   Weitere Informationen zum Erstellen von Angeboten finden Sie unter [Campaign Interaction-](interaction-offer.md).
+   Weitere Informationen zum Erstellen von Angeboten finden Sie unter [Campaign Interaction-Angebot](interaction-offer.md).
 
    Im vorliegenden Anwendungsbeispiel wird das Angebot wie folgt konfiguriert:
 
@@ -327,7 +334,7 @@ Es ist möglich, eine Angebotsunterbreitung mithilfe einer XML-Rendering-Funktio
    } 
    ```
 
-![Dialogfeld „Funktionen bearbeiten“ der Registerkarte „XML-Rendering“ mit der Option „XML-Rendering-Funktion überschreiben“ und dem Skript](assets/interaction_xmlmode_001.png)
+![Dialogfeld „Platzierungsfunktionen bearbeiten“, Registerkarte „XML-Rendering“, mit der Option „XML-Rendering-Funktion überschreiben“ und dem Skript](assets/interaction_xmlmode_001.png)
 
 ## Einrichten einer SOAP-Integration
 
@@ -360,7 +367,7 @@ Als Antwort auf die Abfrage gibt der SOAP-Dienst folgende Parameter zurück:
 Fügen Sie den Befehl **nms:interaction#UpdateStatus** zur URL hinzu, gefolgt von diesen Parametern:
 
 * **proposition** - die die vom Angebotsmodul ausgegebene Vorschlagskennung enthaltende Zeichenfolge. Siehe [Angebotsvorschläge](#offer-proposition).
-* **status** - Zeichenfolge, die den neuen Status des Angebots angibt. Die möglichen Werte werden im Schema **propositionStatus** [enumeration](../config/enumerations.md) im **nms:common** aufgeführt. Beispielsweise entspricht die Zahl 3 werksmäßig dem Status **Akzeptiert**.
+* **status** - Zeichenfolge, die den neuen Status des Angebots angibt. Die möglichen Werte sind in der Auflistung **propositionStatus** [3&rbrace; im Schema **nms:common** aufgeführt. &#x200B;](../config/enumerations.md)Beispielsweise entspricht die Zahl 3 werksmäßig dem Status **Akzeptiert**.
 * **context** - XML-Element, mit dem Sie Kontextdaten zum Platzierungsschema hinzufügen können. Wenn das verwendete Schema **nms:interaction** ist, sollte **`<empty>`** hinzugefügt werden.
 
 ### Anwendungsbeispiel eines SOAP-Aufrufs {#example-using-a-soap-call}

@@ -15,14 +15,20 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1767'
-ht-degree: 88%
+source-wordcount: '1798'
+ht-degree: 87%
 ---
 # Migration von technischen Campaign-Benutzerinnen und -Benutzern zur Adobe Developer Console {#migrate-tech-users-to-ims}
 
-Im Rahmen der Bemühungen um die Verbesserung des Sicherheits- und Authentifizierungsprozesses wird ab Campaign v8.5 der Authentifizierungsprozess für Campaign v8 verbessert. Technische Benutzerinnen bzw. Benutzer können jetzt das [Adobe Identity Management System (IMS) verwenden](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} um eine Verbindung mit Campaign herzustellen. In der [Dokumentation zur Adobe Developer Console](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/){target="_blank"} erfahren Sie mehr über den neuen Server-zu-Server-Authentifizierungsprozess.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Adobe Developer Console-Projekt erstellen, die Adobe Campaign-API hinzufügen, Produktprofile auswählen und API-Integrationen von Drittanbietern aktualisieren, um die Sicherheit und Authentifizierung zu verbessern.
+
+>[!ENDSHADEBOX]
+
+Im Rahmen der Bemühungen um die Verbesserung des Sicherheits- und Authentifizierungsprozesses wird ab Campaign v8.5 der Authentifizierungsprozess für Campaign v8 verbessert. Technische Benutzerinnen bzw. Benutzer können jetzt das [Adobe Identity Management System (IMS)](https://helpx.adobe.com/de/enterprise/using/identity.html){target="_blank"} verwenden, um eine Verbindung zu Campaign herzustellen. In der [Dokumentation zur Adobe Developer Console](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/){target="_blank"} erfahren Sie mehr über den neuen Server-zu-Server-Authentifizierungsprozess.
 
 Eine technische Benutzerin bzw. ein technischer Benutzer ist ein Campaign-Benutzerprofil, das explizit für die API-Integration erstellt wurde. In diesem Artikel werden die Schritte beschrieben, die zum Migrieren einer technischen Benutzerin bzw. eines technischen Benutzers zu einem technischen Konto über die Adobe Developer Console erforderlich sind.
 
@@ -73,7 +79,7 @@ For this migration, you must add below APIs in your project: **I/O Management AP
 
 Um ein neues Projekt zu erstellen, klicken Sie auf **Neues Projekt erstellen** auf dem Hauptbildschirm in der Adobe Developer Console.
 
-![Adobe Developer Console-Startseite mit hervorgehobener Option „Neues Projekt erstellen“.](assets/New-Project.png)
+![Adobe Developer Console-Startseite mit hervorgehobener Schnellstartoption „Neues Projekt erstellen“.](assets/New-Project.png)
 
 Sie können die Schaltfläche **Projekt bearbeiten** verwenden, um dieses Projekt umzubenennen.
 
@@ -87,14 +93,14 @@ Gehen Sie wie folgt vor, um Ihrem Projekt APIs hinzuzufügen:
 1. Klicken Sie auf **API hinzufügen**, um die APIs auszuwählen, die zum Projekt hinzugefügt werden sollen.
    ![Neue leere Projektseite in Adobe Developer Console mit den Optionen API hinzufügen, Ereignis hinzufügen und Plug-in hinzufügen.](assets/do-not-localize/ims-updates-01.png)
 1. Wählen Sie die Adobe Campaign-API aus und fügen Sie sie zu Ihrem Projekt hinzu, indem Sie das Kontrollkästchen oben rechts auf der Adobe Campaign-Karte aktivieren, das angezeigt wird, wenn Sie den Mauszeiger über die Karte bewegen.
-   ![Fügen Sie einen API-Bildschirm hinzu, wobei die Adobe Campaign-Karte unter Experience Cloud ausgewählt ist und die Schaltfläche Weiter angezeigt wird.](assets/do-not-localize/ims-updates-02.png)
+   ![API-Bildschirm hinzufügen, wobei die Adobe Campaign-Karte unter Experience Cloud und die Schaltfläche Weiter ausgewählt ist.](assets/do-not-localize/ims-updates-02.png)
 1. Klicken Sie auf **Weiter** unten auf dem Bildschirm.
 
 ### Schritt 3: Authentifizierungstyp auswählen  {#ims-migration-step-3}
 
 Wählen Sie auf dem Bildschirm **API konfigurieren** den benötigten Authentifizierungstyp aus. Die **OAuth-Server-zu-Server**-Authentifizierung ist für dieses Projekt erforderlich. Stellen Sie sicher, dass sie ausgewählt ist, und klicken Sie auf **Weiter** unten auf dem Bildschirm.
 
-![Konfigurieren des API-Bildschirms mit ausgewähltem OAuth-Server-zu-Server, einem Feld für den Berechtigungsnamen und der Schaltfläche Weiter.](assets/do-not-localize/ims-updates-03.png)
+![Konfigurieren des API-Bildschirms mit ausgewähltem OAuth-Server-zu-Server, einem Feld für den Berechtigungsnamen und der Schaltfläche Weiter](assets/do-not-localize/ims-updates-03.png)
 
 <!--
 Once your project is created in the Adobe Developer Console, add an API that uses Server-to-Server authentication. Learn how to set up the OAuth Server-to-Server credential in [Adobe Developer Console documentation](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation/){target="_blank"}.
@@ -129,11 +135,11 @@ You can now add your Campaign product profile to the project, as detailed below:
 
 Klicken Sie im Projektbildschirm auf **[!UICONTROL + Zum Projekt hinzufügen]** und wählen Sie **[!UICONTROL API]** oben links im Bildschirm, um die I/O-Management-API zu diesem Projekt hinzufügen zu können.
 
-![Adobe Campaign-API-Seite mit geöffnetem Menü „Zum Projekt hinzufügen“, das die API, das Ereignis und das Plug-in anzeigt.](assets/do-not-localize/ims-updates-04.png)
+![Adobe Campaign-API-Seite mit geöffnetem Menü „Zum Projekt hinzufügen“, in dem die API, das Ereignis und das Plug-in angezeigt werden.](assets/do-not-localize/ims-updates-04.png)
 
 Scrollen Sie auf dem Bildschirm **API hinzufügen** nach unten, um die Karte **I/O-Management-API** zu suchen. Wählen Sie sie aus, indem Sie auf das Kontrollkästchen klicken, das angezeigt wird, wenn Sie den Mauszeiger über die Karte bewegen. Klicken Sie anschließend auf **Weiter** unten auf dem Bildschirm.
 
-![Fügen Sie einen API-Bildschirm hinzu, wobei die Karte I/O-Management-API ausgewählt und die Schaltfläche Weiter ausgewählt ist.](assets/do-not-localize/ims-updates-05.png)
+![API-Bildschirm hinzufügen, wobei die Karte „I/O-Management-API“ ausgewählt und die Schaltfläche „Weiter“ ausgewählt ist.](assets/do-not-localize/ims-updates-05.png)
 
 
 Im Bildschirm **API konfigurieren** ist die OAuth-Server-zu-Server-Authentifizierung bereits vorhanden. Klicken Sie auf **Konfigurierte API speichern** unten auf dem Bildschirm.
@@ -148,7 +154,7 @@ Dadurch gelangen Sie zurück zum Projektbildschirm in der I/O-Management-API des
 
 Überprüfen Sie Ihr Projekt, um sicherzustellen, dass es ähnlich wie das unten gezeigte aussieht, mit der **I/O-Management-API** und **Adobe Campaign-API** im Abschnitt „Produkte und Dienste“ sowie **OAuth-Server-zu-Server** im Abschnitt „Anmeldedaten“.
 
-![Projektübersicht mit der I/O-Management-API und Adobe Campaign unter „Produkte und Services plus OAuth-Server-zu-Server“.](assets/do-not-localize/ims-updates-07.png)
+![Projektübersicht mit einer Liste der I/O-Management-API und Adobe Campaign unter „Produkte und Services“ plus OAuth-Server-zu-Server.](assets/do-not-localize/ims-updates-07.png)
 
 
 ### Schritt 7: Validieren der Konfiguration {#ims-migration-step-7}
@@ -228,11 +234,11 @@ Beachten Sie, dass die Benutzenden des technischen Kontos so lange NICHT in Adob
 
    Klicken Sie auf die Überschrift **OAuth-Server-zu-Server** im Abschnitt **Anmeldedaten** des Projekts, um diese E-Mail-Adresse zu finden.
 
-   ![Projektübersicht mit den OAuth Server-zu-Server-Anmeldedaten, die im Abschnitt Anmeldedaten ausgewählt werden können.](assets/do-not-localize/ims-updates-07.png)
+   ![Projektübersicht mit den OAuth-Server-zu-Server-Anmeldedaten, die im Abschnitt Anmeldedaten ausgewählt werden können.](assets/do-not-localize/ims-updates-07.png)
 
    Scrollen Sie im Bildschirm „Anmeldedaten“ nach unten, um die **E-Mail-Adresse des technischen Kontos** zu suchen, und klicken Sie auf die Schaltfläche **Kopieren**.
 
-   ![Details zu OAuth Server-zu-Server-Anmeldeinformationen mit der Schaltfläche Zugriffstoken generieren, Client-ID und Client-Geheimnis.](assets/do-not-localize/ims-updates-08.png)
+   ![OAuth-Server-zu-Server-Anmeldedaten mit der Schaltfläche „Zugriffstoken generieren“, der Client-ID und dem Client-Geheimnis.](assets/do-not-localize/ims-updates-08.png)
 
 1. Sie müssen jetzt den neu erstellten technischen Benutzer bzw. die Benutzerin in der Adobe Campaign-Client-Konsole aktualisieren. Sie müssen die bestehenden Berechtigungen für den Ordner des technischen Benutzers bzw. der Benutzerin auf die neue Person übertragen.
 

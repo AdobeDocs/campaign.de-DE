@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '433'
-ht-degree: 78%
+source-wordcount: '476'
+ht-degree: 71%
 ---
 # Extraktion (Datei){#extraction-file}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Ausgabedatei benennen, die Daten auswählen und Spalten mit Aggregatfunktionen hinzufügen und einen Nachbearbeitungsprozess zu Zip- oder Verschlüsselungsdateien hinzufügen, damit Sie Daten aus einer Workflow-Tabelle in einer externen Datei extrahieren können.
+
+>[!ENDSHADEBOX]
 
 Mithilfe der Aktivität **[!UICONTROL Extraktion (Datei)]** werden Daten einer Workflow-Tabelle in eine externe Datei extrahiert.
 
@@ -52,23 +58,23 @@ Gehen Sie wie folgt vor, um eine Extraktion zu konfigurieren:
 
 1. Bei Bedarf können Sie der Ausgabedatei zusätzliche Spalten hinzufügen, zum Beispiel die Ergebnisse von Auswertungen oder Verarbeitungen. Wählen Sie hierzu das Symbol **[!UICONTROL Hinzufügen]**.
 
-   ![Fenster „Format der Extraktionsdatei“ mit hervorgehobenem Symbol „Hinzufügen“ rechts neben der Liste „Ausgabespalten“.](assets/s_advuser_extract_file_add_col.png)
+   ![Fenster „Format der Extraktionsdatei“ mit hervorgehobenem Symbol „Hinzufügen“ rechts neben der Liste der Ausgabespalten.](assets/s_advuser_extract_file_add_col.png)
 
    Klicken Sie dann auf das Symbol **[!UICONTROL Ausdruck bearbeiten]**, um den Inhalt der neuen Spalte zu definieren.
 
-   ![Liste der Ausgabespalten mit dem Symbol Ausdruck bearbeiten in der Spalte Erstellungsdatum.](assets/s_advuser_extract_file_add_exp.png)
+   ![Ausgabespaltenliste mit dem Symbol Ausdruck bearbeiten in der Spalte Erstellungsdatum.](assets/s_advuser_extract_file_add_exp.png)
 
    Sie greifen dann auf das Auswahlfenster zu. Klicken Sie auf **[!UICONTROL Erweiterte Auswahl]**, um den auf die Daten anzuwendenden Prozess auszuwählen.
 
-   ![Feld zur Auswahl der Empfängerfelder in einer Fensterliste mit hervorgehobener Schaltfläche „Erweiterte Auswahl“.](assets/s_advuser_extract_file_advanced_selection.png)
+   ![Feld zur Auswahl der Empfängerfelder für die Fensterliste mit hervorgehobener Schaltfläche „Erweiterte Auswahl“.](assets/s_advuser_extract_file_advanced_selection.png)
 
    Kreuzen Sie die gewünschte Formel an.
 
-   ![Fenster „Formelart“ mit aktivierter Option „Prozess für eine Aggregatfunktion“ und aktivierter Option „Maximalwert“.](assets/s_advuser_extract_file_agregate_values.png)
+   ![Fenster vom Typ Formel, in dem die Option „Prozess für eine Aggregatfunktion“ und „Maximalwert“ ausgewählt ist.](assets/s_advuser_extract_file_agregate_values.png)
 
 Sie können eine Nachbearbeitung definieren, die während der Datenextraktion ausgeführt werden soll, damit die Dateien komprimiert oder verschlüsselt werden. Dazu muss der gewünschte Befehl auf dem Tab **[!UICONTROL Script]** der Aktivität hinzugefügt werden.
 
-![Aktivität „Datenextraktion (Datei)“ mit hervorgehobener Registerkarte „Skript“ zum Hinzufügen eines Nachbearbeitungs-Befehls.](assets/postprocessing_dataextraction.png)
+Aktivität ![Datenextraktion (Datei) mit hervorgehobener Registerkarte „Skript“ zum Hinzufügen eines Nachbearbeitungs-Befehls.](assets/postprocessing_dataextraction.png)
 
 ## Aggregat-Funktionen {#list-of-aggregate-functions}
 

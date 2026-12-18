@@ -18,14 +18,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '605'
-ht-degree: 72%
+source-wordcount: '634'
+ht-degree: 69%
 ---
 # Nachverfolgen einer Kampagne{#tracking-a-campaign}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Pakete filtern, Pakete bearbeiten, ein Paket abbrechen und ein Paket neu initialisieren können, damit Sie Kampagnenbestellungen nach Lokalstellen und Status verfolgen können.
+
+>[!ENDSHADEBOX]
 
 Zentrale Benutzer haben die Möglichkeit, die Bestellungen und Evaluierungen der angebotenen Kampagnenkits zu verfolgen.
 
@@ -58,7 +62,7 @@ Die zentrale Benutzerin bzw. der zentrale Benutzer kann die Bestellung bearbeite
 
 1. Sie können auf den Titel der Bestellung klicken, um sie zu öffnen. Daraufhin werden Bestelldetails angezeigt.
 
-   ![Wenn Sie in der Liste der Kampagnenbestellungen auf eine Bestellung klicken, wird deren Dashboard mit Status, Paket, Lokalstelle und Genehmigungen geöffnet.](assets/mkg_dist_catalog_op_command_edit1.png)
+   ![Wenn Sie auf eine Bestellung in der Kampagnenbestellungsliste klicken, wird deren Dashboard mit Status, Paket, Lokalstelle und Genehmigungen geöffnet.](assets/mkg_dist_catalog_op_command_edit1.png)
 
    Über den Tab **[!UICONTROL Bearbeiten > Allgemein]** können die von der Lokalstelle bei der Bestellung erfassten Informationen eingesehen werden.
 
@@ -66,7 +70,7 @@ Die zentrale Benutzerin bzw. der zentrale Benutzer kann die Bestellung bearbeite
 
 1. Der Benutzer kann auf den Titel des Kampagnenkits klicken, um ihn zu öffnen und gegebenenfalls bestimmte Parameter zu verändern.
 
-   ![Öffnen eines Pakets aus der Liste und dann einer seiner Kampagnenbestellungen, wobei jeweils sein Dashboard angezeigt wird.](assets/mkg_dist_catalog_op_command_edit2.png)
+   ![Öffnen eines Pakets aus der Liste und danach einer seiner Kampagnenbestellungen, wobei jeweils sein Dashboard angezeigt wird.](assets/mkg_dist_catalog_op_command_edit2.png)
 
 ## Abbrechen von Kits {#cancel-a-package}
 
@@ -74,7 +78,7 @@ Die Zentralstelle kann ein Kampagnenkit jederzeit abbrechen.
 
 Klicken Sie hierzu auf die Schaltfläche **[!UICONTROL Abbrechen]** im **[!UICONTROL Dashboard]** des Kampagnenkits.
 
-![Die Schaltfläche Paket abbrechen im Paket-Dashboard öffnet das Dialogfeld Aktion im Paket mit einem Kommentarfeld.](assets/mkg_dist_cancel_op_from_dashboard.png)
+![Die Schaltfläche „Paket abbrechen“ im Paket-Dashboard öffnet die Aktion im Paket-Dialogfeld mit einem Kommentarfeld.](assets/mkg_dist_cancel_op_from_dashboard.png)
 
 Sie haben die Möglichkeit, den Abbruch im Feld **[!UICONTROL Kommentar]** zu begründen.
 
@@ -84,7 +88,7 @@ Auf Niveau einer **partizipativen Kampagne** hat der Abbruch eines Kits folgende
 
 1. Abbruch aller mit diesem Kit verbundenen Bestellungen;
 
-   ![Dashboard für abgebrochene Kampagnen mit dem Status „Storniert“.](assets/mkg_dist_mutual_op_cancelled.png)
+   ![Dashboard für abgebrochene Pakete mit den zugehörigen Kampagnenbestellungen, jeweils mit dem Status „Storniert“.](assets/mkg_dist_mutual_op_cancelled.png)
 
 1. Abbruch der Hauptkampagne und Anhalten aller aktiven Vorgänge (Workflows, Sendungen);
 
@@ -103,7 +107,7 @@ Das Zurücksetzen eines bereits veröffentlichten Kampagnenkits dient dazu, dies
 1. Öffnen Sie hierzu das entsprechende Kit.
 1. Öffnen Sie den Link **[!UICONTROL Kit zurücksetzen, um es erneut zu benutzen...]** und klicken Sie auf **[!UICONTROL OK]**.
 
-   ![Initialisieren Sie das Bestätigungsdialogfeld für das Paket neu: Der Status wird mit der Schaltfläche OK in Bearbeitung geändert.](assets/mkg_dist_mutual_op_reinit.png)
+   ![Dialogfeld zur Paketbestätigung erneut initialisieren: Der Status wird mit der Schaltfläche „OK“ in „In Bearbeitung“ geändert.](assets/mkg_dist_mutual_op_reinit.png)
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Speichern]**, um die Zurücksetzung zu bestätigen.
 

@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1273'
-ht-degree: 82%
+source-wordcount: '1306'
+ht-degree: 80%
 ---
 # Best Practices für Interaction {#interaction-best-practices}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Best Practices für Eignungsregeln und die Vorschlagstabelle befolgen und wie Sie Platzierungen in einer E-Mail einrichten, um Probleme zu vermeiden und die Leistung zu steigern.
+
+>[!ENDSHADEBOX]
 
 ## Allgemeine Empfehlungen {#general-recommendations}
 
@@ -77,7 +83,7 @@ Bei der Auswahl von Angeboten in einer Aktivität **Anreicherung** können Sie f
 
 Im folgenden Beispiel lautet die im Versand ausgewählte Platzierung **[!UICONTROL E-Mail (Umgebung - Empfänger)]**:
 
-![Abschnitt „Angebotsauswahl“ eines Versands, bei dem das Feld Platzierung auf E-Mail gesetzt ist (Umgebung - Empfänger).](assets/Interaction-best-practices-offer-space-selected.png)
+![Abschnitt zur Angebotsauswahl eines Versands, bei dem das Feld „Platzierung“ auf „E-Mail“ gesetzt ist (Umgebung - Empfänger).](assets/Interaction-best-practices-offer-space-selected.png)
 
 Wenn für die Platzierung, die Sie im Versand auswählen, keine HTML-Rendering-Funktion eingerichtet ist, wird sie nicht im Versandmenü angezeigt und kann nicht ausgewählt werden. Dies ist unabhängig von der Platzierung, die in der Aktivität **Anreicherung** ausgewählt wurde.
 
@@ -99,7 +105,7 @@ Um Probleme zu vermeiden, wird daher empfohlen, für alle Platzierungen eine HTM
 
 Platzierungen können Daten in der Vorschlagstabelle speichern, wenn Vorschläge generiert oder akzeptiert werden:
 
-![Registerkarte Speicherung einer Platzierung mit Ausdrücken für den Status „Ein Vorschlag“, „Bei Annahme“ und den Speicherpfad.](assets/Interaction-best-practices-offer-space-storage.png)
+![Registerkarte „Speicherung“ einer Platzierung mit Ausdrücken für „Ein Vorschlag“ und „Bei Akzeptanzstatus“ und „Speicherpfad“.](assets/Interaction-best-practices-offer-space-storage.png)
 
 Dies gilt jedoch nur für eingehende Interaktionen.
 
@@ -113,11 +119,11 @@ Wenn zum Beispiel in einer Workflow-Aktivität **Anreicherung** ein Angebot manu
 
 Zusätzliche Felder können hinzugefügt werden, z. B. ein Feld `@rank`:
 
-![Gibt Spalten einer Anreicherungsaktivität mit einem hinzugefügten Ranking-Feld für den Vorschlag aus.](assets/Interaction-best-practices-manual-offer-add-fields.png)
+![Ausgabespalten einer Anreicherungsaktivität mit hinzugefügtem Ranking-Feld für den Vorschlag.](assets/Interaction-best-practices-manual-offer-add-fields.png)
 
 Da sich in der Vorschlagstabelle ein Feld namens `@rank` befindet, wird der Wert in der temporären Workflow-Tabelle kopiert.
 
-Weitere Informationen zum Speichern von zusätzlichen Feldern in der Vorschlagstabelle finden Sie unter [Speichern von Ranking und Gewichtung &#x200B;](interaction-send-offers.md#storing-offer-rankings-and-weights).
+Weitere Informationen zum Speichern zusätzlicher Felder in der Vorschlagstabelle finden Sie unter [Speichern von Ranking und Gewichtung von Angeboten](interaction-send-offers.md#storing-offer-rankings-and-weights).
 
 Bei ausgehenden Angeboten mit Interaction ist dies nützlich, wenn mehrere Angebote ausgewählt sind und Sie ermitteln möchten, in welcher Reihenfolge sie in einer E-Mail angezeigt werden sollen.
 
@@ -131,7 +137,7 @@ Bei Verwendung von Interaction und manueller Auswahl von Angeboten können beide
 
 ### Erweitern des nms:offer-Schemas {#extending-nms-offer-schema}
 
-Achten Sie bei der Erweiterung :offer nms-Schemas darauf, dass Sie die bereits eingerichtete vordefinierte Struktur befolgen:
+Achten Sie bei der Erweiterung des nms:offer-Schemas darauf, die bereits eingerichtete vordefinierte Struktur zu befolgen:
 * Definieren Sie ein neues Feld für die Inhaltsspeicherung unter `<element name="view">`.
 * Jedes neue Feld muss zweimal definiert werden: einmal als normales XML-Feld und einmal als CDATA-XML-Feld mit „_jst“ an den Namen angehängt. Beispiel:
 

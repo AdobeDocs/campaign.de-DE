@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '296'
-ht-degree: 82%
+source-wordcount: '339'
+ht-degree: 71%
 ---
 # Laden (SOAP){#loading-soap}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein XML-Beispiel oder eine WSDL verwenden, die identifizierten Spalten überprüfen und Initialisierungs-, Iterations- und Finalisierungsskripte eingeben, damit Sie Daten erfassen können, wenn eine direkte Erfassung über die FDA in einer externen Datenbank nicht möglich ist.
+
+>[!ENDSHADEBOX]
 
 >[!CAUTION]
 >
@@ -42,13 +46,13 @@ Gehen Sie wie folgt vor:
 
    Das im Folgenden dargestellte Beispiel stammt aus einem technischen Workflow des Message-Center-Moduls.
 
-   ![Aktivität „Laden (SOAP)“ mit ausgewählter Beispiel-XML, Ergebnisbeispiel und Initialisierungsskript verwenden.](assets/load_soap_002.png)
+   ![Aktivität &quot;SOAP&quot; wird geladen, wobei Beispiel-XML verwendet, Ergebnisbeispiel und Initialisierungsskript ausgewählt werden.](assets/load_soap_002.png)
 
 1. Wählen Sie für ein XML-Beispiel eine Beispieldatei aus. Die Datei wird analysiert, um ein Beispielergebnis zu erzeugen.
 
    Geben Sie für eine WSDL die entsprechende Zugriffs-URL ein und generieren Sie dann das Code-Skelett. Der ausgewählte Dienst und Aufruf werden automatisch aktualisiert und angezeigt.
 
-   ![Ergebnisformat mit ausgewählter Option „WSDL verwenden“, einem Feld „Zugriffs-URL“ und dem Link „Skelett-Code generieren“.](assets/soap_load_003.png)
+   ![Ergebnisformat mit ausgewählter Option „WSDL verwenden“, einem Feld „Zugriffs-URL“ und dem Link „Code-Skelett generieren“.](assets/soap_load_003.png)
 
 1. Klicken Sie auf den Link **[!UICONTROL Zur Ansicht und Änderung des Analyseergebnisses hier klicken...]**, um die identifizierten Spalten zu definieren.
 

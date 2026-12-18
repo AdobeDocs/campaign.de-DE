@@ -5,6 +5,7 @@ role: User, Admin
 feature: Social Marketing
 level: Beginner, Intermediate
 exl-id: 5523217a-b95f-4639-b941-52eb7d5a0203
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/7Vd-T9MF-QnXjdkZJe0m0Z0r5n2HL3uWC3Md2C0lZAU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -38,12 +39,18 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1228'
-ht-degree: 80%
+source-wordcount: '1266'
+ht-degree: 77%
 ---
 # Arbeiten mit Campaign und X (Twitter) {#tw-ac-ovv}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein X-Entwicklerkonto und -Programm einrichten, einen Twitter-Service in Campaign erstellen und Ihr X-Konto synchronisieren, damit Sie Nachrichten posten und Direktnachrichten an Ihre Follower senden können.
+
+>[!ENDSHADEBOX]
 
 Das Modul **Verwalten sozialer Netzwerke (Social-Media-Marketing)** ermöglicht die Interaktion mit Ihren Kundinnen und Kunden über X (ehemals Twitter). Verwenden Sie diese Funktion, um:
 
@@ -67,7 +74,7 @@ Um Adobe Campaign so zu konfigurieren, dass Tweets in Ihren X-Konten veröffentl
 
 ## X-Entwicklerkonto {#dev-account}
 
-Um mit dieser Integration zu beginnen, müssen Sie sich in einem [X-Entwicklerkonto &#x200B;](https://developer.twitter.com){target="_blank"}.
+Um mit dieser Integration zu beginnen, müssen Sie sich für ein [X-Entwicklerkonto](https://developer.twitter.com){target="_blank"} anmelden.
 
 Campaign verwendet die X-API-Version 1.1. Um sie verwenden zu können, müssen Sie über das Entwicklerportal einen erweiterten Zugriff beantragen. [Auf dieser Seite](https://developer.twitter.com/en/portal/products/elevated){target="_blank"} erfahren Sie mehr über den erweiterten Zugriff auf X.
 
@@ -81,7 +88,7 @@ Nachdem Sie den erweiterten Zugriff erhalten haben, erstellen Sie eine X-Anwendu
 1. Der X-Assistent führt Sie durch den Prozess.
 1. Damit Adobe Campaign Beiträge in Ihrem Konto erstellen kann, bearbeiten Sie die **App-Berechtigungen** im Abschnitt „Benutzerauthentifizierung einrichten“ Ihrer App. Wählen Sie **Lesen, Schreiben und Direktnachrichten**.
 
-   ![App-Berechtigungen mit aktivierten Optionen „Lesen und Schreiben“ und „Direktnachricht“](assets/tw-permissions.png)
+   ![App-Berechtigungen mit ausgewähltem Lese- und Schreibzugriff und Direktnachricht](assets/tw-permissions.png)
 
 1. Wählen Sie im Bereich **Anwendungstyp** **Web-Anwendung, automatisierte Anwendung oder Bot**. Sie können das Feld **Callback-URL** leer lassen und Ihre Konfiguration speichern.
 
@@ -122,7 +129,7 @@ Um Einstellungen vorzunehmen, müssen Sie sowohl auf Ihre Adobe Campaign-Client-
 
 1. Standardmäßig werden Follower im Ordner **[!UICONTROL Besucher]** gespeichert. Sie können über das Feld **[!UICONTROL Besucherordner]** eine andere Position auswählen. [Weitere Informationen](../send/twitter.md#direct-tw-messages)
 
-   ![Formular „Neue verfügbare Angebote für Service“ mit Beschriftung, E-Mail-Typ, Besucherordner und den Feldern OAuth-Verbraucher und Zugriffstoken](assets/tw-service-in-ac.png)
+   ![Formular für verfügbare Service-Angebote mit Titel, E-Mail-Typ, Besucherordner und den Feldern OAuth-Verbraucher und Zugriffstoken](assets/tw-service-in-ac.png)
 
    >[!NOTE]
    >
@@ -144,7 +151,7 @@ Um Ihre Einstellungen zu überprüfen, gehen Sie folgendermaßen vor:
 
 Die Synchronisation zwischen Campaign und X wird mithilfe dedizierter technischer Workflows verwaltet. Diese Workflows werden im Ordner **[!UICONTROL Administration > Produktion > Technische Workflows > Social Marketing]** verwaltet.
 
-Sie werden standardmäßig angehalten: Sie müssen sie manuell starten, wenn Sie mit der Verwendung des Moduls **Social Marketing** beginnen.
+Sie werden standardmäßig angehalten: Sie müssen sie manuell starten, wenn Sie mit der Verwendung des Moduls **Social-Media-Marketing** beginnen.
 
 Der technische Workflow **[!UICONTROL Synchronisation von Twitter-Konten]** synchronisiert X-Konten in Adobe Campaign. Durch diesen Workflow wird die Liste der X-Follower abgerufen, sodass Sie ihnen Direktnachrichten senden können. [Weitere Informationen](../send/twitter.md#direct-tw-messages)
 
@@ -169,12 +176,12 @@ Sobald diese Konfiguration abgeschlossen ist, können Sie Tweets auf Ihren X-Kon
 
 ## Erstellen eines Testkontos auf X {#tw-test-account}
 
-Erstellen Sie zusätzlich zu einem X-Konto ein privates X-Konto, das zum Senden von [Tweet-Testsendungen“ verwendet &#x200B;](../send/twitter.md) kann. Gehen Sie dazu wie folgt vor:
+Erstellen Sie zusätzlich zu einem X-Konto ein privates X-Konto, das zum Senden von [Tweet-Testsendungen verwendet werden kann](../send/twitter.md). Gehen Sie dazu wie folgt vor:
 
 1. Erstellen Sie ein neues X-Konto.
 1. Öffnen Sie die **Einstellungen** des Kontos.
 1. Gehen Sie zu **Datenschutz und Sicherheit** und **Zielgruppe und Markieren** und setzen Sie ein Häkchen neben der Option **Meine Tweets schützen**. Ihre Beiträge und andere Kontoinformationen sind dann nur für Personen sichtbar, die Ihnen folgen.
 
-![X-Einstellungen Zielgruppe, Medien und Tagging-Seite mit ausgewählter Option „Schütze deine Beiträge“](assets/do-not-localize/social_tw_test_page.png)
+![X-Einstellungen für Zielgruppe, Medien und Tagging bei ausgewählter Option „Schütze deine Beiträge“](assets/do-not-localize/social_tw_test_page.png)
 
 Konfigurieren Sie Ihre X-App und Ihren Campaign-Service, um dieses Testkonto wie oben beschrieben zu verwenden.

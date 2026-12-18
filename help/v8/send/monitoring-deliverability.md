@@ -25,12 +25,18 @@ topic_v2:
     internal-label: Data quality
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '582'
-ht-degree: 57%
+source-wordcount: '622'
+ht-degree: 53%
 ---
 # Überwachen der Zustellbarkeit{#monitoring-deliverability}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Zustellbarkeits-Überwachungs-Tools wie Inbox Rendering, Broadcast-Statistiken und SpamAssassin-Tests verwenden und Überwachungsrichtlinien anwenden können, damit Sie die Datenqualität und Reputationsmetriken verfolgen können, die sich auf Ihre Zustellbarkeit auswirken können.
+
+>[!ENDSHADEBOX]
 
 Im Folgenden finden Sie Details zu den verschiedenen Monitoring-Tools, die Adobe Campaign zur Verfügung stellt, sowie einige zusätzliche Richtlinien zur Nutzung der von Adobe Campaign angebotenen Funktionen zur Überwachung der Zustellbarkeit Ihrer Plattform.
 
@@ -40,7 +46,7 @@ Adobe Campaign bietet Ihnen Zugriff auf die unten aufgeführten Zustellbarkeits-
 
 ### Rendern des Posteingangs {#inbox-rendering-tool}
 
-Der [Inbox Rendering-Bericht](inbox-rendering.md) ermöglicht die Vorschau Ihrer Nachrichten auf wichtigen E-Mail-Clients, um Inhalte zu überprüfen und die Reputation zu verbessern.
+Mit dem [Inbox Rendering-Bericht](inbox-rendering.md) können Sie Ihre Nachrichten auf wichtigen E-Mail-Clients in der Vorschau anzeigen, um Inhalte zu überprüfen und die Reputation zu verbessern.
 
 ### Versanddurchsatz {#throughput-reports}
 
@@ -68,7 +74,7 @@ Die Trackinglogs, die Tracking-Informationen wie Öffnungen und Klicks anzeigen.
 
 ### SpamAssassin-Tests {#spam-testing}
 
-Verwenden Sie [SpamAssassin](spamassassin.md), um Ihren E-Mail-Inhalt zu testen und eine Bewertung durchzuführen, um festzustellen, ob eine Nachricht von den Anti-Spam-Tools, die beim Empfang verwendet werden, möglicherweise als Spam eingestuft wird.
+Verwenden Sie [SpamAssassin](spamassassin.md), um Ihren E-Mail-Inhalt zu testen und eine Punktzahl zu erhalten, um festzustellen, ob eine Nachricht von den Anti-Spam-Tools, die bei Erhalt verwendet werden, möglicherweise als Spam eingestuft wird.
 
 ### Control Panel {#control-panel-monitoring}
 
@@ -76,7 +82,7 @@ Verwenden Sie [SpamAssassin](spamassassin.md), um Ihren E-Mail-Inhalt zu testen 
 >
 >Das Control Panel ist für Benutzende von Campaign v8 Managed Cloud Services verfügbar. Weitere Informationen über das [Control Panel](../config/self-service.md).
 
-Das [Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"} von Campaign bietet Überwachungsfunktionen für die Zustellbarkeit, einschließlich Subdomain- und Zertifikatverwaltung, Überwachung aktiver Profile sowie Metriken zu Versanddurchsatz und Latenz.
+Das Control Panel [&#x200B; von Campaign](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"} bietet Überwachungsfunktionen für die Zustellbarkeit, einschließlich der Verwaltung von Subdomains und Zertifikaten, der Überwachung aktiver Profile sowie von Durchsatz- und Latenzmetriken für Sendungen.
 
 ## Richtlinien für das Monitoring {#monitoring-guidelines}
 
@@ -112,11 +118,11 @@ Prüfen Sie in den [Versandlogs](delivery-dashboard.md#delivery-logs-and-history
 
 ## Verwandte Themen
 
-[Adobe-Handbuch mit den Best Practices zur Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/introduction.html?lang=de){target="_blank"} bietet umfassende Anleitungen zu Zustellbarkeitsstrategien, Definitionen, Metriken und Best Practices.
+[Adobe-Handbuch mit den Best Practices zur Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/introduction.html?lang=de){target="_blank"} enthält umfassende Anleitungen zu Zustellbarkeitsstrategien, Definitionen, Metriken und Best Practices.
 
-[Was ist Zustellbarkeit](about-deliverability.md) führt wichtige Konzepte zur Zustellbarkeit ein und zeigt, wie Sie Ihre Zustellbarkeitsrate in Campaign verbessern können.
+[Was ist Zustellbarkeit](about-deliverability.md) führt wichtige Zustellbarkeitskonzepte ein und zeigt, wie Sie Ihre Zustellbarkeitsrate in Campaign verbessern können.
 
-[Versandfehler und Bounces](delivery-failures.md) beschreibt die verschiedenen Arten von Versandfehlern und erläutert, wie Campaign mit ihnen umgeht. Außerdem enthält er Anleitungen zur Fehlerbehebung bei häufigen Problemen.
+[Fehlgeschlagene Sendungen und Bounces](delivery-failures.md) beschreibt die verschiedenen Arten von fehlgeschlagenen Sendungen und erläutert, wie Campaign mit ihnen umgeht. Außerdem enthält er Anleitungen zur Fehlerbehebung bei häufigen Problemen.
 
 [Quarantäneverwaltung](quarantines.md) erläutert, wie Campaign unter Quarantäne gestellte Adressen verwaltet, um Ihre Reputation als Versender zu schützen.
 

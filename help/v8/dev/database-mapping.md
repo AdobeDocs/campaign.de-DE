@@ -30,12 +30,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '372'
-ht-degree: 94%
+source-wordcount: '411'
+ht-degree: 85%
 ---
 # Datenbank-Mapping{#database-mapping}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie die SQL-Namen und Feldeinschränkungen eines Schemas generiert werden und wie Sie Felder in XML speichern können, damit Sie Felder hinzufügen können, ohne die physische Struktur der Datenbank ändern zu müssen.
+
+>[!ENDSHADEBOX]
 
 Das SQL-Mapping dieses Beispielschemas ergibt das folgende XML-Dokument:
 

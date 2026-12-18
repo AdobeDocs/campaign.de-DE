@@ -36,14 +36,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2663'
-ht-degree: 100%
+source-wordcount: '2705'
+ht-degree: 98%
 ---
 # Erstellen einer Tabelle{#creating-a-table}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Liste mit Gruppentabelle erstellen, Zeilen und Spalten hinzufügen, Zellinhalt und -format definieren und eine Aufschlüsselung oder Pivot-Tabelle erstellen, damit Sie Daten in der Tabelle gruppieren und Statistiken dazu erstellen können.
+
+>[!ENDSHADEBOX]
 
 Sie können eine Tabelle zu einem Bericht hinzufügen, um Daten anzuzeigen. Dabei kann es sich um eine Pivot-Tabelle handeln, die auf der Grundlage von Cube-Messungen erstellt wurde, eine Liste mit Gruppen oder eine Tabelle mit einer Aufschlüsselung der Werte.
 

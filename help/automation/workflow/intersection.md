@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '451'
-ht-degree: 91%
+source-wordcount: '493'
+ht-degree: 83%
 ---
 # Schnittmenge{#intersection}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Aktivität „Schnittmenge“ konfigurieren, ein Komplement für die verbleibende Population generieren und eine Liste aus den Ergebnissen mehrerer Abfragen erstellen, damit Sie die Population extrahieren können, die für alle eingehenden Aktivitätsergebnisse verwendet wird.
+
+>[!ENDSHADEBOX]
 
 Die Aktivität **Schnittmenge** erzeugt ausgehend von den eingehenden Aktivitäten eine neue Population.
 
@@ -60,7 +64,7 @@ Im vorliegenden Beispiel werden drei Abfragen erstellt. Gesucht werden die in je
 
    Das Ergebnis der Schnittmenge wird an das erste Listen-Update gesendet. Wenn Sie sich für die Verwendung des Komplements entschieden haben, wird es auch an das zweite Listen-Update gesendet.
 
-   ![Drei Abfragen, die eine Schnittmenge speisen, deren Ergebnis und Komplement zu zwei Listen-Update-Aktivitäten führen](assets/intersection_example.png)
+   ![Drei Abfragen, die eine Schnittmenge speisen und deren Ergebnis und Komplement zu zwei Listen-Update-Aktivitäten führen](assets/intersection_example.png)
 
 ## Eingabeparameter {#input-parameters}
 

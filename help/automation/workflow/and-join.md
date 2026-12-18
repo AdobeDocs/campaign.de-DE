@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '214'
-ht-degree: 87%
+source-wordcount: '252'
+ht-degree: 74%
 ---
 # Und-Verknüpfung{#and-join}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie ein AND-Join-Trigger seine ausgehende Transition verarbeitet, wenn alle eingehenden Transitionen aktiviert sind, und wie seine Hauptmenge ausgewählt wird, damit Sie bestätigen können, dass bestimmte Aktivitäten abgeschlossen sind, bevor der Workflow fortgesetzt wird.
+
+>[!ENDSHADEBOX]
 
 Bei einer Verknüpfung wird die ausgehende Transition erst aktiviert, wenn alle eingehenden Transitionen aktiviert wurden, d. h. wenn alle vorherigen Aktivitäten abgeschlossen sind. Auf diese Weise können Sie sicherstellen, dass bestimmte Aktivitäten abgeschlossen sind, bevor Sie mit der Ausführung des Workflows fortfahren.
 
@@ -46,4 +50,4 @@ Die ausgehende Transition darf nur eine der Populationen der eingehenden Transit
 
 >[!CAUTION]
 >
->Bei Verwendung einer **UND-Verknüpfung** werden die Ereignisvariablen zusammengeführt. Wenn eine Variable aber mehrmals definiert wurde, entsteht ein Konflikt und es wird ein unbestimmter Wert ausgegeben. Weitere Informationen hierzu finden Sie unter [Ereignisvariablen](javascript-scripts-and-templates.md#event-variables).
+>Bei Verwendung einer **UND-Verknüpfung** werden die Ereignisvariablen zusammengeführt. Wenn eine Variable aber mehrmals definiert wurde, entsteht ein Konflikt und es wird ein unbestimmter Wert ausgegeben. Weiterführende Informationen hierzu finden Sie unter [Ereignisvariablen](javascript-scripts-and-templates.md#event-variables).

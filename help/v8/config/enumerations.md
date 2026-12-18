@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '877'
-ht-degree: 83%
+source-wordcount: '909'
+ht-degree: 80%
 ---
 # Arbeiten mit Aufzählungen {#enumerations}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit den Auflistungstypen arbeiten und die Alias-Verwaltung einrichten können, damit Sie Feldwerte standardisieren können, die Dateneingabe konsistenter gestalten und Abfragen vereinfachen können.
+
+>[!ENDSHADEBOX]
 
 Eine Aufzählung (auch als Aufzählungsliste bezeichnet) ist eine vordefinierte Liste von Werten, die Sie zum Ausfüllen bestimmter Felder verwenden können. Aufzählungen helfen dabei, Feldwerte zu standardisieren, sodass die Dateneingabe konsistenter wird und Abfragen vereinfacht werden.
 
@@ -52,12 +58,12 @@ Aufzählungen werden im Ordner **[!UICONTROL Administration > Plattform > Aufzä
 ![Zugreifen auf Aufzählungen](../config/assets/enumerations-menu.png)
 
 
-Eine Auflistung kann Folgendes sein: **Open**, **System**, **Emoticon** oder **Closed**.
+Eine Auflistung kann sein: **Öffnen**, **System**, **Emoticon** oder **Schließen**.
 
 * Eine Aufzählung des Typs **Offen** ermöglicht es Benutzerinnen und Benutzern, neue Werte direkt in die auf dieser Aufzählung basierenden Felder einzufügen.
 * Ein Aufzählung des Typs **Geschlossen** verfügt über eine feste Liste von Werten, die nur über den Ordner **[!UICONTROL Administration > Plattform > Aufzählungen]** des Explorers geändert werden kann.
 * Eine Aufzählung des Typs **Emoticon** wird verwendet, um die Emoticon-Liste zu aktualisieren. Weitere Informationen
-* Eine Auflistung **System** ist mit Systemfeldern verknüpft und enthält einen internen Namen.
+* Eine Auflistung des Typs **System** ist mit Systemfeldern verknüpft und enthält einen internen Namen.
 
 Für Aufzählungen des Typs **Offen** und **Geschlossen** sind spezifische Optionen verfügbar:
 
@@ -68,7 +74,7 @@ Für Aufzählungen des Typs **Offen** und **Geschlossen** sind spezifische Optio
 
 ## Alias-Bereinigung {#alias-cleansing}
 
-In Auflistungsfeldern kann ein Wert aus der Dropdown-Liste ausgewählt oder manuell eingegeben werden, wenn er nicht in der Liste verfügbar ist. Benutzerdefinierte Werte können zur Auflistung hinzugefügt werden, wenn die Option **[!UICONTROL Öffnen]** aktiviert ist. Diese Werte können später durch die Alias-Verwaltung standardisiert werden, die Varianten automatisch durch den richtigen Begriff ersetzt (z. B. Konvertieren von `Adob` in `Adobe`).
+In Auflistungsfeldern kann ein Wert aus der Dropdown-Liste ausgewählt oder manuell eingegeben werden, wenn er nicht in der Liste verfügbar ist. Benutzerdefinierte Werte können zur Auflistung hinzugefügt werden, wenn die Option **[!UICONTROL Öffnen]** aktiviert ist. Diese Werte können später durch die Alias-Verwaltung standardisiert werden, die Varianten automatisch durch den richtigen Begriff ersetzt (z. B. die Konvertierung von `Adob` in `Adobe`).
 
 
 >[!CAUTION]
@@ -83,7 +89,7 @@ Wenn ein Wert eingegeben wird, der nicht in der Aufzählung einer Alias-Verwaltu
 
 Gehen Sie wie folgt vor, um einen Alias zu erstellen:
 
-1. Klicken Sie auf **[!UICONTROL Schaltfläche]** Hinzufügen“ der Registerkarte **[!UICONTROL Alias]** .
+1. Klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]** der Registerkarte **[!UICONTROL Alias]**.
 1. Geben Sie den Alias an, der konvertiert werden soll, und wählen Sie in der Dropdown-Liste den anzuwendenden Wert aus.
 
    ![Erstellen eines neuen Alias](assets/new-alias.png)
@@ -147,4 +153,4 @@ Sie können auch einen dedizierten Workflow erstellen, um die Berechnung automat
 Erstellen Sie hierfür eine Kopie des Workflows **[!UICONTROL Alias-Verwaltung]**, passen Sie die Planung an und konfigurieren Sie in der Aktivität **[!UICONTROL Bereinigung der Aufzählungswerte]** folgende Parameter:
 
 * **-updateHits**, um die Anzahl der Alias-Erscheinungen zu aktualisieren;
-* **-updateHits:full**, um alle Alias-Treffer neu zu berechnen.
+* **-updateHits:full** zur Neuberechnung aller Alias-Treffer.

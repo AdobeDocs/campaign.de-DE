@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1506'
-ht-degree: 79%
+source-wordcount: '1541'
+ht-degree: 77%
 ---
 # Erstellen eines Rich-Push-Versands für iOS {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Rich-Push-Inhalte für iOS mit den Vorlagen „Standard“, „Standard“, „Karussell“ und „Timer“ definieren und Sound, Badge und erweiterte Optionen festlegen, damit Sie Ihre Push-Benachrichtigungen weiter anpassen können.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -56,7 +62,7 @@ Navigieren Sie durch die folgenden Registerkarten, um mehr über die Personalisi
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Standard]** aus.
 
-   ![Registerkarte Allgemein mit der Dropdown-Liste Benachrichtigungstyp - Standard, Einfach, Karussell und Timer](assets/rich_push_ios_default_1.png)
+   ![Registerkarte „Allgemein“ mit der Dropdown-Liste „Benachrichtigungstyp“ „Standard“, „Standard“, „Karussell“ und „Timer“](assets/rich_push_ios_default_1.png)
 
 1. Geben Sie in das Feld **[!UICONTROL Titel]** die Bezeichnung ein, die in der Liste der im Benachrichtigungscenter verfügbaren Benachrichtigungen erscheinen soll.
 
@@ -70,7 +76,7 @@ Navigieren Sie durch die folgenden Registerkarten, um mehr über die Personalisi
 
 1. Navigieren Sie zur Registerkarte **[!UICONTROL Ton und Badge]**, um zusätzliche Einstellungen wie Ton- und Badge-Optionen für Ihre Benachrichtigungen anzupassen. [Weitere Informationen](#sound-badge)
 
-   ![Registerkarte „Ton und Badge“ mit aktiviertem Badge entfernen, Einstellungen für kritischen Alarmmodus und Soundname](assets/rich_push_ios_default_3.png)
+   ![Registerkarte „Ton und Badge“ mit aktiviertem Badge „Säubern“, Einstellungen für kritischen Warnmodus und Soundname](assets/rich_push_ios_default_3.png)
 
 1. Ihre **[!UICONTROL Anwendungsvariablen]** werden automatisch von der Registerkarte **[!UICONTROL Anwendungsvariablen]** hinzugefügt. Damit können Sie beispielsweise das Benachrichtigungsverhalten definieren. So können Sie einen speziellen Anwendungsbildschirm konfigurieren, der angezeigt wird, wenn der Benutzer die Benachrichtigung aktiviert.
 
@@ -116,7 +122,7 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Karussell]** aus.
 
-   ![Dropdown-Liste „Benachrichtigungstyp“ mit ausgewähltem Karussell, Hinzufügen von Farboptionen und Registerkarten „Karusselloptionen“](assets/rich_push_ios_carousel_1.png)
+   ![Dropdown-Liste „Benachrichtigungstyp“ mit ausgewähltem Karussell, Hinzufügen von Farboptionen und Registerkarten für Karusselloptionen](assets/rich_push_ios_carousel_1.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Erweiterter Titel]** und **[!UICONTROL Nachricht]** ein.
 
@@ -141,7 +147,7 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
    Stellen Sie sicher, dass Sie mindestens drei und maximal fünf Bilder einfügen.
 
-   ![Registerkarte „Karusselloptionen“ mit manuellem Betriebsmodus und einer Liste von Bildern mit Aktions-URIs](assets/rich_push_ios_carousel_3.png)
+   Registerkarte ![Karusselloptionen mit manuellem Betriebsmodus und einer Liste von Bildern mit Aktions-URIs](assets/rich_push_ios_carousel_3.png)
 
 Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnentinnen und -abonnenten verwenden, um die Nachricht in der Vorschau anzuzeigen und zu testen.
 
@@ -151,13 +157,13 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Timer]** aus.
 
-   ![Dropdown-Liste „Benachrichtigungstyp“ mit ausgewähltem Zeitgeber und Registerkarten „Farboptionen“ und „Zeitgeberoptionen“](assets/rich_push_ios_timer_1.png)
+   ![Dropdown-Liste „Benachrichtigungstyp“ mit ausgewähltem Zeitgeber, Hinzufügen von Farboptionen und Registerkarten für Zeitgeberoptionen](assets/rich_push_ios_timer_1.png)
 
-1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Erweiterter Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
+1. Um Ihre Nachricht zu verfassen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Erweiterter Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
 
    Der Text der **[!UICONTROL Nachricht]** wird in der ausgeblendeten Ansicht angezeigt, während die **[!UICONTROL Erweiterte Nachricht]** angezeigt wird, wenn die Benachrichtigung erweitert wird.
 
-   ![Timer-Benachrichtigung mit ausgefüllten Feldern „Titel“, „Erweiterter Titel“ und „Nachricht“](assets/rich_push_ios_timer_2.png)
+   ![Zeitgeberbenachrichtigung mit ausgefüllten Feldern „Titel“, „Erweiterter Titel“ und „Nachricht“](assets/rich_push_ios_timer_2.png)
 
 1. Fügen Sie optional einen **[!UICONTROL Untertitel]** hinzu, der dem Parameter **subtitle** der iOS-Benachrichtigungs-Payload entspricht.
 
@@ -169,13 +175,13 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Geben Sie im Menü **[!UICONTROL Farboptionen]** die hexadezimalen Farb-Codes für Ihren **[!UICONTROL Titel]**, die **[!UICONTROL Nachricht]** und den **[!UICONTROL Hintergrund]** ein.
 
-   ![Registerkarte „Farboptionen“ mit den Feldern „Titelfarbe“, „Nachrichtenfarbe“, „Hintergrundfarbe“ und „Timerfarbe“](assets/rich_push_ios_timer_4.png)
+   ![Registerkarte mit Farboptionen mit den Feldern „Titelfarbe“, „Nachrichtenfarbe“, „Hintergrundfarbe“ und „Timerfarbe“](assets/rich_push_ios_timer_4.png)
 
 1. Legen Sie auf der Registerkarte **[!UICONTROL Timer]** die **[!UICONTROL Dauer des Timers]** in Sekunden oder den **[!UICONTROL Zeitstempel für Timer-Ende]** auf einen bestimmten Epoch-Zeitstempel fest.
 
 1. Geben Sie den Text und das Bild, die nach Ablauf des Timers angezeigt werden sollen, in die Felder **[!UICONTROL Alternativer Titel]**, **[!UICONTROL Alternative Nachricht]** und **[!UICONTROL Alternatives Bild]** ein.
 
-   ![Registerkarte „Timer-Optionen“ mit den Feldern „Alternativer Titel“, „Timer-Dauer“, „Alternatives Bild“ und „Alternative Nachricht“](assets/rich_push_ios_timer_3.png)
+   ![Registerkarte für Timeroptionen mit den Feldern „Alternativer Titel“, „Timerdauer“, „Alternatives Bild“ und „Alternative Nachricht“](assets/rich_push_ios_timer_3.png)
 
 Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnentinnen und -abonnenten verwenden, um die Nachricht in der Vorschau anzuzeigen und zu testen.
 

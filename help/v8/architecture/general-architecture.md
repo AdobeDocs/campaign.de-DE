@@ -50,12 +50,18 @@ topic_v2:
     internal-label: Personalization
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1180'
-ht-degree: 80%
+source-wordcount: '1220'
+ht-degree: 78%
 ---
 # Allgemeine Architektur{#general-architecture}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, was die personalisierte Client-Umgebung, die Entwicklungsumgebung und die Datenbank-Container tun und welche Server-Prozesse Campaign ausführen, damit Sie sehen können, wie die verteilte Architektur eine lineare Systemskalierbarkeit von Tausenden von Nachrichten auf Millionen bietet.
+
+>[!ENDSHADEBOX]
 
 Die typische Bereitstellung einer Adobe Campaign-Lösung setzt sich aus folgenden Komponenten zusammen:
 
@@ -96,7 +102,7 @@ Dies sind die wichtigsten Prozesse:
 * **Workflow-Engine** (nlserver wfserver) – Durch diesen Prozess werden die in der Anwendung definierten Workflow-Prozesse ausgeführt. Außerdem verarbeitet sie zeitweise ausgeführte technische Workflows, darunter:
 
   * **Tracking**: Stellt Trackinglogs wieder her und konsolidiert sie, sodass Sie die Protokolle vom Weiterleitungs-Server abrufen und die vom Berichtsmodul verwendeten aggregierten Indikatoren erstellen können.
-  * **Bereinigung**: Bereinigt die Datenbank, löscht alte Datensätze und verhindert, dass die Datenbank exponentiell wächst.
+  * **Bereinigung**: Bereinigt die Datenbank, löscht alte Einträge und verhindert, dass die Datenbank exponentiell wächst.
   * **Abrechnung**: Sendet einen Aktivitätsbericht für die Plattform (Größe der Datenbank, Anzahl der Marketing-Aktionen usw.).
 
 * **Versand-Server** (nlserver-mta): Adobe Campaign verfügt über eine native Funktion zum Senden von E-Mails. Dieser Prozess fungiert als SMTP Mail Transfer Agent (MTA). Er personalisiert Nachrichten individuell für den jeweiligen Empfänger und verarbeitet deren physischen Versand. Dies erfolgt mittels Versandaufträgen, wobei zudem auch nachgelagerte, weitere Zustellversuche automatisiert werden. Ist zusätzlich noch Tracking aktiviert, werden die URLs automatisch ersetzt, sodass sie auf den Weiterleitungs-Server verweisen. Über diesen Prozess ist die Anpassung sowie der automatische Versand an einen Dritt-Router für SMS, Fax und Briefpost möglich.
@@ -119,12 +125,12 @@ Daneben sind auch noch weitere technische Prozesse verfügbar:
 
 * **Überwachungsmodule** (nlserver watchdog): Dieser technische Prozess fungiert als primärer Prozess, der die anderen hervorbringt. Zugleich überwacht er diese aber auch startet sie beim Auftreten von Vorfällen automatisch neu, sodass maximale Systemverfügbarkeit gewährleistet bleibt.
 
-* **Statistics Server** (nlserver stat): Dieser Prozess verwaltet Statistiken über die Anzahl von Verbindungen, die für jeden E-Mail-Server gesendeten Nachrichten, an die Nachrichten gesendet werden, sowie über deren Einschränkungen (höchste Anzahl gleichzeitiger Verbindungen, Nachrichten pro Stunde und/oder pro Verbindung). Ebenfalls lassen sich über diesen Prozess Instanzen oder Computer zusammenführen, sofern diese dieselben öffentlichen IP-Adressen verwenden.
+* **Statistik-Server** (nlserver stat): Dieser Prozess erstellt Statistiken über die Anzahl von Verbindungen, die für jeden E-Mail-Server gesendeten Nachrichten, an die Nachrichten gesendet werden, sowie über deren Einschränkungen (höchste Anzahl gleichzeitiger Verbindungen, Nachrichten pro Stunde und/oder pro Verbindung). Ebenfalls lassen sich über diesen Prozess Instanzen oder Computer zusammenführen, sofern diese dieselben öffentlichen IP-Adressen verwenden.
 
 
 ## Datenbank-Container {#db-containers}
 
-In ihrer [Enterprise (FFDA)-](enterprise-deployment.md) stützt sich die Adobe Campaign Cloud-Datenbank auf [!DNL Snowflake], die die funktionellen Daten (Profile, Abonnements, Inhalte usw.), die technischen Daten (Versandvorgänge und -protokolle, Trackinglogs usw.) enthält und die Arbeitsdaten (Bestellungen, Leads) für die Lösung. Alle Adobe Campaign-Komponenten kommunizieren mit der Datenbank, um ihre spezifischen Aufgaben auszuführen.
+In ihrer [Enterprise (FFDA)-Bereitstellung](enterprise-deployment.md) beruht die Adobe Campaign Cloud-Datenbank auf [!DNL Snowflake], das die funktionellen Daten (Profile, Abonnements, Inhalte usw.), die technischen Daten (Versandvorgänge und -protokolle, Trackinglogs usw.) enthält und die Arbeitsdaten (Bestellungen, Leads) für die Lösung. Alle Adobe Campaign-Komponenten kommunizieren mit der Datenbank, um ihre spezifischen Aufgaben auszuführen.
 
 Sie können Adobe Campaign unter Verwendung der vordefinierten Datenbank und Schemata bereitstellen und diese vordefinierte Umgebung bei Bedarf erweitern. Der Zugriff auf alle Daten im Datamart durch Adobe Campaign erfolgt über SQL-Aufrufe. Adobe Campaign bietet außerdem ein vollständiges Komplement der ETL-Tools (Extract, Transform, Load – Extrahieren, Umwandeln, Laden), mittels dessen Daten in das und aus dem System importiert und exportiert werden können.
 
@@ -141,4 +147,4 @@ Sie können Adobe Campaign unter Verwendung der vordefinierten Datenbank und Sch
 
 Die Gesamtspeichermenge wird auf die Hauptdatenbank und (optional) die sekundäre Datenbank von Snowflake aufgeteilt. Wo die Daten gespeichert werden, sollte zum Zeitpunkt der Implementierung oder des Upgrades festgelegt werden, je nach den kundenspezifischen Anwendungsfällen.
 
-Erfahren Sie in der Dokumentation zum Campaign Control [, wie Sie die Datenbanknutzung &#x200B;](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/database-monitoring/database-monitoring.html?lang=de){target="_blank"}.
+Erfahren Sie in der [Dokumentation zum Campaign Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/database-monitoring/database-monitoring.html?lang=de){target="_blank"}, wie Sie die Datenbanknutzung überwachen können.

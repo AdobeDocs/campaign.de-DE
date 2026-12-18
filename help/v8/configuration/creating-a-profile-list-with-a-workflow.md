@@ -25,23 +25,28 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '205'
-ht-degree: 13%
+source-wordcount: '242'
+ht-degree: 11%
 ---
 # Erstellen einer Profilliste mit einem Workflow{#creating-a-profile-list-with-a-workflow}
 
+>[!BEGINSHADEBOX]
 
-Um eine Liste vom Typ **[!UICONTROL Liste]** basierend auf der neuen Empfängertabelle zu erstellen, müssen Sie einen Zielgruppen-Workflow erstellen, der die Liste generiert.
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Zielgruppen-Workflow mit einer Abfrage -Aktivität und einer Listen-Update-Aktivität erstellen und ihn dann ausführen, damit Sie anhand der neuen Empfängertabelle eine Liste vom Typ „Liste“ erstellen können.
 
-Weitere Informationen zu Listen in Campaign finden Sie [diesem Abschnitt](../audiences/create-audiences.md#create-a-list-of-contacts).
+>[!ENDSHADEBOX]
+
+Um eine Liste vom Typ **[!UICONTROL Liste]** basierend auf der neuen Empfängertabelle zu erstellen, muss ein Zielgruppen-Workflow erstellt werden, der die Liste erzeugt.
+
+Weitere Informationen zu Listen in Campaign finden Sie in [diesem Abschnitt](../audiences/create-audiences.md#create-a-list-of-contacts).
 
 ![](assets/how-to-video.png) [Entdecken Sie diese Funktion im Video](../audiences/create-audiences.md#create-a-list-wf)
 
 Gehen Sie wie folgt vor, um einen Zielgruppen-Workflow zu erstellen und die Empfänger in einer benutzerdefinierten Empfängertabelle zu aktualisieren:
 
-1. Wechseln Sie **[!UICONTROL Knoten Profile und Zielgruppen > Aufträge > Zielgruppen]** des Explorers.
+1. Wechseln Sie zum Knoten **[!UICONTROL Profile und Zielgruppen > Vorgänge > Zielgruppen-Workflows]** des Explorers.
 1. Erstellen Sie einen neuen Zielgruppen-Workflow.
 1. Platzieren Sie eine **Abfrage**-Aktivität gefolgt von einer **Listen-Update**-Aktivität.
 
@@ -51,13 +56,13 @@ Gehen Sie wie folgt vor, um einen Zielgruppen-Workflow zu erstellen und die Empf
 
    ![](assets/mapping_create_list_workflow03.png)
 
-1. Doppelklicken Sie auf die Aktivität **Listen-Update** und wählen Sie dann das Optionsfeld **[!UICONTROL Bei Bedarf Liste erstellen (Berechneter Name)]** aus.
+1. Doppelklicken Sie auf die Aktivität **Listen-Update** und wählen Sie dann das Optionsfeld **[!UICONTROL Liste bei Bedarf erstellen (Titel berechnet)]** aus.
 
    ![](assets/mapping_create_list_workflow02.png)
 
-1. Wählen Sie den Erstellungsordner für die neue Liste.
+1. Erstellungsordner für die neue Liste in Select.
 1. Führen Sie den Workflow aus, um die Liste zu erstellen.
-1. Das Ergebnis im Knoten der Baumstruktur anzeigen, den Sie während der Aktivität **[!UICONTROL Listen-Update]** ausgewählt haben.
+1. Ergebnis im Knoten der Baumstruktur anzeigen, den Sie während der Aktivität **[!UICONTROL Listen-Update]** ausgewählt haben.
 
    Das Dashboard gibt das Schema an, auf dem die Liste basiert, wie unten dargestellt:
 

@@ -23,12 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '291'
-ht-degree: 84%
+source-wordcount: '331'
+ht-degree: 74%
 ---
 # Durchführen der Aggregat-Berechnung {#performing-aggregate-computing}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Zählung und eine Gruppierung in den zu extrahierenden Daten definieren, die Daten nach einer Bedingung filtern und eine Vorschau der Ergebnisse anzeigen können, damit Sie Empfänger anhand eines Felds wie dem Geschlecht zählen können.
+
+>[!ENDSHADEBOX]
 
 In diesem Beispiel wird die Anzahl der Empfänger gesucht, die in Berlin wohnen, geordnet nach Geschlecht.
 
@@ -48,12 +54,12 @@ Gehen Sie wie folgt vor:
 
 1. Konfigurieren Sie im Fenster **[!UICONTROL Zu extrahierende Daten]** wie im vorangehenden Beispiel eine Primärschlüssel-Zählung. Fügen Sie das Feld **[!UICONTROL Geschlecht]** zu den Ausgabespalten hinzu. Kreuzen Sie die Option **[!UICONTROL Gruppieren]** der Spalte **[!UICONTROL Geschlecht]** an. Auf diese Weise werden die Empfänger nach Geschlecht angeordnet.
 
-   ![Daten, die mit den Spalten „Anzahl“ (Primärschlüssel) und „Geschlecht“ extrahiert werden sollen, und Gruppe, die für „Geschlecht“ auf „Ja“ gesetzt ist.](assets/query_editor_nveau_27.png)
+   ![Zu extrahierende Daten mit den Spalten „count“ (Primärschlüssel) und „gender“ und Gruppe mit „Yes“ für „Gender“.](assets/query_editor_nveau_27.png)
 
 1. In diesem Beispiel ist keine **[!UICONTROL Sortierung]** erforderlich. Sie können somit direkt auf **[!UICONTROL Weiter]** klicken.
 1. Konfigurieren Sie einen Datenfilter. Hier soll die Auswahl auf Empfangende beschränkt werden, die in London wohnen.
 
-   ![Target-Elementfilter: Stadt (Standort/@city) gleich London, mit hervorgehobener Abfragezusammenfassung.](assets/query_editor_22.png)
+   ![Filter des Zielelements: Stadt (Standort/@city) ist gleich London, wobei die Abfragezusammenfassung hervorgehoben ist.](assets/query_editor_22.png)
 
    >[!NOTE]
    >

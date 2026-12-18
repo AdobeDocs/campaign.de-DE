@@ -26,14 +26,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1920'
-ht-degree: 85%
+source-wordcount: '1953'
+ht-degree: 84%
 ---
 # Übersetzen eines Web-Formulars{#translating-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Sprachen auswählen, Zeichenfolgen im Editor erfassen und übersetzen sowie Zeichenfolgen exportieren und importieren können, damit Sie sie mit einem anderen Tool als Adobe Campaign übersetzen können.
+
+>[!ENDSHADEBOX]
 
 Sie können eine Webanwendung in mehrere Sprachen lokalisieren.
 
@@ -57,7 +61,7 @@ Um eine oder mehr Zielsprachen zu definieren, wählen Sie in der Webanwendung di
 >
 >In diesem Fenster können Sie auch die Standardsprache und die Bearbeitungssprache ändern.
 
-![Registerkarte „Lokalisierung der Webanwendung“ mit Design und Standardsprache sowie anderen Sprachen Französisch und Spanisch](assets/s_ncs_admin_survey_add_lang.png)
+![Registerkarte „Lokalisierung von Web-Anwendungseigenschaften“ mit Design und Standardsprache und anderen Sprachen Französisch und Spanisch](assets/s_ncs_admin_survey_add_lang.png)
 
 Wenn Sie zu einer Webanwendung Zielsprachen hinzufügen (oder wenn die Standardsprache oder die Bearbeitungssprache unterschiedlich sind), erscheint im Tab **[!UICONTROL Bearbeiten]** der Untertab **[!UICONTROL Übersetzungen]**, über den Übersetzungen verwaltet werden können.
 
@@ -73,7 +77,7 @@ Wenn Sie diesen Tab das erste Mal öffnen, sind keine Daten vorhanden. Wählen S
 
 Adobe Campaign ruft Titel von Feldern und Strings ab, die in den Registerkarten **[!UICONTROL Texte]** aller statischen Elemente definiert wurden: HTML-Bausteine, JavaScript usw. Weitere Informationen zu statischen Elementen finden Sie unter [Statische Elemente in einem Web-Formular](static-elements-in-a-web-form.md).
 
-![Registerkarte „Übersetzungen“ einer Web-Anwendung mit dem Link „Abrufen der zu übersetzenden Zeichenfolgen“ und den zu übersetzenden Zeichenfolgen“](assets/s_ncs_admin_survey_trad_tab.png)
+![Registerkarte „Übersetzungen“ einer Web-Anwendung mit der Option „Abrufen der zu übersetzenden Zeichenfolgen“ und „Zu übersetzende Zeichenfolgen“](assets/s_ncs_admin_survey_trad_tab.png)
 
 >[!CAUTION]
 >
@@ -85,13 +89,13 @@ Immer wenn ein String übersetzt wurde, wird die Übersetzung zum Übersetzungsw
 
 Wenn beim Abrufen festgestellt wird, dass eine Übersetzung bereits vorhanden ist, wird diese Übersetzung in der Spalte **[!UICONTROL Text]** des Strings angezeigt. Der Status des Strings ändert sich in **[!UICONTROL Übersetzt]**.
 
-Bei Zeichenfolgen, die noch nie übersetzt wurden, ist das Feld **[!UICONTROL Text]** leer und der Status lautet **[!UICONTROL To translate]**.
+Für Zeichenfolgen, die noch nie übersetzt wurden, ist das Feld **[!UICONTROL Text]** leer und der Status lautet **[!UICONTROL Zu übersetzen]**.
 
 ### Strings filtern {#filtering-strings}
 
 Standardmäßig wird jede Übersetzungssprache der Web-Anwendung angezeigt. Es gibt zwei Standardfilter: Sprache und Status. Wählen Sie die Schaltfläche **[!UICONTROL Filter]** und dann die Option **[!UICONTROL Nach Sprache oder Status]** aus, um die jeweiligen Dropdown-Listen anzuzeigen. Sie können auch einen erweiterten Filter erstellen. Weitere Informationen zu Filtern finden Sie in der [Dokumentation zu Campaign v8 (Konsole)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/audience/create-filters){target=_blank}.
 
-![Registerkarte Übersetzungen Filter des Menüs Nach Sprache oder Status, wobei französische Zeichenfolgen mit dem Status Zu übersetzen gefiltert werden](assets/s_ncs_admin_survey_trad_tab_en.png)
+![Registerkarte „Übersetzungen“ filtert das Menü „Nach Sprache oder Status“ und filtert französische Zeichenfolgen mit dem Status Zu übersetzen](assets/s_ncs_admin_survey_trad_tab_en.png)
 
 Gehen Sie zur Dropdown-Liste **[!UICONTROL Sprache]**, um die Übersetzungssprache auszuwählen.
 
@@ -125,7 +129,7 @@ Zeichenfolgen können exportiert und dann wieder importiert werden, um sie mit e
 
 1. Wählen Sie die Web-Anwendung(en) aus, deren Strings Sie exportieren möchten. Führen Sie dann einen Rechtsklick darauf aus und wählen Sie **[!UICONTROL Aktionen > Strings zur Übersetzung exportieren...]** aus.
 
-   ![Kontextmenü der Liste der Webanwendungen mit Rechtsklick und hervorgehobener Option „Zeichenfolgen zur Übersetzung exportieren“](assets/s_ncs_admin_survey_trad_export.png)
+   ![Liste der Webanwendungen mit Rechtsklick auf das Aktionsmenü mit hervorgehobener Option „Zeichenfolgen zur Übersetzung exportieren“](assets/s_ncs_admin_survey_trad_export.png)
 
 1. Wählen Sie eine **[!UICONTROL Exportstrategie]** aus :
 
@@ -164,11 +168,11 @@ Nach dem Abschluss der externen Übersetzung können Sie die übersetzten Dateie
    >
    >Es ist nicht erforderlich, die von der Übersetzung betroffenen Webanwendungen auszuwählen. Platzieren Sie den Cursor an einer beliebigen Stelle in der Liste der Webanwendungen.
 
-   ![Kontextmenü der Liste der Webanwendungen mit Rechtsklick und hervorgehobener Option „Übersetzte Zeichenfolgen importieren“](assets/s_ncs_admin_survey_trad_import.png)
+   ![Liste der Webanwendungen mit Rechtsklick auf das Aktionsmenü mit hervorgehobener Option „Übersetzte Zeichenfolgen importieren“](assets/s_ncs_admin_survey_trad_import.png)
 
 1. Wählen Sie die zu importierende Datei und dann **[!UICONTROL Upload]** aus.
 
-   ![Assistent zum Importieren übersetzter Zeichenfolgen, wobei eine lokale CSV-Datei zum Importieren und die Schaltfläche Hochladen ausgewählt ist](assets/s_ncs_admin_survey_trad_import_start.png)
+   ![Assistenten zum Importieren übersetzter Zeichenfolgen mit einer zum Importieren ausgewählten lokalen CSV-Datei und der Schaltfläche „Hochladen“](assets/s_ncs_admin_survey_trad_import_start.png)
 
 >[!NOTE]
 >
@@ -434,7 +438,7 @@ Die standardmäßig verfügbaren Übersetzungssprachen und Wörterbücher sind u
 
 Das folgende Webformular ist in vier Sprachen verfügbar: Deutsch, Englisch, Französisch und Spanisch. Die Zeichenfolgen wurden alle über den Tab **[!UICONTROL Übersetzung]** des Webformulars übersetzt. Da die Standardsprache Englisch ist, verwenden Sie bei der Veröffentlichung der Umfrage die Standard-URL, um den Inhalt auf Englisch anzuzeigen.
 
-![Web-Formular-Begrüßungsseite in englischer Sprache mit Feldern für Titel, Name, E-Mail, Telefon und Adresse sowie der Schaltfläche Weiter](assets/s_ncs_admin_survey_trad_sample_fr.png)
+![Web-Formular-Begrüßungsseite in englischer Sprache mit Feldern für Titel, Name, E-Mail, Telefon und Adresse sowie einer Schaltfläche Weiter](assets/s_ncs_admin_survey_trad_sample_fr.png)
 
 Fügen Sie **?lang=fr** an das Ende der URL hinzu, um den Inhalt auf Französisch anzuzeigen:
 
@@ -463,18 +467,18 @@ System-Strings sind native Strings, die von allen Web-Anwendungen verwendet werd
 
 Wenn Sie Ihre Webanwendung in eine Sprache übersetzen, für die es kein System-Wörterbuch gibt, erscheint ein Warnhinweis, der Ihnen mitteilt, dass manche Übersetzungen fehlen.
 
-![Warnung auf der Registerkarte Übersetzungen: 27 fehlende Übersetzungen für Sprachen es und fr im Systemwörterbuch](assets/s_ncs_admin_survey_trad_error.png)
+![Warnung auf der Registerkarte „Übersetzungen“: 27 fehlende Übersetzungen für Sprachen es und fr im Systemwörterbuch](assets/s_ncs_admin_survey_trad_error.png)
 
 Gehen Sie wie folgt vor, um eine Sprache hinzuzufügen:
 
 1. Gehen Sie zum Adobe Campaign-Baum und wählen Sie **[!UICONTROL Administration > Konfiguration > Allgemeines Wörterbuch > System-Wörterbuch]** aus .
 1. Wählen Sie im oberen Bereich des Fensters den zu übersetzenden Systemstring und danach im unteren Bereich die Option **[!UICONTROL Hinzufügen]** aus.
 
-   ![Systemwörterbuch unter „Globales Wörterbuch“ mit einer Zeichenfolge wie „buttonPrevious“ ausgewählt und die Schaltfläche „Hinzufügen“ hervorgehoben](assets/s_ncs_admin_survey_trad_system_translation.png)
+   ![Systemwörterbuch unter Globales Wörterbuch mit einer Zeichenfolge wie „buttonPrevious“ ausgewählt und der hervorgehobenen Schaltfläche „Hinzufügen“](assets/s_ncs_admin_survey_trad_system_translation.png)
 
 1. Wählen Sie die Übersetzungssprache aus und geben Sie eine Übersetzung für die Zeichenfolge ein. Sie können die Übersetzung genehmigen, indem Sie die Option **[!UICONTROL Übersetzung genehmigt]** aktivieren.
 
-   ![Übersetzungsdialog für buttonPrevious mit ausgewählter Option für übersetzten Text und genehmigte Übersetzung](assets/s_ncs_admin_survey_trad_system_translation2.png)
+   ![Dialogfeld „Übersetzung“ für buttonPrevious mit ausgewählter Option „Französisch“, Option „Übersetzter Text und Übersetzung genehmigt“](assets/s_ncs_admin_survey_trad_system_translation2.png)
 
    >[!NOTE]
    >
@@ -490,7 +494,7 @@ Um Web-Anwendungen in andere Sprachen als die Standardsprachen zu übersetzen (s
 
 1. Klicken Sie auf den Knoten **[!UICONTROL Administration > Plattform > Aufzählungen]** der Adobe Campaign-Baumstruktur und wählen Sie **[!UICONTROL Für die Übersetzung verfügbare Sprachen]** aus der Liste aus. Die Liste der verfügbaren Übersetzungen wird im unteren Bereich des Fensters angezeigt.
 
-   ![Auflistungen mit ausgewählten Sprachen für die Übersetzung (dictionaryLocale) und hervorgehobener Schaltfläche „Hinzufügen“](assets/s_ncs_admin_survey_trad_new_itemized_list_1.png)
+   ![Auflistungen mit ausgewählten Sprachen für die Übersetzung verfügbar (dictionaryLocale) und hervorgehobener Schaltfläche „Hinzufügen“](assets/s_ncs_admin_survey_trad_new_itemized_list_1.png)
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]** und geben Sie dann den **[!UICONTROL internen Namen]**, den **[!UICONTROL Titel]** und die Kennung des Bildes (Flag) ein. Wenden Sie sich an Ihre Administration, um ein neues Bild hinzuzufügen.
 

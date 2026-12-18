@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '517'
-ht-degree: 83%
+source-wordcount: '550'
+ht-degree: 78%
 ---
 # Campaign Control Panel {#ac-control-panel}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie auf das Control Panel von Campaign zugreifen und es verwenden können, um SFTP zu verwalten, Subdomains und Zertifikate zu überwachen sowie Instanzeneinstellungen zu verwalten, damit Sie Einstellungen ändern können, ohne sich an Adobe wenden zu müssen.
+
+>[!ENDSHADEBOX]
 
 Das Campaign Control Panel ermöglicht Produktadministratoren von Adobe Campaign effizienteres Arbeiten. Sie können damit die Einstellungen aller Instanzen verwalten und deren Nutzung erfassen. Mit der intuitiven Benutzeroberfläche können Sie die Nutzung von Schlüsselressourcen einfach überwachen und administrative Aufgaben wie das Hinzufügen von IP-Adressen, die Überwachung von SFTP-Speicher, die Schlüsselverwaltung und vieles mehr durchführen.
 
@@ -47,11 +53,11 @@ Wichtigste Vorteile:
 
 Sie können das Control Panel von Campaign auch verwenden, um Instanzeinstellungen wie IP-Zulassungsliste und URL-Berechtigungen zu konfigurieren und Informationen über Ihre Instanz abzurufen.
 
-Weitere Informationen finden Sie in [Dokumentation zum Campaign Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"}.
+Weitere Informationen finden Sie in der Dokumentation zum Campaign Control Panel[&#128279;](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"}.
 
 ## Zugriff auf das Control Panel {#ac-control-panel-access}
 
-Das Control Panel ist direkt über [!DNL Adobe CX Enterprise] verfügbar. Es steht nur Administratoren zur Verfügung.
+Das Control Panel ist direkt unter [!DNL Adobe CX Enterprise] verfügbar. Es steht nur Administratoren zur Verfügung.
 
 >[!IMPORTANT]
 >
@@ -81,7 +87,7 @@ Erfahren Sie, wie Sie Ihre Subdomains und deren Zertifikate überwachen.
 
 Das Control Panel bietet verschiedene Funktionen, mit denen Sie Ihre Instanzen überwachen und eine optimale Performance sicherstellen können. [Hier klicken](https://experienceleague.adobe.com/docs/control-panel/using/performance-monitoring/about-performance-monitoring.html?lang=de){target="_blank"}
 
-Für Campaign v8 Managed Cloud Services überwacht Adobe auch Infrastruktur-, Plattform- und Softwareprozesse in Ihrem Namen. Weitere Informationen zum [Adobe-verwalteten Monitoring](../start/monitor.md#adobe-cloud-monitoring).
+Für Campaign v8 Managed Cloud Services überwacht Adobe auch Infrastruktur-, Plattform- und Softwareprozesse in Ihrem Auftrag. Weitere Informationen zur von [Adobe verwalteten Überwachung](../start/monitor.md#adobe-cloud-monitoring).
 
 
 ## Instanzeneinstellungen

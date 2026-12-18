@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '301'
-ht-degree: 93%
+source-wordcount: '342'
+ht-degree: 81%
 ---
 # Wiederkehrender Versand{#recurring-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Aktivität Wiederkehrender Versand aus einer Versandvorlage konfigurieren, verstehen, dass bei jeder Ausführung eine neue Versandinstanz erstellt wird, und brechen Sie die Kampagne ab oder stoppen Sie den Workflow, um zu verhindern, dass weitere Instanzen erstellt werden.
+
+>[!ENDSHADEBOX]
 
 Ein **[!UICONTROL wiederkehrender Versand]** dient der Konfiguration einer Versandvorlageninstanz im Rahmen einer Kampagne.
 
@@ -42,7 +46,7 @@ Gehen Sie dazu wie folgt vor:
 
 1. Wählen Sie die Versandvorlage aus, auf der die Aktivität basieren soll.
 
-   ![Versandfenster mit geöffneter Dropdown-Liste Versandvorlage und ausgewählter Option E-Mail-Versand (E-Mail)](assets/recurring_delivery_001.png)
+   ![Versandfenster mit geöffneter Dropdown-Liste Versandvorlage und ausgewähltem E-Mail-Versand (E-Mail).](assets/recurring_delivery_001.png)
 
 1. Konfigurieren Sie die Versandvorlage.
 

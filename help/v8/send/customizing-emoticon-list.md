@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '568'
-ht-degree: 79%
+source-wordcount: '604'
+ht-degree: 75%
 ---
 # Personalisieren der Emoticon-Liste {#customize-emoticons}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie der Auflistung der Emoticon-Listen ein neues Emoticon hinzufügen und seine Anzeigereihenfolge auswählen, damit Sie zusätzliche Emoticons im Fenster Emoticon einfügen Ihrer Sendungen verfügbar machen können.
+
+>[!ENDSHADEBOX]
 
 Die im Popup angezeigten Emoticons werden in einer bestimmten Reihenfolge aufgezählt. Damit können Sie die Emoticons in einer Liste darstellen und deren Auswahl für bestimmte Felder beschränken.
 Die Reihenfolge der Emoticon-Liste kann angepasst werden. Außerdem können Sie der Liste weitere Emoticons hinzufügen.
@@ -55,7 +61,7 @@ Beachten Sie, dass Emoticons nur für E-Mails und Push-Benachrichtigungen verfü
    >
    >Native Aufzählungen können nur von einem Administrator Ihrer Adobe Campaign Classic Console verwaltet werden.
 
-   ![Explorer mit der Auswahl Administration, Plattform und Auflistungen und der hervorgehobenen Auflistung der Emoticon-Liste](assets/emoticon_1.png)
+   ![Explorer mit ausgewählter Administration, Plattform und Auflistungen und hervorgehobener Emoticon-Auflistung](assets/emoticon_1.png)
 
 1. Wählen Sie **[!UICONTROL Hinzufügen]** aus.
 
@@ -66,7 +72,7 @@ Beachten Sie, dass Emoticons nur für E-Mails und Push-Benachrichtigungen verfü
 
    * **[!UICONTROL Titel]**: Bezeichnung für Ihr neues Emoticon.
 
-   ![Dialogfeld „Auflistungswert“ mit den Feldern „U+-Code“ und „Bezeichnung“ für ein neues Emoticon](assets/emoticon_5.png)
+   ![Dialogfeld „Auflistungswert“ mit den Feldern „U+-Code“ und „Beschriftung“ für ein neues Emoticon](assets/emoticon_5.png)
 
 1. Klicken Sie auf **[!UICONTROL OK]** und dann auf **[!UICONTROL Speichern]**, wenn Sie die Konfiguration abgeschlossen haben.
 Ihr neues Emoticon wird automatisch im Speicher abgelegt.
@@ -77,7 +83,7 @@ Ihr neues Emoticon wird automatisch im Speicher abgelegt.
 
    <br>In diesem Beispiel haben wir die Anzeigeposition Nr. 61 gewählt. Das bedeutet, dass ein vorhandener Eintrag an diesem Platz automatisch in den Speicher verschoben wird und unser neuer Eintrag dessen Position in der Aufzählung einnimmt.
 
-   ![Dialogfeld „Auflistungswert“ mit U+-Code, Bezeichnung und dem Feld Anzeigereihenfolge auf 61 gesetzt](assets/emoticon_2.png)
+   ![Dialogfeld „Auflistungswert“ mit U+-Code, Beschriftung und dem Feld für die Anzeigereihenfolge auf 61 gesetzt](assets/emoticon_2.png)
 
 1. Ihr neues Emoticon wurde der nativen Aufzählung **[!UICONTROL Emoticon einfügen]** hinzugefügt. Sie können seine **[!UICONTROL Anzeigeposition]** jederzeit ändern oder das Emoticon in den Speicher verschieben, wenn Sie es nicht mehr benötigen.
 
@@ -85,8 +91,8 @@ Ihr neues Emoticon wird automatisch im Speicher abgelegt.
 
 1. Ihr neues Emoticon finden Sie in Ihren Sendungen jetzt im Popup-Fenster **[!UICONTROL Emoticon einfügen]** an der 61. Position (wie in den vorherigen Schritten konfiguriert). Weiterführende Informationen zur Verwendung von Emoticons in Sendungen finden Sie in diesem [Abschnitt](defining-the-email-content.md#inserting-emoticons).
 
-   ![Popup-Fenster Emoticon einfügen, wobei das neue Emoticon an der letzten Position hinzugefügt wurde](assets/emoticon_4.png)
+   ![Popup-Fenster „Emoticon einfügen“, wobei das neue Emoticon an der letzten Position hinzugefügt wurde](assets/emoticon_4.png)
 
 1. Wenn die folgenden Emoticons im Popup-Fenster **[!UICONTROL Emoticon einfügen]** angezeigt werden, heißt das, dass sie nicht richtig konfiguriert wurden. Überprüfen Sie, ob Ihr **[!UICONTROL U+]**-Code oder die **[!UICONTROL Anzeigeposition]** in der **[!UICONTROL Emoticon-Liste]** korrekt sind.
 
-   ![Popup-Fenster Emoticon einfügen mit zwei roten Kreuz-Symbolen, die falsch konfigurierte Emoticons markieren](assets/emoticon_6.png)
+   ![Popup-Fenster „Emoticon einfügen“ mit zwei Rotkreuz-Symbolen, die falsch konfigurierte Emoticons markieren](assets/emoticon_6.png)

@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3055'
-ht-degree: 65%
+source-wordcount: '3098'
+ht-degree: 64%
 ---
 # Angebot auf einem Inbound-Kanal{#offers-on-an-inbound-channel}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie einem anonymen Besucher ein Angebot unterbreiten und für nicht identifizierte Kontakte in eine anonyme Umgebung wechseln können, damit Sie anonymen Browsern allgemeine Angebote und Kunden personalisierte Angebote anzeigen können, sobald sie sich anmelden.
+
+>[!ENDSHADEBOX]
 
 ## Anonymen Besuchern Angebote unterbreiten {#presenting-an-offer-to-an-anonymous-visitor}
 
@@ -58,7 +62,7 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
 1. Markieren Sie im Navigationszweig Ihrer anonymen Umgebung (**Besucher**) den Knoten **[!UICONTROL Administration]** > **[!UICONTROL Platzierungen]**.
 1. Klicken Sie auf **[!UICONTROL Neu]**, um eine Platzierung zu erstellen.
 
-   ![Schaltfläche Neu in der Liste Platzierungen, über die das Dialogfeld Neue Platzierung mit der Registerkarte Eigenschaften geöffnet wird](assets/offer_inbound_anonymous_example_010.png)
+   ![Schaltfläche „Neu“ in der Liste der Platzierungen, über die das Dialogfeld „Neue Platzierung“ mit der Registerkarte „Eigenschaften“ geöffnet wird](assets/offer_inbound_anonymous_example_010.png)
 
    >[!NOTE]
    >
@@ -66,7 +70,7 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
 
 1. Benennen Sie die Platzierung und wählen Sie den Kanal **[!UICONTROL Web (eingehend)]**. Aktivieren Sie darüber hinaus auch die Option **[!UICONTROL Einzelmodus zulassen]**.
 
-   ![Dialogfeld „Platzierung“ mit dem Titel Anonymes Web Premium-Angebot und ausgewähltem Kanal für eingehende Web](assets/offer_inbound_anonymous_example_006.png)
+   ![Dialogfeld „Platzierung“ mit dem Titel „Anonymes Web Premium-Angebot“ und ausgewähltem Kanal „Eingehender Web“](assets/offer_inbound_anonymous_example_006.png)
 
 1. Wählen Sie die für den Angebotsinhalt in dieser Platzierung verwendeten Felder aus und kennzeichnen Sie sie als Pflichtfelder.
 
@@ -77,7 +81,7 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
    * Bild-URL,
    * Ziel-URL
 
-   ![Wählen Sie ein Ausdrucksdialogfeld aus, wobei das Feld „Titel“ als Inhaltsfeld der Platzierung ausgewählt wird](assets/offer_inbound_anonymous_example_030.png)
+   ![Select bietet ein Ausdrucksdialogfeld mit dem Feld „Titel“, das als Inhaltsfeld der Platzierung ausgewählt wurde](assets/offer_inbound_anonymous_example_030.png)
 
 1. Geben Sie die HTML-Rendering-Funktion an. Sie kann beispielsweise folgende Form annehmen:
 
@@ -94,7 +98,7 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
    >
    >Damit die Angebote korrekt angezeigt werden, muss die Rendering-Funktion die in der Platzierung verwendeten Felder in der gleichen Reihenfolge aufrufen, in der sie zuvor ausgewählt wurden.
 
-   ![Link „Funktionen bearbeiten“, der die Registerkarte &quot;HTML Rendering“ der Platzierung öffnet, um die Rendering-Funktion zu überschreiben](assets/offer_inbound_anonymous_example_031.png)
+   Link zur Funktionsbearbeitung ![Öffnen der Registerkarte &quot;HTML-Rendering“ der Platzierung, um die Rendering-Funktion zu überschreiben](assets/offer_inbound_anonymous_example_031.png)
 
 1. Speichern Sie die Platzierung.
 
@@ -107,14 +111,14 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
 
 1. Geben Sie im Tab **[!UICONTROL Eignung]** der Kategorie das Thema **Finanzierungen** ein und speichern Sie die Änderungen ab.
 
-   ![Registerkarte „Angebotskategorie-Eignung“ mit dem Feld „Themen“ auf „Finanzierung“](assets/offer_inbound_anonymous_example_023.png)
+   ![Registerkarte „Angebotskategorie-Eignung“ mit dem Feld „Designs“ auf „Finanzierung“](assets/offer_inbound_anonymous_example_023.png)
 
 ### Erstellung anonymer Angebote {#creating-anonymous-offers}
 
 1. Markieren Sie die soeben erstellte Kategorie.
 1. Klicken Sie auf **[!UICONTROL Neu]**.
 
-   ![Schaltfläche Neu in der Liste Angebote der Kategorie Finanzprodukte, über die das Dialogfeld Neues Angebot geöffnet wird](assets/offer_inbound_anonymous_example_013.png)
+   ![Schaltfläche „Neu“ in der Liste der Angebote der Kategorie „Finanzprodukte“, über die das Dialogfeld „Neues Angebot“ geöffnet wird](assets/offer_inbound_anonymous_example_013.png)
 
 1. Wählen Sie die native Vorlage für anonyme Angebote oder eine zuvor von Ihnen konfigurierte Vorlage aus.
 
@@ -122,13 +126,13 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
 
 1. Benennen und speichern Sie das Angebot.
 
-   ![Dialogfeld „Neues anonymes Angebot“ mit der Bezeichnung Anonymes Premium-Angebot #1 vor dem Speichern](assets/offer_inbound_anonymous_example_015.png)
+   ![Dialogfeld „Neues anonymes Angebot“ mit dem Titel „Anonymes Premium-Angebot“ #1 vor dem Speichern](assets/offer_inbound_anonymous_example_015.png)
 
 1. Definieren Sie im Tab **[!UICONTROL Eignung]** die Gewichtung des Angebots in Abhängigkeit von den diversen Anwendungskontexten.
 
    Im vorliegenden Beispiel soll das Angebot bis zum Jahresende auf der Startseite der Webpräsenz mit Priorität erscheinen.
 
-   ![Registerkarte Angebotseignung mit Angebotsgewichten und dem Dialogfeld Gewichtung, das auf die anonyme Platzierung beschränkt ist](assets/offer_inbound_anonymous_example_016.png)
+   ![Registerkarte „Angebotseignung“ mit Angebotsgewichten und einem auf die anonyme Platzierung beschränkten Dialogfeld „Gewichtung“](assets/offer_inbound_anonymous_example_016.png)
 
 1. Konfigurieren Sie nun den Angebotsinhalt im entsprechenden Tab.**&#x200B;**
 
@@ -136,7 +140,7 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
    >
    >Um die für eine Web-Platzierung erforderlichen Elemente anzuzeigen, können Sie auf **[!UICONTROL Inhaltsdefinition]** klicken.
 
-   ![Registerkarte „Angebotsinhalt“ mit Titel, Ziel-URL, Bild-URL und HTML-Inhalt für das erste anonyme Angebot](assets/offer_inbound_anonymous_example_017.png)
+   ![Registerkarte mit Angebotsinhalten mit Titel, Ziel-URL, Bild-URL und HTML-Inhalt für das erste anonyme Angebot](assets/offer_inbound_anonymous_example_017.png)
 
 1. Erstellen Sie ein zweites Angebot.
 
@@ -147,17 +151,17 @@ Das Ergebnis ist eine Navigationsstruktur, welche Ihre neue Umgebung enthält:
 
 ### Konfiguration der Angebotsplatzierung auf der Website {#configure-the-web-offer-space-on-the-website}
 
-Um die soeben konfigurierten Angebote auf der Website anzuzeigen, fügen Sie JavaScript-Code in die HTML-Seite Ihrer Website ein. Dieser Code ruft die Interaction-Engine auf. Weitere Informationen hierzu finden Sie unter [&#x200B; über eingehende Kanäle &#x200B;](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"}Dokumentation zu Campaign v8).
+Um die soeben konfigurierten Angebote auf der Website anzuzeigen, fügen Sie JavaScript-Code in die HTML-Seite Ihrer Website ein. Dieser Code ruft die Interaction-Engine auf. Weitere Informationen hierzu finden Sie im Abschnitt [Über eingehende Kanäle](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/inbound/interaction-present-offers){target="_blank"} (Dokumentation zu Campaign v8).
 
 1. Fügen Sie in der HTML-Seite ein @id-Attribut ein, dessen Wert dem internen Namen der zuvor erstellten anonymen Platzierung entspricht (siehe [Anonyme Platzierungen erstellen](#creating-anonymous-offer-spaces)), mit einem vorangestellten **i_**.
 
-   ![HTML-Seitenquelle mit einem div, dessen ID i_SPC3 lautet, dem internen Namen der Platzierung, dem i_](assets/offer_inbound_anonymous_example_019.png) vorangestellt ist
+   ![HTML-Seitenquelle mit einem div, dessen ID i_SPC3 lautet, dem internen Namen der Platzierung, dem i_](assets/offer_inbound_anonymous_example_019.png) vorangestellt ist.
 
 1. Fügen Sie die Abfrage-URL ein.
 
    ![HTML-Skriptaufruf an interaction.js mit hervorgehobenen Parametern „env=liveVisitor“ und „th=finance“](assets/offer_inbound_anonymous_example_020.png)
 
-   Die blauen URL-Felder oben entsprechen dem Instanznamen, dem internen Namen der Umgebung und dem mit der Kategorie verknüpften Design. Weitere Informationen hierzu finden Sie unter [Erstellen einer anonymen &#x200B;](#creating-an-anonymous-environment) und [Erstellen einer Angebotskategorie und eines Designs](#creating-an-offer-category-and-a-theme). Das Design ist optional.
+   Die blauen URL-Felder oben entsprechen dem Instanznamen, dem internen Namen der Umgebung und dem mit der Kategorie verknüpften Design. Weitere Informationen hierzu finden Sie unter [Erstellen einer anonymen Umgebung](#creating-an-anonymous-environment) und [Erstellen einer Angebotskategorie und eines Designs](#creating-an-offer-category-and-a-theme). Das Design ist optional.
 
 Wenn ein Besucher auf die Startseite der Webpräsenz zugreift, werden die Angebote des Themas **Finanzierungen** wie zuvor konfiguriert angezeigt.
 
@@ -181,11 +185,11 @@ Es wird von folgendem Szenario ausgegangen:
 
 1. Da es sich bei dem Besucher um einen Neobank-Kunden handelt, meldet er sich mit seinen Anmeldedaten an.
 
-   ![Neobank-Anmeldebereich mit Anmeldeinformationen, die eingegeben wurden, bevor sich der Benutzer anmeldet](assets/offer_inbound_fallback_example_052.png)
+   ![Neobank-Anmeldebereich mit Anmeldedaten, die eingegeben wurden, bevor sich der Benutzer anmeldet](assets/offer_inbound_fallback_example_052.png)
 
    Nun werden drei für ihn personalisierte Angebote angezeigt.
 
-   ![Neobank-Seite nach der Anmeldung mit drei personalisierten Angeboten, die im Bereich „Sonderangebote“ hervorgehoben sind](assets/offer_inbound_fallback_example_053.png)
+   ![Neobank-Seite nach der Anmeldung mit drei personalisierten Angeboten, die im Block „Sonderangebote“ hervorgehoben sind](assets/offer_inbound_fallback_example_053.png)
 
 Um diese Fallstudie zu implementieren, benötigen Sie zwei Angebotsumgebungen: eine für anonyme Interaktionen und eine mit speziell für identifizierte Kontakte konfigurierten Angeboten. Die Umgebung für identifizierte Kontakte wird dahingehend konfiguriert, dass sie automatisch zur Umgebung für anonyme Kontakte wechselt, wenn die besuchende Person sich nicht anmeldet, also nicht identifiziert werden kann.
 
@@ -227,12 +231,12 @@ Gehen Sie wie folgt vor, um die Platzierung der Kategorie **Premium** zu erstell
 
 1. Wählen Sie den Kanal **[!UICONTROL Web (eingehend)]**.
 
-   ![Dropdown-Liste „Neuer Platzierungskanal“ mit ausgewähltem Web (Inbound Web)](assets/offer_inbound_fallback_example_024.png)
+   ![Dropdown-Liste für neuen Platzierungskanal mit ausgewähltem eingehendem Web](assets/offer_inbound_fallback_example_024.png)
 
 1. Benennen Sie die Platzierung, z. B. **Premiumangebote - Web Anonym**.
 1. Konfigurieren Sie die Inhaltsfelder und die Rendering-Funktionen.
 
-   ![Platzierung Web Bestes anonymes Angebot mit eingehendem Web-Kanal, Inhaltsfeldern und HTML-Rendering-Funktion](assets/offer_inbound_fallback_example_025.png)
+   ![Platzierung Web Best Anonymous Offer mit eingehendem Web-Kanal, Inhaltsfeldern und HTML-Rendering-Funktion](assets/offer_inbound_fallback_example_025.png)
 
    >[!IMPORTANT]
    >
@@ -240,7 +244,7 @@ Gehen Sie wie folgt vor, um die Platzierung der Kategorie **Premium** zu erstell
 
 1. Erstellen Sie auf die gleiche Weise die Platzierung für die Angebote der Kategorie **Partner**.
 
-   ![Platzierung Web-Partner Anonym mit eingehenden Web-Kanälen, HTML-Inhalten und Bild-URL-Feldern](assets/offer_inbound_fallback_example_026.png)
+   ![Webpartner der Platzierung anonym mit eingehenden Webkanälen, HTML-Inhalten und Bild-URL-Feldern](assets/offer_inbound_fallback_example_026.png)
 
 ### Erstellung der Angebotskategorien in der anonymen Umgebung {#creating-offer-categories-in-an-anonymous-environment}
 
@@ -249,7 +253,7 @@ Erstellen Sie zwei Angebotskategorien: **Bestes Angebot** und **Partner**. Jede 
 1. Markieren Sie hierfür in der anonymen Umgebung, die Sie zuvor erstellt haben, den Knoten **[!UICONTROL Angebotskatalog]**.
 1. Klicken Sie mit der rechten Maustaste und wählen Sie im Kontextmenü die Option **[!UICONTROL Angebotskategorie-Ordner hinzufügen]** aus. Nennen Sie die Kategorie **Premium**.
 
-   ![Ordner der Angebotskategorie mit der Bezeichnung „Bestes Angebot“ unter „Umgebung - Besucher in der Design-Baumstruktur“](assets/offer_inbound_fallback_example_027.png)
+   ![Ordner der Angebotskategorie mit der Bezeichnung „Bestes Angebot“ unter „Umgebung - Besucher“ im Designbaum](assets/offer_inbound_fallback_example_027.png)
 
 1. Wiederholen Sie den Vorgang und nennen Sie die zweite Kategorie **Partner**.
 
@@ -261,15 +265,15 @@ Erstellen Sie nun jeweils zwei Angebote in jeder der zuvor erstellten Kategorien
 
 1. Markieren Sie hierfür die Kategorie **Premium** und erstellen Sie ein erstes anonymes Angebot.
 
-   ![Dialogfeld „Neues anonymes Angebot“ in der Kategorie „Best Offer“ mit der Bezeichnung „Best Offer #1“](assets/offer_inbound_fallback_example_029.png)
+   ![Dialogfeld für neue anonyme Angebote in der Kategorie Best Offer mit der Bezeichnung Best Offer #1](assets/offer_inbound_fallback_example_029.png)
 
 1. Definieren Sie im Tab **[!UICONTROL Eignung]** die Gewichtung des Angebots in Abhängigkeit von den diversen Anwendungskontexten.
 
-   ![Registerkarte Eignung des besten Angebots #1 anonymes Angebot mit Gewichtungen für die Startseite und die Speicherseite](assets/offer_inbound_fallback_example_030.png)
+   ![Registerkarte „Eignung“ des besten Angebots #1 anonymes Angebot mit Gewichtungen für die Startseite und die Speicherseite](assets/offer_inbound_fallback_example_030.png)
 
 1. Konfigurieren Sie nun den Angebotsinhalt im entsprechenden Tab.**&#x200B;**
 
-   ![Registerkarte „Inhalt“ eines anonymen besten Angebots mit dem Titel Neobank-Bankkonto und HTML-Inhalt](assets/offer_inbound_fallback_example_032.png)
+   ![Registerkarte „Inhalt“ eines anonymen besten Angebots mit dem Titel „Neobank-Bankkonto“ und HTML-Inhalt](assets/offer_inbound_fallback_example_032.png)
 
 1. Wiederholen Sie den Vorgang für das zweite Angebot der Kategorie **Premium**.
 
@@ -278,11 +282,11 @@ Erstellen Sie nun jeweils zwei Angebote in jeder der zuvor erstellten Kategorien
 1. Markieren Sie die Kategorie **Partner** und erstellen Sie das erste anonyme Angebot der Kategorie.
 1. Konfigurieren Sie nun den Angebotsinhalt im entsprechenden Tab.**&#x200B;**
 
-   ![Registerkarte „Inhalt“ des anonymen Partnerangebots mit dem Titel &quot;Neo Weekly“ und &quot;HTML content“](assets/offer_inbound_fallback_example_033.png)
+   ![Registerkarte „Inhalt“ des anonymen Partnerangebots mit dem Titel &quot;Neo Weekly“ und &quot;HTML Content“](assets/offer_inbound_fallback_example_033.png)
 
 1. Definieren Sie im Tab **[!UICONTROL Eignung]** die Gewichtung des Angebots in Abhängigkeit von den diversen Anwendungskontexten.
 
-   ![Registerkarte „Eignung“ des Angebots für anonyme Partnermedien mit einer Gewichtung von 3 für die Homepage](assets/offer_inbound_fallback_example_034.png)
+   ![Registerkarte „Eignung“ des Angebots für anonyme Partnermedien mit einer Gewichtung von 3 für Homepage](assets/offer_inbound_fallback_example_034.png)
 
 1. Erstellen Sie analog das zweite Angebot der Kategorie **Partner**.
 
@@ -290,7 +294,7 @@ Erstellen Sie nun jeweils zwei Angebote in jeder der zuvor erstellten Kategorien
 
 1. Definieren Sie im Tab **[!UICONTROL Eignung]** die gleiche Gewichtung wie für das erste Angebot dieser Kategorie, damit die Angebote abwechselnd auf der Webseite angezeigt werden.
 
-   ![Registerkarte „Eignung“ des zweiten Partnerangebots mit einer Gewichtung von 3 für die Startseite, gleich der ersten](assets/offer_inbound_fallback_example_036.png)
+   ![Registerkarte „Eignung“ des zweiten Partnerangebots mit einer Gewichtung von 3 für die Homepage, identisch mit der ersten](assets/offer_inbound_fallback_example_036.png)
 
 1. Lassen Sie alle Angebote den Validierungszyklus durchlaufen, um sie in der Live-Umgebung verfügbar zu machen. Stellen Sie sicher, dass im Zuge der Inhaltsvalidierung je nach Angebot entweder die Platzierung **Partner** oder die Platzierung **Premium** aktiviert wird.
 
@@ -303,15 +307,15 @@ Erstellen Sie die beiden Platzierungen auf die gleiche Weise wie die anonymen Pl
 1. Gehen Sie in die identifizierte Design-Umgebung und fügen Sie die Platzierungen **Premium** und **Partner** hinzu.
 1. Wenden Sie das unter [Konfiguration der Platzierungen für die anonyme Umgebung](#configuring-offer-spaces-for-the-anonymous-environment) beschriebene Verfahren an.
 
-   ![Liste der Platzierungen der Umgebung - Design-Umgebung der Empfänger, wobei die vom Webpartner identifizierte Platzierung offen ist](assets/offer_inbound_fallback_example_005.png)
+   ![Liste der Platzierungen in der Umgebung: Entwerfen der Umgebung durch Empfänger, wobei die vom Webpartner identifizierte Platzierung offen ist](assets/offer_inbound_fallback_example_005.png)
 
 1. Kreuzen Sie die Option **[!UICONTROL Zu einer anonymen Platzierung wechseln, wenn keine Zielperson identifiziert wurde]** an.
 
-   ![Fallback auf eine anonyme Umgebung, wenn keine Einzelpersonen identifiziert wurden Option in der Platzierung ausgewählt](assets/offer_inbound_fallback_example_006.png)
+   ![Fallback auf eine anonyme Umgebung, wenn keine Einzelpersonen identifiziert wurden, Option in der Platzierung ausgewählt](assets/offer_inbound_fallback_example_006.png)
 
 1. Wählen Sie mithilfe der Dropdown-Liste die zuvor erstellte anonyme Web-Platzierung aus (siehe [Konfiguration der Platzierungen für die anonyme Umgebung](#configuring-offer-spaces-for-the-anonymous-environment)).
 
-   ![Dropdown-Liste der anonymen Platzierungen für die verknüpfte anonyme Platzierung, wobei der anonyme Webpartner ausgewählt ist](assets/offer_inbound_fallback_example_007.png)
+   ![Dropdown-Liste der anonymen Platzierungen für die verknüpfte anonyme Platzierung, wobei der anonyme Webpartner ausgewählt wurde](assets/offer_inbound_fallback_example_007.png)
 
 ### Definition der erweiterten Parameter der identifizierten Umgebung {#specifying-the-advanced-settings-of-the-identified-offer-spaces}
 
@@ -320,27 +324,27 @@ Im vorliegenden Beispiel soll der Kontakt über seine E-Mail-Adresse in der Adob
 1. Gehen Sie in der identifizierten Umgebung in den Platzierungsknoten.
 1. Wählen Sie die Platzierung **Premium** aus und klicken Sie auf **[!UICONTROL Erweiterte Parameter...]**.
 
-   ![Über das Web identifizierte Platzierung mit dem Link „Erweiterte Parameter“ auf der Registerkarte „Zielgruppenidentifizierung“](assets/offer_inbound_fallback_example_044.png)
+   ![Platzierung mit dem Link „Erweiterte Parameter“ auf der Registerkarte „Zielgruppenidentifizierung“ für das beste Webangebot](assets/offer_inbound_fallback_example_044.png)
 
 1. Klicken Sie im Tab **[!UICONTROL Zielgruppenidentifizierung]** auf **[!UICONTROL Hinzufügen]**.
 
-   ![Erweiterte Parameter Registerkarte Zielidentifizierung mit der Schaltfläche Hinzufügen für einen Schlüsselpfad](assets/offer_inbound_fallback_example_046.png)
+   ![Registerkarte für die Zielidentifizierung der erweiterten Parameter mit der Schaltfläche „Hinzufügen“ für einen Schlüsselpfad](assets/offer_inbound_fallback_example_046.png)
 
 1. Klicken Sie auf **[!UICONTROL Ausdruck bearbeiten]** und wählen Sie das Feld **[!UICONTROL E-Mail]** aus der Empfängertabelle aus.
 
-   ![Auswahl des Ausdrucksfelds bearbeiten in der Empfängertabelle mit ausgewähltem E-Mail-Feld](assets/offer_inbound_fallback_example_047.png)
+   ![Ausdrucksfeldauswahl in der Empfängertabelle bearbeiten, wobei das E-Mail-Feld ausgewählt ist](assets/offer_inbound_fallback_example_047.png)
 
 1. Klicken Sie dann auf **[!UICONTROL OK]**, um das Fenster **[!UICONTROL Erweiterte Parameter]** zu verlassen und die Konfiguration der **Premium**-Platzierung abzuschließen.
 1. Wiederholen Sie den Vorgang für die **Partner**-Platzierung.
 
-   ![Vom Webpartner identifizierte Platzierung mit dem @email Schlüsselpfad, der auf der Registerkarte „Erweiterte Parameter - Zielgruppenidentifizierung“ festgelegt ist](assets/offer_inbound_fallback_example_048.png)
+   ![Vom Webpartner identifizierte Platzierung mit dem @email Schlüsselpfad, der auf der Registerkarte „Erweiterte Parameter - Zielidentifizierung“ festgelegt ist](assets/offer_inbound_fallback_example_048.png)
 
 ### Erstellung der Angebotskategorien in der identifizierten Umgebung {#creating-offer-categories-in-an-identified-environment}
 
 Erstellen Sie zwei Angebotskategorien: **Premium** und **Partner**. Jede Kategorie soll zwei personalisierte Angebote enthalten.
 
 1. Markieren Sie hierfür in der identifizierten Umgebung den Knoten **[!UICONTROL Angebotskatalog]**.
-1. Fügen Sie wie in der anonymen Umgebung zwei Ordner **[!UICONTROL Angebotskategorie]** mit **Bestes Angebot** und **Partner** als Kennzeichnungen hinzu.
+1. Fügen Sie wie in der anonymen Umgebung zwei **[!UICONTROL Angebotskategorie]**-Ordner mit **Best Offer** und **Partner** als Kennzeichnungen hinzu.
 
    ![Umgebung - Empfänger-Design-Baumstruktur mit den Kategorien „Best Offer“ und „Partner“, die die Besucherumgebung widerspiegelt](assets/offer_inbound_fallback_example_009.png)
 
@@ -350,11 +354,11 @@ Erstellen Sie nun in jeder Kategorie zwei Angebote, d. h. vier Angebote insgesam
 
 1. Markieren Sie die Kategorie **Premium** und erstellen Sie ein erstes personalisiertes Angebot.
 
-   ![Dialogfeld „Neues Angebot“ in der identifizierten Kategorie „Best Offer“ unter Verwendung der Vorlage „Neues Angebot (emptyOffer)“, Bezeichnung „Best Offer #1“](assets/offer_inbound_fallback_example_011.png)
+   ![Dialogfeld „Neues Angebot“ in der identifizierten Kategorie „Best Offer“ unter Verwendung der Vorlage „Neues Angebot (emptyOffer)“, Bezeichnung „Best Offer“ #1](assets/offer_inbound_fallback_example_011.png)
 
 1. Definieren Sie im Tab **[!UICONTROL Eignung]** die Gewichtung des Angebots in Abhängigkeit von den diversen Anwendungskontexten.
 
-   ![Registerkarte „Eignung“ des ersten identifizierten besten Angebots mit Gewichtung für die Neobank-Homepage und -Bankseite](assets/offer_inbound_fallback_example_012.png)
+   ![Registerkarte „Eignung“ des ersten identifizierten besten Angebots mit Gewichtungen für die Neobank-Homepage und die Banking-Seite](assets/offer_inbound_fallback_example_012.png)
 
 1. Konfigurieren Sie nun den Angebotsinhalt im entsprechenden Tab.**&#x200B;**
 
@@ -362,15 +366,15 @@ Erstellen Sie nun in jeder Kategorie zwei Angebote, d. h. vier Angebote insgesam
 
 1. Wiederholen Sie den Vorgang für das zweite Angebot der Kategorie **Premium**.
 
-   ![Registerkarte „Inhalt“ des zweiten personalisierten besten Angebots, Neobank Home Insurance, mit einer Rückerstattung für bestehende Kunden](assets/offer_inbound_fallback_example_014.png)
+   ![Registerkarte „Inhalt“ des zweiten personalisierten besten Angebots, Neobank Home Insurance, mit Rückerstattung für Bestandskunden](assets/offer_inbound_fallback_example_014.png)
 
 1. Markieren Sie jetzt die Kategorie **Partner** und erstellen Sie auch hier ein erstes personalisiertes Angebot.
 
-   ![Registerkarte „Inhalt“ des personalisierten Partnerangebots mit dem Titel „Exkursion“ und einem Rabatt von 20 % für Neobank-Kunden](assets/offer_inbound_fallback_example_015.png)
+   ![Registerkarte „Inhalt“ des personalisierten Partnerangebots mit dem Titel „Ausflug“ und einem Rabatt von 20 % für Neobank-Kunden](assets/offer_inbound_fallback_example_015.png)
 
 1. Definieren Sie im Tab **[!UICONTROL Eignung]** die Gewichtung des Angebots in Abhängigkeit von den diversen Anwendungskontexten.
 
-   ![Eignungsregisterkarte des Partner-Reiseangebots mit einem Gewicht von 5 für die Neobank-Homepage](assets/offer_inbound_fallback_example_016.png)
+   ![Registerkarte „Eignung“ des Partner-Reiseangebots mit einer Gewichtung von 5 für die Neobank-Homepage](assets/offer_inbound_fallback_example_016.png)
 
 1. Erstellen Sie analog das zweite Angebot der Kategorie **Partner**.
 
@@ -383,7 +387,7 @@ Erstellen Sie nun in jeder Kategorie zwei Angebote, d. h. vier Angebote insgesam
 
 Die Neobank-Webseite verfügt über drei Platzierungen zur Anzeige von Angeboten: zwei für Angebote der Kategorie **Premium** und eine für Angebote der Kategorie **Partner**.
 
-![Neobank-Homepage für einen angemeldeten Benutzer mit zwei Best-Offer-Frames und einem Partner-Offer-Frame in Sonderangeboten](assets/offer_inbound_fallback_example_038.png)
+![Neobank-Startseite für einen angemeldeten Benutzer mit zwei Best-Offer-Frames und einem Partner-Offer-Frame in Sonderangeboten](assets/offer_inbound_fallback_example_038.png)
 
 Gehen Sie wie folgt vor, um die Platzierungen der Angebote in der HTML-Seite der Webpräsenz zu konfigurieren:
 
@@ -395,7 +399,7 @@ Gehen Sie wie folgt vor, um die Platzierungen der Angebote in der HTML-Seite der
 
 1. Im Anschluss daran ist das Script anzugeben, das die Attributwerte definiert.
 
-   ![Script zur Definition der InteractionDivs für ContBO1, ContBO2 und ContPtn mit ihren Leerzeichen und Kategorien](assets/offer_inbound_fallback_example_040.png)
+   ![Script, das die interactionDivs für ContBO1, ContBO2 und ContPtn mit ihren Leerzeichen und Kategorien definiert](assets/offer_inbound_fallback_example_040.png)
 
    Im vorliegenden Beispiel nehmen **ContBO1** und **ContBO2** den Wert **SPC24** an, d. h. den internen Namen der zuvor in der identifizierten Umgebung erstellten **Premium**-Platzierung. Die Werte **CatBestOffer** bzw. **CatBestOfferAnonym** entsprechen den internen Namen der **Premium**-Kategorie der anonymen bzw. identifizierten Umgebung.
 
@@ -403,13 +407,13 @@ Gehen Sie wie folgt vor, um die Platzierungen der Angebote in der HTML-Seite der
 
    Des Weiteren nimmt **ContPtn** den Wert **OSWebPartnerIdentified** an, was dem internen Namen der in der identifizierten Umgebung erstellten **Partner**-Platzierung entspricht. **CatPartner** bzw. **CatPartnerAnonym** entsprechen den internen Namen der **Partner**-Kategorie der anonymen bzw. identifizierten Umgebung.
 
-   ![Partnerbereich OSWebPartnerIdentified und die Kategoriewerte „CatPartner“ und „CatPartnerAnonym“ im Skript](assets/offer_inbound_fallback_example_042.png)
+   ![Partnerbereich-OSWebPartnerIdentified und die Kategoriewerte „CatPartner“ und „CatPartnerAnonym“ im Skript](assets/offer_inbound_fallback_example_042.png)
 
 1. Ordnen Sie der Variable **interactionTarget** die Informationen zu, die die Identifizierung des Besuchers ermöglichen, der sich auf der Neobank-Website anmeldet.
 
-   ![Die Variable „interactionTarget“ wird im Seitenskript auf die E-Mail-Adresse der Person festgelegt, die sich anmeldet](assets/offer_inbound_fallback_example_043.png)
+   ![InteractionTarget-Variable im Seitenskript auf die E-Mail-Adresse der Person festgelegt, die sich anmeldet](assets/offer_inbound_fallback_example_043.png)
 
-   Die Identifizierung der Person kann anhand eines Browser-Cookies, eines Leseparameters in der URL, der E-Mail-Adresse oder der Kennung der Person erfolgen. Wenn Sie ein anderes Feld der Empfängertabelle als den Primärschlüssel verwenden, definieren Sie es in den erweiterten Parametern der Platzierung. Weitere Informationen hierzu finden Sie unter [&#x200B; der erweiterten Einstellungen der identifizierten Platzierungen](#specifying-the-advanced-settings-of-the-identified-offer-spaces).
+   Die Identifizierung der Person kann anhand eines Browser-Cookies, eines Leseparameters in der URL, der E-Mail-Adresse oder der Kennung der Person erfolgen. Wenn Sie ein anderes Feld der Empfängertabelle als den Primärschlüssel verwenden, definieren Sie es in den erweiterten Parametern der Platzierung. Weitere Informationen hierzu finden Sie unter [Erweiterte Einstellungen der identifizierten Platzierungen angeben](#specifying-the-advanced-settings-of-the-identified-offer-spaces).
 
 1. Fügen Sie die Abfrage-URL ein.
 
@@ -419,6 +423,6 @@ Gehen Sie wie folgt vor, um die Platzierungen der Angebote in der HTML-Seite der
 
 Wenn Sie die Web-Seite öffnen, können Sie mit dem Skript die Interaction-Engine aufrufen, um den Inhalt von Angeboten in den relevanten Bereichen der Web-Seite anzuzeigen. Mit nur einer Abfrage des Adobe Campaign-Servers erkennt das Modul die auszuwählende Umgebung, Platzierung und Angebotskategorie.
 
-In diesem Beispiel erkennt die Engine die identifizierte Umgebung (**EnvNeobankIdnRecip**). Sie identifiziert die Platzierung (**OSWebBestOfferIdentified**) und die **Best**-Kategorie (**CatBestOffer**) für die erste und zweite Platzierung auf der Web-Seite. Für die dritte Platzierung werden die Platzierung (**OSWebPartnerIdentified**) und die Kategorie **Partner** (**CatPartner**) identifiziert.
+In diesem Beispiel erkennt die Engine die identifizierte Umgebung (**EnvNeobankIdnRecip**). Für die erste und zweite Platzierung auf der Web-Seite werden die Platzierung (**OSWebBestOfferIdentified**) und die Kategorie **Best Angebot** (**CatBestOffer**) identifiziert. Für die dritte Platzierung werden die Platzierung (**OSWebPartnerIdentified**) und die Kategorie **Partner** (**CatPartner**) angegeben.
 
 Wenn das Modul den Besucher nicht identifizieren kann, wechselt es zu den anonymen Platzierungen, die in den identifizierten Platzierungen referenziert wurden, und zu den anonymen Kategorien (**OC12** bzw. **OC13**), wie im Script angegeben.

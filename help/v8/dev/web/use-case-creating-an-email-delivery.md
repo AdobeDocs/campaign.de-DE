@@ -34,14 +34,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 79%
+source-wordcount: '954'
+ht-degree: 75%
 ---
 # Anwendungsfall: Erstellen eines E-Mail-Versands{#use-case-creating-an-email-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen E-Mail-Versand mit dem Digital Content Editor gestalten, indem Sie Inhalt auswählen, die Nachricht entwerfen und einen Mirrorseiten-Link hinzufügen, damit Ihre Empfänger Ihren Versandinhalt in einem Webbrowser anzeigen können.
+
+>[!ENDSHADEBOX]
 
 In diesem Anwendungsbeispiel erfahren Sie, wie Sie einen E-Mail-Versand mit dem Adobe Campaign Digital Content Editor (DCE) erstellen.
 
@@ -62,13 +66,13 @@ Ein Versand soll mit einer personalisierten Vorlage erstellt werden, die Folgend
 
 Um einen neuen Versand zu erstellen, platzieren Sie den Cursor auf dem Tab **Kampagnen** und klicken Sie auf **Sendungen**. Klicken Sie dann über der Liste der vorhandenen Sendungen auf die Schaltfläche **Erstellen**. Weiterführende Informationen zur Erstellung eines Versands finden Sie auf [dieser Seite](https://experienceleague.adobe.com/de/docs/campaign-classic/using/sending-messages/about-email-channel){target="_blank"}.
 
-![Versandliste auf der Registerkarte Kampagnen mit der Schaltfläche Erstellen , die zum Starten eines neuen Versands verwendet wird.](assets/delivery_step_1.png)
+![Versandliste auf der Registerkarte „Kampagnen“ mit der Schaltfläche „Erstellen“, die zum Starten eines neuen Versands verwendet wird.](assets/delivery_step_1.png)
 
 ## Schritt 2: Auswählen einer Vorlage {#step-2---selecting-a-template}
 
 Wählen Sie eine Versandvorlage aus und benennen Sie Ihren Versand. Dieser Name ist nur für Benutzende der Adobe Campaign-Konsole sichtbar, nicht für Ihre Empfängerinnen und Empfänger. Diese Überschrift wird jedoch in Ihrer Versandliste angezeigt. Bestätigen Sie die Angaben mit der Schaltfläche **[!UICONTROL Fortfahren]**.
 
-![Dialogfeld für die Versanderstellung mit der E-Mail-Versandvorlage, einem Beschriftungsfeld und der Schaltfläche „Weiter“.](assets/dce_delivery_model.png)
+![Dialogfeld zur Versanderstellung mit der E-Mail-Versandvorlage, einem Kennzeichnungsfeld und der Schaltfläche „Weiter“.](assets/dce_delivery_model.png)
 
 ## Schritt 3: Auswählen von Inhalten {#step-3---selecting-a-content}
 
@@ -76,7 +80,7 @@ Der Digital Content Editor verfügt über verschiedene native Vorlagen mit unter
 
 Wählen Sie die Inhaltsvorlage aus, das Sie verwenden möchten, und verwenden Sie dann die Schaltfläche **[!UICONTROL Mit dem ausgewählten Inhalt beginnen]**, um die Vorlage im erstellten Versand anzuzeigen.
 
-![Inhaltsschritt des Versands, in dem die Inhaltsvorlagen mit der Schaltfläche Mit ausgewähltem Inhalt beginnen aufgelistet werden.](assets/dce_select_model.png)
+![Inhaltsschritt des Versands, in dem die Inhaltsvorlagen mit der Schaltfläche Mit ausgewähltem Inhalt beginnen aufgelistet sind.](assets/dce_select_model.png)
 
 Sie können auch HTML-Inhalte importieren, die außerhalb von Adobe Campaign erstellt wurden, indem Sie **[!UICONTROL Aus Datei]** auswählen.
 
@@ -94,13 +98,13 @@ Sie können diesen Inhalt zur künftigen Verwendung als Vorlage speichern. Nachd
 
   Um den Vor- und Nachnamen der Empfänger in ein Textfeld Ihres Versands einzufügen, klicken Sie auf das gewünschte Textfeld und platzieren Sie den Cursor an die Stelle, wo der Name angezeigt werden soll. Klicken Sie auf das erste Symbol in der Pop-up-Symbolleiste und danach auf **[!UICONTROL Gestaltungsbaustein]**. Wählen Sie **[!UICONTROL Grußformeln]** und danach **[!UICONTROL OK]** aus.
 
-  ![Fügen Sie ein Dialogfeld zum Einfügen eines Elements ein, wobei der Gestaltungsbaustein Grußformeln ausgewählt und im Symbolleistenmenü geöffnet ist.](assets/dce_personalizationblock_greetings.png)
+  ![Einfügen eines Elementdialogfelds mit ausgewähltem Gestaltungsbaustein für Grußformeln, der über das Symbolleistenmenü geöffnet wurde.](assets/dce_personalizationblock_greetings.png)
 
 * Link in ein Bild einfügen
 
   Um Empfänger eines Versands über ein Bild zu einer externen Adresse weiterzuleiten, klicken Sie auf das jeweilige Bild, um die Symbolleiste zu öffnen, platzieren Sie den Cursor auf das erste Symbol und wählen Sie dann **[!UICONTROL Link auf eine externe URL]** aus. Weitere Informationen finden Sie unter [Link hinzufügen](editing-content.md#adding-a-link).
 
-  ![Symbolleistenmenü „Bild“ mit ausgewählter Option „Link zu einer externen URL“](assets/dce_externalpage.png)
+  ![Symbolleistenmenü „Bild“ mit ausgewählter Option „Link zu einer externen URL“.](assets/dce_externalpage.png)
 
   Geben Sie die URL für den Link im Feld **URL** im Format **https://www.myURL.com** ein und bestätigen Sie dann Ihre Eingabe.
 
@@ -134,7 +138,7 @@ Sie können diesen Inhalt zur künftigen Verwendung als Vorlage speichern. Nachd
 
   Wählen Sie ein Textfeld für Ihren Link auf eine Webanwendung aus und klicken Sie dann auf das erste Symbol. Wählen Sie **[!UICONTROL Link auf eine Webanwendung]** und danach die gewünschte Anwendung aus, indem Sie auf das Symbol am Ende des Feldes **Webanwendung** klicken.
 
-  ![Fügen Sie ein Dialogfeld „Link“ mit Feldern „Bezeichnung“ und „Webanwendung“ sowie einer Schaltfläche „OK“ ein.](assets/dce_webapp.png)
+  ![Link-Dialogfeld mit Feldern für Titel und Webanwendung und einer Schaltfläche „OK“ einfügen.](assets/dce_webapp.png)
 
   Klicken Sie zur Bestätigung auf **Speichern**.
 

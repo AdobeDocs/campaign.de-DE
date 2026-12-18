@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 93%
+source-wordcount: '580'
+ht-degree: 88%
 ---
 # Konfigurieren der Integration von Campaign mit AEM{#configuring-the-integration}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das AEM-Integrationspaket installieren, das externe Konto konfigurieren und AEM-Ressourcen filtern, damit Sie Experience Manager-Inhalte abrufen können, die speziell für die Verwendung in Adobe Campaign entwickelt wurden.
+
+>[!ENDSHADEBOX]
 
 ## Konfigurationsschritte in Adobe Campaign {#configuring-in-adobe-campaign}
 
@@ -77,7 +81,7 @@ Das **[!UICONTROL AEM-Integrationspaket]** legt den Operator **[!UICONTROL aemse
 
 Sie müssen für diesen Operator eine Sicherheitszone konfigurieren, um über Adobe Experience Manager eine Verbindung mit Adobe Campaign herzustellen.
 
-Wenden Sie sich an das Team der [Adobe](https://helpx.adobe.com/de/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html)Kundenunterstützung, um die Sicherheitszone zu konfigurieren und Adobe Experience Manager zu erlauben, sich mit einer Anmeldung und einem Kennwort bei Adobe Campaign zu verbinden. Es wird empfohlen, eine für AEM dedizierte Sicherheitszone zu erstellen.
+Wenden Sie sich an das [Team der Adobe-Kundenunterstützung](https://helpx.adobe.com/de/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html), um die Sicherheitszone zu konfigurieren und Adobe Experience Manager zu erlauben, sich mit einer Anmeldung und einem Kennwort bei Adobe Campaign zu verbinden. Es wird empfohlen, eine für AEM dedizierte Sicherheitszone zu erstellen.
 
 ### Externes Konto konfigurieren {#configure-the-external-account}
 

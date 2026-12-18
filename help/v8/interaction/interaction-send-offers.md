@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: d39b1768-4c39-4d64-b9b6-d9c9424a2b0d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/K-eSL7fzZ0mPQgyumhnWSDBPbvkEml80n0aGrJWazd8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,14 +25,20 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1643'
-ht-degree: 73%
+source-wordcount: '1684'
+ht-degree: 71%
 ---
 # Senden eines Angebots{#send}
 
-Damit Angebote vom Angebotsmodul ausgewählt werden können, müssen sie zuvor validiert und für eine Live **Umgebung** worden sein. [Weitere Informationen](interaction-offer.md#approve-offers)
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Angebote in einen Versand einfügen, eine oder mehrere Kategorien auswählen, um die Angebotsauswahl des Moduls zu verfeinern und Angebote in Workflows mit den Aktivitäten Anreicherung, Angebotsmodul und Angebote pro Segment zu präsentieren.
+
+>[!ENDSHADEBOX]
+
+Damit Angebote vom Angebotsmodul ausgewählt werden können, müssen sie zuvor genehmigt und für eine **Live**-Umgebung freigegeben worden sein. [Weitere Informationen](interaction-offer.md#approve-offers)
 
 Die Angebotsunterbreitung über einen ausgehenden Kommunikationskanal erfolgt per Briefpost, E-Mail oder Mobile-Versand. Außerdem können Sie auch den Einzelmodus mit Transaktionsnachrichten (Message Center) verwenden.
 
@@ -49,39 +56,39 @@ Gehen Sie wie folgt vor, um Angebotsvorschläge in einen Versand einzufügen:
 
 1. Wählen Sie zum Eingrenzen der Angebotsauswahl des Moduls entweder die Kategorie der zu unterbreitenden Angebote oder ein Thema/mehrere Themen aus. Es wird empfohlen, jeweils nur eines dieser Felder gleichzeitig zu verwenden, um eine Überlastung der Einschränkungen zu vermeiden.
 
-   ![Dialogfeld Angebotsverwaltung mit der Dropdown-Liste Kategorie , in der die Angebotskatalogkategorien aufgelistet sind](assets/offer_delivery_003.png)
+   ![Dialogfeld zur Angebotsverwaltung mit der Dropdown-Liste Kategorie, in der die Angebotskatalogkategorien aufgeführt sind](assets/offer_delivery_003.png)
 
-   ![Dialogfeld „Angebotsverwaltung“ mit ausgefülltem Feld „Designs“](assets/offer_delivery_004.png)
+   ![Dialogfeld für die Angebotsverwaltung mit ausgefülltem Feld „Designs“](assets/offer_delivery_004.png)
 
 1. Geben Sie die Anzahl an Angeboten an, die im Nachrichten-Textkörper erscheinen sollen.
 
-   ![Dialogfeld Angebotsverwaltung, in dem die Anzahl der Vorschläge pro Nachrichtenfeld auf 2 gesetzt ist](assets/offer_delivery_005.png)
+   ![Dialogfeld zur Angebotsverwaltung, in dem die Anzahl der Vorschläge pro Nachrichtenfeld auf 2](assets/offer_delivery_005.png) gesetzt ist
 
 1. Wählen Sie bei Bedarf die Option **[!UICONTROL Nicht infrage kommende Empfänger ausschließen]** aus. [Weitere Informationen](#parameters-for-calling-offer-engine)
 
-   ![Dialogfeld Angebotsverwaltung mit ausgewählter Option Nicht infrage kommende Empfänger ausschließen &#x200B;](assets/offer_delivery_006.png)
+   ![Dialogfeld zur Angebotsverwaltung mit ausgewählter Option „Nicht infrage kommende Empfänger ausschließen“](assets/offer_delivery_006.png)
 
 1. Wählen Sie die Option **[!UICONTROL Leere Darstellung anzeigen, wenn kein Angebot ausgewählt wurde]** aus. [Weitere Informationen](#parameters-for-calling-offer-engine)
 
-   ![Das Dialogfeld Angebotsverwaltung mit der Option Leere Darstellung anzeigen, wenn kein Angebot ausgewählt wurde](assets/offer_delivery_007.png)
+   ![Dialogfeld für die Angebotsverwaltung mit der Option Leere Darstellung anzeigen, wenn kein Angebot ausgewählt wurde](assets/offer_delivery_007.png)
 
 1. Fügen Sie die Eigenschaften mithilfe der Zusammenführungsfelder in den Versandinhalt ein. Die Anzahl der verfügbaren Vorschläge hängt von der Konfiguration des Angebotsmodul-Aufrufs ab und ihre Reihenfolge hängt von der Priorität der Angebote ab.
 
-   ![Pfad des Versandinhalts: Vorschläge, Vorschläge 2, Rendering-Funktion, HTML-Rendering](assets/offer_delivery_008.png)
+   ![Pfad des Versand-Inhaltsmenüs: Vorschläge, Vorschläge 2, Rendering-Funktion, HTML-Rendering](assets/offer_delivery_008.png)
 
 1. Schließen Sie den Inhalt ab, testen Sie Ihren Versand und führen Sie ihn aus.
 
-   ![Inhalt des E-Mail-Versands mit zwei Vorschlagsskripten und hervorgehobener Schaltfläche „Senden“](assets/offer_delivery_010.png)
+   ![E-Mail-Versandinhalte mit zwei Vorschlagsskripten und hervorgehobener Schaltfläche „Senden“](assets/offer_delivery_010.png)
 
 
 ### Parameter des Angebotsmoduls {#parameters-for-calling-offer-engine}
 
 * **[!UICONTROL Platzierung]**: Zur Aktivierung des Angebotsmoduls ist die Angabe einer Platzierung aus der Angebotsumgebung zwingend erforderlich.
 * **[!UICONTROL Kategorie]**: spezifischer Ordner, in dem die Angebote sortiert werden. Wenn keine Kategorie angegeben wird, berücksichtigt das Angebotsmodul alle in der Umgebung enthaltenen Angebote, es sei denn, es wird ein Thema ausgewählt.
-* **[!UICONTROL Themes]**: Schlüsselwörter, die zuvor in den Kategorien definiert wurden. Sie dienen als Filter und ermöglichen es Ihnen, die Anzahl der zu unterbreitenden Angebote durch Auswahl in einer Reihe von Kategorien zu verfeinern.
-* **[!UICONTROL Anzahl der]**: Anzahl der vom Modul zurückgegebenen Angebote, die in den Versandtext eingefügt werden können. Wenn sie nicht in die Nachricht eingefügt werden, werden die Angebote weiterhin generiert, aber nicht unterbreitet.
+* **[!UICONTROL Themen]**: Schlüsselwörter, die zuvor in den Kategorien definiert wurden. Sie dienen als Filter und ermöglichen es Ihnen, die Anzahl der zu unterbreitenden Angebote durch Auswahl in einer Reihe von Kategorien zu verfeinern.
+* **[!UICONTROL Anzahl der Vorschläge]**: Anzahl der von der Engine zurückgegebenen Angebote, die in den Versandtext eingefügt werden können. Wenn sie nicht in die Nachricht eingefügt werden, werden die Angebote weiterhin generiert, aber nicht unterbreitet.
 * **[!UICONTROL Nicht geeignete Empfänger ausschließen]**: Mit dieser Option können Sie den Ausschluss von Empfängern aktivieren oder deaktivieren, für die nicht genügend geeignete Angebote vorhanden sind. Die Anzahl der geeigneten Vorschläge kann kleiner sein als die angeforderte Anzahl von Vorschlägen. Wenn diese Option aktiviert ist, werden Empfängerinnen und Empfänger, für die nicht genügend Vorschläge vorhanden sind, vom Versand ausgeschlossen. Wenn Sie diese Option nicht auswählen, werden diese Empfängerinnen und Empfänger nicht ausgeschlossen, erhalten jedoch nicht die angeforderte Anzahl an Vorschlägen.
-* **[!UICONTROL Leere Darstellung anzeigen, wenn kein Angebot ausgewählt wurde]**: Mithilfe dieser Option wählen Sie den Umgang mit Nachrichten aus, für die ein einzufügender Vorschlag nicht (mehr) existiert. Wenn diese Option aktiviert ist, wird keine Darstellung des fehlenden Vorschlags angezeigt und es wird auch kein Inhalt für diesen Vorschlag in der Nachricht angezeigt. Wenn die Option deaktiviert ist, wird der Versand der Nachricht selbst abgebrochen und die Empfängerinnen und Empfänger erhalten keine Nachrichten mehr.
+* **[!UICONTROL Leere Darstellung anzeigen, wenn kein Angebot ausgewählt wurde]**: Mit dieser Option können Sie festlegen, wie die Nachricht verarbeitet werden soll, wenn einer der Vorschläge nicht existiert. Wenn diese Option aktiviert ist, wird keine Darstellung des fehlenden Vorschlags angezeigt und es wird auch kein Inhalt für diesen Vorschlag in der Nachricht angezeigt. Wenn die Option deaktiviert ist, wird der Versand der Nachricht selbst abgebrochen und die Empfängerinnen und Empfänger erhalten keine Nachrichten mehr.
 
 ## Senden von Angeboten in Workflows{#offer-via-wf}
 
@@ -112,18 +119,18 @@ Nach der Konfiguration Ihrer Aktivität **Abfrage** führen Sie folgende Schritt
 1. Wählen Sie **[!UICONTROL Daten hinzufügen]** im Tab **[!UICONTROL Anreicherung]**.
 1. Wählen Sie **[!UICONTROL Angebotsvorschlag]** als hinzuzufügenden Datentyp aus.
 
-   ![Assistent für zusätzliche Daten mit ausgewählter Option „Angebotsvorschlag“](assets/int_enrichment_offer2.png)
+   ![Assistent für zusätzliche Daten mit ausgewählter Option für einen Angebotsvorschlag](assets/int_enrichment_offer2.png)
 
 1. Geben Sie eine Kennung und einen Titel für den hinzuzufügenden Vorschlag an.
 1. Geben Sie die Angebotsauswahl an. Dafür stehen zwei Optionen zur Verfügung:
 
    * **[!UICONTROL Suche nach dem besten Angebot in einer Kategorie]**: Beim Ankreuzen dieser Option geben Sie die verschiedenen Parameter der Abfrage des Angebotsmoduls an (Platzierung, Kategorie oder Themen, Kontaktdatum, Anzahl der beizubehaltenden Angebote). Das Modul berechnet automatisch die hinzuzufügenden Angebote, die den Parametern entsprechen. Wir empfehlen, entweder das Feld **[!UICONTROL Kategorie]** oder das Feld **[!UICONTROL Thema]** vollständig auszufüllen, und nicht beide gleichzeitig.
 
-     ![Der Schritt Angebotsvorschläge wurde festgelegt, um nach dem besten Angebot in einer Kategorie zu suchen, wobei Platz, Kategorie und Angebote beibehalten werden sollten](assets/int_enrichment_offer3.png)
+     ![Schritt für Angebotsvorschläge wurde festgelegt, um nach dem besten Angebot in einer Kategorie zu suchen, wobei Platz, Kategorie und Angebote beibehalten werden sollten](assets/int_enrichment_offer3.png)
 
    * **[!UICONTROL Vordefiniertes Angebot]**: Beim Ankreuzen dieser Option können Sie ohne Abfrage des Angebotsmoduls direkt das einzufügende Angebot konfigurieren (Platzierung, ein bestimmtes Angebot und ein Kontaktdatum).
 
-     ![Der Schritt Angebotsvorschläge wird in den Feldern Platzierung und Angebot auf ein vordefiniertes Angebot festgelegt](assets/int_enrichment_offer4.png)
+     ![Der Schritt Angebotsvorschläge ist auf ein vordefiniertes Angebot mit den Feldern Platzierung und Angebot festgelegt](assets/int_enrichment_offer4.png)
 
 1. Konfigurieren Sie dann eine Versandaktivität, die dem von Ihnen gewählten Kanal entspricht. [Weitere Informationen](#offer-into-a-delivery)
 
@@ -141,11 +148,11 @@ Gehen Sie dazu wie folgt vor:
 1. Wählen Sie im folgenden Fenster den Datentyp **[!UICONTROL Relation]** aus.
 1. Definieren Sie den Typ und das Ziel der einzurichtenden Relation. In diesem Fall ist das Angebotsschema die Zielgruppe.
 
-   ![Schritt zur Link-Definition mit einer Relation, deren Ziel immer verfügbar ist und deren Marketing-Angebotsschema als Ziel dient](assets/int_enrichment_link1.png)
+   ![Schritt zur Link-Definition mit einem Link, dessen Ziel immer verfügbar ist und dessen Marketing-Angebotsschema als Ziel gilt](assets/int_enrichment_link1.png)
 
 1. Definieren Sie die Art der Relation zwischen den Daten der Eingangstabelle der Aktivität „Anreicherung“ (hier die Empfängertabelle) und der Angebotstabelle. Sie können beispielsweise einen Angebots-Code mit einer Empfängerin bzw. einem Empfänger verknüpfen.
 
-   ![Verknüpfungsdefinitionsverknüpfungsbedingungen, die dem Quellfeld cryptedId mit dem Zielcodefeld übereinstimmen](assets/int_enrichment_link2.png)
+   ![Join-Bedingungen für die Relationsdefinition, die dem Quellfeld „cryptedId“ mit dem Zielcodefeld übereinstimmen](assets/int_enrichment_link2.png)
 
 1. Konfigurieren Sie dann eine Versandaktivität, die dem von Ihnen gewählten Kanal entspricht. [Weitere Informationen](#offer-into-a-delivery)
 
@@ -170,7 +177,7 @@ Gehen Sie wie folgt vor, wenn Sie diese Informationen dennoch speichern möchten
 
 1. Fügen Sie für das Ranking die Spalte **[!UICONTROL @rank]** und für die Gewichtung die Spalte **[!UICONTROL @weight]** hinzu.
 
-   ![Dialogfeld „Zusätzliche Spalten auswählen“ mit den Ausgabespalten „Gewichtung“ und „Rangfolge“ wird unter dem Vorschlag hinzugefügt](assets/ita_enrichment_rankweight_2.png)
+   ![Dialogfeld mit zusätzlichen Select-Spalten mit den Ausgabespalten für Gewichtung und Rangfolge, die unter dem Vorschlag hinzugefügt wurden](assets/ita_enrichment_rankweight_2.png)
 
 1. Bestätigen Sie Ihre Wahl und speichern Sie den Workflow.
 
@@ -203,7 +210,7 @@ Nach der Konfiguration Ihrer Aktivität **Abfrage** führen Sie folgende Schritt
 
 Mithilfe der Aktivität **[!UICONTROL Angebote pro Segment]** lässt sich die eingehende Population (die beispielsweise aus einer Abfrage hervorgeht) in mehrere Zielgruppen aufspalten, um so je Segment spezifische Angebote zu unterbreiten.
 
-Weitere Informationen zur Aktivität **Angebot pro Segment** finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html?lang=de){target="_blank"}.
+Weitere Informationen zur Aktivität **Angebot nach Zelle** finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/offers-by-cell.html?lang=de){target="_blank"}.
 
 Gehen Sie dazu wie folgt vor:
 
@@ -214,7 +221,7 @@ Gehen Sie dazu wie folgt vor:
    * Konfigurieren Sie anhand der verfügbaren Filter und Begrenzungen die Population des Segments.
    * Wählen Sie dann das Angebot aus, das Sie der Teilmenge unterbreiten möchten. Es stehen die Angebote zur Verfügung, die für die im vorherigen Schritt ausgewählte Angebotsplatzierung qualifiziert sind.
 
-     ![Aktivität „Untergruppe“ mit einer E-Mail-Platzierung und der Dropdown-Liste „Angebot“ mit den verfügbaren Angeboten](assets/int_offer_per_cell1.png)
+     ![Aktivität in Teilmengen mit einer E-Mail-Platzierung und der Dropdown-Liste Angebot , in der die verfügbaren Angebote aufgeführt sind](assets/int_offer_per_cell1.png)
 
 1. Konfigurieren Sie dann eine Versandaktivität, die dem von Ihnen gewählten Kanal entspricht.
 

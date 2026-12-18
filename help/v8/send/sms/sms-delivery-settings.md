@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '814'
-ht-degree: 90%
+source-wordcount: '851'
+ht-degree: 86%
 ---
 # SMS-Versandeinstellungen {#sms-settings}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Felder der Registerkarte „SMS“ in einer Versandvorlage konfigurieren, z. B. die Absenderadresse, den Übertragungsmodus und die maximale Anzahl von SMS pro Nachricht, um zu vermeiden, dass die Einstellungen für jeden SMS-Versand wiederholt werden.
+
+>[!ENDSHADEBOX]
 
 Die für einen SMS-Versand erforderlichen technischen Einstellungen sind:
 
@@ -46,9 +52,9 @@ Sie können alle diese Optionen in einer Versandvorlage einrichten, um zu vermei
 
 ## Konfigurieren der Registerkarte „SMS“ {#sms-tab}
 
-![Registerkarte „SMS“ der Versandeigenschaften mit allgemeinen Parametern und der Tabelle Optionale SMPP-Parameter (TLV)](assets/send_settings.png){zoomable="yes"}
+Registerkarte ![SMS der Versandeigenschaften mit allgemeinen Parametern und der Tabelle der optionalen SMPP-Parameter (TLV)](assets/send_settings.png){zoomable="yes"}
 
-Im Folgenden finden Sie die Informationen, die Sie zum Ausfüllen dieses Formulars benötigen. Jedes Feld wird nachfolgend erläutert:
+Hier finden Sie die Informationen, die Sie zum Ausfüllen dieses Formulars benötigen. Jedes Feld wird nachfolgend erläutert:
 
 * **[!UICONTROL Absenderadresse]**
 

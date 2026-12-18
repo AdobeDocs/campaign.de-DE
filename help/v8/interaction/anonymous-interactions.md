@@ -22,16 +22,22 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '484'
-ht-degree: 79%
+source-wordcount: '519'
+ht-degree: 73%
 ---
 # Anonyme Interaktionen {#anonymous-interactions}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine anonyme Umgebung erstellen, Besucher über ihren Browser-Verlauf identifizieren und Daten nicht identifizierter Besucher speichern können, damit Sie speziell für diesen Besuchertyp geeignete Angebote unterbreiten können.
+
+>[!ENDSHADEBOX]
+
 ## Umgebung für anonyme Interaktionen {#environment-for-anonymous-interactions}
 
-Standardmäßig verfügt das Campaign **Interaction**-Modul über eine vorkonfigurierte Umgebung, in der die integrierte Empfängertabelle (identifizierte Angebote) ausgewählt werden kann. Wenn Sie beispielsweise eine andere Tabelle, eine Besuchertabelle für anonyme Angebote oder eine benutzerdefinierte Empfängertabelle als Ziel auswählen möchten, müssen Sie den Assistenten für das Zielgruppen-Mapping verwenden, um die Umgebung zu erstellen. [Weitere Informationen zu Umgebungen](interaction-env.md).
+Standardmäßig verfügt das Campaign-**Interaction**-Modul über eine vorkonfigurierte Umgebung, in der die integrierte Empfängertabelle (identifizierte Angebote) ausgewählt werden kann. Wenn Sie beispielsweise eine andere Tabelle, eine Besuchertabelle für anonyme Angebote oder eine benutzerdefinierte Empfängertabelle als Ziel auswählen möchten, müssen Sie den Assistenten für das Zielgruppen-Mapping verwenden, um die Umgebung zu erstellen. [Weitere Informationen zu Umgebungen](interaction-env.md).
 
 Bei der Erstellung einer anonymen Umgebung mithilfe des Assistenten ist im Tab **[!UICONTROL Allgemein]** das Feld **[!UICONTROL Für anonyme eingehende Interaktionen reservierte Umgebung]** bereits angekreuzt.
 
@@ -39,7 +45,7 @@ Die **[!UICONTROL Zielgruppendimension]** wird ausgefüllt. Standardmäßig verw
 
 Das Feld **[!UICONTROL Besucherordner]** erscheint. Es enthält bereits den Link zum Ordner **[!UICONTROL Besucher]**. In diesem Feld können Sie auswählen, wo Besucherprofile gespeichert werden sollen.
 
-![Angebotsumgebung mit einer Umgebung für eingehende anonyme Interaktionen und ausgewählten Besucherordnerfeldern](assets/anonymous_environment_option.png)
+![Angebotsumgebung mit einer Umgebung, die eingehenden anonymen Interaktionen gewidmet ist, und ausgewählten Feldern für Besucherordner](assets/anonymous_environment_option.png)
 
 >[!NOTE]
 >
@@ -59,7 +65,7 @@ In diesem Schritt werden die von den Cookies abgerufenen Daten mit denen in Ihre
 
 Kreuzen Sie in der Platzierung das Feld **[!UICONTROL Person implizit über den Navigationsverlauf identifizieren]** an, wenn Sie diese Möglichkeit nutzen wollen.
 
-![Platzierung mit der Option Person implizit über den Navigationsverlauf identifizieren &#x200B;](assets/identification_anonymous_visitors.png)
+![Platzierung, bei der die Option Person implizit über den Navigationsverlauf identifizieren aktiviert wurde](assets/identification_anonymous_visitors.png)
 
 ## Umgang mit anonymen, nicht identifizierten Besuchern {#processing-unidentified-anonymous-visitors}
 
@@ -69,4 +75,4 @@ Für nicht identifizierte Kontakte oder solche, die zwar implizit identifiziert 
 
 Kreuzen Sie hierfür das Feld **[!UICONTROL Zu einer anonymen Platzierung wechseln, wenn keine Zielperson identifiziert wurde]** an und geben Sie im Feld **[!UICONTROL Zugeordnete anonyme Platzierung]** die den nicht identifizierten Besuchern vorbehaltene Umgebung an.
 
-![Platzierung mit aktivierter Option „Auf eine anonyme Umgebung zurückgreifen“ und einem Feld „Anonyme Platzierung verknüpfen“](assets/anonymous_to_anonymous_environment.png)
+![Platzierung mit aktivierter Option „Auf eine anonyme Umgebung zurückgreifen“ und einem verknüpften Feld „Anonyme Platzierung“](assets/anonymous_to_anonymous_environment.png)

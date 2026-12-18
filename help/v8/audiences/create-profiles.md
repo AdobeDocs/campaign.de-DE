@@ -5,6 +5,7 @@ feature: Audiences, Profiles
 role: User
 level: Beginner
 exl-id: 363b53ad-098c-4c34-8026-3185702c0452
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/ElERTT9r68PW-Pc-z-iOWRMdnK-3dSG1mQAhZdQrXtg'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
-ht-degree: 57%
+source-wordcount: '171'
+ht-degree: 49%
 ---
 # Manuelles Erstellen von Profilen{#create-profiles-manual}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Empfänger manuell erstellen und dem Standard-Empfängerordner hinzufügen, damit Sie Ihre Campaign-Datenbank füllen können.
+
+>[!ENDSHADEBOX]
 
 Um Ihre Campaign-Datenbank zu füllen, können Sie [Profile importieren](import-profiles.md) oder wie unten beschrieben manuell hinzufügen.
 
@@ -38,15 +45,15 @@ Gehen Sie wie folgt vor, um einen Empfänger manuell zu erstellen:
 
 1. Navigieren Sie zur Registerkarte **[!UICONTROL Profile und Zielgruppen]** und wählen Sie die Kategorie **[!UICONTROL Empfänger]** aus.
 
-   ![Die Registerkarte Profile und Zielgruppen wurde auf der Startseite ausgewählt, mit der Empfängerliste und der Schaltfläche Erstellen.](assets/profiles-and-targets.png)
+   ![Registerkarte „Profile und Zielgruppen“ auf der Startseite ausgewählt, mit der Empfängerliste und der Schaltfläche „Erstellen“.](assets/profiles-and-targets.png)
 
    Standardmäßig werden Empfänger in der Baumstruktur im Knoten **[!UICONTROL Profile und Zielgruppen > Empfänger]** gespeichert. Sie können Empfänger auch in dieser Ansicht erstellen.
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Erstellen]**.
 1. Machen Sie die erforderlichen Angaben zum Profil.
 
-   ![Empfängerformular mit der ausgefüllten Registerkarte Allgemein: Vorname, Nachname, E-Mail, Status und Herkunft sowie Speichern und Abbrechen.](assets/new-recipient.png)
+   ![Empfängerformular mit der ausgefüllten Registerkarte „Allgemein“: Vorname, Nachname, E-Mail, Status und Herkunft sowie Speichern und Abbrechen.](assets/new-recipient.png)
 
-   Erfahren Sie mehr über das integrierte Empfängerformular in [Bearbeiten eines Profils](view-profiles.md#edit-a-profiles).
+   Weitere Informationen zum integrierten Empfängerformular finden Sie unter [Profil bearbeiten](view-profiles.md#edit-a-profiles).
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**: Das Profil wird zum Standard-Empfängerordner in Campaign hinzugefügt.

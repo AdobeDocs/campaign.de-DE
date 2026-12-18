@@ -33,12 +33,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1237'
-ht-degree: 76%
+source-wordcount: '1271'
+ht-degree: 74%
 ---
 # Erstellen und Versenden von Push-Benachrichtigungen{#push-notifications-create}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Push-Benachrichtigungen von iOS und Android aus Versandvorlagen erstellen und Anwendungsvariablenwerte eingeben können, damit Sie das Benachrichtigungsverhalten definieren und dann Ihre Sendungen testen, senden und überwachen können.
+
+>[!ENDSHADEBOX]
 
 Mit Mobile-App-Sendungen können Sie Benachrichtigungen an iOS- und Android-Geräte senden.
 
@@ -59,7 +65,7 @@ In diesem Abschnitt werden die Elemente beschrieben, die für den Versand von iO
 
 Um einen neuen Versand zu erstellen, gehen Sie zur Registerkarte **[!UICONTROL Kampagnen]**, klicken Sie auf **[!UICONTROL Sendungen]** und anschließend auf die Schaltfläche **[!UICONTROL Erstellen]** oberhalb der Liste der vorhandenen Sendungen.
 
-![Versandliste auf der Registerkarte Kampagnen mit dem hervorgehobenen Link Sendungen und einem Pfeil auf der Schaltfläche Erstellen](assets/delivery_step_1.png)
+![Liste der Sendungen auf der Registerkarte „Kampagnen“ mit hervorgehobenem Link „Sendungen“ und einem Pfeil auf der Schaltfläche „Erstellen“](assets/delivery_step_1.png)
 
 
 Standardmäßig enthält Adobe Campaign zwei Versandvorlagen: eine für iOS und eine für Android. Sie können sie duplizieren, um Ihre eigenen Einstellungen zu definieren. Die Schritte zum Konfigurieren eines Push-Versands auf der Basis dieser Vorlagen werden nachfolgend beschrieben.
@@ -76,11 +82,11 @@ Gehen Sie wie folgt vor, um Benachrichtigungen auf iOS-Geräten zu senden:
 
 1. Klicken Sie zur Bestimmung der Zielgruppe der Benachrichtigung auf den Link **[!UICONTROL An]** und anschließend auf **[!UICONTROL Hinzufügen]**.
 
-   ![Wählen Sie das Zieldialogfeld mit der Zuordnung Abonnierte Anwendungen und der Schaltfläche Hinzufügen in der Zielpopulation des Versands aus](assets/push_ios_2.png)
+   ![Select-Zieldialog mit der Zuordnung abonnierter Anwendungen und der Schaltfläche „Hinzufügen“ in der Zielpopulation des Versands](assets/push_ios_2.png)
 
 1. Wählen Sie **[!UICONTROL Abonnenten einer iOS-Mobile-App (iPhone, iPad)]**, dann den Ihrer Mobile App entsprechenden Dienst und anschließend die iOS-Version der Mobile App.
 
-   ![Target-Typ-Schritt mit ausgewählten Abonnenten einer iOS-Mobile-App (iPhone, iPad)](assets/push_ios_3.png)
+   ![Schritt vom Typ „Target“ mit ausgewählten Abonnenten einer iOS-Mobile-App (iPhone, iPad)](assets/push_ios_3.png)
 
 1. Wählen Sie Ihre **[!UICONTROL Art der Benachrichtigung]** aus **[!UICONTROL Allgemeine Benachrichtigung (Warnung, Ton, Badge)]** oder **[!UICONTROL Stille Benachrichtigung]**.
 
@@ -115,7 +121,7 @@ Gehen Sie wie folgt vor, um Benachrichtigungen auf iOS-Geräten zu senden:
      >Töne müssen in die App integriert und zum Zeitpunkt der Erstellung des entsprechenden Dienstes konfiguriert werden.
      >
 
-   ![Registerkarte „Ton und Badge“ mit Badge-Wert, Badge entfernen, kritischem Alarmmodus und Sound-Namenseinstellungen](assets/push_ios_5.png)
+   ![Registerkarte „Ton und Badge“ mit dem Badge-Wert, dem Badge entfernen, dem kritischen Alarmmodus und den Sound-Namenseinstellungen](assets/push_ios_5.png)
 
 1. Ihre **[!UICONTROL Anwendungsvariablen]** werden automatisch von der Registerkarte **[!UICONTROL Anwendungsvariablen]** hinzugefügt. Damit können Sie beispielsweise das Benachrichtigungsverhalten definieren. So können Sie einen speziellen Anwendungsbildschirm konfigurieren, der angezeigt wird, wenn der Benutzer die Benachrichtigung aktiviert.
 
@@ -131,7 +137,7 @@ Gehen Sie wie folgt vor, um Benachrichtigungen auf iOS-Geräten zu senden:
 
 1. Für zeitabhängige Benachrichtigungen können Sie die folgenden Optionen spezifizieren:
 
-   * **[!UICONTROL Target-Inhalts-ID]**: Bezeichner, mit dem festgelegt wird, welches Anwendungsfenster beim Öffnen der Benachrichtigung in den Vordergrund gebracht werden soll.
+   * **[!UICONTROL ID des Zielinhalts]**: Kennung, die angibt, welches Anwendungsfenster beim Öffnen der Benachrichtigung in den Vordergrund gebracht werden soll.
 
    * **[!UICONTROL Startbild]**: Name der anzuzeigenden Startbilddatei. Wenn der Benutzer die Anwendung starten möchte, wird das ausgewählte Bild anstelle des Startbildschirms der Anwendung angezeigt.
 
@@ -169,11 +175,11 @@ Gehen Sie wie folgt vor, um Benachrichtigungen auf Android-Geräten zu senden:
 
 1. Klicken Sie zur Bestimmung der Zielgruppe der Benachrichtigung auf den Link **[!UICONTROL An]** und anschließend auf **[!UICONTROL Hinzufügen]**.
 
-   ![Wählen Sie das Zieldialogfeld mit der Zuordnung Abonnierte Anwendungen und der Schaltfläche Hinzufügen für den Android-Versand](assets/push-android-select-target.png)
+   ![Select-Target-Dialog mit der Zuordnung abonnierter Anwendungen und der Schaltfläche „Hinzufügen“ für den Android-Versand](assets/push-android-select-target.png)
 
 1. Wählen Sie **[!UICONTROL Abonnenten einer Android-Mobile-App]**, dann den Ihrer Mobile App entsprechenden Dienst (hier Neotrips) und schließlich die Android-Version der App.
 
-   ![Target-Typ-Schritt mit ausgewählten Abonnentinnen und Abonnenten einer Android-Mobile-App](assets/push-android-subscribers.png)
+   ![Schritt vom Typ „Target“ mit ausgewählten Abonnenten einer Android-Mobile-App](assets/push-android-subscribers.png)
 
 1. Erfassen Sie den Inhalt der Benachrichtigung.
 
@@ -194,9 +200,9 @@ Gehen Sie wie folgt vor, um Benachrichtigungen auf Android-Geräten zu senden:
 
 Testsendungen und der endgültige Versand werden analog zu anderen Versandmethoden durchgeführt.
 
-Erfahren Sie, wie Sie einen Versand in validieren [Vorschau anzeigen und Ihre E-Mail testen](preview-and-proof.md).
+Erfahren Sie in der [Vorschau und im Test Ihrer E-Mail](preview-and-proof.md), wie Sie einen Versand validieren.
 
-Erfahren Sie, wie Sie den Versand in bestätigen und senden [E-Mails senden und überwachen](send.md)
+Erfahren Sie, wie Sie den Versand in [Senden und Überwachen Ihrer E-Mails](send.md) bestätigen und durchführen.
 
-Nach dem Nachrichtenversand können Sie Ihre Sendungen überwachen und verfolgen. Weitere Informationen zu den Ursachen für den fehlgeschlagenen Versand von Push[Benachrichtigungen finden Sie unter Fehlertypen bei Push-Benachrichtigungen &#x200B;](delivery-failures.md#push-error-types).
+Nach dem Nachrichtenversand können Sie Ihre Sendungen überwachen und verfolgen. Weitere Informationen zu den Ursachen für den fehlgeschlagenen Versand von Push-Benachrichtigungen finden Sie unter [Fehlertypen bei Push-Benachrichtigungen](delivery-failures.md#push-error-types).
 

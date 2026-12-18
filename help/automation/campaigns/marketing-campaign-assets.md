@@ -21,12 +21,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '908'
-ht-degree: 75%
+source-wordcount: '944'
+ht-degree: 72%
 ---
 # Verwalten von Assets und Dokumenten {#manage-assets-documents}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einer Kampagne Dokumente zuordnen und Versandentwürfe für Briefpost erstellen, damit Sie Elemente wie Dokumente und Gutscheine für Werbeaktionen gruppieren und an einen Versand anhängen können.
+
+>[!ENDSHADEBOX]
 
 Sie können einer Kampagne verschiedene Dokumente zuordnen: Berichte, Fotos, Webseiten, Diagramme usw. Diese Dokumente können in jedem beliebigen Format vorliegen.
 
@@ -58,11 +64,11 @@ Die Dokumente werden über den Tab **[!UICONTROL Bearbeiten > Dokumente]** einem
 
 Es besteht darüber hinaus die Möglichkeit, Dokumente über den entsprechenden Link im Dashboard zu einer Kampagne hinzuzufügen.
 
-![Kampagnen-Dashboard mit dem Link Dokument hinzufügen und dem Dialogfeld Marketing-Dokument zum Hochladen einer Datei.](assets/add_a_document_in_op.png)
+![Kampagnen-Dashboard mit dem Link Dokument hinzufügen und dem Dialogfeld „Marketing-Dokument“ zum Hochladen einer Datei.](assets/add_a_document_in_op.png)
 
 Klicken Sie auf das Symbol **[!UICONTROL Detail...]**, um den Inhalt einer Datei anzusehen und ergänzende Informationen hinzuzufügen.
 
-![Dokument-Dialogfeld geöffnet ab Detail: Bezeichnung, Version, Art, hochgeladener Datei-Link und Beschreibung.](assets/add_document_details.png)
+![Dokumentdialog aus Detail geöffnet: Titel, Version, Art, Link zur hochgeladenen Datei und Beschreibung.](assets/add_document_details.png)
 
 Im Abschnitt **[!UICONTROL Dokument(e)]** des Kampagnen-Dashboards werden alle der Kampagne zugeordneten Dokumente aufgelistet, wie im folgenden Beispiel:
 
@@ -86,7 +92,7 @@ Versandentwürfe ermöglichen es, für eine Kampagne externe Elemente zu struktu
 
 Um einen Versandentwurf zu erstellen, klicken Sie auf die Unterregisterkarte **[!UICONTROL Versandentwürfe]** auf der Registerkarte **[!UICONTROL Bearbeiten > Dokumente]** der betreffenden Kampagne.
 
-![Registerkarte „Bearbeiten“ in Campaign, Dokumente, Unterregisterkarte „Versandentwürfe“ mit dem Link Versandentwurf hinzufügen.](assets/add-a-delivery-outline.png)
+![Registerkarte „Bearbeiten“ in Campaign, Dokumente, Unterregisterkarte „Versandentwürfe“ mit dem Link „Versandentwurf hinzufügen“.](assets/add-a-delivery-outline.png)
 
 
 >[!NOTE]
@@ -98,25 +104,25 @@ Klicken Sie anschließend auf **[!UICONTROL Versandentwurf hinzufügen]**. Es wi
 1. Machen Sie einen Rechtsklick auf den Wurzelknoten und wählen Sie **[!UICONTROL Neu > Versandentwürfe]** aus, um einen neuen Versandentwurf hinzuzufügen.
 1. Machen Sie einen Rechtsklick auf den soeben erstellten Versandentwurf und wählen Sie beispielsweise **[!UICONTROL Neu > Artikel]** oder **[!UICONTROL Neu > Personalisierungsfelder]** aus.
 
-![Versandentwurf im Kontextmenü: Neu > Element, Personalisierungsfelder oder Angebot.](assets/del-outline-add-new-item.png)
+![Struktur der Versandentwürfe mit Kontextmenü: Neu > Element, Personalisierungsfelder oder Angebot.](assets/del-outline-add-new-item.png)
 
 Ein Versandentwurf kann Artikel, Personalisierungsfelder und Angebote enthalten:
 
 * Artikel sind beispielsweise physische Dokumente, die an dieser Stelle referenziert und beschrieben und schließlich dem Versand angehängt werden.
 * Personalisierungsfelder ermöglichen es Ihnen, Personalisierungselemente zu erstellen, die sich auf Sendungen und nicht auf Empfangende beziehen. Daher ist das Erstellen von Werten möglich, die in Sendungen für eine bestimmte Zielgruppe (Willkommensangebot, Rabatt usw.) verwendet werden können. Sie werden in Adobe Campaign erstellt und über den Link **[!UICONTROL Personalisierungsfelder importieren…]** in den Entwurf importiert.
 
-  ![Wählen Sie das Dialogfeld Personalisierungsfelder mit den Optionen Pack, Gold und Premium aus, das über Personalisierungsfelder importieren geöffnet wurde.](assets/del-outline-perso-field.png)
+  ![Das Dialogfeld „Personalisierungsfelder“ von Select enthält Pack, Gold und Premium, geöffnet über Personalisierungsfelder importieren.](assets/del-outline-perso-field.png)
 
   Über das Symbol **[!UICONTROL Hinzufügen]** rechts vom Bereich der Liste können in dem Entwurf auch direkt Personalisierungselemente erstellt werden.
 
-  ![Personalisierungsfelder werden in einem Versandentwurf mit eingegebenen Werten und dem Symbol Hinzufügen rechts von der Liste aufgeführt.](assets/add-del-outline-button.png)
+  ![Liste der Personalisierungsfelder in einem Versandentwurf mit eingegebenen Werten und dem Symbol Hinzufügen rechts von der Liste.](assets/add-del-outline-button.png)
 
 
 ### Auswählen eines Versandentwurfs {#select-an-outline}
 
 Sie können für jeden Versand über den Bereich der Extraktionskonfiguration einen Entwurf auswählen, wie im folgenden Beispiel:
 
-![Registerkarte „Briefpost“ eines Versands mit dem Dialogfeld „Versandentwurf auswählen“, in dem die Einheiten B, C und A aufgeführt sind.](assets/select-delivery-outline.png)
+![Registerkarte „Briefpost“ eines Versands mit dem Dialogfeld &quot;Select a-Versandentwurf“, in dem die Einheiten B, C und A aufgelistet sind.](assets/select-delivery-outline.png)
 
 Der ausgewählte Entwurf wird dann im unteren Abschnitt des Fensters angezeigt. Er kann über das Symbol rechts im Fenster oder mithilfe der Dropdown-Liste bearbeitet werden:
 
@@ -124,7 +130,7 @@ Der ausgewählte Entwurf wird dann im unteren Abschnitt des Fensters angezeigt. 
 
 Diese Information wird ebenfalls im Tab **[!UICONTROL Zusammenfassung]** des Versands angezeigt:
 
-![Registerkarte Versandzusammenfassung mit einem Pfeil, der auf den Wert des Versandentwurfs, Einheit C, verweist](assets/delivery-outline-in-dashboard.png)
+![Registerkarte „Versandzusammenfassung“ mit einem Pfeil, der auf den Wert des Versandentwurfs, Einheit C, verweist.](assets/delivery-outline-in-dashboard.png)
 
 ### Extraktionsergebnis {#extraction-result}
 
@@ -132,6 +138,6 @@ In der extrahierten und an den Dienstleister gesendeten Datei werden dem Inhalt 
 
 Im folgenden Beispiel werden der Titel, die Plankosten sowie die Beschreibung des dem Versand zugeordneten Entwurfs der Extraktionsdatei hinzugefügt.
 
-![Schritt „Zu extrahierende Daten“ der Exportvorlage mit hervorgehobener Ausgabespalte „Bezeichnung“ (Versand/Versandentwurf).](assets/campaign-export-template.png)
+![Zu extrahierende Daten der Exportvorlage mit hervorgehobener Ausgabespalte „Bezeichnung“ (Versand/Versandentwurf).](assets/campaign-export-template.png)
 
 Die Exportvorlage muss dem gewählten Dienstleister für den betreffenden Versand zugeordnet sein. Siehe [diesen Abschnitt](providers-stocks-and-budgets.md#create-service-providers-and-their-cost-structures).

@@ -31,12 +31,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2493'
-ht-degree: 69%
+source-wordcount: '2532'
+ht-degree: 68%
 ---
 # Arbeiten mit Filtern{#create-filters}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie vordefinierte Filter, Schnellfilter und erweiterte Filter verwenden können, um schnell auf eine definierte Untergruppe zuzugreifen, benutzerdefinierte Filter für bestimmte Felder zu erstellen und erweiterte Filter zu speichern und für andere Campaign-Benutzer freizugeben.
+
+>[!ENDSHADEBOX]
 
 Beim Filtern von Daten wird ein Datensatz so eingegrenzt, dass er nur noch Einträge enthält, die bestimmten Kriterien entsprechen. Diese Teilmenge kann dann für zielgerichtete Aktionen (wie Aktualisierungen oder Zielgruppenerstellung) oder für Analysen verwendet werden.
 
@@ -44,7 +50,7 @@ Beim Durchsuchen von Campaign werden die Daten in Listen angezeigt. Sie können 
 
 Sie können auch benutzerdefinierte Filter erstellen, diese zur späteren Verwendung speichern und für andere Campaign-Benutzende freigeben.
 
-Filter werden **dynamisch** angewendet: Wenn sich die Daten ändern, werden die gefilterten Ergebnisse automatisch aktualisiert.
+Filter werden **dynamisch angewendet**: Wenn sich die Daten ändern, werden die gefilterten Ergebnisse automatisch aktualisiert.
 
 >[!NOTE]
 >
@@ -73,11 +79,11 @@ Es gibt unterschiedliche Möglichkeiten, die angezeigten Daten zu filtern und zu
 
 Um Daten nach ihrem Ordner zu filtern, klicken Sie auf das Symbol **[!UICONTROL Ordner]** und wählen Sie den Ordner aus, der die anzuzeigenden Daten enthält.
 
-![Ordnermenü wurde von Profilen und Zielgruppen zu Empfängern, Clients und Neu erweitert](assets/filter_web_select_folder.png)
+![Ordnermenü wurde von Profilen und Zielgruppen auf Empfänger, Clients und Neu erweitert](assets/filter_web_select_folder.png)
 
 Nur die Profile im Ordner werden angezeigt:
 
-![Empfängerliste nach Profil und Zielgruppe gefiltert > Empfänger > Clients > Neuer Ordner](assets/filter_web_folder_display.png)
+![Empfängerliste gefiltert nach Profilen und Zielgruppen > Empfänger > Clients > Neuer Ordner](assets/filter_web_folder_display.png)
 
 Über das rechts von der Zeile der Ordnerauswahl gelegene Kreuz kann der Standard-Anzeigemodus wieder aktiviert werden.
 
@@ -87,7 +93,7 @@ Je nach Typ der angezeigten Informationen können Sie einen Filter nach Status o
 
 Sie können beispielsweise für Sendungen festlegen, dass nur abgeschlossene Sendungen angezeigt werden sollen, wie unten dargestellt:
 
-![Dropdown-Liste Status des Versand-Dashboards mit den Status „Alle“, „In Bearbeitung“, „Abgeschlossen“ und anderen Status](assets/filter_delivery.png)
+![Dropdown-Liste mit dem Status des Versand-Dashboards, in der alle Status, „In Bearbeitung“, „Beendet“ und andere Status aufgelistet sind](assets/filter_delivery.png)
 
 >[!TAB Sortieren nach]
 
@@ -95,13 +101,13 @@ Sie können beispielsweise für Sendungen festlegen, dass nur abgeschlossene Sen
 
 Sie können Aufgaben beispielsweise nach Priorität, Erstellungsdatum oder alphabetischer Reihenfolge sortieren.
 
-![Aufgaben-Dashboard Sortieren Sie die Dropdown-Liste mit der Bezeichnung von A bis Z, Neueste zuerst, Älteste zuerst und Nach Priorität](assets/order_data_sample.png)
+![Aufgaben-Dashboard sortieren nach Dropdown-Liste mit Titel von A bis Z, „Neueste zuerst“, „Älteste zuerst“ und „Nach Priorität“](assets/order_data_sample.png)
 
 >[!TAB Schnellsuche]
 
 Verwenden Sie das Suchfeld, um schnell auf ein bestimmtes Element zuzugreifen: Geben Sie im Titel oder im internen Namen des Elements enthaltene Zeichen ein und bestätigen Sie die Eingabe, um die Daten auf der Seite automatisch zu filtern.
 
-![Das Versand-Dashboard wird durch die Eingabe von Nachrichten in das Suchfeld gefiltert](assets/filter_search.png)
+![Versand-Dashboard gefiltert, indem Nachrichten in das Suchfeld eingegeben werden](assets/filter_search.png)
 
 Klicken Sie auf das Kreuz, um den Inhalt des Suchfelds zu löschen und erneut alle vorhandenen Elemente anzuzeigen.
 
@@ -123,11 +129,11 @@ Sie können im Knoten **[!UICONTROL Profile und Zielgruppen > Vordefinierte Filt
 
 Wählen Sie einen Filter aus, um dessen Definition anzuzeigen.
 
-![Knoten „Vordefinierte Filter“ im Explorer, wenn der Filter „Geöffnet“ ausgewählt und seine Filterbedingungen angezeigt werden](assets/predefined-filter-list.png)
+![Knoten „Vordefinierte Filter“ im Explorer, wobei der Filter „Geöffnet“ ausgewählt und seine Filterbedingungen angezeigt werden](assets/predefined-filter-list.png)
 
 Verwenden Sie die letzte Registerkarte, um die gefilterten Daten in der Vorschau anzuzeigen.
 
-![Registerkarte „Vorschau“ des vordefinierten Filters „Nach Altersbereich“ mit Mindestalter 25 und Höchstalter 45 sowie übereinstimmenden Empfängern](assets/built-in-filter-preview.png)
+![Registerkarte „Vorschau“ des vordefinierten Filters „Nach Altersbereich“, mit Mindestalter 25 und Höchstalter 45 und übereinstimmenden Empfängern](assets/built-in-filter-preview.png)
 
 
 +++  Integrierte vordefinierte Filter für Profile
@@ -259,7 +265,7 @@ Gehen Sie wie folgt vor:
 1. Wählen Sie den Filter aus, der als Standardfilter dienen soll.
 1. Klicken Sie auf den Tab **[!UICONTROL Parameter]** und kreuzen Sie die Option **[!UICONTROL Standardfilter für den verbundenen Dokumenttyp]** an.
 
-   ![Registerkarte „Parameter“ eines vordefinierten Filters mit ausgewähltem Standardfilter für den verknüpften Dokumenttyp](assets/change-default-filter.png)
+   Registerkarte ![Parameter eines vordefinierten Filters mit Standardfilter für den verknüpften Dokumenttyp ausgewählt](assets/change-default-filter.png)
 
 1. Deaktivieren Sie diese Option für den aktuellen vordefinierten Filter.
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Speichern]**, um den Filter anzuwenden.
@@ -269,7 +275,7 @@ Gehen Sie wie folgt vor:
 
 ## Schnellfilter{#quick-filters}
 
-Sie können „Schnellfilter **festlegen und kombinieren** um benutzerdefinierte Filter für bestimmte Felder zu erstellen.
+Sie können **Schnellfilter** festlegen und kombinieren, um benutzerdefinierte Filter für bestimmte Felder zu erstellen.
 
 Nach dem Hinzufügen werden die Schnellfilterfelder nacheinander über der Datenliste angezeigt. Sie können unabhängig voneinander gelöscht werden.
 
@@ -277,21 +283,21 @@ Schnellfilter sind für jeden Benutzer und jede Benutzerin spezifisch und werden
 
 Wenn Sie einen Filter wiederverwenden müssen, erstellen Sie einen **erweiterten Filter** und speichern Sie ihn. [Weitere Informationen](#advanced-filters).
 
-Gehen Sie wie **vor, um einen** Schnellfilter“ zu erstellen:
+Gehen Sie wie folgt vor, um einen **Schnellfilter** zu erstellen:
 
 1. Klicken Sie mit der rechten Maustaste auf das Feld, nach dem Sie die Daten filtern möchten, und wählen Sie die Option **[!UICONTROL Nach diesem Feld filtern]** aus.
 
-   ![Rechtsklick-Menü im Feld Sprache mit hervorgehobenem Filter für dieses Feld](assets/quick-filter-on-this-field.png)
+   ![Rechtsklick auf das Menü im Feld „Sprache“ mit hervorgehobenem Filter für dieses Feld](assets/quick-filter-on-this-field.png)
 
    Die Standard-Filterfelder werden oberhalb der Liste angezeigt.
 
-   ![Der Filter Empfängerliste mit einer Sprache gleich Englisch wurde über der Liste hinzugefügt](assets/quick-filter-above-list.png)
+   ![Empfängerliste mit einer Sprache gleich Englisch über der Liste hinzugefügt](assets/quick-filter-above-list.png)
 
 1. Wählen Sie die Filteroptionen aus.
 1. Verwenden Sie bei Bedarf das graue Symbol rechts neben einem Filter, um ihn zu entfernen.
 1. Sie können Filter kombinieren, um Ihre Suche weiter einzuengen.
 
-   ![Schnellfilter Sprache und E-Mail über der Liste kombiniert, mit geöffneter Dropdown-Liste „E-Mail-Operator“](assets/add-filter-above-the-list.png)
+   ![Sprachfilter und E-Mail-Schnellfilter wurden oberhalb der Liste kombiniert, wobei die Dropdown-Liste E-Mail-Operator geöffnet wurde](assets/add-filter-above-the-list.png)
 
 
 Wenn Sie nach einem Feld filtern müssen, das im Formular nicht verfügbar ist, sich aber in den Spalten befindet, filtern Sie nach dieser Spalte. Gehen Sie dazu wie folgt vor,
@@ -302,11 +308,11 @@ Wenn Sie nach einem Feld filtern müssen, das im Formular nicht verfügbar ist, 
 
 1. Wählen Sie die anzuzeigende Spalte aus, z. B. das Alter der Empfänger, und klicken Sie auf **Ok**.
 
-   ![Dialogfeld „Listenkonfiguration“ mit dem Feld „Alter“, das zu den Ausgabespalten hinzugefügt wurde](assets/add-age-column.png)
+   ![Dialogfeld zur Listenkonfiguration mit dem Feld „Alter“ wurde den Ausgabespalten hinzugefügt](assets/add-age-column.png)
 
 1. Klicken Sie anschließend mit der rechten Maustaste in der Empfängerliste auf die Spalte **Alter** und wählen Sie **[!UICONTROL Nach dieser Spalte filtern]** aus.
 
-   ![Rechtsklick-Menü in der Empfängerliste mit hervorgehobenem Filter auf diese Spalte, angezeigte Spalte „Alter“](assets/age-filter-on-this-column.png)
+   ![Rechtsklick auf das Menü in der Empfängerliste, mit hervorgehobener Option „Filter für diese Spalte“, angezeigte Spalte „Alter“](assets/age-filter-on-this-column.png)
 
    Nun können Sie die Filteroptionen bezüglich des Alters auswählen. Fügen Sie einen weiteren Altersfilter hinzu, um einen Bereich zu definieren.
 
@@ -314,13 +320,13 @@ Wenn Sie nach einem Feld filtern müssen, das im Formular nicht verfügbar ist, 
 
 ## Erweiterte Filter{#advanced-filters}
 
-Kombinieren Sie komplexe Kriterien in benutzerdefinierten **erweiterten Filtern**. Verwenden Sie diese Filter, um eine komplexe Abfrage oder eine Kombination von Abfragen Ihrer Daten zu erstellen. Diese Filter können gespeichert und für andere Campaign-Benutzer freigegeben werden.
+Kombinieren Sie in benutzerdefinierten **erweiterten Filtern** komplexe Kriterien. Verwenden Sie diese Filter, um eine komplexe Abfrage oder eine Kombination von Abfragen Ihrer Daten zu erstellen. Diese Filter können gespeichert und für andere Campaign-Benutzer freigegeben werden.
 
 ### Erstellen eines erweiterten Filters{#create-adv-filters}
 
 Um einen **erweiterten Filter** zu erstellen, klicken Sie auf den Button **[!UICONTROL Filter]** und wählen Sie **[!UICONTROL Erweiterte Filter...]** aus.
 
-![Dropdown-Liste „Filter“ der Empfängerliste mit hervorgehobenem „Erweiterter Filter…“ am unteren Rand](assets/adv-filter.png)
+![Dropdown-Liste „Filter“ der Empfängerliste, unten hervorgehobener Filter „Erweitert“…](assets/adv-filter.png)
 
 Alternativ können Sie mit der rechten Maustaste in die Liste der zu filternden Daten klicken und **[!UICONTROL Erweiterte Filter...]** auswählen.
 
@@ -328,16 +334,16 @@ Definieren Sie die Filterbedingungen. Im folgenden Beispiel filtern Sie nach Emp
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Ausdruck bearbeiten]** der Spalte **[!UICONTROL Ausdruck]**.
 
-   ![Dialogfeld „Erweiterter Filter“ mit dem Symbol Ausdruck bearbeiten in der Spalte Ausdruck](assets/edit-exp.png)
+   ![Dialogfeld für erweiterten Filter mit dem Symbol Ausdruck bearbeiten in der Spalte Ausdruck](assets/edit-exp.png)
 
 1. Wählen Sie das Feld aus, nach dem gefiltert werden soll.
 1. Wählen Sie in der Dropdown-Liste den anzuwendenden Operator aus.
 
    ![Dialogfeld „Erweiterter Filter“ mit dem Ausdruck „Konto #&quot; und geöffneter Dropdown-Liste „Operator“](assets/select-operator.png)
 
-1. Wählen Sie einen erwarteten Wert aus der Spalte **[!UICONTROL Wert]** aus. Sie können mehrere Filter kombinieren, um Ihre Abfrage zu verfeinern. Um eine Filterbedingung hinzuzufügen, klicken Sie auf **[!UICONTROL Hinzufügen]**.
+1. Select hat einen erwarteten Wert aus der Spalte **[!UICONTROL Wert]** erhalten. Sie können mehrere Filter kombinieren, um Ihre Abfrage zu verfeinern. Um eine Filterbedingung hinzuzufügen, klicken Sie auf **[!UICONTROL Hinzufügen]**.
 
-   ![Das Dialogfeld für den erweiterten Filter mit der Kontonummer beginnt mit NL und der neuen Zeile Und wurde hinzugefügt](assets/add-an-exp.png)
+   ![Das Dialogfeld für den erweiterten Filter mit Konto Nr. beginnt mit NL und einer neuen Zeile Und wurde hinzugefügt](assets/add-an-exp.png)
 
    >[!NOTE]
    >
@@ -345,7 +351,7 @@ Definieren Sie die Filterbedingungen. Im folgenden Beispiel filtern Sie nach Emp
 
 1. Es stehen drei Operatoren zur Kombination von Ausdrücken zur Verfügung: **Und**, **Oder**, **Außer**. Klicken Sie auf den Pfeil, um zu **Oder** zu wechseln.
 
-   ![Dialogfeld „Erweiterter Filter“ mit den Operatoren „Und“, „Oder“ und „Außer“ wird bei der zweiten Bedingung „Stadt“ geöffnet](assets/select-or-operator.png)
+   ![Dialogfeld „Erweiterter Filter“ mit der Operatorliste „Und“, „Oder“ und „Außer“, geöffnet bei der zweiten Stadt-Bedingung](assets/select-or-operator.png)
 
 1. Klicken Sie auf **[!UICONTROL OK]**, um den Filter zu erstellen und ihn auf die aktuelle Liste anzuwenden.
 
@@ -365,15 +371,15 @@ Gehen Sie wie folgt vor, um einen erweiterten Filter zu speichern:
 1. Klicken Sie auf die Beschreibung des Filters, um ihn zu bearbeiten.
 1. Klicken Sie auf **[!UICONTROL Als Filter speichern]** rechts oben im Fenster.
 
-   ![Dialogfeld „Erweiterte Filter“ mit dem Symbol Als Filter speichern oben rechts](assets/save-as-filter.png)
+   ![Dialogfeld „Erweiterter Filter“ mit dem Symbol „Als Filter speichern“ oben rechts](assets/save-as-filter.png)
 
 1. Geben Sie einen Namen für diesen Filter ein und speichern Sie ihn.
 
-   ![Dialog Anwendungsfilter mit der Bezeichnung Paris - LA New Users und den Filterbedingungen](assets/application-filter-save.png)
+   ![Dialogfeld „Anwendungsfilter“ mit der Bezeichnung „Paris - LA Neue Benutzer“ und den Filterbedingungen](assets/application-filter-save.png)
 
 Der Filter wird zu den [vordefinierten Filtern](#predefined-filters) hinzugefügt. Er kann von diesem Knoten aus aktualisiert werden.
 
-![Knoten mit vordefinierten Filtern, der den neuen Filter Paris - LA Neue Benutzer mit seiner Definition auflistet](assets/added-to-predefined-filters.png)
+![Knoten mit vordefinierten Filtern, in dem der neue Filter „Paris - LA - Neue Benutzer“ mit seiner Definition aufgelistet ist](assets/added-to-predefined-filters.png)
 
 >[!NOTE]
 >
@@ -383,7 +389,7 @@ Der Filter wird zu den [vordefinierten Filtern](#predefined-filters) hinzugefüg
 
 Dieser Filter ist auch in den vordefinierten Filtern der Empfängerliste verfügbar.
 
-![Dropdown-Liste „Filter“ der Empfängerliste mit hervorgehobenem neuen Filter „Paris - LA Neue Benutzer“](assets/access-to-new-predefined-filter.png)
+![Dropdown-Liste „Filter“ der Empfängerliste mit hervorgehobenem Filter „Paris - LA Neue Benutzer“](assets/access-to-new-predefined-filter.png)
 
 
 
@@ -393,7 +399,7 @@ Sie können Filter verwenden und kombinieren, um ein Segment der Zielpopulation 
 
 Nach dem Speichern sind erweiterte Filter verfügbar, wenn Sie die Zielpopulation einer Nachricht im Abschnitt **[!UICONTROL Benutzerfilter]** auswählen.
 
-![Der Dialog „Zieltyp“ mit dem gespeicherten Filter „Paris - LA New Users“ wurde unter „Benutzerfilter“ ausgewählt](assets/adv-filter-target-type.png)
+![Dialogfeld „Zieltyp“ mit dem unter „Benutzerfilter“ ausgewählten Filter „Paris - LA Neue Benutzer“](assets/adv-filter-target-type.png)
 
 
 >[!NOTE]
@@ -409,7 +415,7 @@ In diesen Beispielen erfahren Sie, wie Sie erweiterte Abfragen erstellen:
 
 * Auf [dieser Seite](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/targeting-activities/query.html?lang=de){target="_blank"} erfahren Sie, wie Sie einfache Empfängerattribute für Ihr Targeting verwenden können.
 * Auf [dieser Seite](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/query-many-to-many-relationship.html?lang=de){target="_blank"} erfahren Sie, wie Sie nach Empfängern filtern können, die in den letzten 7 Tagen nicht kontaktiert wurden.
-* Auf [&#x200B; Seite erfahren Sie, wie Sie eine Liste der Benutzer abrufen können, die nach aktiven Konten gefiltert werden &#x200B;](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=de){target="_blank"}.
+* Auf dieser Seite[&#128279;](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=de){target="_blank"} erfahren Sie, wie Sie die Liste der Benutzer abrufen können, die nach aktiven Konten gefiltert werden können.
 * Auf [dieser Seite](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/deliveries/send-a-birthday-email.html?lang=de){target="_blank"} erfahren Sie, wie Sie eine Zielgruppe für Geburtstags-E-Mails erstellen können.
 
 
@@ -425,7 +431,7 @@ Für vordefinierte Filter sind erweiterte Parameter verfügbar. Um darauf zuzugr
 
 * Um ein Formular zur Auswahl der Filterkriterien zu definieren, wählen Sie die Option **[!UICONTROL Nutzung eines Formulars zur Parametereingabe]** aus. Dieses Formular muss in der Registerkarte **[!UICONTROL Formular]** im XML-Format eingegeben werden. Zum Beispiel zeigt der integrierte vordefinierte Filter **[!UICONTROL Empfänger, die geöffnet haben]**, der in der Empfängerliste verfügbar ist, ein Filterfeld an, mit dem Sie den Versand auswählen können, für den der Filter gilt.
 
-![Registerkarte „Parameter“ eines vordefinierten Filters und des Dialogfelds „Erweiterte Parameter“ mit der Option Filter nicht einschränken](assets/predefined-filters-parameters.png)
+Registerkarte ![Parameter eines vordefinierten Filters und dessen Dialogfeld „Erweiterte Parameter“ mit Filteroption nicht einschränken](assets/predefined-filters-parameters.png)
 
 
 * Über den Link **[!UICONTROL Erweiterte Parameter]** können Sie zusätzliche Einstellungen definieren.

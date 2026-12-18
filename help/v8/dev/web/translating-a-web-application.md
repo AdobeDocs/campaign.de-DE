@@ -21,14 +21,18 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '439'
-ht-degree: 78%
+source-wordcount: '472'
+ht-degree: 73%
 ---
 # Übersetzen eines Web-Programms{#translating-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie HTML-Blöcke in DCE kennzeichnen, die zu übersetzenden Zeichenfolgen erfassen sowie übersetzen und genehmigen können, damit Sie durch Auswahl der gewünschten Sprache eine Vorschau der Übersetzungen anzeigen können.
+
+>[!ENDSHADEBOX]
 
 Sie können Webanwendungsseiten übersetzen, die mit dem Adobe Campaign Digital Content Editor (DCE) erstellt wurden.
 
@@ -42,12 +46,12 @@ So kennzeichnen Sie die zu übersetzenden Strings:
 
 1. Öffnen Sie in einer Webanwendung eine mit dem DCE bearbeitete Inhaltsseite.
 
-   ![Webanwendungs-Editor mit hervorgehobener Seitenaktivität in den Abschnitten Vorausfüllen, Seite, Speicher, Endfluss](assets/dce_translation_3.png)
+   ![Web-Anwendungs-Editor mit hervorgehobener Seitenaktivität in den Abschnitten „Vorausfüllen“, „Seite“, „Speicher“, „Endfluss“](assets/dce_translation_3.png)
 
 1. Wählen Sie einen HTML-Baustein aus.
 1. In den Parametern auf der rechten Seite können Sie über die Option **[!UICONTROL Lokalisierung]** den Inhalt des ausgewählten Bausteins kennzeichnen. Standardmäßig wird nur der Seitentitel übersetzt.
 
-   ![Blockierungsoptionen mit hervorgehobenem Abschnitt „Lokalisierung“ und hervorgehobenem Umschalter „Ja/Nein übersetzen“](assets/dce_translation_1.png)
+   ![Blockierungsoptionen mit hervorgehobenem Abschnitt „Lokalisierung“ und Umschalter „Ja/Nein übersetzen“](assets/dce_translation_1.png)
 
    >[!NOTE]
    >
@@ -58,11 +62,11 @@ So kennzeichnen Sie die zu übersetzenden Strings:
    * Wenn der ausgewählte Baustein mehrere Strings/Bausteine enthält, wird er als ein einzelner zu übersetzender String gekennzeichnet. Die Zeichenfolge enthält dann den HTML-Code der Elemente innerhalb dieses Blocks.
    * Wenn Sie einen Baustein kennzeichnen möchten, der mehrere Strings enthält und mindestens einer dieser Strings bereits gekennzeichnet ist, wird ein Warnhinweis angezeigt. Dann können Sie das Flag aus dem isolierten String entfernen und den gesamten Baustein hinzufügen.
 
-     ![Das Bestätigungsdialogfeld für die Gruppierung warnt Sie, dass der Block bereits zwei zu übersetzende Elemente enthält](assets/dce_translation_4.png)
+     ![Bestätigungsdialogfeld für die Gruppierung, in dem darauf hingewiesen wird, dass der Block bereits zwei zu übersetzende Elemente enthält](assets/dce_translation_4.png)
 
    * Wenn Sie die Kennzeichnung von einem String entfernen möchten, der in einem bereits gekennzeichneten Baustein enthalten ist, können Sie die Übersetzungsoption für den String nicht direkt ändern. Sie können jedoch auf den Baustein zugreifen, der den String enthält, um sie zu ändern.
 
-     ![Lokalisierungsabschnitt warnt Sie, dass sich das Element bereits in einem zu übersetzenden Block befindet, indem Sie eine Schaltfläche „Block auswählen“](assets/dce_translation_2.png)
+     ![Ein Lokalisierungsabschnitt warnt Sie, dass sich das Element bereits in einem zu übersetzenden Baustein befindet, indem Sie eine Schaltfläche für den Select-Baustein verwenden](assets/dce_translation_2.png)
 
 1. Nachdem Sie die Strings fertig gekennzeichnet haben, kehren Sie zur Webanwendung zurück und wählen Sie den Tab **[!UICONTROL Übersetzungen]** aus.
 1. Wählen Sie **[!UICONTROL Zu übersetzende Strings abrufen]** aus. Die im DCE gekennzeichneten Strings werden daraufhin zu den Strings der Web-Anwendung hinzugefügt.

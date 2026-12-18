@@ -24,16 +24,22 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '472'
+source-wordcount: '507'
 ht-degree: 5%
 ---
 # Über SMS-Connector-Typen {#sms-connectors}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie sich der alte SMS-Connector und der SMS-Connector v2 unterscheiden, warum Sie zu v2 wechseln und wie Sie ihn aktivieren, damit Sie von einer verbesserten Leistung und Zuverlässigkeit profitieren können.
+
+>[!ENDSHADEBOX]
+
 Adobe Campaign unterstützt zwei SMS-Connectoren für den Versand von SMS-Nachrichten an Ihre Kunden:
 
-* **Legacy SMS-Connector**: Erste Version des in Campaign v7 verwendeten Connectors und frühere Versionen von Campaign v8. [Weitere Informationen](#legacy-sms-connector)
+* **Legacy-SMS-Connector**: Erste Version des in Campaign v7 und früheren Versionen von Campaign v8 verwendeten Connectors. [Weitere Informationen](#legacy-sms-connector)
 * **SMS-Connector v2**: Dieser dedizierte SMS-Connector von v2 wurde ab Campaign v8.9.1 allgemein verfügbar und wurde modernisiert, um eine verbesserte Leistung und Zuverlässigkeit zu bieten. [Weitere Informationen](#sms-connector-v2)
 
 ## Legacy SMS-Connector {#legacy-sms-connector}
@@ -48,9 +54,9 @@ Detaillierte Informationen zur Konfiguration und Verwendung des alten SMS-Connec
 
 Der v2-Connector ist in GA ab Version 8.9.1 verfügbar und ermöglicht SMPP-Verbindungen im Transceiver-Modus sowie persistente SMPP-Verbindungen und sorgt für eine bessere Kompatibilität. Ein dediziertes externes SMS-Konto ist für alle SMS-Implementierungen mit dem v2-Connector verfügbar.
 
-Der v2-Connector ist bei Neuinstallationen standardmäßig aktiviert. Wenn Sie von einer früheren Version mit dem alten Connector ein Upgrade durchgeführt haben, müssen Sie sich an den Adobe-Support wenden, um zum V2-Connector zu wechseln. Siehe Abschnitt [Aktivierung](#activation).
+Der v2-Connector ist bei Neuinstallationen standardmäßig aktiviert. Wenn Sie von einer früheren Version mit dem alten Connector ein Upgrade durchgeführt haben, müssen Sie sich an den Adobe-Support wenden, um zum V2-Connector zu wechseln. Siehe den Abschnitt [Aktivierung](#activation).
 
-Informationen zur Verwendung des SMS-Connectors v2 in Campaign v8 finden Sie in der [SMS-](sms.md).
+Informationen zur Verwendung des SMS-Connectors v2 in Campaign v8 finden Sie in der [SMS-Dokumentation](sms.md).
 
 >[!NOTE]
 >

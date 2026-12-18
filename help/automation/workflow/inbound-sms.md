@@ -28,20 +28,24 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 75%
+source-wordcount: '192'
+ht-degree: 62%
 ---
 # SMS-Empfang{#inbound-sms}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das externe Konto für das SMS-Routing auswählen und die Registerkarten „Skript“, „Zeitplan“ und „Gültigkeit“ festlegen, damit Sie Textnachrichten von einem externen Konto herunterladen und verarbeiten können.
+
+>[!ENDSHADEBOX]
 
 Die Aktivität **SMS-Empfang** ermöglicht den Abruf und die Verarbeitung von SMS über ein externes Konto.
 
 ## Eigenschaften {#properties}
 
-![Eingehende SMS-Aktivität mit dem Feld Externes Konto , das den Link Zu verarbeitende Nachrichten filtert und den Bereich Skript ..](assets/sms_rec_edit.png)
+![Eingehende SMS-Aktivität mit dem Feld „Externes Konto“, dem Link „Zu verarbeitende Nachrichten filtern“ und einem Script-Bereich.](assets/sms_rec_edit.png)
 
 Auf der ersten Registerkarte der Aktivität **SMS-Empfang** können Sie die Routing-Parameter für SMS-Nachrichten sowie das für jede empfangene Nachricht auszuführende Skript eingeben. Auf der zweiten Registerkarte können Sie der Aktivität einen Zeitplan zuweisen und auf der dritten Registerkarte die Ablaufbedingungen der Aktivität definieren.
 
@@ -49,7 +53,7 @@ Auf der ersten Registerkarte der Aktivität **SMS-Empfang** können Sie die Rout
 1. **[!UICONTROL Script]**
 1. **[!UICONTROL Planung]**
 
-   ![Registerkarte „Zeitplan für eingehende SMS“ mit aktivierter Option „Ausführung planen“ und Zeitplan stoppen , sobald eine SMS empfangen wurde, aktiviert.](assets/sms_rec_edit_2.png)
+   ![Registerkarte „Zeitplan für eingehende SMS“ mit aktiviertem Ausführungsplan und angehaltenem Zeitplan, sobald eine SMS empfangen wurde.](assets/sms_rec_edit_2.png)
 
 1. **[!UICONTROL Ablauf]**
 

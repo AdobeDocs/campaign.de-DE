@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '274'
-ht-degree: 87%
+source-wordcount: '304'
+ht-degree: 79%
 ---
-# Simulationsumfang{#simulation-scope}
+# Simulationsperimeter{#simulation-scope}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die obligatorischen Einstellungen auf der Registerkarte „Umfang“ festlegen und Berichtsachsen auf der Registerkarte „Berechnungen“ hinzufügen, damit Sie die Simulationsanalyse verbessern können.
+
+>[!ENDSHADEBOX]
 
 ## Perimeter konfigurieren {#definition-of-the-scope}
 
@@ -50,7 +54,7 @@ Folgende Felder müssen zwingend ausgefüllt werden:
 
   Die empfangende Person erhält diese Anzahl von Vorschlägen. Wenn Sie z. B. 5 eingeben, erhält jede Zielperson maximal 5 Angebotsvorschläge.
 
-  ![Registerkarte „Simulationsumfang“ mit Kontaktdatum, Anzahl der Vorschläge und der Zielabfrage „Großartige Reisende“ des Ordners](assets/offer_simulation_009.png)
+  ![Registerkarte „Simulationsumfang“ mit Kontaktdatum, Anzahl der Vorschläge und dem Ordner „Great Travellers target query“](assets/offer_simulation_009.png)
 
 Zur weiteren Feinabstimmung der in der Simulation zu berücksichtigenden Angebote können Themen angegeben werden. Diese müssen zuvor auf Ebene der Kategorie definiert werden.
 
@@ -66,4 +70,4 @@ Im Tab **[!UICONTROL Berechnungen]** können Sie auf die Zielgruppe oder direkt 
 
 Klicken Sie hierfür auf die Schaltfläche **[!UICONTROL Hinzufügen]** und wählen Sie die entsprechenden Felder aus. Zur Berechnung der Simulation werden Achsen verwendet und im Analysebericht angezeigt. Weitere Informationen hierzu finden Sie im Abschnitt [Simulationsverfolgung](simulation-tracking.md).
 
-![Registerkarte Berechnungen mit dem Dialogfeld Ausdruck auswählen , das Enddatum auswählt, um eine Berichtsachse für Angebote hinzuzufügen](assets/offer_simulation_011.png)
+![Registerkarte „Berechnungen“ mit dem Ausdrucksdialogfeld &quot;Select&quot;, in dem Enddatum ausgewählt wird, um eine Berichtsachse für Angebote hinzuzufügen](assets/offer_simulation_011.png)

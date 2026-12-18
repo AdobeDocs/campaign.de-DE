@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '486'
-ht-degree: 80%
+source-wordcount: '528'
+ht-degree: 73%
 ---
 # Kontrollregeln{#control-rules}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die üblichen Prüfungen mit den vordefinierten Regeln durchführen, eine Kontrollregel erstellen und die Kontrollformel in SQL eingeben können, damit Sie die Gültigkeit und Qualität von Nachrichten vor dem Versand garantieren können.
+
+>[!ENDSHADEBOX]
 
 Kontrollregeln dienen dazu, vor dem Versand die Gültigkeit und Qualität der Nachrichten (korrekte Anzeige aller Zeichen, SMS-Größe, Adressenformat etc.) sicherzustellen.
 
@@ -56,7 +62,7 @@ Gehen Sie wie folgt vor:
 
 1. Geben Sie im Tab **[!UICONTROL Code]** wie folgt das Script zur Anwendung der gewünschten Schwelle ein:
 
-   ![Registerkarte „Typologieregel-Code“ mit dem Skript, das eine Warnung protokolliert, wenn die Versandzielgruppe 100 Kontakte überschreitet.](assets/campaign_opt_create_control_02.png)
+   ![Registerkarte für den Code der Typologieregel mit dem Skript, das eine Warnung protokolliert, wenn die Zielgruppe des Versands 100 Kontakte überschreitet.](assets/campaign_opt_create_control_02.png)
 
    Das Skript erzeugt nun eine Warnung, sobald die Zielgruppe des Versands 100 Empfänger übersteigt:
 
@@ -66,7 +72,7 @@ Gehen Sie wie folgt vor:
 
 1. Verbinden Sie die Regel mit einer Kampagnentypologie und referenzieren Sie diese Typologie im betroffenen SMS-Versand.
 
-   ![Versandeigenschaften, Registerkarte Typologie: Dropdown-Liste „Typologie“ für Mobilgeräte (max. 100) unter den verfügbaren Typologien.](assets/campaign_opt_create_control_03.png)
+   ![Versandeigenschaften, Registerkarte „Typologie“: Dropdown-Liste „Typologie“ für Mobilgeräte (max. 100) unter den verfügbaren Typologien.](assets/campaign_opt_create_control_03.png)
 
 1. Die Regel wird bei der Versandanaluyse angewandt und erzeugt im gegebenen Fall eine Warnung.
 
@@ -76,8 +82,8 @@ Gehen Sie wie folgt vor:
 
    Bei einer erhöhten Gravität kann der Versand jedoch nicht gestartet werden.
 
-   ![Registerkarte „Allgemein“ der Typologieregel mit geöffneter Dropdown-Liste „Ebene“ und Auswahl von „Fehler“ anstelle von „Warnung“.](assets/campaign_opt_create_control_05.png)
+   ![Registerkarte „Allgemein“ der Typologieregel, auf der die Dropdown-Liste „Ebene“ geöffnet ist und Fehler anstelle von „Warnung“ ausgewählt wurde.](assets/campaign_opt_create_control_05.png)
 
    In diesem Fall ist am Ende der Analyse die Schaltfläche **[!UICONTROL Versand bestätigen]** nicht verfügbar.
 
-   ![Versandanalyseprotokoll endet mit einem Fehler, wobei die Schaltfläche Versand bestätigen deaktiviert ist.](assets/campaign_opt_create_control_06.png)
+   ![Versandanalyseprotokoll endet mit einem Fehler, wobei die Schaltfläche „Versand bestätigen“ deaktiviert ist.](assets/campaign_opt_create_control_06.png)

@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '337'
-ht-degree: 78%
+source-wordcount: '377'
+ht-degree: 69%
 ---
 # Durchführen eines SMS-Testversands {#sms-proof}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Testversand eines SMS-Versands mit einer bestimmten Testversand-Zielgruppe, Adressersetzung oder Testadressen durchführen und die Analyse durchführen können, um sicherzustellen, dass Ihr Inhalt genehmigt wurde, bevor er an Ihre Zielgruppe gesendet wird.
+
+>[!ENDSHADEBOX]
 
 Adobe empfiehlt ausdrücklich, einen Validierungszyklus für Sendungen einzurichten. Vergewissern Sie sich, dass Ihr Inhalt genehmigt wurde, bevor dieser an Ihre Zielgruppe gesendet wird.
 
@@ -39,12 +45,12 @@ Sie können einen Testversand für Ihren SMS-Versand durchführen, um ihn zu val
 
 1. Klicken Sie dazu auf die Schaltfläche **[!UICONTROL Testversand erzeugen]**. Daraufhin wird das folgende Fenster geöffnet:
 
-   ![Senden eines Testversand-Dialogfelds mit der Liste Zielgruppenbestimmungsmodus: spezifische Testversand-Zielgruppe, Adressersetzung, Testadressen oder beides](assets/proof_targeting.png){zoomable="yes"}
+   ![Testversand-Dialogfeld mit der Liste für den Targeting-Modus senden: spezifische Testversand-Zielgruppe, Adressersetzung, Testadressen oder beides](assets/proof_targeting.png){zoomable="yes"}
 
    Es stehen mehrere Modi für einen Testversand zur Verfügung:
 
    * **[!UICONTROL Bestimmung einer speziellen Testversand-Zielgruppe]**: Ermöglicht Abfragen, die die Adressen in der Datenbank als Testversand-Zielgruppe filtern.
-   * **[!UICONTROL Adressersetzung]**: Ermöglicht die Eingabe von Testadressen und Validierung des Inhalts mithilfe der Zielgruppen-Empfängerdaten. Die Ersatzadressen können manuell eingegeben oder aus der Dropdown-Liste ausgewählt werden. Die zugehörige [Auflistung](../../config/enumerations.md) ist **[!UICONTROL Substitutionsadresse (rcpAddress)]**.
+   * **[!UICONTROL Adressersetzung]**: Ermöglicht die Eingabe von Testadressen und Validierung des Inhalts mithilfe der Zielgruppen-Empfängerdaten. Die Ersatzadressen können manuell eingegeben oder aus der Dropdown-Liste ausgewählt werden. Die zugehörige [Auflistung](../../config/enumerations.md) ist **[!UICONTROL Ersatzadresse (rcpAddress)]**.
      Standardmäßig wird die Ersetzung nach dem Zufallsprinzip durchgeführt. Sie können jedoch über das **[!UICONTROL Detail]**-Symbol eine bestimmte Empfängerin oder einen bestimmten Empfänger aus der Hauptzielgruppe auswählen.
    * **[!UICONTROL Testadressen]**: dient dem Zugriff auf Testadressen als Testversand-Zielgruppe. Diese Adressen können aus einer Datei importiert oder manuell eingegeben werden.
    * **[!UICONTROL Spezifische Zielgruppe und Testadressen]**: Ermöglicht die Kombination von Testadressen und Adressen von Empfängerinnen und Empfängern.
@@ -53,12 +59,12 @@ Sie können einen Testversand für Ihren SMS-Versand durchführen, um ihn zu val
 
    Im folgenden Beispiel wird **[!UICONTROL Bestimmung einer speziellen Testversand-Zielgruppe]** ausgewählt und eine Empfängerin bzw. ein Empfänger hinzugefügt:
 
-   ![Senden eines Testversands im Modus Definition einer bestimmten Testversand-Zielgruppe mit einem hinzugefügten Empfänger und der Schaltfläche Analysieren](assets/proof_recipient.png){zoomable="yes"}
+   ![Senden eines Testversand-Dialogfelds im Modus Definition einer bestimmten Testversand-Zielgruppe mit einem hinzugefügten Empfänger und der Schaltfläche Analysieren](assets/proof_recipient.png){zoomable="yes"}
 
 1. Wählen Sie die Schaltfläche **[!UICONTROL Analysieren]** aus.
 Adobe Campaign führt die gesamte Kontrolle aus, bevor der Testversand validiert wird. Am Ende der Analyse kann auf die Schaltfläche **[!UICONTROL Absendung bestätigen]** geklickt werden.
 
-   ![Testversand-Dialogfeld nach Analyse senden: Vorbereitung abgeschlossen, 1 zu sendende Nachricht, Analyseprotokoll und Schaltfläche Versand bestätigen](assets/proof_analyze.png){zoomable="yes"}
+   ![Dialogfeld „Testversand nach der Analyse durchführen“: Vorbereitung abgeschlossen, 1 zu sendende Nachricht, Analyseprotokoll und Schaltfläche „Versand bestätigen“](assets/proof_analyze.png){zoomable="yes"}
 
 1. Um den SMS-Testversand durchzuführen, klicken Sie auf die Schaltfläche **[!UICONTROL Absendung bestätigen]**.
 

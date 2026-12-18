@@ -30,16 +30,22 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 74%
+source-wordcount: '867'
+ht-degree: 70%
 ---
 # Anwendungsfall: Erstellen eines Empfehlungsformulars{#use-case-creating-a-refer-a-friend-form}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Web-Formular mit einem Empfehlungsblock erstellen, den Referrer in einem Skript mit dem Referrer verknüpfen und eine Nachricht an den Referrer senden, damit Sie Empfängern erlauben können, einen Freund per E-Mail-Adresse zu verweisen.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
->Für Campaign-FFDA[Bereitstellungen sind keine Umfragen &#x200B;](../../architecture/enterprise-deployment.md).
+>Für [Campaign FFDA-Bereitstellungen](../../architecture/enterprise-deployment.md) sind keine Umfragen verfügbar.
 
 
 
@@ -53,7 +59,7 @@ Um den Freunde-Werben-Bereich zu konfigurieren und zu erstellen, gehen Sie folge
 
 1. Erstellen Sie ein Gewinnspiel-Webformular mit Fragen und einem Eingabefeld für die Kontaktinformationen des Angeworbenen wie unten dargestellt:
 
-   ![Wettbewerbsformularstruktur mit einer Identifikation, einem Spiel und einem Empfehlungsabschnitt mit Feldern für Freunde-Kontakte](assets/s_ncs_admin_survey_viral_sample_2.png)
+   ![Struktur eines Wettbewerbsformulars mit einer Kennung, einem Spiel und einem Empfehlungsabschnitt mit Feldern für Freunde-Kontakte](assets/s_ncs_admin_survey_viral_sample_2.png)
 
    Im Feld **Ihre Nachricht** können Sie eine Nachricht für die angeworbene Person eingeben. Die werbende Person muss auch ihren **Nachnamen**, **Vornamen** und ihre **E-Mail-Adresse** eingeben.
 
@@ -65,7 +71,7 @@ Um den Freunde-Werben-Bereich zu konfigurieren und zu erstellen, gehen Sie folge
    >
    >In diesem Beispiel möchten wir Empfangende dazu bewegen, an dem von ihren Werbenden empfohlenen Wettbewerb teilzunehmen. In dieser Nachricht möchten wir ihnen jedoch auch ein Abonnement für einen unserer Informationsdienste anbieten. Wenn sie sich anmelden, können sie in der Datenbank gespeichert werden.
 
-   ![Formularstruktur mit dem Feld „Nachname“ im Abschnitt „Freund referenzieren“ ausgewählt](assets/s_ncs_admin_survey_viral_sample_5.png)
+   ![Formularstruktur mit dem Feld „Sein Nachname“ im Abschnitt „Freund verweisen“ ausgewählt](assets/s_ncs_admin_survey_viral_sample_5.png)
 
    Der Inhalt der Felder für die Angeworbenen wird im Skript zur Profilerstellung und in der an sie gesendeten Nachricht verwendet.
 
@@ -73,7 +79,7 @@ Um den Freunde-Werben-Bereich zu konfigurieren und zu erstellen, gehen Sie folge
 
    Es enthält die folgenden Anweisungen:
 
-   ![Formulardiagramm mit geöffnetem Feld „Referrer-Informationsskript“, in dem die Felder „Besucher-ID“, „Weiterleitungs-URL“ und „Referrer“ festgelegt sind](assets/s_ncs_admin_survey_viral_sample_4.png)
+   ![Formulardiagramm mit geöffnetem Feld mit dem Skript „Referrer-Informationen“, in dem die Felder „Besucher-ID“, „Weiterleitungs-URL“ und „Referrer“ festgelegt sind](assets/s_ncs_admin_survey_viral_sample_4.png)
 
    ```javascript
    ctx.recipient.visitor.@id = xtk.session.GetNewIds(1)
@@ -95,13 +101,13 @@ Um den Freunde-Werben-Bereich zu konfigurieren und zu erstellen, gehen Sie folge
 
    Die Versandvorlage zur Erstellung der Freunde-Werben-Nachricht enthält die folgenden Informationen:
 
-   ![Laden Sie eine Versandvorlage mit einem Betreff und HTML-Inhalten ein, die Personalisierungsfelder verwenden](assets/s_ncs_admin_survey_viral_sample_7.png)
+   ![Laden Sie eine Versandvorlage für Freunde mit einem Betreff und HTML-Inhalten ein, die Personalisierungsfelder verwenden](assets/s_ncs_admin_survey_viral_sample_7.png)
 
    Diese Vorlage hat die folgenden Eigenschaften:
 
    * Wählen Sie die Besuchertabelle als Zielgruppen-Mapping aus.
 
-     ![Zieldialog auswählen, in dem Besucher (:visitor) als Zielgruppen-Mapping des Versands ausgewählt sind](assets/s_ncs_admin_survey_viral_sample_7b.png)
+     ![Select-Zieldialogfeld mit Besuchern (nms:visitor), die als Zielgruppen-Mapping des Versands ausgewählt wurden](assets/s_ncs_admin_survey_viral_sample_7b.png)
 
    * Die Kontaktinformationen der angeworbenen Person sowie die Informationen der werbenden Person werden der Besuchertabelle entnommen. Sie werden mithilfe der Schaltfläche „Personalisierung“ eingefügt.
 
@@ -119,7 +125,7 @@ Um den Freunde-Werben-Bereich zu konfigurieren und zu erstellen, gehen Sie folge
 
 1. Erstellen Sie das zweite Skript zur Bereitstellung der Abonnement-Nachrichten.
 
-   ![Script-Feld Referee-Speicherung und Nachrichtenversand, mit Code, der die E-Mail-Benachrichtigung für die Empfehlung an den Referee in die Warteschlange stellt](assets/s_ncs_admin_survey_viral_sample_7c.png)
+   ![Script-Box: Referee-Speicherung und Nachrichtenversand, mit Code, der die E-Mail-Benachrichtigung zur Verweisung an den Referee in die Warteschlange stellt](assets/s_ncs_admin_survey_viral_sample_7c.png)
 
    ```javascript
    // Updtate visitor to have a link to the referrer recipient
@@ -146,10 +152,10 @@ Um den Freunde-Werben-Bereich zu konfigurieren und zu erstellen, gehen Sie folge
 
 1. Veröffentlichen Sie das Gewinnspielformular und senden Sie den Kontakten der ursprünglichen Zielgruppe eine Einladung. Wenn einer davon einen Freund einlädt, wird ein Versand auf der Basis der **Freunde-Werben**-Vorlage erstellt.
 
-   ![Abgeschlossene Quizseite mit dem Abschnitt „Freund einladen“ und der Versandliste, in der dieser Versand ausgeführt wird](assets/s_ncs_admin_survey_viral_sample_8.png)
+   ![Quizseite mit dem Abschnitt „Freund einladen“ und der Versandliste, in der dieser Versand ausgeführt wird, abgeschlossen](assets/s_ncs_admin_survey_viral_sample_8.png)
 
    Der Angeworbene wird zum Besucherordner im Knoten **[!UICONTROL Administration > Besucher]** hinzugefügt:
 
-   ![Ordner „Besucher“, in dem der Schiedsrichter aufgeführt ist. Auf der Registerkarte „Allgemein“ des Besuchers werden Name, E-Mail-Adresse und Referrer angezeigt](assets/s_ncs_admin_survey_viral_sample_9.png)
+   ![Besucherordner, in dem der Schiedsrichter aufgeführt ist, wobei die Registerkarte „Allgemein“ des Besuchers Namen, E-Mail und Referrer anzeigt](assets/s_ncs_admin_survey_viral_sample_9.png)
 
    Das Profil enthält die Informationen, die von der werbenden Person eingegeben wurden. Es wird basierend auf den im Formularskript eingegebenen Konfigurationen gespeichert. Wenn sich die angeworbene Person für ein Abonnement des Newsletters entscheidet, wird sie in der Empfängertabelle gespeichert.

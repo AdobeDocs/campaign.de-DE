@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1021'
-ht-degree: 100%
+source-wordcount: '1056'
+ht-degree: 96%
 ---
 # Erstellen eines neuen Berichts{#creating-a-new-report}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Bericht aus einer Vorlage erstellen, sein Diagramm mit Aktivitäten modellieren und Seiten erstellen, damit Sie Tabellen, Diagramme und Eingabefelder einfügen und die Anzeige von Seiten aufbereiten können.
+
+>[!ENDSHADEBOX]
 
 Gehen Sie wie folgt vor, um einen Bericht zu erstellen:
 

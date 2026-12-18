@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1401'
-ht-degree: 82%
+source-wordcount: '1434'
+ht-degree: 80%
 ---
 # Marketing-Ressourcen verwalten{#managing-marketing-resources}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Marketing-Ressourcen hinzufügen, sperren, genehmigen und veröffentlichen und sie mit Kampagnen verknüpfen können, damit Sie den Status und den Verlauf jeder Ressource jederzeit verfolgen können.
+
+>[!ENDSHADEBOX]
 
 Verwenden Sie Adobe Campaign, um die am Lebenszyklus der Kampagne beteiligten Marketing-Ressourcen zu verwalten und zu verfolgen. Bei diesen Marketing-Ressourcen kann es sich um Whitepapers, Datendateien, Logos oder andere Assets handeln, die mit einer Kampagne in Verbindung stehen.
 
@@ -45,7 +51,7 @@ Gehen Sie wie folgt vor, um eine Marketing-Ressource hinzuzufügen:
 1. Wählen Sie die **[!UICONTROL Erstellen]**-Schaltfläche aus.
    ![Liste der Marketing-Ressourcen auf der Registerkarte „Kampagnen“ mit hervorgehobener Schaltfläche „Erstellen“.](assets/add-a-mkt-resource.png)
 1. Ziehen Sie die Datei in das Fenster „Marketing-Ressource“, um sie zum Campaign-Server hochzuladen. Sie können auch den Link **[!UICONTROL Datei auf den Server laden...]** verwenden.
-   ![Fenster zur Erstellung von Marketing-Ressourcen mit dem Link Datei auf den Server hochladen , um die Datei hinzuzufügen.](assets/mkt-resource-creation.png)
+   ![Fenster zur Erstellung von Marketing-Ressourcen mit dem Link „Datei auf den Server hochladen“, um die Datei hinzuzufügen.](assets/mkt-resource-creation.png)
 
 Nach Abschluss des Hochladens wird die Ressource der Liste der verfügbaren Ressourcen hinzugefügt.
 
@@ -57,7 +63,7 @@ Nach dem Hochladen ist die Marketing-Ressource für alle Adobe Campaign-Benutzer
 
 Verwenden Sie die Dropdown-Liste **[!UICONTROL Zugewiesen an]** auf der Registerkarte **[!UICONTROL Bearbeiten]**, um den Benutzer auszuwählen, der für die Ressource verantwortlich ist.
 
-![Registerkarte „Bearbeiten“ einer Marketing-Ressource mit geöffneter Dropdown-Liste der Benutzer „Zugewiesen an“.](assets/assign-a-mkt-resource.png)
+![Registerkarte „Bearbeiten“ einer Marketing-Ressource mit geöffneter Dropdown-Liste „Zugewiesen an“ von Benutzern.](assets/assign-a-mkt-resource.png)
 
 Sie können auch die Benutzer oder Benutzergruppen auswählen, die für die Ressourcenvalidierung und die Ressourcenveröffentlichung zuständig sind. Um auf diese Optionen zuzugreifen, klicken Sie auf den Link **[!UICONTROL Erweiterte Parameter]**.
 
@@ -90,7 +96,7 @@ Wenn die Ressource aktualisiert wurde, klicken Sie auf die Schaltfläche **[!UIC
 
 Folgende Nachricht informiert Benutzer, die auf eine reservierte Ressource zugreifen möchten:
 
-![Meldung auf der Registerkarte Bearbeiten, dass sich die Datei auf dem Server befindet und von einem anderen Benutzer bearbeitet wird.](assets/mkt-resource-locked.png)
+![Meldung auf der Registerkarte „Bearbeiten“, dass sich die Datei auf dem Server befindet und von einem anderen Benutzer bearbeitet wird.](assets/mkt-resource-locked.png)
 
 Die Registerkarte **[!UICONTROL Tracking]** gibt den Namen des Benutzers an, der die Ressource gesperrt hat.
 
@@ -115,7 +121,7 @@ Das erwartete Verfügbarkeitsdatum wird in den Ressourcendetails angezeigt, wenn
 
 Um eine Ressource zu genehmigen, klicken Sie auf dem Dashboard auf **[!UICONTROL Ressource validieren]**.
 
-![Dashboard der Marketing-Ressource mit einem Pfeil, der auf die Schaltfläche Ressource genehmigen verweist.](assets/mkt-resouce-approve.png)
+![Dashboard der Marketing-Ressource mit einem Pfeil, der auf die Schaltfläche „Ressource genehmigen“ verweist.](assets/mkt-resouce-approve.png)
 
 Autorisierte Benutzerinnen und Benutzer können dann die Validierung akzeptieren oder ablehnen. Diese Aktion kann über den Link in der E-Mail-Benachrichtigung oder über die Schaltfläche **[!UICONTROL Genehmigen]** in der Client-Konsole ausgeführt werden.
 
@@ -135,7 +141,7 @@ Nach der Validierung muss die Marketing-Ressource veröffentlicht werden. Der Ve
 
 Geben Sie den Zugriff auf eine Ressource frei, indem Sie auf die Schaltfläche **[!UICONTROL Veröffentlichen]** in ihrem Dashboard klicken.
 
-![Dashboard der genehmigten Marketing-Ressource mit einem Pfeil, der auf die Schaltfläche „Veröffentlichen“ verweist.](assets/mkt-resource-publish.png)
+![Dashboard für genehmigte Marketing-Ressourcen mit einem Pfeil, der auf die Schaltfläche „Veröffentlichen“ verweist.](assets/mkt-resource-publish.png)
 
 Die Ressourcenveröffentlichung kann auch über einen Workflow automatisiert werden.
 
@@ -143,7 +149,7 @@ Das Veröffentlichen einer Ressource bedeutet, sie zur Verwendung bereitzustelle
 
 Damit Adobe Campaign eine Ressource veröffentlichen kann, müssen Sie einen geeigneten Workflow erstellen und ihn mit der Ressource verknüpfen. Öffnen Sie dazu das Dialogfeld **[!UICONTROL Erweiterte Einstellungen…]** der Ressource und wählen Sie dann den gewünschten Workflow im Feld **[!UICONTROL Anschlussvorgang]** aus.
 
-![Dialogfeld „Erweiterte Parameter“ mit dem Feld Nachbearbeitungs-Workflow unter „Ressourcenveröffentlichung“](assets/mkt-resource-post-processing-wf.png)
+![Dialogfeld „Erweiterte Parameter“ mit dem Feld „Nachbearbeitungs-Workflow“ unter „Ressourcenveröffentlichung“.](assets/mkt-resource-post-processing-wf.png)
 
 Der Workflow wird ausgeführt:
 
@@ -160,7 +166,7 @@ Marketing-Ressourcen können mit Kampagnen verknüpft werden, sofern dieses Feat
 
 Gehen Sie hierzu im Dashboard der Kampagne zur Registerkarte **[!UICONTROL Bearbeiten > Dokumente > Ressourcen]** und klicken Sie auf **[!UICONTROL Hinzufügen]**, um eine Ressource auszuwählen.
 
-![Registerkarte „Ressourcen“ einer Kampagne mit der Schaltfläche „Hinzufügen“ und dem Dialogfeld für die Marketing-Ressourcenauswahl.](assets/link-a-mkt-resource-to-a-campaign.png)
+Registerkarte ![Ressourcen einer Kampagne mit der Schaltfläche Hinzufügen und dem Dialogfeld zur Auswahl von Marketing-Ressourcen.](assets/link-a-mkt-resource-to-a-campaign.png)
 
 Sie können die Ressourcen nach Status, Dokumentart und Ressourcentyp filtern oder einen benutzerdefinierten Filter anwenden.
 
@@ -174,7 +180,7 @@ Weitere Informationen zu Versandentwürfen finden Sie unter [Sendungen von Marke
 
 Klicken Sie dazu mit der rechten Maustaste auf einen Versandentwurf und wählen Sie **Neu > Ressource** aus.
 
-![Das Kontextmenü des Versands mit der Option Neu und Ressource wird ausgewählt.](assets/mkt-resource-add-in-del-outline.png)
+![Kontextmenü der Versandentwürfe mit der Option Neu und der ausgewählten Ressource.](assets/mkt-resource-add-in-del-outline.png)
 
 Geben Sie den Namen des Assets ein und wählen Sie es aus der Dropdown-Liste **Marketing-Ressource** aus.
 

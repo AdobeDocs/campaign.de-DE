@@ -33,12 +33,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1329'
-ht-degree: 53%
+source-wordcount: '1364'
+ht-degree: 52%
 ---
 # Überwachen von Sendungen in der Campaign-Benutzeroberfläche {#delivery-dashboard}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie auf die Versandliste zugreifen, die Registerkarten des Versand-Dashboards verwenden und Fehler bei langsamen Sendungen beheben können, damit Sie Ihre Sendungen und die beim Nachrichtenversand aufgetretenen Probleme überwachen können.
+
+>[!ENDSHADEBOX]
 
 Die Überwachung Ihrer Sendungen ist wichtig, um sicherzustellen, dass Ihre Kampagnen effizient sind und Ihre Kunden erreichen. Adobe Campaign bietet Tools, mit denen Sie auf Ihre Sendungen zugreifen und deren Leistung über die Versandliste und das Versand-Dashboard überwachen können.
 
@@ -73,7 +79,7 @@ Im Folgenden finden Sie die Informationen, die Sie über die verschiedenen Regis
 * [Versand-Rendering](#delivery-rendering)
 * [Versandverfolgung](#delivery-audit-)
 
-![Registerkarte „Versanddashboard-Zusammenfassung“ mit zum Senden, Verarbeiten und Erfolgen, Status und E-Mail-Konfiguration](assets/s_ncs_user_del_details.png)
+![Registerkarte mit der Zusammenfassung des Versand-Dashboards, auf der die Versand-, Verarbeitungs- und Erfolgszahlen, der Status und die E-Mail-Konfiguration aufgeführt sind](assets/s_ncs_user_del_details.png)
 
 **Verwandte Themen:**
 
@@ -90,21 +96,21 @@ Die Registerkarte **[!UICONTROL Zusammenfassung]** enthält die Merkmale des Ver
 
 Über den Link **[!UICONTROL Berichte]**, auf den Sie über den Tab **[!UICONTROL Zusammenfassung]** zugreifen können, können Sie eine Berichtserie zur Versandaktion anzeigen: allgemeiner Versandbericht, detaillierter Bericht, Versandbericht, Verteilung von fehlgeschlagenen Nachrichten, Öffnungsrate, Klicks und Transaktionen usw.
 
-Der Inhalt dieses Tabs kann entsprechend Ihren Anforderungen konfiguriert werden. Weiterführende Informationen zu Versandberichten finden Sie unter [Integrierte Adobe Campaign-Versandberichte](../reporting/delivery-reports.md).
+Der Inhalt dieses Tabs kann entsprechend Ihren Anforderungen konfiguriert werden. Weiterführende Informationen zu Versandberichten finden Sie unter [Integrierte Versandberichte in Adobe Campaign](../reporting/delivery-reports.md).
 
-![Berichtsansicht der Registerkarte Versandzusammenfassung mit den verfügbaren Versandberichten](assets/delivery-report.png)
+![Berichtsansicht der Registerkarte „Versandzusammenfassung“ mit den verfügbaren Versandberichten](assets/delivery-report.png)
 
 ## Versandlogs, -verlauf und -ausschlüsse {#delivery-logs-and-history}
 
 Die Registerkarte **[!UICONTROL Versand]** enthält einen Verlauf der Vorfälle in diesem Versand. Sie enthält die Versandlogs, d. h. die Liste der gesendeten Nachrichten und deren Status sowie die zugehörigen Nachrichten.
 
-Sie haben die Möglichkeit, beispielsweise nur fehlgeschlagene Zustellversuche anzuzeigen oder die Empfänger, die in Quarantäne gekommen sind. Klicken Sie hierfür auf die Schaltfläche **[!UICONTROL Filter]** und wählen Sie **[!UICONTROL Nach Status]**. Wählen Sie nun den gewünschten Status aus der Dropdown-Liste aus. Verschiedene Status werden auf der Seite [Versandstatus“ &#x200B;](delivery-statuses.md).
+Sie haben die Möglichkeit, beispielsweise nur fehlgeschlagene Zustellversuche anzuzeigen oder die Empfänger, die in Quarantäne gekommen sind. Klicken Sie hierfür auf die Schaltfläche **[!UICONTROL Filter]** und wählen Sie **[!UICONTROL Nach Status]**. Wählen Sie nun den gewünschten Status aus der Dropdown-Liste aus. Verschiedene Status werden auf der Seite [Versandstatus](delivery-statuses.md) aufgeführt.
 
 >[!NOTE]
 >
 >Die Liste mit den Versandlogs kann wie jede andere Liste in Campaign angepasst werden. Sie können beispielsweise eine Spalte hinzufügen, um zu erfahren, welche IP-Adresse die einzelnen E-Mails in einem Versand gesendet hat. Weitere Informationen zum Konfigurieren der Listenanzeige finden Sie unter [Listen verwalten und anpassen](../config/ui-settings.md#customize-lists).
 
-![Registerkarte Versandlogs mit der Dropdown-Liste Statusfilter , auf der die Status der Versandlogs aufgeführt sind](assets/s_ncs_user_delivery_delivery_tab.png)
+![Unterregisterkarte „Versandlogs“ mit der Dropdown-Liste „Statusfilter“, in der die Status der Versandlogs aufgeführt sind](assets/s_ncs_user_delivery_delivery_tab.png)
 
 Mit dem Link **[!UICONTROL Mirrorseite für diese Nachricht anzeigen...]** können Sie die Mirrorseite für den Inhalt des aus der Liste ausgewählten Versands in einem neuen Fenster anzeigen.
 
@@ -124,7 +130,7 @@ Die Tracking-Konfiguration erfolgt im entsprechenden Schritt im Versandassistent
 
 Interpretationen der **[!UICONTROL Trackingdaten]** finden Sie in den Versandberichten. Siehe [Integrierte Adobe Campaign-Versandberichte](../reporting/delivery-reports.md).
 
-![Registerkarte „Trackinglogs“ mit der Liste der verfolgten Öffnungen und Klicks mit Datum, Titel, Typ und Empfänger](assets/s_ncs_user_delivery_tracking_tab.png)
+![Registerkarte „Trackinglogs“ mit Liste der verfolgten Öffnungen und Klicks mit Datum, Titel, Typ und Empfänger](assets/s_ncs_user_delivery_tracking_tab.png)
 
 ## Rendern des Posteingangs {#delivery-rendering}
 
@@ -145,7 +151,7 @@ Eventuelle Fehler oder Warnmeldungen werden durch spezifische Symbole hervorgeho
 
 Eine Unter-Registerkarte listet die durchgeführten **[!UICONTROL Testsendungen]** auf.
 
-![Registerkarte Testsendungen - Unterregisterkarte mit den Testsendungen für den Versand, einschließlich zu sendender, verarbeiteter und erfolgreicher Nachrichten](assets/s_ncs_user_delivery_log_tab.png)
+![Registerkarte „Audit-Testsendungen“, auf der die für den Versand gesendeten Testsendungen mit zu sendenden, verarbeiteten und erfolgreichen Nachrichten aufgelistet sind](assets/s_ncs_user_delivery_log_tab.png)
 
 Sie können die Anzeige in diesem Fenster (wie auch in den Registerkarten **[!UICONTROL Versand]** bzw. **[!UICONTROL Tracking]**) anpassen und die Spalten auswählen, die angezeigt werden sollen. Klicken Sie hierfür auf das Symbol **[!UICONTROL Liste konfigurieren]** in der rechten unteren Ecke des Bildschirms. Weitere Informationen zum Konfigurieren der Listenanzeige finden Sie unter [Listen verwalten und anpassen](../config/ui-settings.md#customize-lists).
 
@@ -155,7 +161,7 @@ Im Versand-Dashboard können Sie anhand der verarbeiteten Nachrichten und der Ve
 
 Manche Indikatoren oder Status können falsch oder nicht aktuell sein. Gehen Sie zur Behebung dieses Problems wie folgt vor:
 
-* Wenn Ihr Versandstatus falsch ist, stellen Sie sicher, dass alle erforderlichen Validierungen für diesen Versand durchgeführt wurden oder dass die technischen Workflows **[!UICONTROL operationMgt]** und **[!UICONTROL deliveryMgt]** fehlerfrei ausgeführt werden.
+* Wenn Ihr Versandstatus falsch ist, stellen Sie sicher, dass alle erforderlichen Genehmigungen für diesen Versand durchgeführt wurden oder dass die technischen Workflows **[!UICONTROL operationMgt]** und **[!UICONTROL deliveryMgt]** fehlerfrei ausgeführt werden.
 
 * Wenn Ihr Versandzähler nicht die Anzahl Ihrer Sendungen anzeigt, lassen Sie die Indikatoren neu berechnen, indem Sie mit der rechten Maustaste im Adobe Campaign-Explorer den entsprechenden Versand und danach **[!UICONTROL Aktionen]** > **[!UICONTROL Sende- und Berichtindikatoren neu berechnen...]** auswählen, um eine neue Synchronisation durchzuführen. Weiterführende Informationen zu Tracking-Indikatoren finden Sie in diesem [Abschnitt](../reporting/delivery-reports.md#tracking-indicators).
 
@@ -163,7 +169,7 @@ Sie können Ihre Sendungen auch mithilfe unterschiedlicher Berichte über das Ve
 
 >[!NOTE]
 >
->Als Campaign v8 Managed Cloud Services-Anwender wird die Infrastruktur von Adobe überwacht und verwaltet. Wenn anhaltende Probleme mit Versandindikatoren oder der Dashboard-Synchronisierung auftreten, wenden Sie sich an die Adobe-Kundenunterstützung.
+>Als Managed Cloud Services-Anwender von Campaign v8 wird die Infrastruktur von Adobe überwacht und verwaltet. Wenn anhaltende Probleme mit Versandindikatoren oder der Dashboard-Synchronisierung auftreten, wenden Sie sich an die Adobe-Kundenunterstützung.
 
 ## Fehlerbehebung bei langsamen Sendungen {#troubleshooting-slow-deliveries}
 
@@ -171,7 +177,7 @@ Wenn Ihr Versand länger als üblich dauert, nachdem Sie auf die Schaltfläche *
 
 ### Probleme mit der IP-Adresse und der Reputation
 
-Einige E-Mail-Anbieter haben Ihre IP-Adressen möglicherweise auf eine Blockierungsliste gesetzt. Überprüfen Sie Ihre Versandlogs (Broadlogs) auf der Registerkarte **[!UICONTROL Versand]** auf Bounce-Nachrichten, die auf Reputationsprobleme hinweisen. Orientierungshilfen zur Reputationsverwaltung finden [&#x200B; im Abschnitt &#x200B;](monitoring-deliverability.md)Zustellbarkeits-Monitoring“.
+Einige E-Mail-Anbieter haben Ihre IP-Adressen möglicherweise auf eine Blockierungsliste gesetzt. Überprüfen Sie Ihre Versandlogs (Broadlogs) auf der Registerkarte **[!UICONTROL Versand]** auf Bounce-Nachrichten, die auf Reputationsprobleme hinweisen. Eine Anleitung zur Reputationsverwaltung finden Sie im Abschnitt [Zustellbarkeits-Monitoring](monitoring-deliverability.md).
 
 ### Versandgröße und -komplexität
 
@@ -189,4 +195,4 @@ Systemprobleme können verhindern, dass Server Sendungen effizient verarbeiten. 
 
 >[!NOTE]
 >
->Als Campaign v8 Managed Cloud Services-Anwender wird die Überwachung der Serverinfrastruktur von Adobe verwaltet. Wenn beim Versand des Versands anhaltende Leistungsprobleme auftreten, wenden Sie sich mit Ihren Versandlogs an die Adobe-Kundenunterstützung.
+>Als Managed Cloud Services-Anwender von Campaign v8 wird die Überwachung der Serverinfrastruktur von Adobe verwaltet. Wenn beim Versand des Versands anhaltende Leistungsprobleme auftreten, wenden Sie sich mit Ihren Versandlogs an die Adobe-Kundenunterstützung.

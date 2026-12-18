@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '266'
-ht-degree: 93%
+source-wordcount: '304'
+ht-degree: 81%
 ---
 # Versandentwurf{#delivery-outline}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Versandentwurf und ein geplantes Kontaktdatum auswählen, Typologieregeln hinzufügen und das Angebotsmodul aufrufen können, damit Sie in einem Versandentwurf referenzierte Angebote aus der aktuellen Kampagne unterbreiten können.
+
+>[!ENDSHADEBOX]
 
 Der **Versandentwurf** ermöglicht Ihnen die Verwendung eines Entwurfs im Kampagnen-Workflow. Der Entwurf muss zuvor in der Kampagne erstellt worden sein.
 
@@ -55,4 +61,4 @@ Die in Kampagnen-Workflows zur Verfügung stehende Aktivität **Versandentwurf**
 
    Die Vorschau berücksichtigt die im Versand angegebene Anzahl an Angeboten. Bei Ausführung eines Workflows wird die im Versandentwurf angegebene Anzahl berücksichtigt.
 
-   ![Aktivität Versandentwurf mit ausgewählten Angeboten, einer Reihe von Vorschlägen, einer Platzierung und Filterregeltabellen.](assets/int_compo_offre_wf1.png)
+   ![Aktivität „Versandentwurf“ mit ausgewählten Angeboten, einer Reihe von Vorschlägen, einer Platzierung und Filterregeltabellen.](assets/int_compo_offre_wf1.png)

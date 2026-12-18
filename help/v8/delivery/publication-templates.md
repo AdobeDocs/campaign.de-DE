@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 100%
+source-wordcount: '869'
+ht-degree: 96%
 ---
 # Veröffentlichungsvorlagen{#publication-templates}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Veröffentlichungsvorlage identifizieren, erstellen und konfigurieren und die Generierung mehrerer Dateien verwenden, damit Sie für jedes Partitionierungs-Tag im Ausgabedokument eine Datei erstellen können.
+
+>[!ENDSHADEBOX]
 
 ## Über Veröffentlichungsvorlagen {#about-publication-templates}
 

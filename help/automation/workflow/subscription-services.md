@@ -21,20 +21,24 @@ subfeature_v2:
     internal-label: Targeting Activity
   - id: 2454f09c-f028-5647-8fef-1e986ec2d4e5
     internal-label: Subscription Services Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '450'
-ht-degree: 94%
+source-wordcount: '488'
+ht-degree: 86%
 ---
 # Anmeldedienste{#subscription-services}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Abonnement-Aktivität konfigurieren, die An- oder Abmeldeaktion auswählen und eine Bestätigungsnachricht senden, damit Sie die Empfänger darüber informieren können, dass sie einen Dienst abonniert oder abgemeldet haben.
+
+>[!ENDSHADEBOX]
 
 Über die **Abonnementaktivität** kann eine durch die eingehende Transition bezeichnete Population für einen Informationsdienst angemeldet oder von einem Dienst abgemeldet werden.
 
 Die Konfiguration der Aktivität besteht in der Angabe eines Titels, die Auswahl von Anmeldung oder Abmeldung sowie des betroffenen Informationsdienstes, wie unten abgebildet:
 
-![Abonnement-Aktivität mit der Option Registrierung oder Abmeldung, Bestätigungsnachricht und Serviceliste](assets/edit_service_inscription.png)
+![Abonnement-Aktivität mit Registrierung oder Abmeldung, Bestätigungsnachrichtenoption und Serviceliste](assets/edit_service_inscription.png)
 
 1. Benennen Sie die Aktivität.
 1. Kreuzen Sie die Option **[!UICONTROL Ausgehende Transition erzeugen an]**, wenn sich weitere Aktivitäten anschließen.

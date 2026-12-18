@@ -18,12 +18,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '444'
-ht-degree: 92%
+source-wordcount: '475'
+ht-degree: 86%
 ---
 # Filter {#filtering}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Metadatenfilter abrufen, die Metadatenstruktur von Filtern lesen und Filter, einschließlich benutzerdefinierter Filter, verwenden können, damit Sie mehrere Filter in einer Anfrage kombinieren können.
+
+>[!ENDSHADEBOX]
 
 ## Abrufen von Filtermetadaten
 

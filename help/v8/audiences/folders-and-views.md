@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf608c313c238d3ba16f9fe6902bb66bb2b90d98
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '825'
-ht-degree: 76%
+source-wordcount: '863'
+ht-degree: 73%
 ---
 # Verwalten von Ordnern und Ansichten {#folders-and-views}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Best Practices auf Ordner anwenden, einen Ordner erstellen und einen Ordner in eine Ansicht umwandeln können, damit Sie Daten anzeigen können, die physisch in anderen Ordnern desselben Typs gespeichert sind.
+
+>[!ENDSHADEBOX]
 
 Campaign-Ordner sind Knoten in der Explorer-Baumstruktur. Je nach Typ enthalten sie bestimmte Datentypen.
 
@@ -80,7 +86,7 @@ Sie können den neuen Ordner per Drag-and-drop verschieben, um die Campaign Expl
 
 Um einen anderen Ordnertyp zu erstellen, klicken Sie mit der rechten Maustaste auf einen vorhandenen Ordner und wählen Sie **[!UICONTROL Neuen Ordner hinzufügen]**. Je nach den zu speichernden Daten können Sie alle Ordnertypen erstellen.
 
-![Menü „Neuen Ordner hinzufügen“ mit ausgewähltem Ordnertyp „Listen“](assets/add-new-folder.png)
+![Menü „Neuen Ordner hinzufügen“ mit ausgewähltem Ordnertyp „Listen“ und ausgewähltem Untermenü „Datenbank“](assets/add-new-folder.png)
 
 >[!CAUTION]
 >
@@ -109,15 +115,15 @@ Im folgenden Beispiel erstellen wir einen neuen Ordner, in dem nur US-Sendungen 
 1. Klicken Sie mit der rechten Maustaste auf diesen Ordner und wählen Sie **[!UICONTROL Eigenschaften...]** aus.
 1. Wählen Sie in der Registerkarte **[!UICONTROL Einschränkung]** die Option **[!UICONTROL Dieser Ordner ist eine Ansicht]** aus. Daraufhin werden alle Sendungen in der Datenbank angezeigt.
 
-   ![Ordnereigenschaften von US-Sendungen mit diesem Ordner sind eine Ansichtsoption, die auf der Registerkarte Einschränkung ausgewählt wurde](assets/this-folder-is-a-view.png)
+   ![Ordnereigenschaften von US-Sendungen mit diesem Ordner ist eine auf der Registerkarte „Einschränkung“ ausgewählte Ansichtsoption](assets/this-folder-is-a-view.png)
 
 1. Definieren Sie im mittleren Bereich des Fensters im Abfrage-Editor die Filterkriterien: Nur die dem Filter entsprechenden Sendungen werden im Ordner angezeigt.
 
-   ![Filterbedingungen auf der Registerkarte „Einschränkung“, die die Ansicht als internen Namen definieren, beginnt mit „US“](assets/filter-view.png)
+   ![Filterbedingungen für die Registerkarte „Einschränkung“, die die Ansicht als internen Namen definieren, beginnen mit US](assets/filter-view.png)
 
    >[!NOTE]
    >
-   >Erfahren Sie, wie Sie Abfragen in [Erweiterte Filter](create-filters.md#advanced-filters)
+   >Erfahren Sie in [Erweiterten Filtern](create-filters.md#advanced-filters), wie Sie Abfragen erstellen.
 
 
 >[!CAUTION]
@@ -128,11 +134,11 @@ Im folgenden Beispiel erstellen wir einen neuen Ordner, in dem nur US-Sendungen 
 
 Standardmäßig wird ein neuer Ordner oben in der Hierarchie hinzugefügt.
 
-Durchsuchen Sie die **Unterordner** der Ordnereigenschaften, um die Unterordner zu organisieren.
+Durchsuchen Sie die Registerkarte **Unterordner** der Ordnereigenschaften, um die Unterordner zu organisieren.
 
 Sie können die Ordner mit den Pfeilen auf der rechten Seite verschieben oder die Option **[!UICONTROL Sortieren der Unterordner in alphabetischer Reihenfolge]** auswählen, um sie automatisch zu sortieren.
 
-![Registerkarte „Unterordner“ der Ordnereigenschaften mit dem Pfeil nach unten und der Option „Alphabetisch sortieren“](assets/sort-folders.png)
+Registerkarte ![Unterordner der Ordnereigenschaften mit dem Pfeil nach unten und der alphabetischen Sortieroption](assets/sort-folders.png)
 
 
 ## Filtern von Daten in einem Ordner{#filter-data-in-a-folder}
@@ -141,9 +147,9 @@ Um in einem Ordner gespeicherte Daten zu filtern, greifen Sie auf die Ordnereige
 
 Der folgende Ordner enthält beispielsweise nur Kontakte mit einer E-Mail-Adresse, deren Ursprung nicht als &quot;extern&quot; gekennzeichnet oder leer ist.
 
-![Registerkarte „Einschränkung“ der Eigenschaften des Ordners „US-Sendungen“, gefiltert nach dem internen Namen, beginnt mit „US“](assets/add-a-filter-to-a-folder.png)
+![Registerkarte „Einschränkung“ der Eigenschaften des Ordners „US-Sendungen“, gefiltert nach internem Namen, beginnt mit „US“](assets/add-a-filter-to-a-folder.png)
 
 
 ## Beschränken des Zugriffs auf einen Ordner{#restrict-access-to-a-folder}
 
-Verwenden Sie Berechtigungen für Ordner, um den Zugriff auf Campaign-Daten zu organisieren und zu steuern. Weitere Informationen zu Berechtigungen für Ordner finden Sie unter [Berechtigungen für Campaign-Ordner erteilen und &#x200B;](../start/folder-permissions.md)).
+Verwenden Sie Berechtigungen für Ordner, um den Zugriff auf Campaign-Daten zu organisieren und zu steuern. Weitere Informationen zu Berechtigungen für Ordner finden Sie unter [Gewähren und Beschränken von Berechtigungen für Campaign-Ordner](../start/folder-permissions.md).

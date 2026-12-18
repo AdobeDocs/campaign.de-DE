@@ -23,12 +23,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4732'
-ht-degree: 82%
+source-wordcount: '4770'
+ht-degree: 81%
 ---
 # Aufgaben erstellen und verwalten{#creating-and-managing-tasks}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Aufgaben erstellen, Teilnehmer und Prüfer zuweisen und die verschiedenen Aufgabentypen verwenden, damit Sie die Programm- und Kampagnenimplementierung in Aufgaben unterteilen können, die Benutzern oder externen Dienstleistern zugewiesen wurden.
+
+>[!ENDSHADEBOX]
 
 Mit Adobe Campaign können Aufgaben erstellt und deren gesamter Lebenszyklus direkt im Programm verwaltet werden. Die Programm- und Kampagnenimplementierung kann in Aufgaben unterteilt werden, die Adobe Campaign-Benutzenden oder externen Dienstleistenden zugewiesen sind. Mit diesem Betriebsmodus können Sie eine offene Umgebung für die Zusammenarbeit erstellen, die alle Programmteilnehmenden und externen Teilnehmenden umfasst.
 
@@ -40,7 +46,7 @@ Alle Aufgaben sind in einer Liste gruppiert, auf die über den Tab **Kampagnen**
 
 Sie können auch im Kalender des Programms, dem sie angehören, angezeigt werden.
 
-![Zeitleiste des Kampagnenkalenders mit der Winterkampagne und der Marketing-Kampagne mit Aufgabe 1, Aufgabe 2 und Aufgabe 3.](assets/campaign-calendar.png)
+![Kampagnenkalender-Zeitleiste, die die Winterkampagne und Marketing-Kampagne mit Aufgabe 1, Aufgabe 2 und Aufgabe 3 anzeigt.](assets/campaign-calendar.png)
 
 ## Zugriff auf Aufgaben {#accessing-tasks}
 
@@ -48,7 +54,7 @@ Sie können auch im Kalender des Programms, dem sie angehören, angezeigt werden
 
 Eine Liste der Aufgaben kann über den Tab **[!UICONTROL Kampagnen]** angezeigt werden.
 
-![Aufgabenliste unter Kampagnen mit der Schaltfläche Erstellen, Filtern und drei Aufgaben mit Status und Fortschritt.](assets/campaign-task-dashboard.png)
+![Aufgabenliste unter Kampagnen mit der Schaltfläche „Erstellen“, Filtern und drei Aufgaben mit Status und Fortschritt.](assets/campaign-task-dashboard.png)
 
 Hier werden alle Aufgaben des aktuellen Benutzers aufgeführt.
 
@@ -70,13 +76,13 @@ Gehen Sie wie folgt vor, um eine Aufgabe zu erstellen:
 
 1. Navigieren Sie zum Link **[!UICONTROL Aufgaben]** in der Registerkarte **[!UICONTROL Kampagnen]** und klicken Sie auf **[!UICONTROL Erstellen]**.
 
-   ![Aufgabenliste mit einem Pfeil, der auf die Schaltfläche „Erstellen“ zeigt, die zum Hinzufügen einer neuen Aufgabe verwendet wird.](assets/create-a-task-from-dashboard.png)
+   ![Aufgabenliste mit einem Pfeil, der auf die Schaltfläche „Erstellen“ verweist, die zum Hinzufügen einer neuen Aufgabe verwendet wird.](assets/create-a-task-from-dashboard.png)
 
 1. Geben Sie den Namen der Aufgabe ein und wählen Sie die Kampagne aus, mit der sie verknüpft ist.
 1. Legen Sie das Start- und Enddatum fest.
 1. Klicken Sie anschließend auf **[!UICONTROL Speichern]**, um die Aufgabe zu erstellen.
 
-   ![Neues Aufgabenformular mit Vorlage, Titel, Bevollmächtigtem, Kampagne, Start- und Enddatum, Workload und Beschreibung sowie Speichern.](assets/new-task-edit.png)
+   ![Neues Aufgabenformular mit Vorlage, Titel, Verantwortlicher, Kampagne, Start- und Enddatum, Arbeitslast und Beschreibung sowie Speichern.](assets/new-task-edit.png)
 
 Aufgaben können zudem über das Dashboard einer Kampagne erstellt werden: In diesem Fall werden sie automatisch der Kampagne zugeordnet, über die sie erstellt wurden.
 
@@ -100,11 +106,11 @@ Die Aufgabe wird standardmäßig dem Benutzer zugewiesen, der sie erstellt hat. 
 
 Sie können einen anderen Benutzer aus der Dropdown-Liste **[!UICONTROL Zugewiesen an]** auswählen.
 
-![Registerkarte Allgemein der Aufgabe mit geöffneter Dropdown-Liste Zugewiesen an zur Auswahl eines anderen Benutzers.](assets/task-assigned-to.png)
+![Registerkarte „Allgemein“ der Aufgabe mit geöffneter Dropdown-Liste „Zugewiesen an“ zur Auswahl eines anderen Benutzers.](assets/task-assigned-to.png)
 
 >[!NOTE]
 >
->Die Benutzerverwaltung wird unter [Erste Schritte mit Berechtigungen in Campaign v8) &#x200B;](../../v8/start/gs-permissions.md).
+>Die Benutzerverwaltung wird in [Erste Schritte mit Berechtigungen in Campaign v8](../../v8/start/gs-permissions.md) beschrieben.
 >
 >Der für eine Aufgabe verantwortliche Benutzer ist als Einziger dazu berechtigt, die Aufgabe zu schließen.
 
@@ -119,7 +125,7 @@ Gehen Sie wie folgt vor, um Aufgabenbenutzer hinzuzufügen:
 1. Klicken Sie auf **[!UICONTROL Hinzufügen]** und wählen Sie die betroffenen Benutzer aus.
 1. Geben Sie die Nutzungsrate ein: Dies entspricht dem Arbeitsaufwand, der dem Benutzer für die Dauer der Aufgabenausführung zugewiesen wurde. Dieser Satz ist nur ein Hinweis und wird in Prozent ausgedrückt.
 
-   ![Fenster Ressourcen mit Benutzerinnen und Benutzern, die die Nutzungsrate, die geplante Arbeitslast und die ausgeführte Arbeitslast auflisten.](assets/define-operator-task-workload.png)
+   ![Fenster „Ressourcen“, in dem Benutzer mit Nutzungsrate, geplantem Workload und ausgeführtem Workload aufgelistet sind.](assets/define-operator-task-workload.png)
 
    Beispiel: Für eine Aufgabe wird eine Erfüllungsplanung von 10 Tagen festgelegt und einem Benutzer eine Auslastung von 50 % zugewiesen. Der Benutzer wird demnach für eine Dauer von 10 Tagen während der Hälfte seiner Arbeitszeit für die Aufgabenerfüllung eingesetzt.
 
@@ -127,7 +133,7 @@ Gehen Sie wie folgt vor, um Aufgabenbenutzer hinzuzufügen:
 
 1. Sie können eine Erinnerung über den Link **[!UICONTROL Erinnerung hinzufügen...]** konfigurieren. Vor dem Enddatum der Aufgabe wird eine E-Mail-Benachrichtigung an alle an der Aufgabe beteiligten Benutzer gesendet.
 
-   ![Fenster „Ressourcen“ mit der Liste „Erinnerungen“ und einer Dropdown-Liste mit dem Angebot „Verzögerung ab Validierungstermin“ oder „Vorgegebenes Datum“.](assets/task-op-add-a-reminder.png)
+   ![Fenster „Ressourcen“ mit der Liste „Erinnerungen“ und einer Dropdown-Liste, in der eine Verzögerung ab dem Validierungs-Deadline oder dem angegebenen Datum angeboten wird.](assets/task-op-add-a-reminder.png)
 
 1. Sie können auch eine Benachrichtigung senden, bevor die Aufgabe gestartet wird. Um dies einzurichten, wählen Sie das Datum im Feld **[!UICONTROL Erstbenachrichtigung]** aus.
 1. Wenn das Enddatum erreicht ist und die Aufgabe nicht geschlossen wird, kann eine Benachrichtigung an den Bevollmächtigten oder die Gruppe von Bevollmächtigten gesendet werden, die in der Dropdown-Liste **[!UICONTROL Zugewiesene Benutzer]** ausgewählt sind.
@@ -135,7 +141,7 @@ Gehen Sie wie folgt vor, um Aufgabenbenutzer hinzuzufügen:
 
 Über das Benutzer-Dashboard kann dessen Arbeitslast, d.h. seine anderen Aufgaben, eingesehen werden.
 
-![Benutzer-Dashboard mit der Liste der der Benutzer zugewiesenen Aufgaben, in dem jede Aufgabe und ihr Status angezeigt werden.](assets/operator-dashboard.png)
+![Benutzer-Dashboard mit der Liste der der Person zugewiesenen Aufgaben, in der jede Aufgabe und ihr Status angezeigt werden.](assets/operator-dashboard.png)
 
 ### Aufgabenvalidierung {#reviewers}
 
@@ -145,7 +151,7 @@ Klicken Sie dazu auf die Schaltfläche **[!UICONTROL Aufgabenvalidierung aktivie
 
 Um eine Benutzerliste zu erstellen, klicken Sie auf den Link **[!UICONTROL Bearbeiten...]** rechts von dem Feld, in dem der erste Validierungsverantwortliche angegeben wird. Fügen Sie nun so viele zusätzliche Benutzer wie nötig hinzu, wie im folgenden Beispiel:
 
-![Fenster „Ressourcen“ mit ausgewählter Option „Aufgabenvalidierung aktivieren“ und im Dialogfeld „Validierungsverantwortliche bearbeiten“ werden zusätzliche Validierungsverantwortliche aufgelistet.](assets/enable-task-approval.png)
+![Fenster „Ressourcen“ mit ausgewählter Option „Aufgabenvalidierung aktivieren“ und dem Dialogfeld „Validierungsverantwortliche bearbeiten“, in dem zusätzliche Validierungsverantwortliche aufgeführt sind.](assets/enable-task-approval.png)
 
 Im unteren Bereich des Konfigurationsfensters können Sie einen Validierungsplan für die Aufgabe definieren. Standardmäßig haben Validierungsverantwortliche ab dem Unterbreitungsdatum drei Tage Zeit, um die Aufgabe zu genehmigen. Sie können auch eine Erinnerung hinzufügen, die den betroffenen Benutzern automatisch vor Ablauf der Validierungsfrist zugeschickt wird.
 
@@ -159,14 +165,14 @@ Um dies durchzuführen:
 
 1. Öffnen Sie die Aufgabe und klicken Sie in der Aufgabensymbolleiste auf das Symbol **[!UICONTROL Dokumente]**.
 
-   ![Registerkarte „Allgemein“ der Aufgabe mit einem Pfeil, der auf das Symbol Dokumente in der Symbolleiste verweist.](assets/add-documents-to-a-task.png)
+   ![Registerkarte „Allgemein“ der Aufgabe mit einem Pfeil, der auf das Symbol „Dokumente“ in der Symbolleiste verweist.](assets/add-documents-to-a-task.png)
 
 1. Klicken Sie auf **[!UICONTROL Hinzufügen]** und wählen Sie das Dokument aus, das Sie Ihrer Aufgabe hinzufügen möchten. Wenden Sie denselben Prozess für Marketing-Ressourcen an.
 
 
 Referenzierte Dokumente werden den Benachrichtigungen hinzugefügt, die an die an der Aufgabe beteiligten Benutzer gesendet werden. Sie werden auch zum Aufgaben-Dashboard hinzugefügt.
 
-![Aufgaben-Dashboard mit den referenzierten Dokumenten „Brief.pdf“ und „Central Agency.pdf“, die in der Zeile „Dokument(e)“ hervorgehoben sind.](assets/s_ncs_user_task_notification_documents.png)
+![Aufgaben-Dashboard mit den referenzierten Dokumenten Brief.pdf und Central Agency.pdf, die in der Zeile „Dokument(e)“ hervorgehoben sind.](assets/s_ncs_user_task_notification_documents.png)
 
 ### Planung {#execution-schedule}
 
@@ -178,7 +184,7 @@ Der Gültigkeitszeitraum einer Aufgabe wird in den Feldern **[!UICONTROL Start]*
 
 Im Feld **[!UICONTROL Bereits aufgewendete Zeit]** kann der Fortschritt der Arbeitslast im Vergleich zum geplanten Zeitaufwand manuell aktualisiert werden. Die Angabe erfolgt ebenfalls in Stunden oder Tagen.
 
-![Registerkarte „Allgemein“ der Aufgabe mit einem Pfeil, der auf das Feld „Fortschritt (in %)“ verweist und auf 35.](assets/s_ncs_user_task_percentage_done_enter.png) eingestellt ist
+![Registerkarte „Allgemein“ der Aufgabe mit einem Pfeil, der auf das Feld „Fortschritt (in %)“ verweist, das auf 35 gesetzt wurde.](assets/s_ncs_user_task_percentage_done_enter.png)
 
 Der in Prozent ausgedrückte **[!UICONTROL Fortschrittsstatus]** der Aufgabe wird automatisch entsprechend den von den beteiligten Benutzenden ausgeführten Aufgaben aktualisiert. Er kann manuell eingegeben werden.
 
@@ -188,7 +194,7 @@ Der Fortschritt wird im Aufgaben-Dashboard angezeigt.
 
 Die gleiche Information ist auch dem Kampagnen-Dashboard zu entnehmen.
 
-![Aufgabenliste in Campaign mit einem Pfeil, der auf die Fortschrittsleiste von 35 % einer Aufgabe verweist.](assets/s_ncs_user_task_percentage_done_from_op.png)
+![Aufgabenliste in Campaign mit einem Pfeil, der auf die Fortschrittsleiste von 35 Prozent einer Aufgabe verweist.](assets/s_ncs_user_task_percentage_done_from_op.png)
 
 Wenn das Enddatum der Erfüllungsplanung erreicht und die Aufgabe nicht beendet ist, ist die Aufgabe **[!UICONTROL Überfällig]**. Außerdem wird eine Warnmeldung angezeigt, die die Benutzenden informiert.
 
@@ -200,13 +206,13 @@ Für jede Aufgabe können Sie zugehörige Ausgaben und prognostizierten Umsatz d
 
 Klicken Sie zur Angabe dieser Informationen auf das Symbol **[!UICONTROL Ausgaben und Einnahmen]** in der Menüleiste der Aufgabe.
 
-![Von der Symbolleiste aus geöffnetes Fenster „Ausgaben und Einnahmen“ mit Angabe von Kosten, Verbindlichkeitsniveau, Kosten und Ziel hinzufügen.](assets/s_ncs_user_task_edit_costs.png)
+![Fenster „Ausgaben und Einnahmen“ in der Symbolleiste geöffnet, in dem Kosten, Zusagen und Kosten angezeigt und ein Ziel hinzugefügt werden.](assets/s_ncs_user_task_edit_costs.png)
 
 Standardmäßig entspricht das belastete Budget dem Budget der Kampagne, der die Aufgabe zugeordnet ist. Es wird in den Aufgabendetails angezeigt.
 
 >[!NOTE]
 >
->Weitere Informationen zu Ausgaben und Budgets finden Sie unter [, Lager und Budgets](../campaigns/providers-stocks-and-budgets.md).
+>Weitere Informationen zu Ausgaben und Budgets finden Sie unter [Anbieter, Lager und Budgets](../campaigns/providers-stocks-and-budgets.md).
 
 In diesem Fenster können Sie auch die zu erreichenden Ziele definieren. Ziele werden in Form von prognostizierten Umsätzen für die Aufgabe ausgedrückt.
 
@@ -226,7 +232,7 @@ Wählen Sie die im Zusammenhang mit der Aufgabe anfallenden Kostenkategorien aus
 
 Jeder ausgewählte Dienstleister wird im Aufgaben-Dashboard angezeigt.
 
-![Aufgaben-Dashboard mit einem Pfeil, der auf die Zeile „Dienstleister“ zeigt, die den ausgewählten Dienst anzeigt.](assets/s_ncs_user_task_supplier_view.png)
+![Aufgaben-Dashboard mit einem Pfeil, der auf die Zeile „Dienstleister“ verweist, in der der ausgewählte Dienst angezeigt wird.](assets/s_ncs_user_task_supplier_view.png)
 
 ### Überfällige Aufgaben {#late-tasks}
 
@@ -240,13 +246,13 @@ Wählen Sie im Bereich **[!UICONTROL Ressourcen]** die gewünschte Person im Fel
 
 Wenn Sie eine Aufgabe erstellen oder verändern, deren Beginn in der Zukunft liegt, bietet Adobe Campaign die Möglichkeit, den Verantwortlichen der Aufgabe zum gegebenen Zeitpunkt per E-Mail zu informieren.
 
-![Eingabeaufforderung mit der Frage, ob eine erste Benachrichtigung für die geplante Aufgabe mit den Schaltflächen „Ja“ und „Nein“ gesendet werden soll.](assets/mrm_task_first_notif.png)
+![Eingabeaufforderung mit der Frage, ob eine erste Benachrichtigung für die geplante Aufgabe gesendet werden soll, mit den Schaltflächen „Ja“ und „Nein“.](assets/mrm_task_first_notif.png)
 
 Wenn die Aufgabe, die Sie erstellen, zeitlich weit entfernt liegt, kann der Versand der Benachrichtigungs-E-Mail für einen Zeitpunkt kurz vor dem Beginn der Aufgabe terminiert werden. Wenn die Aufgabe zum Beispiel erst in einem Monat beginnt, können Sie die verantwortliche Person für die Aufgabe eine Woche vor dem Beginn benachrichtigen.
 
 Verwenden Sie zur Programmierung dieser E-Mail das Feld **[!UICONTROL Erstbenachrichtigung]** im **[!UICONTROL Ressourcen]**-Fenster.
 
-![Fenster „Ressourcen“ mit hervorgehobenem Feld „Erstbenachrichtigung“ im Abschnitt „Startdatum der Aufgabe“.](assets/mrm_task_alert_before.png)
+Fenster ![Ressourcen mit hervorgehobenem Feld „Erstbenachrichtigung“ im Abschnitt „Startdatum der Aufgabe“.](assets/mrm_task_alert_before.png)
 
 * Für Aufgaben in Kampagnen sind Datum und Uhrzeit genau festzulegen.
 * Für Aufgaben in Kampagnenvorlagen wird der Benachrichtigungszeitpunkt in Form des zeitlichen Abstands vom Startdatum der Aufgabe angegeben (wenn Sie beispielsweise 2T im Feld **[!UICONTROL Erstbenachrichtigung]** eingeben, wird die E-Mail 2 Tage vor Beginn der Aufgabe gesendet).
@@ -264,7 +270,7 @@ Um eine direkt mit einem Programm verknüpfte Aufgabe zu erstellen, gehen Sie wi
 1. Klicken Sie in diesem Fenster auf **[!UICONTROL Öffnen]**. Die Programmplanung wird geöffnet.
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]** rechts über dem Kalender und wählen Sie **[!UICONTROL Aufgabe hinzufügen]** aus.
 
-![Programmplanung mit geöffnetem Menü „Hinzufügen“ und ausgewählter Option „Aufgabe hinzufügen“.](assets/mrm_task_create_from_prg.png)
+![Programmzeitplan, bei dem das Menü „Hinzufügen“ geöffnet und die Option „Aufgabe hinzufügen“ ausgewählt ist.](assets/mrm_task_create_from_prg.png)
 
 ### Verfügbarkeit der Benutzer {#operator-availability}
 
@@ -302,7 +308,7 @@ Folgende Arten von Aufgaben können geplant werden:
 
 **[!UICONTROL Kontrollaufgaben]** sind mit der Validierung eines Versands verbunden. Diese beinhaltet die Targeting-, Inhalts-, Extraktionsdatei-, Budget- und BAT-Validierung.
 
-![Kontrollieren Sie das Aufgabenformular mit der Liste Validierungstyp , in der Zielgruppe, Inhalt, Budget, Extraktionsdatei und Validierung des Korrekturabzugs angezeigt werden.](assets/s_ncs_user_task_new_control.png)
+![Aufgabenformular mit der Liste „Validierungstyp“ steuern, in der Zielgruppen-, Inhalts-, Budget-, Extraktionsdatei- und Testversandvalidierung angezeigt werden.](assets/s_ncs_user_task_new_control.png)
 
 Die erstellte Aufgabe wird dem Kampagnen-Dashboard hinzugefügt.
 
@@ -337,7 +343,7 @@ Die Aufgabe zur Erstellung von Marketing-Ressourcen interagiert mit der zugeordn
 
 Die Prüfung der Aufgabe und die des Inhalts der Ressource müssen nicht durch die gleiche Person erfolgen. Wenn die Option **[!UICONTROL Marketing-Ressource veröffentlichen]** aktiviert wurde (siehe unten), ist die Prüferin bzw. der Prüfer der Aufgabe berechtigt, den Inhalt der Ressource zu validieren, da beim Abschluss der Aufgabe die Ressource automatisch validiert wird. Wenn keine Prüferin und kein Prüfer bestimmt ist, fällt die Validierung der verantwortlichen Person der Aufgabe zu.
 
-![Aufgabe zur Erstellung einer Marketing-Ressource mit dem Feld Marketing-Ressource und ausgewählter Marketing-Ressource veröffentlichen.](assets/mrm_task_asset_creation.png)
+![Aufgabe zur Erstellung einer Marketing-Ressource mit dem Feld „Marketing-Ressource“ und ausgewählter Option „Marketing-Ressource veröffentlichen“.](assets/mrm_task_asset_creation.png)
 
 Definieren Sie im Feld **[!UICONTROL Marketing-Ressource]** die Ressource, die Sie über diese Aufgabe verwalten möchten. Sie haben folgende Möglichkeiten:
 
@@ -348,7 +354,7 @@ Die Option **[!UICONTROL Marketing-Ressource veröffentlichen]** ermöglicht die
 
 Die Schaltfläche **[!UICONTROL Ressource veröffentlichen]** ist verfügbar und der Validierer für die Veröffentlichung der Ressource erhält eine Benachrichtigungs-E-Mail, die ihn darüber informiert, dass die Ressource zur Veröffentlichung bereit ist. Auf der Registerkarte **[!UICONTROL Bearbeiten > Tracking]** werden die Überprüfung und Veröffentlichung durch den Aufgabenvalidierer angezeigt. Wenn ein Nachbearbeitungs-Workflow für Ressourcen definiert wurde, wird er jetzt ausgeführt.
 
-![Registerkarte „Prüfung der Marketing-Ressource“ mit dem Journal „Genehmigungen und Veröffentlichungen“ und den Einträgen „Genehmigung und Veröffentlichung“.](assets/mrm_resource_audit_tab.png)
+![Registerkarte „Prüfung der Marketing-Ressource“, auf der das Genehmigungs- und Veröffentlichungsjournal mit Genehmigungs- und Veröffentlichungseinträgen angezeigt wird.](assets/mrm_resource_audit_tab.png)
 
 ### Gruppenaufgabe {#grouping-task}
 
@@ -362,11 +368,11 @@ Gruppierungsaufgaben verfügen über einen Link, der die Erstellung von enthalte
 
 Um innerhalb einer Gruppierungsaufgabe direkt weitere Aufgaben zu erstellen, klicken Sie im Kampagnen-Dashboard auf die Schaltfläche **[!UICONTROL Aufgabe hinzufügen]**.
 
-![Dashboard der Kampagne mit erweiterter Gruppierungsaufgabe und einem Pfeil, der auf den Link Aufgabe hinzufügen verweist.](assets/mrm_task_grouped_create.png)
+![Kampagnen-Dashboard mit erweiterter Gruppierungsaufgabe und einem Pfeil, der auf den Link Aufgabe hinzufügen verweist.](assets/mrm_task_grouped_create.png)
 
 Eine bereits erstellte Aufgabe kann einer Gruppierungsaufgabe über das Feld **[!UICONTROL Gruppiert mit]** im Fenster **[!UICONTROL Eigenschaften]** der zu gruppierenden Aufgabe zugeordnet werden.
 
-![Fenster „Aufgabeneigenschaften“ mit dem Feld „Verknüpft mit“, das auf eine andere Aufgabe unter „Verknüpfungen zwischen Aufgaben definieren“ festgelegt ist.](assets/s_ncs_user_task_group_with.png)
+![Fenster mit den Aufgabeneigenschaften, wobei das Feld „Verknüpft mit“ auf eine andere Aufgabe unter „Verknüpfungen zwischen Aufgaben definieren“ festgelegt ist.](assets/s_ncs_user_task_group_with.png)
 
 ### Benachrichtigungsaufgaben {#notification-task}
 
@@ -376,7 +382,7 @@ Mit Benachrichtigungsaufgaben können Sie den Versand von E-Mails (an Benutzende
 
 Benachrichtigungsaufgaben erfordern keine Validierung. Ihr Lebenszyklus ist daher einfacher als der einer Standardaufgabe:
 
-![Lebenszyklus einer Benachrichtigungsaufgabe: Geplant bis zum Startdatum, an dem die E-Mail gesendet wird, in Bearbeitung und dann am Enddatum abgeschlossen.](assets/mrm_task_notif_lifecycle.png)
+![Lebenszyklus von Benachrichtigungsaufgaben: Geplant bis zum Startdatum, an dem die E-Mail gesendet wird, in Bearbeitung und dann am Enddatum abgeschlossen.](assets/mrm_task_notif_lifecycle.png)
 
 Eine Benachrichtigungsaufgabe kann folgende Status haben:
 
@@ -386,16 +392,16 @@ Eine Benachrichtigungsaufgabe kann folgende Status haben:
 
 #### Konfiguration {#configuration}
 
-![Benachrichtigungsaufgabenformular mit Vorlage, Titel, Zugewiesen an, Start- und Enddatum und der Aufgabenbeschreibung.](assets/mrm_task_notif_dashboard.png)
+![Benachrichtigungsaufgabenformular mit Vorlage, Titel, Zugeordnetem zu, Start- und Enddatum und Aufgabenbeschreibung.](assets/mrm_task_notif_dashboard.png)
 
 Bei der Erstellung müssen folgende Elemente der Aufgabe eingegeben werden:
 
-* **[!UICONTROL Zugewiesen an]**: Der Benutzer oder die Benutzergruppe, der/die die E-Mail erhalten wird. Wenn Sie die Aufgabe nach dem Versand der E-Mail neu zuordnen, wird die E-Mail nicht an die neu zugeordnete Benutzerin bzw. den neu zugeordneten Benutzer versandt (hierzu muss die Aufgabe neu initialisiert und ihr Startdatum geändert werden).
+* **[!UICONTROL Zugewiesen an]**: Der Benutzer oder die Benutzergruppe, der bzw. die die E-Mail erhalten wird. Wenn Sie die Aufgabe nach dem Versand der E-Mail neu zuordnen, wird die E-Mail nicht an die neu zugeordnete Benutzerin bzw. den neu zugeordneten Benutzer versandt (hierzu muss die Aufgabe neu initialisiert und ihr Startdatum geändert werden).
 * **Startdatum der Aufgabe**: Datum, an dem die Benachrichtigungs-E-Mail gesendet wird. Dieses Datum muss zum Zeitpunkt der Aufgabenspeicherung in der Zukunft liegen.
 * **Enddatum der Aufgabe**: Datum, an dem der Aufgabenstatus zu **[!UICONTROL Abgeschlossen]** geändert wird. Standardmäßig entspricht das Enddatum dem Startdatum. Allerdings können Sie der Aufgabe bei Bedarf eine Dauer zuweisen und so die Zeit angeben, über die die Benutzerin bzw. der Benutzer für die Ausführung innerhalb des Zeitplans verfügt.
 * **[!UICONTROL Beschreibung]**: Der hier eingegebene Text erscheint im Hauptteil der Benachrichtigungs-E-Mail.
 
-  ![Zusammenfassung der Benachrichtigungsaufgabe mit dem Status Geplant , dem Benachrichtigungstyp, dem Bevollmächtigten, der Kampagne und dem Beschreibungstext.](assets/mrm_task_notif_dashboard_msg.png)
+  ![Zusammenfassung der Benachrichtigungsaufgabe mit dem Status „Geplant“, dem Benachrichtigungstyp, dem Verantwortlichen, der Kampagne und dem Beschreibungstext.](assets/mrm_task_notif_dashboard_msg.png)
 
 Sie können der Aufgabe und der Benachrichtigungs-E-Mail einen Anhang hinzufügen. Klicken Sie hierzu auf das Symbol **[!UICONTROL Dokumente]** in der Symbolleiste in der rechten oberen Ecke.
 
@@ -411,7 +417,7 @@ Verwenden Sie das Feld **[!UICONTROL Verknüpfte Aufgabe]**, um Aufgaben einer G
 
 Im folgenden Beispiel wird die Validierung der Zielgruppenbestimmung in vier Unteraufgaben aufgeteilt.
 
-![Campaign-Aufgabenliste mit der Aufgabe „Stile aktualisieren“, einer Aufgabe zur Zielgruppenvalidierung und vier verknüpften Unteraufgaben.](assets/s_ncs_user_task_linked_tasks.png)
+![Aufgabenliste in Campaign mit der Aufgabe „Stile aktualisieren“, einer Aufgabe zur Zielgruppenvalidierung und vier verknüpften Unteraufgaben.](assets/s_ncs_user_task_linked_tasks.png)
 
 Jede Unteraufgabe ist eine Standardaufgabe, die mit der Hauptaufgabe verknüpft ist.
 
@@ -421,11 +427,11 @@ Jede Unteraufgabe ist eine Standardaufgabe, die mit der Hauptaufgabe verknüpft 
 
 Verwenden Sie das Feld **[!UICONTROL Abhängig von]**, um die Erfüllung einer Aufgabe von der einer anderen abhängig zu machen.
 
-![Fenster „Aufgabeneigenschaften“ mit dem Feld „Verknüpft mit“, das auf eine andere Aufgabe unter „Verknüpfungen zwischen Aufgaben definieren“ festgelegt ist.](assets/s_ncs_user_task_group_with.png)
+![Fenster mit den Aufgabeneigenschaften, wobei das Feld „Verknüpft mit“ auf eine andere Aufgabe unter „Verknüpfungen zwischen Aufgaben definieren“ festgelegt ist.](assets/s_ncs_user_task_group_with.png)
 
 Die Abhängigkeit zwischen den Aufgaben wird mithilfe von Pfeilen im Kampagnen-Dashboard dargestellt.
 
-![Liste der Kampagnenaufgaben mit Pfeilen, die zwei untergeordnete Aufgaben anzeigen, die von der Zielgruppenvalidierungsaufgabe abhängen.](assets/s_ncs_user_task_dependencies_from_board.png)
+![Liste der Kampagnenaufgaben mit Pfeilen, die zwei untergeordnete Aufgaben anzeigen, die von der Zielvalidierungsaufgabe abhängen.](assets/s_ncs_user_task_dependencies_from_board.png)
 
 Bei gruppierten Aufgaben weist Adobe Campaign der untergeordneten Aufgabe automatisch das Enddatum der übergeordneten Aufgabe als Startdatum zu. Wenn beispielsweise eine Aufgabe **Einladung erstellen** am 15. Oktober um 15:30 Uhr endet, beginnt die untergeordnete Aufgabe **Einladungs-E-Mail senden** am 15. Oktober um 15:30 Uhr.
 
@@ -437,7 +443,7 @@ Eine übergeordnete Aufgabe, deren Ende für den 9. Oktober um 17 Uhr geplant is
 
 Verschieben wir nun die übergeordnete Aufgabe, sodass sie am 11. Oktober um 13 Uhr endet. Dadurch wird nur der Beginn von Aufgabe A auf den 11. Oktober um 13 Uhr verschoben.
 
-![Vor und nach Ansicht einer übergeordneten Aufgabe verschoben, wodurch der Beginn von untergeordneter Aufgabe A verschoben wird, nicht jedoch von untergeordneter Aufgabe B.](assets/mrm_task_parent_postpones_child.png)
+![Vor und nach der Ansicht einer übergeordneten Aufgabe verschoben, wodurch der Beginn der untergeordneten Aufgabe A verschoben wird, nicht aber der untergeordneten Aufgabe B.](assets/mrm_task_parent_postpones_child.png)
 
 ### Ausführungsstatus einer Aufgabe {#execution-status-of-a-task}
 
@@ -473,7 +479,7 @@ Im Folgenden werden die Etappen des vollständigen Zyklus einer Aufgabe dargeste
 
    Bei Erstellung und Änderung einer **in der Zukunft geplanten** Aufgabe (das Startdatum der Aufgabe darf noch nicht erreicht sein) können der Verantwortliche sowie alle Beteiligten per E-Mail über die Planung einer neuen Aufgabe informiert werden.
 
-   ![Eingabeaufforderung mit der Frage, ob eine erste Benachrichtigung für die geplante Aufgabe gesendet werden soll, wobei ein Pfeil auf „Nein“ zeigt](assets/s_ncs_user_task_planed_send_message.png)
+   ![Eingabeaufforderung mit der Frage, ob eine erste Benachrichtigung für die geplante Aufgabe gesendet werden soll, wobei ein Pfeil auf Nr.](assets/s_ncs_user_task_planed_send_message.png) verweist.
 
    Um diese erste Benachrichtigung zu senden, klicken Sie auf **[!UICONTROL Ja]**. Diese Benachrichtigung enthält Details über die nächste Aufgabe, ihren Inhalt sowie die Anzahl der bis zur Deadline verbleibenden Tage.
 
@@ -489,7 +495,7 @@ Im Folgenden werden die Etappen des vollständigen Zyklus einer Aufgabe dargeste
 
 1. Nach jeder neuen Validierung wird der Fortschritt der Aufgabe automatisch aktualisiert.
 
-   ![Aktion im Aufgabendialogfeld mit einem Kommentar und Ausführen der Aufgabenschaltfläche, gefolgt von einer Aktualisierung des Fortschritts auf 34 Prozent.](assets/s_ncs_user_task_percentage_done_op.png)
+   ![Aktion im Aufgabendialogfeld mit Kommentar und Schaltfläche „Aufgabe ausführen“, gefolgt von einer Aktualisierung des Fortschritts auf 34 Prozent.](assets/s_ncs_user_task_percentage_done_op.png)
 
 1. Der validierende Benutzer wird jedes Mal per E-Mail benachrichtigt, wenn ein Benutzer einen dem validierenden Benutzer zugewiesenen Abschnitt fertigstellt.
 
@@ -499,7 +505,7 @@ Im Folgenden werden die Etappen des vollständigen Zyklus einer Aufgabe dargeste
 
 1. Wenn der Verantwortliche die Aufgabe als abgeschlossen erachtet, kann er sie entweder über die Benachrichtigungs-E-Mail, die er zu Beginn der Aufgabe erhalten hat, über die Client-Konsole oder über die Web-Schnittstelle schließen.
 
-   ![Schaltfläche zum Beenden der Aufgabenzusammenfassung führt zur Aktion im Aufgabendialogfeld mit einem Kommentar und zur Schaltfläche „Aufgabe beenden“.](assets/s_ncs_user_task_console_ressource_validation.png)
+   ![Schaltfläche zum Beenden der Aufgabenzusammenfassung, die zur Aktion im Aufgabendialogfeld mit einem Kommentar und zur Schaltfläche zum Beenden der Aufgabe führt.](assets/s_ncs_user_task_console_ressource_validation.png)
 
    >[!NOTE]
    >
@@ -511,7 +517,7 @@ Im Folgenden werden die Etappen des vollständigen Zyklus einer Aufgabe dargeste
 
    Er kann das Kampagnen-Dashboard zur Validierung nutzen:
 
-   ![Kampagnen-Dashboard mit ausgewählter Aufgabe mit ausstehender Genehmigung und einem Pfeil, der auf die Schaltfläche Genehmigen verweist.](assets/s_ncs_user_task_console_validation.png)
+   ![Kampagnen-Dashboard mit ausgewählter Aufgabe mit ausstehender Genehmigung und einem Pfeil, der auf die Schaltfläche „Genehmigen“ verweist.](assets/s_ncs_user_task_console_validation.png)
 
    Er kann die Aufgabe auch direkt über deren Validierungsschaltfläche validieren:
 

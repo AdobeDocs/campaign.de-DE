@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '612'
-ht-degree: 84%
+source-wordcount: '646'
+ht-degree: 80%
 ---
 # Content-Management{#content-management}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Inhalte auswählen, den Betreff oder den XML-Inhalt aktualisieren und speichern oder generieren können, damit Sie Inhalte erstellen und bearbeiten und Dateien basierend auf diesen Inhalten generieren können.
+
+>[!ENDSHADEBOX]
 
 Mit der Aktivität **Content-Management** können Sie Inhalte erstellen und bearbeiten sowie Dateien basierend auf diesen Inhalten generieren. Diese Inhalte können Sie dann über eine Aktivität des Typs „Versand“ bereitstellen.
 
@@ -47,7 +53,7 @@ Die Konfiguration der Aktivität gliedert sich in drei Schritte:
 * **Inhalt aktualisieren**: Die Aufgabe kann den Betreff des Inhalts ändern oder den gesamten XML-Inhalt importieren.
 * **Auszuführende Aktion**: Der Inhalt kann gespeichert oder erzeugt werden.
 
-  ![Content-Management-Aktivität mit Inhalten, Inhalt aktualisieren und Aktion, um Abschnitte und eine ausgehende Transition durchzuführen](assets/content_mgmt_edit.png)
+  ![Aktivität „Content-Management“ mit Inhalten, „Inhalt aktualisieren“ und „Aktion“, um Abschnitte und eine ausgehende Transition durchzuführen](assets/content_mgmt_edit.png)
 
 1. **Content**
 
@@ -59,19 +65,19 @@ Die Konfiguration der Aktivität gliedert sich in drei Schritte:
 
      Wählen Sie diese Option, wenn ein zuvor erstellter Inhalt verwendet werden soll. Geben Sie diesen im Feld **[!UICONTROL Inhalt]** an. Das Feld erscheint nur, wenn die Option **[!UICONTROL Explizit]** angekreuzt wurde.
 
-     ![Abschnitt „Inhalt“, in dem die Option „Explizit“ ausgewählt und ein Inhaltsfeld auf einen vorhandenen Inhalt festgelegt ist](assets/content_mgmt_explicit.png)
+     ![Inhaltsabschnitt mit ausgewählter Option „Explizit“ und einem Inhaltsfeld, das auf einen vorhandenen Inhalt festgelegt ist](assets/content_mgmt_explicit.png)
 
    * **[!UICONTROL Wird durch ein Script erstellt]**
 
      Die Kennung des Inhalts wird über ein Script erstellt. Im Feld **[!UICONTROL Script]** wird das JavaScript-Template berechnet, welches die Kennung (den Primärschlüssel) des Inhalts auswertet. Das Feld erscheint nur, wenn die Option **[!UICONTROL Wird durch ein Script erstellt]** aktiviert wurde.
 
-     ![Abschnitt „Inhalt“, in dem „Von einem Skript berechnet“ ausgewählt und das Feld „Skript“ angezeigt wird](assets/content_mgmt_script.png)
+     ![Inhaltsabschnitt mit „Von einem Skript berechnet“ ausgewählt und dem angezeigten Skriptfeld](assets/content_mgmt_script.png)
 
    * **[!UICONTROL Neu, basierend auf einer Veröffentlichungsvorlage erstellt]**
 
      Erstellt ausgehend von einer Veröffentlichungsvorlage einen neuen Inhalt. Der neue Inhalt wird im Ordner gespeichert, der im Feld **[!UICONTROL String]** angegeben ist. Das Feld **[!UICONTROL Vorlage]** gibt die zu verwendende Veröffentlichungsvorlage an.
 
-     ![Inhaltsabschnitt mit der Option Neu, erstellt aus einer ausgewählten Veröffentlichungsvorlage und den Feldern Vorlage und Kanal](assets/content_mgmt_new.png)
+     ![Inhaltsabschnitt mit Neu, erstellt aus einer ausgewählten Veröffentlichungsvorlage und den Feldern Vorlage und Kanal](assets/content_mgmt_new.png)
 
 1. **Bereich Inhalt aktualisieren**
 
@@ -83,7 +89,7 @@ Die Konfiguration der Aktivität gliedert sich in drei Schritte:
 
      Mit dieser Option können Sie den Inhalt aus einem XML-Dokument erstellen, das über ein XSL-Stylesheet heruntergeladen wurde. Wenn diese Option ausgewählt ist, wird die **[!UICONTROL URL]** gibt das XML-Inhalts-Download-URL an. Das Feld **[!UICONTROL XSL-Stylesheet]** gibt das für die Umwandlung zu nutzende Stylesheet an. Letzteres ist optional.
 
-     ![Abschnitt „Inhalt aktualisieren“ mit aktiviertem Zugriff auf Daten aus einem XML-Feed, der die Felder URL und XSL-Stylesheet anzeigt](assets/content_mgmt_xmlcontent.png)
+     ![Inhaltsabschnitt aktualisieren, wobei der Zugriff auf Daten aus einem XML-Feed aktiviert ist und die Felder URL und XSL-Stylesheet angezeigt werden](assets/content_mgmt_xmlcontent.png)
 
 1. **Auszuführende Aktion**
 
@@ -97,7 +103,7 @@ Die Konfiguration der Aktivität gliedert sich in drei Schritte:
 
      Der Inhalt wird gespeichert und die Ausgabedateien für alle Umwandlungsvorlagen mit dem Veröffentlichungstyp &#39;Datei&#39; werden erzeugt.
 
-     ![Aktion, die mit der ausgewählten Option „Generieren“ und dem angezeigten Feld „Veröffentlichungsordner“ ausgeführt werden soll](assets/content_mgmt_generate.png)
+     ![Aktion, die mit ausgewähltem Feld „Generieren“ und angezeigtem Feld „Veröffentlichungsordner“ ausgeführt werden soll](assets/content_mgmt_generate.png)
 
      In diesem Fall wird die ausgehende Transition für jede erzeugte Datei aktiviert. In der Variable **[!UICONTROL contentId]** wird die Kennung des Inhalts und in der Variable **[!UICONTROL filename]** der Name der Datei gespeichert.
 

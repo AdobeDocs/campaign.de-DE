@@ -25,14 +25,18 @@ subfeature_v2:
     internal-label: Landing pages
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1470'
-ht-degree: 62%
+source-wordcount: '1504'
+ht-degree: 60%
 ---
 # Anwendungsbeispiele: Web-Formulare{#use-cases-web-forms}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Abonnementformular mit Double-Opt-in erstellen, um unsachgemäße Kommunikation zu vermeiden, und sicherzustellen, dass der Empfänger absichtlich abonniert hat, und je nach den ausgewählten Werten unterschiedliche Optionen anzuzeigen.
+
+>[!ENDSHADEBOX]
 
 ## Abonnement-Formular mit zweifacher Bestätigung erstellen {#create-a-subscription--form-with-double-opt-in}
 

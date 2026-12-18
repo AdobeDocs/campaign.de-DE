@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '295'
+source-wordcount: '335'
 ht-degree: 0%
 ---
 # Konfigurieren der Benutzeroberfläche{#configuring-the-interface}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Variable „Nms_DefaultRcpSchema“ ändern, ein neues Formular erstellen und einen neuen Ordnertyp erstellen, damit Sie die Daten der neuen Empfängertabelle in der Adobe Campaign-Benutzeroberfläche anzeigen und bearbeiten können.
+
+>[!ENDSHADEBOX]
 
 Gehen Sie wie folgt vor, um die neue Empfängertabelle in der Adobe Campaign-Benutzeroberfläche anzuzeigen und mit ihr zu kommunizieren:
 
@@ -39,8 +45,8 @@ Gehen Sie wie folgt vor, um die neue Empfängertabelle in der Adobe Campaign-Ben
 
 Adobe Campaign verwendet eine globale Variable „Nms_DefaultRcpSchema“ für den Dialog mit der standardmäßigen Empfängerdatenbank (nms:recipient). Diese Variable muss daher geändert werden.
 
-1. Wechseln Sie zum Knoten **[!UICONTROL Administration>Plattform]**> Optionen im Explorer.
-1. Ändern Sie den Wert der Variablen **Nms_DefaultRcpSchema** mit dem Namen des Schemas, das der externen Empfängertabelle entspricht (in diesem Fall: cus:individual).
+1. Wechseln Sie zum Knoten **[!UICONTROL Administration>Plattform>Optionen]** des Explorers.
+1. Ändern Sie den Wert der Variablen **Nms_DefaultRcpSchema** durch den Namen des Schemas, das mit der externen Empfängertabelle übereinstimmt (in diesem Fall: cus:individual).
 1. Speichern Sie Ihre Änderungen.
 
 ## Neues Formular erstellen {#creating-a-new-form-}
@@ -52,14 +58,14 @@ Durch das Erstellen eines neuen Formulars können Sie die Daten der externen Emp
 >Der Name des Formulars muss mit dem Namen des betreffenden Schemas übereinstimmen.
 
 1. Wechseln Sie zum Knoten **Administration > Konfiguration > Eingabeformulare** des Explorers.
-1. Erstellen Sie eine neue Datei **xtk:form** Typ **form**.
+1. Erstellen Sie eine neue **xtk:form**-Typ-**form**-Datei.
 1. Beschreiben Sie alle Monitoring-Felder und Felder, die Sie je nach Tabellenvorlage benötigen.
 
    >[!NOTE]
    >
    >Weitere Informationen zu Dateien vom Typ **Formular** finden Sie auf [dieser Seite](../dev/forms.md).
 
-   In unserem aktuellen Beispiel muss die Datei **form** auf dem Schema **cus:individual** basieren und daher das folgende Layout aufweisen:
+   In unserem aktuellen Beispiel muss die Datei **form** auf dem Schema **cus:individual** basieren und daher das folgende Layout haben:
 
    ```
    <container colspan="2">
@@ -78,11 +84,11 @@ Durch das Erstellen eines neuen Formulars können Sie die Daten der externen Emp
 
 ## Erstellen eines neuen Ordnertyps in der Navigationsstruktur {#creating-a-new-type-of-folder-in-the-navigation-hierarchy}
 
-1. Wechseln Sie zum Knoten **[!UICONTROL Administration>Konfiguration>]** Navigationshierarchien“.
-1. Erstellen Sie ein neues **xtk:navtree** Typ **navtree** Dokument.
+1. Wechseln Sie zum Knoten **[!UICONTROL Administration>Konfiguration>Navigationshierarchien]**.
+1. Erstellen Sie ein neues **xtk:navtree**-Dokument vom Typ **navtree**.
 1. Beschreiben Sie alle Monitoring-Felder und Felder, die Sie je nach Tabellenvorlage benötigen.
 
-   Im aktuellen Beispiel muss die Datei **navtree** auf dem Schema **cus:individual** basieren und daher die folgende Form haben:
+   Im aktuellen Beispiel muss die Datei **navtree** auf dem Schema **cus:individual** basieren und hat daher die folgende Form:
 
    ```
     <model name="root">

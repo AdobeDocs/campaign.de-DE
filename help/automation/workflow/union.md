@@ -19,16 +19,22 @@ subfeature_v2:
     internal-label: Workflows
   - id: ff84ab2f-a7c2-4ced-a3c8-5113f4348d99
     internal-label: Targeting Activity
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 82%
+source-wordcount: '388'
+ht-degree: 73%
 ---
 # Vereinigung{#union}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Ergebnisse mehrerer Abfragen mit einer Vereinigungsaktivität kombinieren, die Abstimmmethode Nur Schlüssel auswählen und die Größe der endgültigen Population begrenzen, damit Sie die Ergebnisse in einer einzigen Zielgruppe gruppieren können.
+
+>[!ENDSHADEBOX]
+
 Eine **[!UICONTROL Vereinigung]** gruppiert das Ergebnis mehrerer eingehender Aktivitäten in einer einzigen Zielgruppe. Die Zielgruppe wird aus allen eingehenden Ergebnissen erstellt. Das heißt, dass alle vorgeschalteten Aktivitäten beendet sein müssen, bevor die Vereinigung ausgeführt werden kann.
 
-![Aktivität Vereinigung mit Abstimmoptionen, Kontrollkästchen Größe der Population begrenzen und Ergebnisbezeichnung](assets/s_user_segmentation_union.png)
+![Vereinigungsaktivität mit Abstimmoptionen, das Kontrollkästchen zur Größenbegrenzung der Population und Ergebnisbezeichnung](assets/s_user_segmentation_union.png)
 
 >[!NOTE]
 >
@@ -49,7 +55,7 @@ Im folgenden Beispiel wurden die Ergebnisse zweier Abfragen kombiniert, um die L
 1. Bestätigen Sie die Aktivität **[!UICONTROL Vereinigung]** und konfigurieren Sie dann die Aktivität [Listen-Update](list-update.md).
 1. Starten Sie den Workflow. Die Anzahl der Ergebnisse wird angezeigt und die in der Aktualisierungsaktivität definierte Liste wird erstellt oder aktualisiert. Letztere enthält nun alle Empfangenden aus den beiden Abfragen bzw. die im vorangehenden Schritt definierte Anzahl.
 
-   ![Workflow, bei dem zwei Abfragen eine Vereinigungsaktivität generieren, die fünf Ergebnisse an eine Listenaktualisierungsaktivität ausgibt](assets/union_example.png)
+   ![Workflow, bei dem zwei Abfragen eine Vereinigungsaktivität generieren, die 5 Ergebnisse an eine Aktivität vom Typ „Listen-Update“ ausgibt](assets/union_example.png)
 
 ## Eingabeparameter {#input-parameters}
 

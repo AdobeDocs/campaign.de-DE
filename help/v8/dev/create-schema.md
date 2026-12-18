@@ -34,12 +34,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '540'
-ht-degree: 79%
+source-wordcount: '582'
+ht-degree: 73%
 ---
 # Erstellen eines neuen Schemas {#create-new-schema}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Knoten „Datenschemata“ öffnen, ein Schema auf den Registerkarten „Bearbeiten“, „Vorschau“ und „Dokumentation“ überprüfen und ein Schema für eine neue Tabelle erstellen, damit Sie die entsprechende Tabelle generieren können, indem Sie die Datenbankstruktur aktualisieren.
+
+>[!ENDSHADEBOX]
 
 Um Schemata zu bearbeiten, zu erstellen und zu konfigurieren, klicken Sie in der Client-Konsole von Adobe Campaign auf den Knoten **[!UICONTROL Administration > Konfiguration > Datenschemata]**.
 
@@ -59,7 +65,7 @@ Auf der Registerkarte **[!UICONTROL Bearbeiten]** wird der XML-Inhalt eines Sche
 
 Die Registerkarte **[!UICONTROL Vorschau]** generiert automatisch das erweiterte Schema:
 
-![Source-Schema-Editor, Registerkarte „Vorschau“, auf der die generierte XML des erweiterten Schemas angezeigt wird.](assets/schema_edition2.png)
+![Source-Schema-Editor, Registerkarte „Vorschau“, auf der die generierte erweiterte Schema-XML angezeigt wird.](assets/schema_edition2.png)
 
 >[!NOTE]
 >
@@ -76,7 +82,7 @@ Dazu müssen Sie das Schema der Tabelle erstellen und die Datenbankstruktur aktu
 1. Bearbeiten Sie den Knoten **[!UICONTROL Administration > Konfiguration > Datenschemata]** in der Adobe Campaign-Struktur und klicken Sie auf **[!UICONTROL Neu]**.
 1. Wählen Sie die Option **[!UICONTROL Neue Tabelle im Datenmodell der Datenbank erstellen]** und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Seite Schematyp des Datenschema-Assistenten mit der Option Neue Tabelle in Datenvorlage erstellen .](assets/create_new_schema.png)
+   Seite ![Schematyp des Datenschema-Assistenten mit der Option Neue Tabelle in der Datenvorlage erstellen.](assets/create_new_schema.png)
 
 1. Geben Sie einen Tabellennamen und einen Namespace an.
 
@@ -88,7 +94,7 @@ Dazu müssen Sie das Schema der Tabelle erstellen und die Datenbankstruktur aktu
 
 1. Erstellen Sie den Inhalt der Tabelle. Es wird empfohlen, den dedizierten Assistenten zu verwenden, um sicherzustellen, dass keine Einstellungen fehlen. Klicken Sie dazu auf **[!UICONTROL Einfügen]** und wählen Sie die Art der Einstellung, die hinzugefügt werden soll.
 
-   ![Bearbeiten Sie die Schemaseite, während das Menü Einfügen geöffnet ist und die Attributtypen wie Zeichenfolge und Ganzzahl angezeigt werden.](assets/create_new_content.png)
+   ![Bearbeiten Sie die Schemaseite, während das Menü „Einfügen“ geöffnet ist und die Attributtypen wie „Zeichenfolge“ und „Ganzzahl“ angezeigt werden.](assets/create_new_content.png)
 
 1. Legen Sie die Einstellungen für die Tabelle mit den Verträgen fest.
 

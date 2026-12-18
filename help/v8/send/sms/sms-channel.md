@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d7b0f2882114b0d5c88e438af5018a962deeb141
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1354'
-ht-degree: 87%
+source-wordcount: '1389'
+ht-degree: 85%
 ---
 # Merkmale des SMS-Kanals {#sms-channel}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, was SMS-MT, -MO und -SR sind, welche Informationen eine SMS enthält und wie Textkodierung und mehrteilige SMS funktionieren, damit Sie Fehler beheben können, indem Sie Bestätigungen von SR unterscheiden.
+
+>[!ENDSHADEBOX]
 
 ## SMS-Typen {#sms-types}
 
@@ -74,7 +80,7 @@ Im SMPP-Protokoll wird der GSM7-Text auf 8 Bit pro Zeichen erweitert, um die Feh
 Bei Kodierungsproblemen sollten Sie Folgendes überprüfen:
 * Zunächst sollten Sie wissen, welche Zeichen zu welcher Codierung gehören. GSM7 ist berüchtigt wegen seiner teilweisen Unterstützung diakritischer Zeichen (Akzente). Besonders im Französischen, wo é und è zu GSM7 gehören, ê, â oder ï aber nicht. Dasselbe gilt für Spanisch.
 * Das C mit Unterhäkchen (ç) ist im GSM7-Alphabet nur in Großbuchstaben vorhanden, einige Telefone rendern es jedoch in Kleinbuchstaben oder „intelligenter“ Groß-/Kleinschreibung: Die allgemeine Empfehlung lautet, dies vollständig zu vermeiden und das Unterhäkchen zu entfernen (auf Französisch nach wie vor gut lesbar) oder auf UCS-2 umzusteigen.
-* **Verwenden Sie ASCII nicht in SMS!** sofern nicht ausdrücklich vom SMPP-Provider angefordert: Diese Kodierung verschwendet Speicherplatz, da sie 8-Bit-Zeichen und eine geringere Abdeckung als GSM7 hat. Diese Codierung kann für (in Nordamerika verwendete) CDMA-Netzwerke erforderlich sein.
+* **ASCII nicht in SMS verwenden!** sofern nicht ausdrücklich vom SMPP-Provider angefordert: Diese Kodierung verschwendet Speicherplatz, da sie 8-Bit-Zeichen und eine geringere Abdeckung als GSM7 hat. Diese Codierung kann für (in Nordamerika verwendete) CDMA-Netzwerke erforderlich sein.
 * Latein-1 wird nicht immer unterstützt. Überprüfen Sie die Kompatibilität mit Ihrem SMPP-Provider, bevor Sie versuchen, Latin-1 zu verwenden.
 * Nationale Sprachverschiebungstabellen werden vom Adobe Campaign-Connector nicht unterstützt. Sie müssen stattdessen UCS-2 oder ein anderes data_coding verwenden.
 * UCS-2 und UTF-16 werden oft per Telefon gemischt. Dies ist ein Problem, wenn Emojis und andere selten verwendete Zeichen versendet werden, die nicht in UCS-2 vorhanden sind.

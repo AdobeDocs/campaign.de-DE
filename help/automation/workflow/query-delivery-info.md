@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2074'
-ht-degree: 75%
+source-wordcount: '2114'
+ht-degree: 73%
 ---
 # Abfragen von Informationen zum Versand {#querying-delivery-information}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Klicks für einen bestimmten Versand zählen, Empfänger finden, die einen Versand geöffnet haben oder nicht geöffnet haben, und Empfänger nach Verhalten aufteilen, damit Sie einen ersten Versand entsprechend dem Empfängerverhalten verfolgen können.
+
+>[!ENDSHADEBOX]
 
 ## Anzahl der Klicks für einen bestimmten Versand {#number-of-clicks-for-a-specific-delivery}
 
@@ -50,7 +54,7 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
 1. Öffnen Sie den **[!UICONTROL generischen Abfrage-Editor]** und wählen Sie das Schema **[!UICONTROL Trackinglogs der Empfänger]** aus.
 
-   ![Dokumenttyp-Fenster, das beim Tracking gefiltert wird, wobei Empfänger-Trackinglogs (nms) ausgewählt sind.](assets/query_editor_tracklog_05.png)
+   ![Fenster vom Typ „Dokument“, das bei der Verfolgung gefiltert wurde, mit ausgewählten Empfänger-Trackinglogs (nms).](assets/query_editor_tracklog_05.png)
 
 1. Erstellen Sie im Fenster **[!UICONTROL Zu extrahierende Daten]** ein Aggregat, um die gesuchten Informationen zu sammeln. Hierzu wird das Feld **[!UICONTROL Primärschlüssel]** benötigt, da die Zählung der Trackinglogs auf dem Feld **[!UICONTROL Primärschlüssel]** basiert. Der entsprechende Ausdruck lautet **[!UICONTROL x=count(Primärschlüssel)]**. Dabei wird die Summe der verschiedenen Trackinglogs mit einer einzelnen E-Mail-Adresse verknüpft.
 
@@ -58,19 +62,19 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
    * Verwenden Sie die Schaltfläche **[!UICONTROL Hinzufügen]** rechts neben den **[!UICONTROL Ausgabespalten]**. Wählen Sie im Fenster **[!UICONTROL Formeltyp]** die Option **[!UICONTROL Formel von einem Ausdruck ausgehend erstellen]** und danach **[!UICONTROL Weiter]** aus. Verwenden Sie im Fenster **[!UICONTROL Feldauswahl]** die Option **[!UICONTROL Erweiterte Auswahl]**.
 
-     ![Feld zur Auswahl des Fensters für das Trackinglog-Schema des Empfängers mit hervorgehobener Schaltfläche für die erweiterte Auswahl.](assets/query_editor_tracklog_06.png)
+     ![Feld zur Auswahl des Fensters für das Trackinglog-Schema des Empfängers mit hervorgehobener Schaltfläche „Erweiterte Auswahl“.](assets/query_editor_tracklog_06.png)
 
    * Führen Sie im Fenster **[!UICONTROL Formeltyp]** einen Prozess basierend auf der Aggregatfunktion aus. Dieser Prozess ist eine Zählung von Primärschlüsseln.
 
      Wählen Sie im Abschnitt **[!UICONTROL Aggregat]** die Option **[!UICONTROL Aggregatfunktionen]** und klicken Sie auf **[!UICONTROL Zählung]**.
 
-     ![Fenster „Formelart“ mit Prozess für eine Aggregatfunktion und ausgewählter Anzahl.](assets/query_editor_nveau_18.png)
+     ![Fenster vom Typ Formel, in dem Prozess für eine Aggregatfunktion und Zählung ausgewählt sind.](assets/query_editor_nveau_18.png)
 
      Klicken Sie auf **[!UICONTROL Weiter]**.
 
    * Wählen Sie nun das Feld **[!UICONTROL Primärschlüssel (@id)]** aus. Die Ausgabespalte **[!UICONTROL count(Primärschlüssel)]** wurde konfiguriert.
 
-     ![Daten zum Extrahieren des Fensters mit konfigurierter Ausgabespalte „count (primary key)“.](assets/query_editor_nveau_19.png)
+     ![Zu extrahierende Daten im Fenster mit konfigurierter Ausgabespalte „count(primary key)“.](assets/query_editor_nveau_19.png)
 
 1. Wählen Sie das andere Feld aus, das in der Ausgabespalte angezeigt werden soll. Öffnen Sie in der Spalte **[!UICONTROL Verfügbare Felder]** den Knoten **[!UICONTROL Empfänger]** und wählen Sie **[!UICONTROL E-Mail]**. Dies führt zur Zuordnung eines jeden Trackinglogs zum entsprechenden Empfänger.**&#x200B;**&#x200B;**&#x200B;**
 
@@ -78,7 +82,7 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
 1. Konfigurieren Sie die Sortierung der Spalte so, dass die aktivsten Empfangenden (mit den meisten Tracking-Logs) zuerst angezeigt werden. Klicken Sie in der Spalte **[!UICONTROL Absteigende Sortierung]** auf **[!UICONTROL Ja]**.
 
-   ![Sortierfenster mit absteigender Sortierung, die für die Spalte „Anzahl (Primärschlüssel)“ auf „Ja“ gesetzt ist.](assets/query_editor_nveau_64.png)
+   ![Sortierfenster mit absteigender Sortierung, das für die Spalte „Anzahl (Primärschlüssel)“ auf „Ja“ gesetzt ist.](assets/query_editor_nveau_64.png)
 
 1. Im folgenden Schritt können Sie die Abfrageergebnisse weiter einschränken und beispielsweise aus allen Logs jene herausfiltern, die unter 15 Tage alt sind und deren Sendungen sich auf eine Gartenausstellung beziehen.
 
@@ -86,7 +90,7 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
    * Konfigurieren Sie einen Datenfilter. Wählen Sie dazu **[!UICONTROL Filterbedingungen]** und danach **[!UICONTROL Weiter]** aus.
 
-     ![Datenfilterfenster mit in der Liste der Einschränkungsfilter ausgewählten Filterbedingungen.](assets/query_editor_nveau_22.png)
+     ![Datenfilterfenster mit ausgewählten Filterbedingungen in der Liste der Einschränkungsfilter.](assets/query_editor_nveau_22.png)
 
    * Rufen Sie Trackinglogs über einen bestimmten Zeitraum für einen Versand ab. Drei Filterregeln sind erforderlich: zwei Datumsbedingungen, um den Suchzeitraum zwischen 2 Wochen vor dem aktuellen Datum und dem Tag vor dem aktuellen Datum festzulegen; und eine weitere Bedingung, um die Suche auf einen bestimmten Versand einzuschränken.
 
@@ -98,7 +102,7 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
      Klicken Sie auf **[!UICONTROL Beenden]**.
 
-     ![Fenster „Formelart“ mit hervorgehobenem Wert „Prozess am Datum und Aktuelles Datum abzüglich n Tagen“ auf „15“ und „Beenden“.](assets/query_editor_nveau_24.png)
+     ![Fenster vom Typ Formel mit hervorgehobenem „Prozess am“ und „Aktuelles Datum abzüglich n Tage“ auf „15“ und „Beenden“.](assets/query_editor_nveau_24.png)
 
    * Zur Suche nach dem Enddatum der gewünschten Trackingperiode ist eine weitere Bedingungszeile erforderlich. **&#x200B;**&#x200B;Im Feld **[!UICONTROL Ausdruck]** wählen Sie wieder **[!UICONTROL Datum (@logDate)]**.
 
@@ -106,7 +110,7 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
      Klicken Sie auf **[!UICONTROL Beenden]**.
 
-     ![Fenster „Formeltyp“ mit hervorgehobenem „Prozess am“ und „Aktuelles Datum abzüglich n Tage“ für „1“ und „Beenden“.](assets/query_editor_nveau_65.png)
+     ![Fenster vom Typ Formel mit hervorgehobenem „Prozess am“ und „Aktuelles Datum abzüglich n Tagen“ auf „1“ und „Beenden“.](assets/query_editor_nveau_65.png)
 
      Der gewünschte Zeitraum wurde konfiguriert. In der dritten Filterbedingung gilt es, nur einen bestimmten Versand zu berücksichtigen.
 
@@ -114,7 +118,7 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
      Klicken Sie auf **[!UICONTROL Beenden]**.
 
-     ![Feld zur Auswahl des Fensters mit dem hervorgehobenen Feld „Titel (@label)“ und hervorgehobener Option „Fertigstellen“.](assets/query_editor_nveau_66.png)
+     ![Feld zur Auswahl des Fensters, wobei das Feld „Titel (@label)“ hervorgehoben und „Beenden“ hervorgehoben ist.](assets/query_editor_nveau_66.png)
 
      Gesucht wird ein Versand zum Thema &quot;Gartenausstellung&quot;. Wählen Sie den Operator **[!UICONTROL enthält]** und geben Sie im Feld **[!UICONTROL Wert]** &quot;Garten&quot; ein, wenn Sie sich nicht an den genauen Versandtitel erinnern können.
 
@@ -125,7 +129,7 @@ Gehen Sie für dieses Beispiel wie folgt vor:
 
    Die Trackinglogs werden wie gewünscht in absteigender Reihenfolge angezeigt.
 
-   ![Datenvorschau-Fenster mit der Tracking-Log-Anzahl pro Empfänger-E-Mail in absteigender Reihenfolge, von 6 bis 2.](assets/query_editor_tracklog_04.png)
+   ![Anzahl der Trackinglogs im Datenvorschaufenster pro Empfänger-E-Mail in absteigender Reihenfolge, von 6 bis 2.](assets/query_editor_tracklog_04.png)
 
    Die höchste Anzahl an Logs für eine Benutzerin bzw. einen Benutzer ist 6 für diesen Versand. 5 verschiedene Benutzende haben die Versand-E-Mail geöffnet oder auf einen der Links in der E-Mail geklickt.
 
@@ -138,13 +142,13 @@ Gehen Sie wie folgt vor:
 1. Ziehen Sie eine **[!UICONTROL Abfrage]** in den Workflow-Arbeitsbereich und öffnen Sie sie.
 1. Wählen Sie **[!UICONTROL Abfrage bearbeiten]** aus und wählen Sie für die Zielgruppen- und Filterdimension die Option **[!UICONTROL Empfänger]** aus.
 
-   ![Fenster Zielgruppendimension und Filterdimension , wobei sowohl die Dimensionen „Empfänger“ als auch die Filterbedingungen ausgewählt sind.](assets/query_recipients_1.png)
+   ![Fenster der Zielgruppen- und Filterdimension, in dem sowohl Dimensionen auf „Empfänger“ als auch Filterbedingungen ausgewählt sind.](assets/query_recipients_1.png)
 
 1. Wählen Sie **[!UICONTROL Filterbedingungen]** und danach **[!UICONTROL Weiter]** aus.
 1. Verwenden Sie die Schaltfläche **[!UICONTROL Hinzufügen]** und wählen Sie **[!UICONTROL Trackinglogs]** aus.
 1. Wählen Sie für den **[!UICONTROL Operator]** des **[!UICONTROL Trackinglogs]**-Ausdrucks **[!UICONTROL Nicht wie]** aus.
 
-   ![Filterfenster mit dem Ausdruck für Trackinglogs (trackingLog) und ohne vorhanden, z. B. Operator.](assets/query_open_1.png)
+   ![Filterfenster mit dem Ausdruck für Trackinglogs (trackingLog) und dem nicht vorhandenen Operator &#x200B;](assets/query_open_1.png).
 
 1. Fügen Sie einen weiteren Ausdruck hinzu. Wählen Sie in der **[!UICONTROL URL]**-Kategorie die Option **[!UICONTROL Typ]** aus.
 1. Wählen Sie dann für den **[!UICONTROL Operator]** die Option **[!UICONTROL Gleich]** und für den **[!UICONTROL Wert]** die Option **[!UICONTROL Offen]** aus.
@@ -158,7 +162,7 @@ Gehen Sie wie folgt vor:
 1. Um als Wert die letzten sieben Tage festzulegen, wählen Sie im Feld **[!UICONTROL Wert]** die Schaltfläche **[!UICONTROL Ausdruck bearbeiten]** aus.
 1. Wählen Sie in der Kategorie **[!UICONTROL Funktion]** die Option **[!UICONTROL Aktuelles Datum abzüglich n Tage]** aus und fügen Sie die gewünschte Anzahl an Tagen hinzu. Hier interessieren uns die letzten 7 Tage.
 
-   ![Fenster „Formeltyp“ mit dem Wert „Prozess am“ und „Aktuelles Datum abzüglich n Tage“ auf 7.](assets/query_open_4.png) festgelegt
+   ![Fenster vom Typ Formel mit dem Wert „Prozess am“ und „Aktuelles Datum abzüglich n Tage“ auf 7 gesetzt.](assets/query_open_4.png)
 
 Ihre ausgehende Transition wird Empfänger enthalten, die in den letzten sieben Tagen keine E-Mail geöffnet haben.
 
@@ -176,21 +180,21 @@ Im folgenden Beispiel erfahren Sie, wie Sie alle Profile auswählen können, die
 
 1. Wählen Sie aus der Liste der Einschränkungsfilter die Filterbedingungen aus und klicken Sie auf die Schaltfläche **[!UICONTROL Ausdruck bearbeiten]**. Markieren Sie nun im Knoten der Trackinglogs das Feld **[!UICONTROL Datum]**.
 
-   ![Filterdimension auf „Empfänger-Trackinglog“ eingestellt, wobei das Feld Datum im Fenster Auswahl des Felds ausgewählt wird.](assets/s_advuser_query_sample1.1.png)
+   ![Die Filterdimension wurde auf das Empfängerverfolgungsprotokoll festgelegt, wobei das Datumsfeld im Fenster „Auswahl des Felds“ ausgewählt wurde.](assets/s_advuser_query_sample1.1.png)
 
    Klicken Sie auf **[!UICONTROL Beenden]**, um die Auswahl zu bestätigen.
 
    Um nur die Trackinglogs der letzten 14 Tage abzurufen, müssen Sie den Operator **[!UICONTROL Größer als]** wählen.
 
-   ![Filterfenster am Datum (@logDate) mit geöffneter Dropdown-Liste „Operator“ und hervorgehobenem „After“-Operator.](assets/s_advuser_query_sample1.4.png)
+   ![Filterfenster für Datum (@logDate) mit geöffneter Dropdown-Liste „Operator“ und hervorgehobenem „After“-Operator.](assets/s_advuser_query_sample1.4.png)
 
    Klicken Sie in der **[!UICONTROL Wert]**-Spalte wiederum auf **[!UICONTROL Ausdruck bearbeiten]**, um die Formel zur Datumsberechnung zu definieren. Kreuzen Sie die Option **[!UICONTROL Aktuelles Datum abzüglich n Tage]** an und geben Sie 15 ein.
 
-   ![Fenster „Formeltyp“ im Bearbeitungsausdruck geöffnet, wobei das aktuelle Datum minus n Tage auf 15 gesetzt ist.](assets/s_advuser_query_sample1.5.png)
+   ![Fenster vom Typ Formel wurde im Bearbeitungsausdruck geöffnet, wobei das aktuelle Datum minus n Tage auf 15 gesetzt wurde.](assets/s_advuser_query_sample1.5.png)
 
    Klicken Sie auf die Schaltfläche **[!UICONTROL Beenden]** des Formelfensters. Klicken Sie im Filterfenster auf die Registerkarte **[!UICONTROL Vorschau]** , um die Targeting-Kriterien zu überprüfen.
 
-   ![Filterfenster auf der Registerkarte Vorschau , in dem die 53 Empfänger aufgelistet sind, die den Zielgruppenbestimmungskriterien entsprechen.](assets/s_advuser_query_sample1.6.png)
+   ![Filterfenster auf der Registerkarte „Vorschau“, in dem die 53 Empfänger aufgelistet sind, die den Zielgruppenbestimmungskriterien entsprechen.](assets/s_advuser_query_sample1.6.png)
 
 ## Verhalten der Empfänger nach einem Versand filtern {#filtering-recipients--behavior-folllowing-a-delivery}
 
@@ -214,13 +218,13 @@ Die folgenden Schritte zeigen die Konfiguration der **[!UICONTROL Aufspaltung]**
 
 1. Öffnen Sie das Feld **[!UICONTROL Aufspaltung]**. Geben Sie auf der Registerkarte **[!UICONTROL Allgemein]** einen Titel ein, z. B. **Aufspaltung nach Verhalten**.
 
-   ![Registerkarte „Allgemein“ der Aktivität „Aufspaltung“ mit dem Feld Titel, das auf „Aufspaltung auf Grundlage des Verhaltens“ eingestellt ist.](assets/query_editor_ex_04.png)
+   ![Registerkarte „Allgemein“ der Aufspaltungsaktivität mit dem Feld „Titel“, das auf „Aufspaltung auf Grundlage des Verhaltens“ gesetzt wurde.](assets/query_editor_ex_04.png)
 
 1. Konfigurieren Sie im Tab **[!UICONTROL Teilmengen]** die erste Verzweigung der Aufspaltung. Nennen Sie diesen Zweig beispielsweise &quot;**Haben geklickt**&quot;.
 1. Wählen Sie die Option **[!UICONTROL Filterbedingung für die Eingangspopulation hinzufügen]**. Klicken Sie auf **[!UICONTROL Bearbeiten]**.
 1. Doppelklicken Sie im Fenster **[!UICONTROL Zielgruppenbestimmungs- und Filterdimension]** auf den Filter **[!UICONTROL Versandempfänger]**.
 
-   ![Registerkarte „Untergruppen aufteilen“ mit ausgewählter Filterbedingung hinzufügen und hervorgehobener Option „Empfänger eines Versands“.](assets/query_editor_ex_05.png)
+   ![Registerkarte „Teilmengen aufteilen“ mit ausgewählter Filterbedingung hinzufügen und hervorgehobener Option „Empfänger eines Versands“.](assets/query_editor_ex_05.png)
 
 1. Wählen Sie im **[!UICONTROL Zielelement]**-Fenster das auf diesen Zweig zutreffende Verhalten: **[!UICONTROL Empfänger, die geklickt haben (E-Mail)]**.
 
@@ -228,16 +232,16 @@ Die folgenden Schritte zeigen die Konfiguration der **[!UICONTROL Aufspaltung]**
 
    Die Empfänger dieses Zweigs bekommen also den Versand &quot;Wassersport-Angebote&quot;.
 
-   ![Fenster des Zielelements mit dem Verhalten auf Empfänger festgelegt, die geklickt haben (E-Mail) und der Versand durch die Transition angegeben wurde.](assets/query_editor_ex_08.png)
+   ![Fenster des Zielelements mit einem Verhalten, das auf Empfänger eingestellt ist, die geklickt haben (E-Mail), und einem Versand, der durch die Transition angegeben wurde.](assets/query_editor_ex_08.png)
 
 1. Definieren Sie die zweite Verzweigung. Diese Verzweigung enthält die Folge-E-Mail mit demselben Inhalt wie der erste Versand. Gehen Sie zur Registerkarte **[!UICONTROL Teilmengen]** und klicken Sie auf **[!UICONTROL Hinzufügen]**, um sie zu erstellen.
 
-   ![Registerkarte „Teilmengen aufteilen“ mit angeklickter Teilmenge und hervorgehobener Schaltfläche „Hinzufügen“, um eine zweite Teilmenge zu erstellen.](assets/query_editor_ex_06.png)
+   ![Registerkarte „Teilmengen aufteilen“, auf der die angeklickte Teilmenge und die Schaltfläche „Hinzufügen“ hervorgehoben sind, um eine zweite Teilmenge zu erstellen.](assets/query_editor_ex_06.png)
 
 1. Eine weitere Unterregisterkarte wird angezeigt. Benennen Sie sie z. B. **Haben nicht geklickt**.
 1. Aktivieren Sie die Option **[!UICONTROL Filterbedingung für die Eingangspopulation hinzufügen]**. Klicken Sie auf **[!UICONTROL Bearbeiten...]**.
 
-   ![Registerkarte „Teilmengen aufteilen“ für die Schaltfläche „Teilmenge nicht geklickt“ mit hervorgehobenem Link „Bearbeiten“ für die Filterbedingung.](assets/query_editor_ex_07.png)
+   ![Registerkarte „Teilmengen aufteilen“ für die nicht auf „Teilmenge aufteilen“ geklickt hat, wobei der Link „Bearbeiten“ für die Filterbedingung hervorgehoben wurde.](assets/query_editor_ex_07.png)
 
 1. Doppelklicken Sie im Fenster **[!UICONTROL Zielgruppenbestimmungs- und Filterdimension]** auf den Filter **[!UICONTROL Versandempfänger]**.
 1. Wählen Sie im Fenster **[!UICONTROL Zielelement]** das Verhalten **[!UICONTROL Empfänger, die nicht geklickt haben (E-Mail)]**. Wählen Sie die Option **[!UICONTROL Von der Transition festgelegter Versand]**, wie für den letzten Zweig angezeigt.
@@ -256,4 +260,4 @@ Folgende Empfängerverhalten wurden standardmäßig in der Anwendung hinterlegt:
 * **[!UICONTROL Empfänger, die weder geöffnet noch geklickt haben (E-Mail),]**
 * **[!UICONTROL Empfänger, die nicht geklickt haben (E-Mail).]**
 
-  ![Verhaltensliste des Zielelements mit allen Empfängern, geöffnet oder geklickt, geklickt, fehlgeschlagen und nicht auf Optionen geklickt.](assets/query_editor_ex_02.png)
+  ![Verhaltensliste des Zielelements mit allen Empfängern, geöffnet oder angeklickt, angeklickt, fehlgeschlagen und nicht auf Optionen geklickt.](assets/query_editor_ex_02.png)

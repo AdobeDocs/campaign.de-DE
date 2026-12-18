@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: c116d86a-d3e2-47e3-a641-e2d7c8cc575c
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/TKvl7xT7fg-r5vU8jW8sg0L-Xy-mC-JEvC2WeM4hmz4'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -24,12 +25,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1067'
-ht-degree: 73%
+source-wordcount: '1102'
+ht-degree: 70%
 ---
 # Platzierungen erstellen{#creating-offer-spaces}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Platzierungen erstellen, den Vorschlagsstatus bei der Erstellung und Annahme konfigurieren und Angebote pro Platzierung in der Vorschau anzeigen können, damit die Angebotsberichte die Informationen enthalten, die angezeigt werden sollen.
+
+>[!ENDSHADEBOX]
 
 Der Content des Angebotskatalogs wird in Platzierungen konfiguriert. Standardmäßig kann der Content **[!UICONTROL die folgenden Felder enthalten: Titel]**, **[!UICONTROL Ziel-URL]**, **[!UICONTROL Bild-URL]**, **[!UICONTROL HTML-Inhalt]** und **[!UICONTROL Textinhalt]**. Die Feldsequenz wird in der Angebotsplatzierung konfiguriert.
 
@@ -37,7 +44,7 @@ Als **technischer Administrator** können Sie in der Design-Umgebung Angebotspla
 
 Das HTML-Rendering wird über eine Rendering-Funktion erstellt. Die Reihenfolge der in der Rendering-Funktion definierten Felder muss mit der im Content konfigurierten Sequenz übereinstimmen.
 
-![Platzierungseigenschaften mit den erforderlichen Feldern Bild-URL, Ziel-URL, Titel und eine entsprechende HTML-Rendering-Funktion](assets/offer_space_create_009.png)
+![Platzierungseigenschaften mit erforderlichen Feldern für Bild-URL, Ziel-URL, Titel und eine entsprechende HTML-Rendering-Funktion](assets/offer_space_create_009.png)
 
 Gehen Sie wie folgt vor, um eine neue Platzierung zu erstellen:
 
@@ -47,17 +54,17 @@ Gehen Sie wie folgt vor, um eine neue Platzierung zu erstellen:
 
 1. Benennen Sie die Platzierung und wählen Sie aus der Dropdown-Liste den E-Mail-Kanal aus.
 
-   ![Registerkarte „Eigenschaften“ der Platzierung mit der Bezeichnung E-Mail / Clients und dem Kanal E-Mail](assets/offer_space_create_002.png)
+   ![Registerkarte „Eigenschaften“ der Platzierung mit der Bezeichnung „E-Mail/Clients“ und der Kanaleinstellung „E-Mail“](assets/offer_space_create_002.png)
 
-1. Markieren Sie die **[!UICONTROL Einzelmodus aktivieren]**.
+1. Aktivieren Sie die Option **[!UICONTROL Einzelmodus aktivieren]**.
 
 1. Klicken Sie dann im Bereich **[!UICONTROL Felder des Angebotsinhalts]** auf **[!UICONTROL Hinzufügen]**.
 
-   ![Platzierungseigenschaften mit der Schaltfläche Hinzufügen neben der Liste der Felder mit Angebotsinhalten](assets/offer_space_create_003.png)
+   ![Eigenschaften der Platzierung mit der Schaltfläche „Hinzufügen“ neben der Liste der Felder mit Angebotsinhalten](assets/offer_space_create_003.png)
 
 1. Wählen Sie aus dem **[!UICONTROL Inhalt]**-Knoten unter Berücksichtigung der Reihenfolge folgende Felder aus: **[!UICONTROL Titel]**, **[!UICONTROL Bild-URL]**, **[!UICONTROL HTML-Inhalt]** und schließlich **[!UICONTROL Ziel-URL]**.
 
-   ![Wählen Sie ein Ausdrucksdialogfeld aus, in dem die Inhaltsfelder, wie Bild-URL, Textinhalt und Titel, aufgelistet sind](assets/offer_space_create_004.png)
+   ![Select ist ein Ausdrucksdialogfeld, in dem die Inhaltsfelder, wie Bild-URL, Textinhalt und Titel, aufgelistet sind](assets/offer_space_create_004.png)
 
 1. Machen Sie jedes Feld zum **[!UICONTROL Pflichtfeld]**.
 
@@ -65,7 +72,7 @@ Gehen Sie wie folgt vor, um eine neue Platzierung zu erstellen:
    >
    >Diese Option wird in der Vorschau verwendet und macht die Platzierungen bei der Veröffentlichung ungültig, wenn eines der Pflichtfelder im Angebot fehlt. Wenn jedoch ein Angebot bereits auf einer Platzierung live ist, werden diese Kriterien nicht berücksichtigt.
 
-   ![Liste der Inhaltsfelder des Angebots mit Titel, Bild-URL, HTML-Inhalt und Ziel-URL, alle erforderlich](assets/offer_space_create_005.png)
+   ![Liste der Felder für Angebotsinhalte mit Titel, Bild-URL, HTML-Inhalt und Ziel-URL, alle erforderlich](assets/offer_space_create_005.png)
 
 1. Klicken Sie auf **[!UICONTROL Funktionen bearbeiten...]**, um eine Rendering-Funktion zu erstellen.
 
@@ -73,7 +80,7 @@ Gehen Sie wie folgt vor, um eine neue Platzierung zu erstellen:
 
    **Hinweis** – Das XML-Format ist auf eingehende Interaktionen beschränkt, die in dieser Produktversion nicht verfügbar sind. [Weitere Informationen](../start/v7-to-v8.md#gs-unavailable-features)
 
-   ![Platzierungseigenschaften mit hervorgehobenem Link „Funktionen bearbeiten“ unter „Rendering-Funktionen](assets/offer_space_create_006.png)_
+   ![Platzierungseigenschaften mit hervorgehobenem Link „Funktionen bearbeiten“ unter „Rendering-Funktionen“](assets/offer_space_create_006.png)_
 
 1. Gehen Sie in den **[!UICONTROL HTML-Rendering]**-Tab und kreuzen Sie die Option **[!UICONTROL HTML-Rendering-Funktion überschreiben]** an.
 1. Geben Sie nun Ihre Rendering-Funktion ein.
@@ -116,7 +123,7 @@ Gehen Sie dazu wie folgt vor:
 1. Gehen Sie in den **[!UICONTROL Speicherung]**-Tab der zu konfigurierenden Platzierung.
 1. Wählen Sie den Status aus, der bei der Vorschlagserzeugung zugewiesen werden soll.
 
-   ![Registerkarte Speicherung, auf der die Liste Vorschlagsstatus geöffnet und der angezeigte Status ausgewählt ist](assets/offer_update_status_001.png)
+   ![Registerkarte „Speicherung“ mit geöffneter Liste „Vorschlagsstatus“ und ausgewähltem Status](assets/offer_update_status_001.png)
 
 ### Angebotsstatus bei Akzeptanz des Vorschlags {#configuring-the-status-when-the-proposition-is-accepted}
 
@@ -127,7 +134,7 @@ Gehen Sie dazu wie folgt vor:
 1. Gehen Sie in den **[!UICONTROL Speicherung]**-Tab der zu konfigurierenden Platzierung.
 1. Wählen Sie den Status aus, den der Vorschlag erhalten soll, nachdem er akzeptiert wurde.
 
-   ![Registerkarte „Speicherung“ mit geöffneter Liste „Bei Akzeptanzstatus“ und ausgewähltem Status „Akzeptiert“](assets/offer_update_status_002.png)
+   ![Registerkarte „Speicherung“ mit geöffneter Liste „Bei Akzeptanzstatus“ und ausgewähltem Status](assets/offer_update_status_002.png)
 
 
 **Eingehende Interaktionen**
@@ -164,13 +171,13 @@ Sie können den Status **[!UICONTROL Interessant]** automatisch auf einen Angebo
 
 Auf der Registerkarte **[!UICONTROL Vorschau]** können Sie die Angebote anzeigen, die basierend auf einer zuvor ausgewählten Methode für den Empfänger infrage kommen. Beim folgenden Beispiel kommt der Empfänger für drei Angebote per Briefpost infrage.
 
-![Registerkarte „Platzierungsvorschau“ mit drei geeigneten Angeboten, die nach Gewichtung und gerendertem Angebotsinhalt sortiert sind](assets/offer_space_overview_002.png)
+![Registerkarte für die Vorschau von Platzierungen mit drei geeigneten Angeboten, sortiert nach Gewichtung und gerendertem Angebotsinhalt](assets/offer_space_overview_002.png)
 
 Sollte kein Angebot für einen Empfänger infrage kommen, ist dies in der Vorschau leicht erkennbar.
 
-![Registerkarte „Platzierungsvorschau“ mit der Meldung „Kein Angebot geeignet“](assets/offer_space_overview_001.png)
+![Registerkarte für die Vorschau der Platzierung, auf der die Meldung „Kein Angebot geeignet“ angezeigt wird](assets/offer_space_overview_001.png)
 
 
 Die Vorschau kann Kontexte ignorieren, wenn diese auf eine Platzierung beschränkt sind. Dies ist der Fall, wenn das Interaktionsschema erweitert wurde, um Felder hinzuzufügen, auf die in einem Bereich mithilfe eines eingehenden Kanals verwiesen wird.
 
-Weitere Informationen hierzu finden Sie in diesem Beispiel unter [Erweiterungsbeispiel](extension-example.md).
+Weitere Informationen hierzu finden Sie in diesem Beispiel im [Erweiterungsbeispiel](extension-example.md).

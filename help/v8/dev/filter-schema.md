@@ -5,6 +5,7 @@ feature: Schema Extension
 role: Developer
 level: Intermediate, Experienced
 exl-id: e8ad021c-ce2e-4a74-b9bf-a989d8879fd1
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/2T0OxjyVTM9-lzsOfcaqv81YVtVvrNpprpyC0VLoWgU'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -34,12 +35,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '401'
-ht-degree: 84%
+source-wordcount: '437'
+ht-degree: 77%
 ---
 # Filtern von Schemata{#filter-schemas}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Schemazugriff mit Systemfiltern filtern, integrierte Schemata schützen und ihre Systemfilter ändern können, damit Sie die Lese- und Schreibberechtigungen von Entitäten verwalten können, die in Schemata beschrieben sind.
+
+>[!ENDSHADEBOX]
 
 ## Systemfilter {#system-filters}
 
@@ -69,7 +76,7 @@ Diese Filter werden auf der **Hauptelementebene** der Schemata eingegeben und k�
 
 * Schränken Sie die LESE- und SCHREIB-Berechtigungen ein:
 
-  Hier wird der Filter verwendet, um sowohl LESE- als auch SCHREIB-Berechtigungen für das Schema für alle Operatoren zu verbieten. Nur das **interne** Konto, dargestellt durch den Ausdruck &quot;$(loginId)!=0“, verfügt über diese Berechtigungen.
+  Hier wird der Filter verwendet, um sowohl LESE- als auch SCHREIB-Berechtigungen für das Schema für alle Operatoren zu verbieten. Nur das **interne**-Konto, dargestellt durch den Ausdruck &quot;$(loginId)!=0“, verfügt über diese Berechtigungen.
 
   ```xml
   <sysFilter name="readAccess"> 
@@ -92,7 +99,7 @@ Diese Filter werden auf der **Hauptelementebene** der Schemata eingegeben und k�
 Standardmäßig sind integrierte Schemata nur mit SCHREIB-Berechtigungen für Benutzer mit ADMINISTRATOR-Rechten zugänglich:
 
 * ncm:publishing
-* NL:monitoring
+* nl:monitoring
 * nms:calendar
 * xtk:builder
 * xtk:connections
@@ -124,7 +131,7 @@ Standardmäßig sind integrierte Schemata nur mit SCHREIB-Berechtigungen für Be
 
 >[!CAUTION]
 >
->LESE- und SCHREIB-Berechtigungen für das **xtk:sessionInfo**-Schema sind nur über das interne Konto einer Adobe Campaign-Instanz zugänglich.
+>LESE- und SCHREIB-Berechtigungen für das Schema **xtk:sessionInfo** sind nur über das interne Konto einer Adobe Campaign-Instanz zugänglich.
 
 ## Systemfilter der integrierten Schemata ändern
 

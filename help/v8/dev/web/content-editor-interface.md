@@ -25,20 +25,24 @@ subfeature_v2:
     internal-label: Landing pages
   - id: c8da4fdd-eb94-4751-a43c-f82733fb2d6e
     internal-label: Email design
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '665'
-ht-degree: 77%
+source-wordcount: '695'
+ht-degree: 74%
 ---
 # Benutzeroberfläche des Inhaltseditors{#content-editor-interface}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Bearbeitungsfenster, globale Optionen, Blockoptionen und die Inhaltssymbolleiste verwenden können, um den Status des Inhalts anzuzeigen, zu ändern und zu überprüfen.
+
+>[!ENDSHADEBOX]
 
 ## Bearbeitungsfenster {#editing-window}
 
 Das DCE-Bearbeitungsfenster ist in drei verschiedene Abschnitte unterteilt. Dort können Sie den Inhalt anzeigen, ändern und seinen Status prüfen.
 
-![DCE-Bearbeitungsfenster mit drei nummerierten Bereichen: Statusmeldung, Inhaltsbereich und rechtes Optionsfeld](assets/dce_decoupe_window_nb.png)
+![DCE-Bearbeitungsfenster mit drei nummerierten Abschnitten: Statusmeldung, Inhaltsbereich und rechtes Optionsfeld](assets/dce_decoupe_window_nb.png)
 
 1. Der **obere** Abschnitt ist ein Anzeigebereich für Nachrichten an die benutzende Person. Diese Meldungen geben den Status der Web-Anwendung oder des erstellten Versands sowie Warnungen und Fehlermeldungen im Zusammenhang mit dem Inhalt an. Weitere Informationen hierzu finden Sie unter [HTML-Inhaltsstatus](content-editing-best-practices.md#html-content-statuses).
 1. Der Abschnitt **links** im Fenster ist der Bereich für die Bearbeitung von Inhalten. Hier kann die benutzende Person direkt über die Popup-Symbolleiste einen Link in ein Bild einfügen, die Schriftart ändern, ein Feld löschen etc. Weitere Informationen finden Sie unter [Bearbeiten von Formularen](editing-content.md#editing-forms).
@@ -52,13 +56,13 @@ Das DCE-Bearbeitungsfenster ist in drei verschiedene Abschnitte unterteilt. Dort
 
 Dort finden Sie vier Symbole:
 
-![Globale Optionssymbole: Blöcke anzeigen/ausblenden, anderen Inhalt auswählen, als Vorlage speichern und Eigenschaften der Seite](assets/dce_icons_sidebar.png)
+![Symbole für globale Optionen: Blöcke anzeigen/ausblenden, einen anderen Inhalt auswählen, als Vorlage speichern und Eigenschaften der Seite](assets/dce_icons_sidebar.png)
 
 * Mit dem Symbol **Bausteine anzeigen/ausblenden** können Sie Inhaltsbausteine mit blauen Rahmen versehen (entspricht dem HTML-Tag `<div>`).
 
 * Über das Symbol **Anderen Inhalt wählen** können Sie neuen Inhalt aus einer (bereits erstellten oder nativen) Vorlage laden.
 
-  ![Wählen Sie ein Inhaltsdialogfeld mit Aus einer Datei und verfügbaren Vorlagen wie Kontakt und Clickthrough aus](assets/dce_popup_templatechoice.png)
+  ![Wählen Sie ein Inhaltsdialogfeld mit Aus einer Datei und verfügbaren Vorlagen wie Kontakt und Clickthrough](assets/dce_popup_templatechoice.png)
 
   >[!CAUTION]
   >
@@ -66,11 +70,11 @@ Dort finden Sie vier Symbole:
 
 * Mit dem Symbol **Als Vorlage speichern** können Sie den aktuellen Inhalt als Vorlage speichern. Geben Sie den Titel und den internen Namen der Vorlage ein. Vorlagen werden im Knoten **[!UICONTROL Ressourcen > Vorlagen > Inhaltsvorlagen]** gespeichert.
 
-  ![Als Vorlagendialog speichern mit den Feldern Titel, Interner Name und Ordner](assets/dce_popup_savetemplate.png)
+  ![Dialogfeld „Als Vorlage speichern“ mit den Feldern „Bezeichnung“, „Interner Name“ und „Ordner“](assets/dce_popup_savetemplate.png)
 
   Nach dem Speichern ist die Vorlage verfügbar und kann für neuen Inhalt wieder ausgewählt werden.
 
-  ![Registerkarte „E-Mail-Versand HTML-Inhalt“ mit der gespeicherten Vorlage für Musik und Kunst , die in den Inhaltsvorlagen verfügbar ist](assets/dce_create_fromtemplate.png)
+  ![Registerkarte für E-Mail-Versand-HTML-Inhalt mit der gespeicherten Vorlage für Musik und Kunst , die in den Inhaltsvorlagen verfügbar ist](assets/dce_create_fromtemplate.png)
 
 * Mit dem Symbol **Seiteneigenschaften** können Sie Informationen zum Inhalt am oberen Rand der HTML-Seite auswählen.
 

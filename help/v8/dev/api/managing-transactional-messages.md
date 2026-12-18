@@ -25,12 +25,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '744'
-ht-degree: 80%
+source-wordcount: '784'
+ht-degree: 76%
 ---
 # Verwalten von Transaktionsnachrichten {#managing-transactional-messages}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Transaktionsereignis mit der REST-Transaktionsnachrichten-API senden, die Anfragekopfzeile und den Hauptteil festlegen und den Ereignisstatus überprüfen, damit Sie das Auslösen des Ereignisses in Ihre Website integrieren können.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -51,7 +57,7 @@ Das Transaktionsereignis wird über eine POST-Anfrage mit der folgenden URL-Stru
 POST https://mc.adobe.io/<ORGANIZATION>/campaign/<transactionalAPI>/<eventID>
 ```
 
-* **&lt;ORGANISATION>**: Ihre persönliche Organisationskennung. Siehe [Muss lesen](must-read.md).
+* **&lt;ORGANISATION>**: Ihre persönliche Organisationskennung. Siehe [Muss-gelesen](must-read.md).
 
 * **&lt;transactionalAPI>**: die Endpunkte der Transaktionsnachrichten-API.
 

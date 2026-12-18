@@ -26,12 +26,18 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '577'
-ht-degree: 100%
+source-wordcount: '606'
+ht-degree: 95%
 ---
 # Anweisungen zur Vorab-Bearbeitung {#pre-processing-instructions}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Anweisungen zum Einschließen, zum Wert und zur Vorab-Bearbeitung im Versandinhalt verwenden können, um ein Skript für die URL der verfolgten E-Mail zu erstellen.
+
+>[!ENDSHADEBOX]
 
 Sie können eine bestimmte Syntax im Versandinhalt verwenden, um Anweisungen hinzuzufügen und die URL der getrackten E-Mail zu skripten. Die Anweisungen &quot;&lt;%@&quot; sind keine JavaScript-Anweisungen. Diese Syntax ist spezifisch für Adobe Campaign.
 

@@ -38,12 +38,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '894'
-ht-degree: 100%
+source-wordcount: '937'
+ht-degree: 95%
 ---
 # Eingabeformulare{#input-forms}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Eingabeformular so strukturieren, dass Sie ein Bearbeitungssteuerelement erhalten, das sich automatisch an den entsprechenden Datentyp anpasst und die im Schema definierte Beschriftung verwendet, diese dann formatieren und Listentypsteuerelemente und Container verwenden.
+
+>[!ENDSHADEBOX]
 
 Im Folgenden werden einige Grundprinzipien bezüglich der Formulare in Adobe Campaign dargestellt.
 

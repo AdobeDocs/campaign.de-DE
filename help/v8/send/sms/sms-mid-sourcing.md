@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '834'
-ht-degree: 71%
+source-wordcount: '873'
+ht-degree: 68%
 ---
 # SMS in einer Mid-Sourcing-Infrastruktur {#sms-mid}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den SMS-Benutzer, das externe SMS-Konto und das externe SMPP-Konto erstellen und eine Versandvorlage konfigurieren, die auf das externe Konto verweist, um den Versandprozess in einer Mid-Sourcing-Infrastruktur zu optimieren.
+
+>[!ENDSHADEBOX]
 
 Für SMS-Sendungen mit einer Mid-Sourcing-Infrastruktur ist Folgendes erforderlich:
 
@@ -66,11 +72,11 @@ Wählen Sie im sich öffnenden neuen Fenster in der Liste **[!UICONTROL Ordner]*
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL OK]**.
 
-   ![Dialogfeld „Gruppen oder spezifische Berechtigungen hinzufügen“ mit ausgewählter benannter Berechtigung „ADMINISTRATION“](assets/smsoperator_rights.png){zoomable="yes"}
+   ![Dialogfeld „Gruppen oder spezifische Berechtigungen hinzufügen“ mit ausgewählter Berechtigung „ADMINISTRATION“](assets/smsoperator_rights.png){zoomable="yes"}
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Speichern]**, um die Erstellung der SMS-Benutzerin bzw. des SMS-Benutzers abzuschließen.
 
-   ![SMS-Benutzerformular mit hinzugefügter Berechtigung ADMINISTRATION und hervorgehobener Schaltfläche „Speichern“](assets/smsoperator_save.png){zoomable="yes"}
+   ![SMS-Benutzerformular mit ADMINISTRATORRECHT hinzugefügt und hervorgehobener Schaltfläche „Speichern“](assets/smsoperator_save.png){zoomable="yes"}
 
 Sie können sie bzw. ihn jetzt in der Benutzerliste sehen.
 
@@ -86,17 +92,17 @@ In einer Mid-Sourcing-Infrastruktur müssen Sie wie unten beschrieben ein extern
 
 1. Klicken Sie unter **[!UICONTROL Administration]** > **[!UICONTROL Plattform]** > **[!UICONTROL Externe Konten]** auf das Symbol **[!UICONTROL Neu]**.
 
-   ![Liste der externen Konten unter Administration > Plattform mit hervorgehobenem Symbol „Neu“](assets/sms_extaccount.png){zoomable="yes"}
+   ![Liste der externen Konten in Administration > Plattform mit hervorgehobenem Symbol „Neu“](assets/sms_extaccount.png){zoomable="yes"}
 
 1. Legen Sie den **[!UICONTROL Titel]** und den **[!UICONTROL internen Namen]** Ihres externen Kontos fest. Definieren Sie den Kontotyp als **[!UICONTROL Routing]**, aktivieren Sie das Feld **[!UICONTROL Aktiviert]** und wählen Sie **[!UICONTROL Mobiltelefon (SMS)]** als Kanal sowie **[!UICONTROL Mid-Sourcing]** als Versandmodus aus.
 
-   ![Registerkarte Allgemein des externen Kontos: Routing-Typ, Aktiviert, Mobile-Kanal (SMS) und Mid-Sourcing-Versandmodus](assets/mid_smsextaccount.png){zoomable="yes"}
+   ![Registerkarte „Allgemein“ des externen Kontos: Routing-Typ, Aktiviert, Mobile-Kanal (SMS) und Mid-Sourcing-Versandmodus](assets/mid_smsextaccount.png){zoomable="yes"}
 
 1. Füllen Sie auf der Registerkarte **[!UICONTROL Mid-Sourcing]** das Formular mit der URL des Mid-Sourcing-Servers und der bzw. dem zuvor auf dem Mid-Sourcing-Server erstellten SMS-Benutzerin bzw. SMS-Benutzer aus.
 
    Bestätigen Sie die Verbindung, indem Sie auf die Schaltfläche **[!UICONTROL Verbindung testen]** klicken.
 
-   ![Registerkarte „Mid-Sourcing“ mit Server-URL, SMS-Benutzerkonto, Kennwort und Schaltfläche „Verbindung testen“](assets/midtab_smsextaccount.png){zoomable="yes"}
+   ![Registerkarte „Mid-Sourcing“ mit Server-URL, SMS-Benutzerkonto, Passwort und Schaltfläche „Verbindung testen“](assets/midtab_smsextaccount.png){zoomable="yes"}
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
@@ -120,13 +126,13 @@ Gehen Sie dazu wie folgt vor:
    >
 
    Definieren Sie den Kontotyp als **[!UICONTROL Routing]**, aktivieren Sie das Feld **[!UICONTROL Aktiviert]** und wählen Sie **[!UICONTROL Mobiltelefon (SMS)]** als Kanal sowie **[!UICONTROL Gebündelter Versand]** als Versandmodus aus.
-   ![Registerkarte Allgemeines des externen Mid-Server-Kontos: Routing-Typ, Aktiviert, Mobile-Kanal (SMS) und Massenversand-Modus](assets/mid_extaccount.png){zoomable="yes"}
+   ![Registerkarte „Allgemeines“ des externen Mid-Server-Kontos: Routing-Typ, Aktiviert, Mobile-Kanal (SMS) und Massenversandmodus](assets/mid_extaccount.png){zoomable="yes"}
 
 1. Wählen Sie auf der Registerkarte **[!UICONTROL Mobiltelefon]** aus der Dropdown-Liste **[!UICONTROL Connector]** die Option **[!UICONTROL Erweitertes allgemeines SMPP]** aus.
 
    Das Kästchen **[!UICONTROL Nachrichten über einen speziellen Prozess senden]** ist standardmäßig aktiviert.
 
-   ![Registerkarte „Mobil“ mit dem erweiterten allgemeinen SMPP-Connector und „Nachrichten über einen dedizierten Prozess senden“ aktiviert](assets/sms_extaccount_connector.png){zoomable="yes"}
+   ![Registerkarte „Mobil“ mit dem erweiterten allgemeinen SMPP-Connector und „Nachrichten über einen speziellen Prozess senden“ aktiviert](assets/sms_extaccount_connector.png){zoomable="yes"}
 
    Um die Verbindung einzurichten, müssen Sie die Registerkarten dieses Formulars ausfüllen. Weitere Informationen über das externe SMPP-Konto finden Sie [hier](smpp-external-account.md#smpp-connection-settings).
 
@@ -144,7 +150,7 @@ Klicken Sie auf dem Marketing-Server unter **[!UICONTROL Ressourcen]** > **[!UIC
 
 Wählen Sie auf der Registerkarte **[!UICONTROL Allgemein]** unter **[!UICONTROL Routing]** Ihr externes SMPP-Konto aus.
 
-![Registerkarte „Allgemein“ der Versandeigenschaften mit dem Feld Routing , das auf das externe SMPP-Konto festgelegt ist](assets/mid_template.png){zoomable="yes"}
+![Registerkarte „Allgemein“ der Versandeigenschaften, auf der das Feld „Routing“ auf das externe SMPP-Konto festgelegt ist](assets/mid_template.png){zoomable="yes"}
 
 Auf der Registerkarte **[!UICONTROL SMS]** können Sie optionale Parameter zu Ihrer Vorlage hinzufügen.
 

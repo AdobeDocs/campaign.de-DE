@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1397'
-ht-degree: 87%
+source-wordcount: '1435'
+ht-degree: 85%
 ---
 # Laden (Datei){#data-loading-file}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Dateien vorverarbeiten, das Dateiformat definieren und die Datenbank aus einer abgerufenen Datei aktualisieren können, damit Sie direkt auf eine externe Datenquelle zugreifen und sie in Adobe Campaign verwenden können.
+
+>[!ENDSHADEBOX]
 
 ## Verwendung {#use}
 
@@ -47,11 +51,11 @@ Im oberen Bereich des Konfigurationsfensters für diese Aktivität können Sie d
 >
 >Unterstützt werden ausschließlich Dateiformate mit einfach strukturierten Daten (z. B. CSV, TXT etc.). Die Verwendung des XML-Formats wird nicht empfohlen. Mit der Client-Konsole können Sie Dateien mit einer Größe von bis zu 150 MB laden. In der Web-Benutzeroberfläche ist die Aktivität „Datei laden“ auf 50 MB beschränkt. [Weitere Informationen](https://experienceleague.adobe.com/docs/campaign-web/v8/wf/design-workflows/load-file.html?lang=de){target="_blank"}
 
-![Aktivität „Laden (Datei)“ mit einer Beispieldatei, Vorschau der Spalten, Optionen für Dateinamen und Ablehnungsverwaltung.](assets/s_advuser_wf_etl_file.png)
+![Aktivität „Laden (Datei)“ mit einer Beispieldatei, Vorschau der Spalten, Dateinamenoptionen und Zurückweisungsverwaltung.](assets/s_advuser_wf_etl_file.png)
 
 Es besteht die Möglichkeit, eine Vorab-Bearbeitung zu definieren, die während des Dateiimports ausgeführt werden soll. Hierbei kann es sich z. B. darum handeln, dass die Datei nicht auf dem Server, sondern im Zuge der Dateiverarbeitung entpackt wird (was Speicherplatz für die entpackte Datei spart). Wählen Sie die Option **[!UICONTROL Datei vorab bearbeiten]** und wählen Sie dann eine der drei Optionen: **[!UICONTROL Keine]**, **[!UICONTROL Dekomprimierung]** (zcat) oder **[!UICONTROL Entschlüsseln]** (gpg).
 
-![Laden (Datei) mit Vorab-Bearbeitung der ausgewählten Datei und der Befehlsliste: Keine, Dekomprimierung, Entschlüsseln.](assets/preprocessing-dataloading.png)
+![Laden (Datei) der Daten mit ausgewählter Datei vorverarbeiten und der Befehlsliste: Keine, Dekomprimierung, Entschlüsseln.](assets/preprocessing-dataloading.png)
 
 >[!IMPORTANT]
 >
@@ -63,7 +67,7 @@ Beim Laden einer Datei wird das Spaltenformat automatisch erkannt und jedem Date
 
 Verwenden Sie in diesem Fall im Hauptfenster der Aktivität **[!UICONTROL Laden (Datei)]** den Link **[!UICONTROL Zur Formatänderung hier klicken…]**. Das Detailfenster des Formats wird geöffnet.
 
-![Dateiformatfenster mit allgemeinen Dateieinstellungen und einer Spaltentabelle mit dem Datentyp „NULL zulassen“ und „Länge“.](assets/file_loading_columns_format.png)
+![Dateiformatfenster mit allgemeinen Dateieinstellungen und einer Spaltentabelle mit dem Datentyp „NULL zulassen“ und der Länge.](assets/file_loading_columns_format.png)
 
 Sie haben nun die Möglichkeit, allgemeine Formatierungsoptionen der Datei sowie das Format der einzelnen Spalten anzupassen.
 
@@ -122,7 +126,7 @@ Im folgenden Beispiel können Sie täglich eine Datei auf dem Server erfassen, i
 
    Hier soll der Datei-Wächter an allen Tagen, an denen die Geschäfte geöffnet haben, um 21 Uhr ausgelöst werden.
 
-   ![Registerkarte „Datei-Wächter-Zeitplan“ mit aktivierter Planausführung und dem täglichen 21:00 Uhr-Trigger sowie der Schaltfläche „Ändern“.](assets/s_advuser_load_file_sample_2.png)
+   ![Registerkarte „Datei-Wächter-Zeitplan“ mit aktivierter Planausführung und dem täglichen 21:00-Trigger sowie der Schaltfläche „Ändern“.](assets/s_advuser_load_file_sample_2.png)
 
    Klicken Sie auf die Schaltfläche **[!UICONTROL Ändern...]** rechts unten im Editor, um die Planung entsprechend zu konfigurieren.
 
@@ -130,7 +134,7 @@ Im folgenden Beispiel können Sie täglich eine Datei auf dem Server erfassen, i
 
 1. Konfigurieren Sie anschließend die Aktivität „Laden (Datei)“, um anzugeben, wie die abgerufenen Dateien zu lesen sind. Wählen Sie hierzu eine Beispieldatei aus, die dieselbe Struktur aufweist, wie die zu ladenden Dateien.
 
-   ![Aktivität „Laden (Datei)“ mit einer Beispieldatei und einer Vorschau der Spalten „Ereignis“, „Nachname“, „Vorname“ und andere.](assets/s_advuser_load_file_sample_3.png)
+   ![Aktivität zum Laden (Datei) von Daten mit einer Beispieldatei und einer Vorschau der Spalten „Ereignis“, „Nachname“, „Vorname“ und andere.](assets/s_advuser_load_file_sample_3.png)
 
    Im vorliegenden Beispiel besteht die Datei aus fünf Spalten:
 
@@ -147,11 +151,11 @@ Im folgenden Beispiel können Sie täglich eine Datei auf dem Server erfassen, i
 
    Erstellen Sie eine Teilmenge pro Wert in der **Ereignis**-Spalte.
 
-   ![Filterbedingung der Abfrage mit dem Ausdruck „Ereignis (Ereignis)“ gleich 0 für die Teilmenge.](assets/s_advuser_load_file_sample_5.png)
+   ![Filterbedingung der Abfrage mit dem Ausdruck „Ereignis (Ereignis)“ ist gleich 0 für die Teilmenge.](assets/s_advuser_load_file_sample_5.png)
 
    Die **[!UICONTROL Aufspaltung]** stellt sich somit wie folgt dar:
 
-   ![Aufspaltungsaktivität mit Registerkarten für Teilmengen von weniger als 3.000 Käufen, Kein Kauf, Rückgabe und über 3.000 Käufen; Kein Kauf angezeigt.](assets/s_advuser_load_file_sample_6.png)
+   ![Aufspaltungsaktivität mit Registerkarten für Teilmengen von weniger als 3.000 Käufen, keinen Kauf, keine Rückgabe und mehr als 3.000 Käufen; kein Kauf angezeigt.](assets/s_advuser_load_file_sample_6.png)
 
 1. Definieren Sie dann die auszuführenden Prozesse für jeden Populationstyp. In unserem Beispiel werden wir in der Datenbank die **[!UICONTROL Daten aktualisieren]**. Platzieren Sie dazu die Aktivität **[!UICONTROL Daten-Update]** am Ende jeder ausgehenden Transition der Aktivität „Aufspaltung“.
 

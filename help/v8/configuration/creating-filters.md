@@ -30,12 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '106'
-ht-degree: 3%
+source-wordcount: '139'
+ht-degree: 2%
 ---
 # Erstellen von Filtern{#creating-filters}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen vordefinierten Filter für Ihre neue Empfängertabelle erstellen, damit sie im Zielgruppenauswahlfenster mit denselben Funktionen wie Segmente für Empfänger verfügbar ist.
+
+>[!ENDSHADEBOX]
 
 Genau wie die in Adobe Campaign bereitgestellte integrierte Empfängertabelle kann die neue Empfängertabelle einen Stapel vordefinierter Filter erhalten.
 
@@ -44,5 +50,5 @@ Diese Filter stehen im Zielauswahl-Fenster mit denselben Funktionen wie Segmente
 1. Wechseln Sie zum Knoten **[!UICONTROL Administration > Konfiguration > Vordefinierte Filter]**.
 1. Erstellen Sie einen neuen Filter.
 1. Geben Sie den **[!UICONTROL Titel]** des Filters ein und wählen Sie dann im Feld **[!UICONTROL Dokumenttyp]** das Schema aus, das der externen Empfängertabelle entspricht.
-1. Erstellen Sie **[!UICONTROL Filterbedingungen]** basierend auf den Feldern Ihres Schemas.
+1. Erstellen Sie Ihre **[!UICONTROL Filterbedingungen]** basierend auf den Feldern Ihres Schemas.
 1. Speichern Sie den Filter.

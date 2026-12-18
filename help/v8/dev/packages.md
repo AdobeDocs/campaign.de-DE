@@ -47,12 +47,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2105'
-ht-degree: 80%
+source-wordcount: '2139'
+ht-degree: 79%
 ---
 # Daten-Packages{#data-packages}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Pakettyp auswählen, Pakete exportieren, Paketdefinitionen verwalten und Pakete importieren können, damit Sie eine Datenkonfiguration exportieren und in eine andere Adobe Campaign-Umgebung integrieren können.
+
+>[!ENDSHADEBOX]
 
 ## Erste Schritte mit Daten-Packages {#gs-data-packages}
 
@@ -60,7 +66,7 @@ Sie können Daten-Packages verwenden, um benutzerdefinierte Plattformeinstellung
 
 In Campaign-Datenpaketen werden Entitäten der Adobe Campaign-Datenbank in XML-Dateien angezeigt. In einem Daten-Package wird jede Entität mit allen Daten dargestellt.
 
-Auf dieser Seite werden **benutzerdefinierte** Datenpakete beschrieben, die Sie erstellen und verwalten. Die Pakete, die die Campaign-Funktionen bereitstellen **sind integrierte Pakete** die von Adobe installiert und verwaltet werden. Weitere Informationen finden [&#x200B; unter „Integrierte Pakete](../architecture/built-in-packages.md).
+Auf dieser Seite werden **benutzerdefinierte** Datenpakete beschrieben, die Sie erstellen und verwalten. Die Pakete, die die Campaign-Funktionen bereitstellen, sind **integrierte Pakete**, die von Adobe installiert und verwaltet werden. Weitere Informationen finden Sie in [nativen Packages](../architecture/built-in-packages.md).
 
 Das Prinzip der **Daten-Packages** besteht darin, eine Datenkonfiguration zu exportieren und in eine andere Adobe Campaign-Umgebung zu integrieren. In diesem [Abschnitt](#data-package-best-practices) erfahren Sie, wie Sie einen konsistenten Satz von Daten-Packages aufrechterhalten.
 
@@ -128,13 +134,13 @@ Gehen Sie wie folgt vor, um mehrere Objekte in ein Daten-Package zu exportieren:
 1. Navigieren Sie über den Explorer-Menübefehl **[!UICONTROL Werkzeuge > Erweitert > Package-Export]** zum Package-Export-Assistenten.
 1. Wählen Sie den [Package-Typ](#types-of-packages) aus.
 
-   ![Package Export Wizard with User package, Platform package and Admin package options, User package selected](assets/package_type.png)
+   ![Assistent für den Package-Export mit den Paketoptionen „Benutzerpaket“, „Plattform-Paket“ und „Admin“, ausgewähltes Benutzerpaket](assets/package_type.png)
 
 1. Klicken Sie auf die Schaltfläche **Hinzufügen**, um die Entitäten auszuwählen, die als Package exportiert werden sollen.
 
    >[!CAUTION]
    >
-   >Wenn Sie einen Ordner vom Typ **[!UICONTROL Angebotskategorie]**, **[!UICONTROL Angebotsumgebung]**, **[!UICONTROL Programm]** oder **[!UICONTROL Plan]** exportieren, wählen Sie niemals **xtk:folder**, da Sie dadurch Daten verlieren können. Wählen Sie die Entität aus, die dem Ordner entspricht: **nms:offerCategory** für Angebotskategorien, **nms:offerEnv** für Angebotsumgebungen, **nms:program** für Programme und **nms:plan** für Pläne.
+   >Wenn Sie einen Ordner vom Typ **[!UICONTROL Angebotskategorie]**, **[!UICONTROL Angebotsumgebung]**, **[!UICONTROL Programm]** oder **[!UICONTROL Plan]** exportieren, wählen Sie nie **xtk:folder** aus, da Sie möglicherweise Daten verlieren. Select Die Entität, die dem Ordner entspricht: **nms:offerCategory** für Angebotskategorien, **nms:offerEnv** für Angebotsumgebungen, **nms:program** für Programme und **nms:plan** für Pläne.
 
    Der Abhängigkeitsmechanismus steuert die Exportsequenz der Entitäten. Weitere Informationen hierzu finden Sie unter [Abhängigkeitsverwaltung](#manage-dependencies).
 
@@ -142,7 +148,7 @@ Gehen Sie wie folgt vor, um mehrere Objekte in ein Daten-Package zu exportieren:
 
    >[!NOTE]
    >
-   >Der Abfrage-Editor wird unter &quot;[&#x200B; einer Abfrage“ &#x200B;](../../automation/workflow/query.md#creating-a-query).
+   >Der Abfrage-Editor wird im Abschnitt [Erstellen einer Abfrage](../../automation/workflow/query.md#creating-a-query) aufgeführt.
 
 1. Klicken Sie auf **[!UICONTROL Weiter]** und legen Sie die Sortierreihenfolge für die exportierten Daten fest.
 
@@ -159,7 +165,7 @@ Der Exportvorgang verfolgt die Relationen zwischen den verschiedenen exportierte
 
 >[!NOTE]
 >
->Integritätstypen, die mit Schemaelementen verknüpft sind, werden unter [Verknüpfungsverwaltung in Campaign-Schemata](database-links.md) definiert.
+>Mit Schemaelementen verknüpfte Integritätstypen werden in der [Linkverwaltung in Campaign-Schemata](database-links.md) definiert.
 
 #### Exportieren von Kampagnen {#export-a-campaign}
 
@@ -241,7 +247,7 @@ Auf Package-Definitionen können Sie über das Menü **[!UICONTROL Administratio
 
 Um eine Package-Definition zu erstellen, klicken Sie auf die Schaltfläche **[!UICONTROL Neu]** und geben Sie die allgemeinen Informationen für die Package-Definition ein.
 
-![Ordner mit Paketdefinitionen mit der Schaltfläche Neu und den Feldern der Registerkarte Allgemein, Beschriftung, Name und Verteiler](assets/packagedefinition_create.png)
+![Ordner mit Paketdefinitionen mit der Schaltfläche „Neu“ und den Feldern auf der Registerkarte „Allgemein“, Beschriftung, Name und Verteiler](assets/packagedefinition_create.png)
 
 Anschließend können Sie Entitäten zur Package-Definition hinzufügen und diese in ein XML-Datei-Package exportieren.
 
@@ -253,9 +259,9 @@ Anschließend können Sie Entitäten zur Package-Definition hinzufügen und dies
 
 ### Entitäten zu einer Package-Definition hinzufügen {#add-entities-to-a-package-definition}
 
-Klicken Sie auf der Registerkarte **[!UICONTROL Inhalt]** auf die Schaltfläche **[!UICONTROL Hinzufügen]**, um die Entitäten auszuwählen, die mit dem Package exportiert werden sollen. Best Practices für die Auswahl von Entitäten finden Sie unter [Exportieren eines Satzes von Objekten in einem Paket](#export-a-set-of-objects-in-a-package).
+Klicken Sie auf der Registerkarte **[!UICONTROL Inhalt]** auf die Schaltfläche **[!UICONTROL Hinzufügen]**, um die Entitäten auszuwählen, die mit dem Package exportiert werden sollen. Die Best Practices für die Auswahl von Entitäten werden unter [Exportieren einer Gruppe von Objekten in ein Paket](#export-a-set-of-objects-in-a-package) vorgestellt.
 
-![Registerkarte „Inhalt“ einer Paketdefinition mit der Schaltfläche Hinzufügen , über die das Dialogfeld „Entitäten exportieren“ mit Schemata geöffnet wird](assets/packagedefinition_addentities.png)
+![Registerkarte „Inhalt“ einer Paketdefinition mit der Schaltfläche „Hinzufügen“, über die das Dialogfeld „Entitäten exportieren“ mit Schemata geöffnet wird](assets/packagedefinition_addentities.png)
 
 Entitäten können direkt von ihrem Speicherort in der -Instanz zu einer Paketdefinition hinzugefügt werden. Gehen Sie dazu wie folgt vor:
 
@@ -263,13 +269,13 @@ Entitäten können direkt von ihrem Speicherort in der -Instanz zu einer Paketde
 
 1. Wählen Sie **[!UICONTROL Einer Package-Definition hinzufügen]** und anschließend die Package-Definition, zu der Sie die Entität hinzufügen möchten.
 
-1. Die Entität wird der Paketdefinition hinzugefügt und mit dem Paket exportiert (siehe [Exportieren von Paketen aus einer Paketdefinition](#export-packages-from-a-package-definition))
+1. Die Entität wird der Paketdefinition hinzugefügt und mit dem Paket exportiert (siehe [Pakete aus einer Paketdefinition exportieren](#export-packages-from-a-package-definition)).
 
 ### Erzeugung von Package-Definitionen konfigurieren {#configure-package-definitions-generation}
 
 Die Package-Erzeugung kann über den Tab **[!UICONTROL Inhalt]** der Package-Definition konfiguriert werden. Klicken Sie dazu auf den Link **[!UICONTROL Erzeugungsparameter]**.
 
-![Dialogfeld „Erzeugungsparameter“ mit Definition einschließen, Installationsskript einschließen und Standardwerte einschließen](assets/packagedefinition_generationparameters.png)
+![Dialogfeld „Erzeugungsparameter“ mit „Definition einschließen“, „Installationsskript einschließen“ und „Standardwerte einschließen“](assets/packagedefinition_generationparameters.png)
 
 * Verwenden Sie die Option **[!UICONTROL Definition einschließen]**, um die aktuell verwendete Definition in die Package-Definition einzuschließen.
 * Verwenden Sie die Option **[!UICONTROL Installationsscript einschließen]**, um ein JavaScript-Skript hinzuzufügen, das beim Package-Import ausgeführt werden soll. Bei Auswahl dieser Option wird die Registerkarte **[!UICONTROL Script]** auf dem Bildschirm mit der Package-Definition hinzugefügt.
@@ -297,7 +303,7 @@ Der Package-Import-Assistent wird im Hauptmenü der Client-Konsole über **[!UIC
 
 Gehen Sie wie folgt vor, um ein vorhandenes Daten-Package zu importieren:
 
-1. Greifen Sie über das Hauptmenü der Client **[!UICONTROL Konsole (Tools > Erweitert > Package importieren]** auf den Import-Assistenten zu.
+1. Greifen Sie über das Hauptmenü **[!UICONTROL Tools > Erweitert > Package importieren]** der Client-Konsole auf den Import-Assistenten zu.
 1. Wählen Sie die XML-Datei aus und klicken Sie auf **[!UICONTROL Öffnen]**.
 
 Der Inhalt des zu importierenden Packages wird daraufhin im mittleren Bereich des Assistenten angezeigt.
@@ -306,7 +312,7 @@ Klicken Sie auf **[!UICONTROL Weiter]** und **[!UICONTROL Starten]**, um den Imp
 
 ### Integrierte Packages {#install-a-standard-package}
 
-Adobe installiert und verwaltet die integrierten Packages in Campaign v8. Weitere Informationen finden [&#x200B; unter „Integrierte Pakete](../architecture/built-in-packages.md).
+Adobe installiert und verwaltet die integrierten Packages in Campaign v8. Weitere Informationen finden Sie in [nativen Packages](../architecture/built-in-packages.md).
 
 ## Best Practices für Daten-Packages {#data-package-best-practices}
 

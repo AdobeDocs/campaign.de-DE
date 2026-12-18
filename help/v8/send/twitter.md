@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '972'
-ht-degree: 80%
+source-wordcount: '1014'
+ht-degree: 77%
 ---
 # Posten von Nachrichten auf X (Twitter) mit Adobe Campaign {#post-tw-messages}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen X-Beitrag erstellen und veröffentlichen, ihn mit einem Korrekturabzug prüfen, Direktnachrichten an Follower senden und auf Tracking-Daten zugreifen können, damit Sie vor dem Posten ein exaktes Rendering auf einer privaten X-Testseite erhalten.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign enthält das Modul **Social-Media-Marketing**, mit dem Sie über X (ehemals Twitter) mit Ihrer Kundschaft sowie interessierten Personen interagieren können.
 
@@ -40,7 +46,7 @@ Nach der Konfiguration der Integration haben Sie folgende Möglichkeiten:
 * Sammeln Sie neue Kontakte, indem Sie die Profildaten abrufen, um auf der Basis dieser Daten Zielgruppenbestimmungs-Kampagnen durchzuführen und Cross-Channel-Strategien anzuwenden. Diese Aktion erfordert die Benutzerzustimmung.
 
 
-Die Konfigurationsschritte zur Integration Ihres X-Kontos mit Adobe Campaign werden unter [Arbeiten mit Campaign und X (Twitter) beschrieben](../connect/ac-tw.md).
+Die Konfigurationsschritte zur Integration Ihres X-Kontos mit Adobe Campaign werden unter [Arbeiten mit Campaign und X (Twitter)](../connect/ac-tw.md) beschrieben.
 
 ## Erstellen und Veröffentlichen eines X-Beitrags {#publish-on-tw}
 
@@ -50,13 +56,13 @@ Gehen Sie wie folgt vor, um eine Nachricht auf Ihrem X-Konto zu posten:
 
    Erstellen Sie einen neuen Versand anhand der Versandvorlage **[!UICONTROL Tweet (Twitter)]**.
 
-   ![Dialogfeld „Neuer Versand“ mit der in der Vorlagenliste ausgewählten Versandvorlage Tweet (Twitter)](assets/tw-new-delivery.png)
+   ![Dialogfeld für neuen Versand mit ausgewählter Tweet (Twitter)-Versandvorlage in der Vorlagenliste](assets/tw-new-delivery.png)
 
 1. Wählen Sie die Hauptzielgruppe aus.
 
    Wählen Sie die Konten aus, an die Sie Beiträge senden möchten.
 
-   ![Das Dialogfeld „Ziel auswählen“ auf der Registerkarte „Hauptzielgruppe“ mit dem hervorgehobenen Twitter-Konto-Ziel und der hervorgehobenen Schaltfläche „Hinzufügen“](assets/tw-define-target.png)
+   ![Dialogfeld &quot;Select-Ziel“ auf der Registerkarte „Hauptzielgruppe“ mit hervorgehobener Zielgruppe des Twitter-Kontos und hervorgehobener Schaltfläche „Hinzufügen“](assets/tw-define-target.png)
 
    1. Wählen Sie den Link **[!UICONTROL An]** aus.
    1. Klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]**.
@@ -77,7 +83,7 @@ Gehen Sie wie folgt vor, um eine Nachricht auf Ihrem X-Konto zu posten:
 
    Geben Sie den Inhalt Ihres Tweets auf der Registerkarte **[!UICONTROL Inhalt]** ein.
 
-   ![Registerkarte „Inhalt“ eines Tweet-Versands mit dem Beitragstext und einem eingegebenen Personalisierungsfeld](assets/tw-delivery-content.png)
+   ![Registerkarte „Inhalt“ eines Tweet-Versands mit dem eingegebenen Beitragstext und einem eingegebenen Personalisierungsfeld](assets/tw-delivery-content.png)
 
    >[!CAUTION]
    >
@@ -114,11 +120,11 @@ Der technische Workflow **[!UICONTROL Twitter-Konten synchronisieren]** erfasst 
 
 Gehen Sie wie folgt vor, um Direktnachrichten an Ihre Follower zu senden:
 
-1. Erstellen Sie einen Versand vom Typ X basierend **[!UICONTROL der integrierten Versandvorlage]** Twittern (Direct Message).
+1. Erstellen Sie einen Versand vom Typ X basierend auf der integrierten Versandvorlage **[!UICONTROL Twittern (Direct Message)]**.
 
 1. Wählen Sie die Hauptzielgruppe aus.
 
-   ![Das Dialogfeld „Ziel auswählen“ mit Hervorhebung der Zuordnung von Besucherabonnements und der Schaltfläche „Hinzufügen“ für eine Direktnachricht](assets/tw-dm-define-target.png)
+   ![Select-Target-Dialog mit Zuordnung der Besucherabonnements und hervorgehobener Schaltfläche „Hinzufügen“ für eine Direktnachricht](assets/tw-dm-define-target.png)
 
    1. Klicken Sie auf den Link **[!UICONTROL An]** und anschließend auf den Button **[!UICONTROL Hinzufügen]**.
 
@@ -126,7 +132,7 @@ Gehen Sie wie folgt vor, um Direktnachrichten an Ihre Follower zu senden:
 
       * Wählen Sie **[!UICONTROL Twitter-Abonnenten]** aus, um eine Direktnachricht an alle Ihre Follower zu senden.
 
-      * Wählen Sie **[!UICONTROL Filterbedingungen]** aus, um eine Abfrage zu definieren und deren Ergebnis anzuzeigen. Erfahren Sie unter „Erweiterte Filter[, wie Sie einen Filter &#x200B;](../audiences/create-filters.md#advanced-filters).
+      * Wählen Sie **[!UICONTROL Filterbedingungen]** aus, um eine Abfrage zu definieren und deren Ergebnis anzuzeigen. Erfahren Sie in [Erweiterte Filter](../audiences/create-filters.md#advanced-filters), wie Sie einen Filter erstellen.
 
 1. Wählen Sie auf der Registerkarte **[!UICONTROL Testversand-Zielgruppe]** die Zielgruppe für den Testversand aus: Dieses Konto wird den Testversand Ihrer Direktnachricht erhalten.
 
@@ -175,5 +181,5 @@ In der integrierten Versandvorlage **[!UICONTROL Tweet]** ist Tracking standardm
 
 Tracking kann in den Versandberichten und in der Registerkarte **[!UICONTROL Bearbeiten > Tracking]** des Versands und des Services eingesehen werden.
 
-Die Tracking-Konfiguration ist dieselbe wie bei einem E-Mail-Versand. Weitere Informationen über [Tracking](tracking.md).
+Die Tracking-Konfiguration ist dieselbe wie bei einem E-Mail-Versand. Weitere Informationen zum [Tracking](tracking.md).
 

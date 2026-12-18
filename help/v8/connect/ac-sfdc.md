@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '432'
-ht-degree: 86%
+source-wordcount: '462'
+ht-degree: 81%
 ---
 # Arbeiten mit Campaign und SFDC{#crm-sfdc}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie das externe Salesforce-Konto erstellen, zu synchronisierende Tabellen auswählen und Auflistungen synchronisieren, damit Sie Salesforce-Daten in Adobe Campaign importieren und exportieren können.
+
+>[!ENDSHADEBOX]
 
 Erfahren Sie, wie Sie den Campaign CRM-Connector konfigurieren, um Campaign v8 mit **Salesforce.com** zu verbinden.
 
@@ -59,7 +65,7 @@ Zunächst müssen Sie das externe Salesforce-Konto erstellen.
 1. Wählen Sie im Abschnitt **Typ** das externe Konto **[!UICONTROL Salesforce.com]** aus.
 1. Geben Sie Einstellungen zum Aktivieren der Verbindung ein.
 
-   ![Externes Salesforce CRM-Konto mit den Feldern Konto, Passwort, Sicherheits-Token und API-Version](assets/sfdc-external-account.png)
+   ![Externes Salesforce CRM-Konto mit Konto-, Passwort-, Sicherheits-Token- und API-Versionsfeldern](assets/sfdc-external-account.png)
 
    Um dieses externe Konto für die gemeinsame Verwendung mit Adobe Campaign zu konfigurieren, müssen Sie die folgenden Informationen eingeben:
 
@@ -85,7 +91,7 @@ Sie können jetzt die Tabellen konfigurieren, die synchronisiert werden sollen.
 
    Beispiel eines in Campaign importierten **Salesforce**-Schemas:
 
-   ![Liste der Datenschemata, gefiltert in Salesforce, mit dem importierten Salesforce CRM-Quellschema](assets/sfdc-schemas.png)
+   ![Liste der Datenschemata, gefiltert nach Salesforce, mit dem importierten Salesforce CRM-Quellschema](assets/sfdc-schemas.png)
 
 ## Synchronisation der Aufzählungen{#sfdc-enum-sync}
 
@@ -95,11 +101,11 @@ Sobald das Schema erstellt ist, können Sie Aufzählungen in Salesforce automati
 1. Wählen Sie die Adobe Campaign-Aufzählung aus, die der Salesforce-Aufzählung entspricht.
 Sie können alle Werte einer Adobe Campaign-Aufzählung durch die des CRM-Systems ersetzen: Wählen Sie hierzu in der Spalte **[!UICONTROL Ersetzen]** die Option **[!UICONTROL Ja]**.
 
-   ![Synchronisieren von Auflistungen, Dialogfeld-Mapping CRM-Auflistungen mit Campaign-Auflistungen mit der Spalte Ersetzen](assets/sfdc-enum.png)
+   ![Dialogfeld „Auflistungen synchronisieren“, bei dem CRM-Auflistungen mit Campaign-Auflistungen zugeordnet werden, durch Spalte ersetzen](assets/sfdc-enum.png)
 
 1. Klicken Sie abschließend auf **[!UICONTROL Weiter]** und dann auf **[!UICONTROL Starten]**, um mit dem Import der Aufzählungen zu beginnen.
 
-1. Durchsuchen Sie den Knoten **[!UICONTROL Administration > Plattform > Aufzählungen]**, um die importierten Werte zu überprüfen. Weitere Informationen zu Auflistungen finden Sie unter [Einstellungen der Campaign-Benutzeroberfläche](../config/ui-settings.md).
+1. Durchsuchen Sie den Knoten **[!UICONTROL Administration > Plattform > Aufzählungen]**, um die importierten Werte zu überprüfen. Weitere Informationen zu Auflistungen finden Sie in den [Einstellungen der Campaign-Benutzeroberfläche](../config/ui-settings.md).
 
 Adobe Campaign und Salesforce.com sind jetzt verbunden. Sie können eine Datensynchronisation zwischen den beiden Systemen einrichten.
 
@@ -107,4 +113,4 @@ Um Daten zwischen Adobe Campaign und SFDC zu synchronisieren, müssen Sie einen 
 
 Weitere Informationen zur Datensynchronisation finden Sie [auf dieser Seite](crm-data-sync.md).
 
-Weitere Informationen zur Auflistungsverwaltung in Campaign [auf dieser Seite](../config/enumerations.md).
+Weitere Informationen zur Auflistungsverwaltung in Campaign [&#x200B; finden Sie auf dieser Seite](../config/enumerations.md).

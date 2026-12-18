@@ -28,12 +28,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '317'
-ht-degree: 52%
+source-wordcount: '354'
+ht-degree: 46%
 ---
 # Überwachen und Verfolgen einer SMS
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Registerkarten „Zusammenfassung“, „Versand“, „Ausschlüsse“, „Tracking“ und „Audit“ des Dashboards „SMS-Versand“ lesen und SMS-Fehler verstehen können, um herauszufinden, was nach dem Versand passiert.
+
+>[!ENDSHADEBOX]
 
 Es ist wichtig, den SMS-Versand zu überwachen, um sicherzustellen, dass Ihre Marketing-Kampagnen effizient sind.
 
@@ -53,19 +59,19 @@ Nach dem Versand der SMS ist die Registerkarte **[!UICONTROL SMS]**, die sich au
 
 Auf der Registerkarte **[!UICONTROL Versand]** finden Sie Informationen zu den Versandlogs. Sie können für jede kontaktierte Adresse sehen, ob die SMS gesendet wurde oder nicht.
 
-![Versandregisterkarte Protokollliste, die für jede kontaktierte Adresse anzeigt, ob die SMS mit Status und Grund gesendet wurde](assets/sms_deliverylogs.png){zoomable="yes"}
+![Liste der Versandregisterkarten-Protokolle, in der für jede kontaktierte Adresse angegeben ist, ob die SMS gesendet wurde, mit Status und Grund](assets/sms_deliverylogs.png){zoomable="yes"}
 
 Auf der Registerkarte **[!UICONTROL Ausschlüsse]** finden Sie Details dazu, warum einige Adressen aus der Zielgruppe ausgeschlossen wurden.
 
-![Registerkarte „Versandausschlüsse“ mit den ignorierten Adressen und dem Grund, z. B. Auf die Blockierungsliste gesetzt Adresse oder Dublette](assets/sms_exclusions.png){zoomable="yes"}
+![Registerkarte „Ausschlüsse“ des Versands, auf der die ignorierten Adressen mit dem Grund aufgelistet sind, z. B. Auf die Blockierungsliste gesetzt Adresse oder Dublette](assets/sms_exclusions.png){zoomable="yes"}
 
 Auf der Registerkarte **[!UICONTROL Tracking]** finden Sie Informationen zum Tracking. Nachfolgend finden Sie ein Beispiel für eine im SMS-Inhalt getrackte URL.
 
-![Liste der Tracking-Registerkarte-URLs mit einer verfolgten URL aus dem SMS-Inhalt mit seiner Kennzeichnung, seinem Typ und seiner Quell-URL](assets/sms_trackinglogs.png){zoomable="yes"}
+![Liste der Tracking-Registerkarten-URLs mit einer verfolgten URL aus dem SMS-Inhalt mit Titel, Typ und Quell-URL](assets/sms_trackinglogs.png){zoomable="yes"}
 
 Und abschließend die Registerkarte **[!UICONTROL Audit]** mit allen Details während des Starts des Versands:
 
-![Registerkarte „Audit“ - Protokoll, in dem die beim Start des Versands aufgezeichneten Nachrichten mit Spalten für Datum und Nachricht aufgelistet sind](assets/sms_audit.png){zoomable="yes"}
+![Audit-Protokoll, in dem die beim Versandstart aufgezeichneten Nachrichten mit Spalten für Datum und Nachricht aufgeführt sind](assets/sms_audit.png){zoomable="yes"}
 
 ## Verstehen von SMS-Fehlschlägen
 

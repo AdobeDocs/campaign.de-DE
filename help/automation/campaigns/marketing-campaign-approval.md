@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2799'
-ht-degree: 86%
+source-wordcount: '2825'
+ht-degree: 85%
 ---
 # Einrichten und Verwalten des Validierungsprozesses {#approval-marketing-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Validierungen aktivieren, Validierungsverantwortliche auswählen und Sendungen überprüfen und genehmigen können, damit Sie Benutzer benachrichtigen können, wenn eine Aktion erforderlich ist.
+
+>[!ENDSHADEBOX]
 
 Welche Methoden und Personen an der Erstellung und Validierung von Marketing-Kampagnen beteiligt sind, hängt von der jeweiligen Organisation ab. Der Kampagnenvalidierungsprozess umfasst die Koordinierung mehrerer Stakeholder: Mit digitalem Marketing Befasste, Versand-Manager, Content-Manager und externe Verantwortliche wie Partner oder Lieferanten.
 
@@ -54,22 +60,22 @@ Sie können die Validierung auf verschiedene Weise vornehmen:
   ![Benachrichtigungs-E-Mail zur Inhaltsvalidierung mit dem Link Versandinhalt genehmigen oder ablehnen und Versanddetails.](assets/approval-content-email.png)
 
 * Vom Kampagnen-Dashboard aus.
-  ![Kampagnen-Dashboard in der Client-Konsole, wobei das Menü Genehmigung geöffnet und die Option Zielgruppe validieren hervorgehoben ist.](assets/approval-from-dashboard.png)
+  ![Kampagnen-Dashboard in der Client-Konsole, wobei das Menü „Validierung“ geöffnet und die Option „Zielgruppe validieren“ hervorgehoben ist.](assets/approval-from-dashboard.png)
 
 * Vom Versand-Dashboard aus.
-  ![Versand-Dashboard mit geöffnetem Menü „Validierung“, in dem Inhalte übermittelt, Zielgruppe validiert und Budget validiert werden.](assets/approval-from-delivery-dashboard.png)
+  ![Versand-Dashboard mit geöffnetem Menü „Genehmigung“, in dem Inhalt einreichen, Zielgruppe validieren und Budget validieren](assets/approval-from-delivery-dashboard.png)
 
 Benutzende können über das Validierungsfenster auf die Kampagne und den Versand zugreifen. Sie können auch einen Kommentar eingeben.
 
-![Aktion im Versandfenster mit den Optionen Akzeptieren oder Ablehnen, einem Kommentarfeld und der Schaltfläche Zielgruppenvalidierung.](assets/approval-target-confirm.png)
+![Aktion im Versandfenster mit den Optionen „Akzeptieren“ oder „Ablehnen“, einem Kommentarfeld und der Schaltfläche „Zielgruppenvalidierung“.](assets/approval-target-confirm.png)
 
 Wenn eine Validierung durchgeführt wird, werden die Informationen in den Kampagnen- und Versand-Dashboards sowie in den Protokollen angezeigt.
 
-![Abschnitt „Validierungen des Versand-Dashboards“ mit den genehmigten Zielgruppen und dem zu validierenden Budget samt Stichtag.](assets/approvals-from-delivery.png)
+![Abschnitt zu Validierungen des Versand-Dashboards, der die genehmigte Zielgruppe und das zu genehmigende Budget mit der entsprechenden Frist anzeigt.](assets/approvals-from-delivery.png)
 
 Diese Informationen sind auch in den Validierungsprotokollen des Versands und im Validierungsprotokoll der Kampagne verfügbar. Auf diese Protokolle kann über die Registerkarten **[!UICONTROL Bearbeiten > Audit > Validierungen]** zugegriffen werden.
 
-![Registerkarte „Validierungen für die Versandprüfung“ mit dem Zeitplan für die Validierungstermine und einem Eintrag im Validierungsprotokoll für die Zielgruppenbestimmung.](assets/approval-logs.png)
+![Registerkarte „Validierungen für die Versandprüfung“ mit dem Zeitplan für die Validierungsfristen und einem Eintrag im Validierungsprotokoll für die Zielgruppenbestimmung.](assets/approval-logs.png)
 
 
 ## Aktivieren von Validierungen{#enable-approvals}
@@ -84,24 +90,24 @@ Diese Einstellungen können für jede mit dieser Vorlage erstellte Kampagne sowi
 
 Im nachfolgenden Beispiel wird der Inhalt des Briefpost-Versands nicht zur Validierung unterbreitet:
 
-![Registerkarte „Validierungen“ der Versandeigenschaften mit der Option Inhaltsvalidierung aktivieren geleert, während die Validierungen von Zielgruppen und Budgets aktiviert sind.](assets/approval-not-enabled.png)
+![Registerkarte „Validierungen“ der Versandeigenschaften mit aktivierter Inhaltsvalidierung geleert, während die Validierungen von Zielgruppen und Budgets aktiviert sind.](assets/approval-not-enabled.png)
 
 
 >[!CAUTION]
 >
 >Vergewissern Sie sich, dass die Validierungsverantwortlichen über die **erforderlichen Berechtigungen** zur Validierung verfügen und dass ihre Sicherheitszone korrekt definiert ist. [Weitere Informationen](#selecting-reviewers).
 
-Der Validierungsprozess für Sendungen wird im Abschnitt [Überprüfen und Validieren von Sendungen](#review-and-approve-deliveries) beschrieben.
+Der Validierungsprozess für Sendungen wird im Abschnitt [Überprüfen und Genehmigen von Sendungen](#review-and-approve-deliveries) beschrieben.
 
 ## Auswahl von Validierungsverantwortlichen {#select-reviewers}
 
 Für jeden Validierungstyp werden die für die Validierung verantwortlichen Benutzer oder Benutzergruppen aus der Dropdown-Liste im Versand ausgewählt. Weitere Benutzer können mit dem Link **[!UICONTROL Bearbeiten...]** hinzugefügt werden. In diesem Fenster können Sie auch die Validierungs-Deadline bearbeiten. Standardmäßig haben Validierungsverantwortliche ab dem Unterbreitungsdatum drei Tage Zeit, um einen Prozess zu validieren. Um eine automatische Erinnerung hinzuzufügen, können Sie den Link **[!UICONTROL Erinnerung hinzufügen]** verwenden.
 
-![Registerkarte „Erweiterte Einstellungen - Genehmigungen“ und Fenster „Validierungsverantwortliche bearbeiten“ mit zusätzlichen Validierungsverantwortlichen, Verzögerung und Erinnerung hinzufügen.](assets/add-reviewers.png)
+![Registerkarte „Erweiterte Einstellungen - Genehmigungen“ und Fenster „Prüfer bearbeiten“ mit zusätzlichen Prüfern, Verzögerung und Erinnerung hinzufügen.](assets/add-reviewers.png)
 
 Wenn keine Validierungsverantwortlichen angegeben werden, ist der/die Kampagnenverantwortliche für die Validierungen verantwortlich und erhält die Benachrichtigungen. Diese Person wird auf der Registerkarte **[!UICONTROL Bearbeiten > Eigenschaften]** der Kampagne angegeben:
 
-![Registerkarte „Kampagnenbearbeitung“ mit hervorgehobenem Feld „Zugewiesen an“, um den Kampagnenverantwortlichen festzulegen.](assets/campaign-owner.png)
+![Registerkarte „Kampagnenbearbeitung“ mit hervorgehobenem Feld „Zugewiesen an“, um den Kampagneneigentümer festzulegen.](assets/campaign-owner.png)
 
 Alle anderen, die in Adobe Campaign über **[!UICONTROL Admin]**-Rechte verfügen, können ebenfalls Aufträge validieren, erhalten jedoch keine Benachrichtigungen.
 
@@ -140,7 +146,7 @@ Folgende Validierungsvorgänge stehen für Kampagnensendungen zur Verfügung:
 
   Wenn die Optionen **[!UICONTROL Zielgruppenvalidierung aktivieren]**, **[!UICONTROL Inhaltsvalidierung aktivieren]** oder **[!UICONTROL Budgetvalidierung aktivieren]** im Fenster der Validierungseinstellungen ausgewählt sind, werden die entsprechenden Links in den Kampagnen- und Versand-Dashboards angezeigt.
 
-  ![Registerkarte Erweiterte Einstellungsgenehmigungen mit Genehmigungsoptionen für Inhalt, Zielgruppe, Budget und Extraktion aktivieren und ihren Validierungsverantwortlichen.](assets/template-activate-6.png)
+  ![Registerkarte für erweiterte Einstellungsgenehmigungen mit den Genehmigungsoptionen für Inhalt, Zielgruppe, Budget und Extraktion aktivieren und ihren Validierungsverantwortlichen.](assets/template-activate-6.png)
 
   >[!NOTE]
   >
@@ -156,7 +162,7 @@ Folgende Validierungsvorgänge stehen für Kampagnensendungen zur Verfügung:
 
   Die Option **[!UICONTROL Datei validieren]** ist im Kampagnen- und Versand-Dashboard verfügbar.
 
-  ![Web-Bereitstellungsseite mit der Schaltfläche Datei genehmigen und dem Fenster Aktion beim Versand , um die Datei zu akzeptieren oder abzulehnen.](assets/approve-file-preview.png)
+  ![Web-Bereitstellungsseite mit der Schaltfläche „Datei genehmigen“ und dem Fenster „Aktion beim Versand“, um die Datei anzunehmen oder abzulehnen.](assets/approve-file-preview.png)
 
   Sie können vor der Validierung die Ausgabedatei in der Vorschau anzeigen. Die Vorschau der Extraktionsdatei zeigt nur eine Auswahl der Daten. Es wird nicht die gesamte Datei geladen.
 
@@ -164,7 +170,7 @@ Folgende Validierungsvorgänge stehen für Kampagnensendungen zur Verfügung:
 
   Die Option **[!UICONTROL Individuelle Validierung jedes zugeordneten Versands aktivieren]** wird für einen primären Versand verwendet, der mit sekundären Sendungen verknüpft ist. Standardmäßig ist diese Option nicht aktiviert, sodass eine Gesamtvalidierung des Hauptversands durchgeführt werden kann. Wenn diese Option aktiviert ist, muss jeder Versand einzeln validiert werden.
 
-  ![Registerkarte „Erweiterte Einstellungen - Validierungen“ mit der Option Individuelle Validierung jedes zugeordneten Versands aktivieren](assets/enable-ind-approval.png)
+  ![Registerkarte „Erweiterte Einstellungsvalidierungen“ mit aktivierter individueller Validierung für jeden ausgewählten zugeordneten Versand.](assets/enable-ind-approval.png)
 
 
 >[!NOTE]
@@ -258,14 +264,14 @@ Beispielsweise nach Ausführung der Versandanalyse:
 1. Wählen Sie **[!UICONTROL Akzeptieren]** oder **[!UICONTROL Ablehnen]** und verfassen Sie gegebenenfalls einen Kommentar. Dieser Kommentar wird in den Validierungsprotokollen angezeigt.
 1. Bestätigen Sie Ihre Auswahl mit der Schaltfläche **[!UICONTROL Zielgruppenvalidierung]**.
 
-![Aktion im Versandfenster mit ausgewähltem „Akzeptieren“, einem eingegebenen Kommentar und der hervorgehobenen Schaltfläche „Zielgruppenvalidierung“.](assets/confirm-validation-from-console.png)
+![Aktion im Versandfenster mit ausgewähltem „Akzeptieren“, eingegebenem Kommentar und hervorgehobener Schaltfläche „Zielgruppenvalidierung“.](assets/confirm-validation-from-console.png)
 
 
 Wenn ein Vorgang bereits von einem anderen Benutzer validiert wurde, ist der Validierungs-Link nicht mehr verfügbar.
 
 Wenn ein Prozess abgelehnt wurde, werden die Informationen im Versand-Dashboard wie folgt angezeigt:
 
-![Versand-Dashboard mit der Zielgruppenvalidierung wurde mit der Schaltfläche Zielgruppe validieren und dem Status Zielgruppenbestimmung abgelehnt.](assets/target-approval-rejected.png)
+![Das Versand-Dashboard, das die Zielgruppenvalidierung anzeigt, wurde mit der Schaltfläche Zielgruppe validieren und dem Status Zielgruppenbestimmung abgelehnt.](assets/target-approval-rejected.png)
 
 
 ### Über eine Benachrichtigung validieren {#approval-via-notification-messages}
@@ -288,11 +294,11 @@ In der Benutzeroberfläche sind Validierungsprotokolle verfügbar:
 
 * Im Validierungsprotokoll der Kampagne, Unterregisterkarte **[!UICONTROL Validierungen]** der Registerkarte **[!UICONTROL Bearbeiten > Audit]**:
 
-  ![&#x200B; Unterregisterkarte Kampagne bearbeiten > Audit > Validierungen , in der das Validierungsprotokoll mit Versand, Aktion, Typ und Genehmiger aufgeführt ist.](assets/approval-tracking-from-campaign.png)
+  ![Kampagnenbearbeitung > Audit > Validierungen -Unterregisterkarte, auf der das Validierungsprotokoll mit Versand, Aktion, Typ und Genehmiger aufgeführt ist.](assets/approval-tracking-from-campaign.png)
 
 * Im Versandprotokoll der Kampagne, Unterregisterkarte **[!UICONTROL Sendungen]** der Registerkarte **[!UICONTROL Bearbeiten > Audit]**:
 
-  ![&#x200B; Unterregisterkarte Kampagne bearbeiten > Audit > Sendungen , auf der jeder Versand mit seinem Zielgruppenbestimmungs- und Inhaltsstatus aufgelistet ist.](assets/approval-tracking-from-campaign-deliveries.png)
+  ![Kampagnenbearbeitung > Audit > Sendungen , auf der jede Sendung mit ihrem Zielgruppen- und Inhaltsstatus aufgelistet ist.](assets/approval-tracking-from-campaign-deliveries.png)
 
 * Der Validierungsstatus jedes Versands kann durch Klicken auf die Option **[!UICONTROL Protokolle ausblenden/anzeigen]** auf der Registerkarte **[!UICONTROL Zusammenfassung]** angezeigt werden.
 
@@ -300,7 +306,7 @@ In der Benutzeroberfläche sind Validierungsprotokolle verfügbar:
 
 * Diese Informationen sind zudem über die Registerkarte **[!UICONTROL Audit > Validierungen]** jedes Versands zugänglich.
 
-  ![Registerkarte Versandprüfung > Validierungen , auf der das Validierungsprotokoll mit Datum, Aktion, Typ, Genehmiger und Kommentar aufgeführt ist.](assets/approval-tracking-delivery-tab.png)
+  ![Registerkarte „Versand-Audit“ > „Validierungen“ mit Datum, Aktion, Typ, genehmigender Person und Kommentar.](assets/approval-tracking-delivery-tab.png)
 
 >[!NOTE]
 >
@@ -312,7 +318,7 @@ Wenn bei der Erstellung eines Zielgruppen-Workflows die Validierung automatisch 
 
 Um den Validierungsmodus (manuell oder automatisch) auszuwählen, klicken Sie auf die Registerkarte **[!UICONTROL Bearbeiten > Eigenschaften]** der Kampagne oder der Kampagnenvorlage, dann auf **[!UICONTROL Erweiterte Kampagnenparameter...]** und schließlich auf die Registerkarte **[!UICONTROL Validierungen]**.
 par
-![Registerkarte „Erweiterte Einstellungen - Genehmigungen“ mit geöffneter Dropdown-Liste „Genehmigungsmodus“, auf der die Optionen „Automatisch“ und „Manuell“ angezeigt werden.](assets/approval-mode.png)
+![Registerkarte „Erweiterte Einstellungen - Genehmigungen“ mit geöffneter Dropdown-Liste „Genehmigungsmodus“, auf der „Automatisch“ und „Manuell“ angezeigt werden.](assets/approval-mode.png)
 
 >[!NOTE]
 >
@@ -338,7 +344,7 @@ Benachrichtigungs-E-Mails werden automatisch versendet, wenn die Validierung des
 
 Öffnen Sie hierzu das Fenster der Validierungseinstellungen der Kampagne oder der betreffenden Kampagnenvorlage (Registerkarte **[!UICONTROL Bearbeiten > Eigenschaften]** > **[!UICONTROL Erweiterte Kampagnenparameter...]** > **[!UICONTROL Validierungen]**) und wählen Sie **[!UICONTROL Keine Benachrichtigungen senden]**.
 
-![Registerkarte „Erweiterte Einstellungen - Genehmigungen“ mit der Option „Benachrichtigungsversand nicht aktivieren“.](assets/enable-disable-notifications.png)
+![Registerkarte für Genehmigungen bei erweiterten Einstellungen mit der Option „Benachrichtigungsversand nicht aktivieren“ ausgewählt.](assets/enable-disable-notifications.png)
 
 ### Inhalt der Benachrichtigungen {#notification-content}
 

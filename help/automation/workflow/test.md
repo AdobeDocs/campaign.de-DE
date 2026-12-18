@@ -17,20 +17,24 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '215'
-ht-degree: 85%
+source-wordcount: '248'
+ht-degree: 74%
 ---
-# Test{#test}
+# Testen{#test}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Bedingungen als JavaScript-Ausdrücke in einer Testaktivität definieren und ein Ergebnis im Initialisierungsskript berechnen, damit Sie das Ergebnis unter verschiedenen Bedingungen wiederverwenden können.
+
+>[!ENDSHADEBOX]
 
 Mit einer Aktivität des Typs **Test** wird die erste Transition aktiviert, die die damit verknüpfte Bedingung erfüllt. Wenn keine Bedingung erfüllt ist und die Option **[!UICONTROL Standardtransition verwenden]** aktiviert ist, wird die Standardtransition aktiviert.
 
 Eine Bedingung ist ein JavaScript-Ausdruck, der als &#39;true&#39; oder &#39;false&#39; ausgewertet werden muss. Um den Ausdruck einzugeben, klicken Sie auf das Symbol rechts neben dem Namen der Bedingung und wählen Sie **[!UICONTROL Bearbeiten…]**.
 
-![Die Tabelle Bedingungen der Aktivität testen , wobei das Personalisierungsmenü auf der Option Bearbeiten geöffnet ist, und das Feld Standardverbindung verwenden ausgewählt wird](assets/edit_test.png)
+![Tabelle mit Bedingungen für Aktivitäten testen, wobei das Personalisierungsmenü auf der Option „Bearbeiten“ geöffnet ist, und das Feld „Standardverbindung verwenden“](assets/edit_test.png)
 
 Weitere Informationen zu allen zusätzlichen JavaScript-Funktionen und SOAP-Methoden des über Workflow-JavaScript zugänglichen Applikationsservers finden Sie in der [JSAPI-Dokumentation](https://experienceleague.adobe.com/de/tools/campaign-api){target="_blank"}.
 

@@ -26,24 +26,28 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '567'
-ht-degree: 94%
+source-wordcount: '606'
+ht-degree: 88%
 ---
 # Erweiterte Parameter{#advanced-parameters}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit der Registerkarte „Erweitert“ die Ausführung steuern können, eine Warnung festlegen können, wenn die Aufgabe zu lange dauert, ohne dass sich dies auf den Workflow-Vorgang auswirkt, und die Aktion definieren können, die ausgeführt werden soll, wenn die Aktivität Fehler aufweist.
+
+>[!ENDSHADEBOX]
 
 Der Bildschirm mit den Eigenschaften der Aktivität enthält eine Registerkarte **[!UICONTROL Erweitert]**, die beispielsweise die Konfiguration des Verhaltens bei Fehlern und die Ausführungsdauer der Aktivität sowie die Eingabe eines Initialisierungsskripts erlaubt. Es gibt zwei Versionen dieser Registerkarte:
 
 * vereinfacht für die Aktivität **[!UICONTROL Start]** und **[!UICONTROL Ende]**;
 
-  ![Vereinfachte Registerkarte Erweitert einer Startaktivität mit den Feldern Name, Bild, Initialisierungsskript und Kommentar.](assets/wf-advanced-basic.png)
+  ![Vereinfachte Registerkarte „Erweitert“ einer Startaktivität mit Feldern für Name, Bild, Initialisierungsskript und Kommentar.](assets/wf-advanced-basic.png)
 
 * detailliert für die **[!UICONTROL Abfrageaktivität]**.
 
-  ![Detaillierte Registerkarte Erweitert einer Abfrageaktivität mit den Feldern Ausführung, Affinität, Verhalten, Zeitzone und Fehlermanagement.](assets/wf-advanced-full.png)
+  ![Detaillierte Registerkarte „Erweitert“ einer Abfrageaktivität mit den Feldern „Ausführung“, „Affinität“, „Verhalten“, „Zeitzone“ und „Umgang mit Fehlern“.](assets/wf-advanced-full.png)
 
 Im Folgenden werden die im **[!UICONTROL Erweitert]**-Tab jeweils auszufüllenden Felder beschrieben.
 

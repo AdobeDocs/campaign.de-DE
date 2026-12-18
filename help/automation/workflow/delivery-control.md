@@ -21,18 +21,24 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '196'
-ht-degree: 91%
+source-wordcount: '231'
+ht-degree: 77%
 ---
 # Versand bearbeiten{#delivery-control}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Versand starten, anhalten oder stoppen und eine ausgehende Transition erzeugen können, damit Sie beim Starten nicht die Schritte wiederholen müssen, die bereits von einer vorherigen Workflow-Aktivität ausgeführt wurden.
+
+>[!ENDSHADEBOX]
 
 Die Aktivität **Versand bearbeiten** ermöglicht es, einen Versand zu starten, zu stoppen oder anzuhalten.
 
 Hierbei kann es sich um einen durch die eingehende Transition bezeichneten, einen explizit angegebenen oder einen durch ein Script berechneten Versand handeln. Weitere Informationen hierzu finden Sie im Abschnitt [Versand](delivery.md).
 
-![Aktivität der Versandsteuerung mit in der Transition angegebenem Versand, Aktion „Starten“ und „Ausgehende Transition erzeugen“](assets/edit_diffusion_act.png)
+![Aktivität der Versandsteuerung mit in der Transition, Aktion „Starten“ und „Ausgehende Transition erzeugen“ angegebenem Versand](assets/edit_diffusion_act.png)
 
 Wenn Sie **[!UICONTROL Starten]** auswählen, führt die Aktivität alle zum Starten des Versands erforderlichen Schritte aus (Zielgruppenberechnung, Inhaltsvorbereitung, Versand). Wenn einige dieser Schritte bereits von einer vorherigen Workflow-Aktivität ausgeführt wurden, werden sie nicht erneut ausgeführt. Wenn zum Beispiel die Zielgruppenschätzung bereits von einer Aktivität vom Typ **[!UICONTROL Versand]** durchgeführt wurde (siehe [Versand](delivery.md)), startet die Aktivität **[!UICONTROL Mit Versand arbeiten]** die verbleibenden Schritte (Inhaltsvorbereitung und Versand).
 

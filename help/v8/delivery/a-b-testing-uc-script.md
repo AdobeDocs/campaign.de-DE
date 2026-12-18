@@ -30,13 +30,18 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '340'
-ht-degree: 100%
+source-wordcount: '377'
+ht-degree: 90%
 ---
 # A/B-Tests: Erstellen des Skripts {#step-5--creating-the-script}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Skript erstellen und implementieren und seine Auswahlkriterien anpassen, sodass der Versand mit der höchsten Öffnungsrate wiederhergestellt und sein Inhalt in den endgültigen Versand kopiert wird.
+
+>[!ENDSHADEBOX]
 
 Die Auswahl des Versandinhalts, der an die verbleibende Population gesendet wird, erfolgt mithilfe eines Skripts. Dieses Skript ruft die Informationen bezüglich der höchsten Öffnungsrate ab und kopiert den Inhalt in den endgültigen Versand.
 

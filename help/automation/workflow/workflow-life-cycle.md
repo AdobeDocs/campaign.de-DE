@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 89%
+source-wordcount: '314'
+ht-degree: 79%
 ---
 # Lebenszyklus eines Workflows {#workflow-life-cycle}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, was die Status „In Bearbeitung“, „Gestartet“ und „Abgeschlossen“ bedeuten und wie Sie die Workflow-Anzeige lesen können, damit Sie feststellen können, welche Aktivitäten ausgeführt wurden und welche in Bearbeitung sind.
+
+>[!ENDSHADEBOX]
 
 Der Lebenszyklus eines Workflows gestaltet sich in drei Hauptetappen:
 
@@ -42,7 +46,7 @@ Der Lebenszyklus eines Workflows gestaltet sich in drei Hauptetappen:
 
 Beispielsweise sind im unten stehenden Workflow die Aktivitäten **Beginn** und **Versand** umrandet und die Aktivität **Validierung** blinkt.
 
-![Workflow mit den beschriebenen Start- und Versandaktivitäten, der ausgeführten Validierungsaktivität und der anschließenden Versandkontrolle und dem Ende](assets/new-workflow-6.png)
+![Workflow mit umrissenen Start- und Versandaktivitäten, laufender Validierungsaktivität und nachfolgender Versandkontrolle und Ende](assets/new-workflow-6.png)
 
 Dies bedeutet, dass die ersten beiden Aktivitäten erfolgreich ausgeführt wurden und dass die Validierungsaktivität in Gang ist, d. h. sie wurde erstellt, ist aber noch nicht abgeschlossen.
 

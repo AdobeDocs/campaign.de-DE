@@ -6,6 +6,7 @@ feature: Email, Push, SMS, Direct Mail, Cross Channel Orchestration
 role: User
 level: Beginner
 exl-id: 3a4de36e-ba24-49ec-8113-f32f12c8ecdd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/bgnDExQAdWAsulXRjLGA46VthqPYWfNZRJ66C4ppF9M'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -39,12 +40,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1190'
-ht-degree: 84%
+source-wordcount: '1225'
+ht-degree: 81%
 ---
 # Arbeiten mit Versandvorlagen {#work-with-delivery-template}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine integrierte Vorlage duplizieren, einen Versand konvertieren, eine Vorlage von Grund auf neu erstellen und Vorlagen verwenden, damit Sie eine Konfiguration wiederverwenden können, um Ihre Implementierung zu vereinfachen und zu standardisieren.
+
+>[!ENDSHADEBOX]
 
 ## Erste Schritte mit Versandvorlagen
 
@@ -59,7 +66,7 @@ Eine Vorlage kann teilweise oder vollständige Konfigurationseinstellungen entha
 * Inhalt, Firmenlogo oder Signatur
 * Andere Versandeigenschaften, z. B. die Gültigkeit der Ressource, die Parameter für erneute Versuche oder die Quarantäneeinstellungen.
 
-![Wiedergabesymbol für den Video-Link](assets/do-not-localize/how-to-video.png) [Entdecken Sie diese Funktion im Video](#delivery-template-video)
+![Wiedergabesymbol für den Video-Link](assets/do-not-localize/how-to-video.png) [Funktion im Video entdecken](#delivery-template-video)
 
 Versandvorlagen werden im Ordner **[!UICONTROL Ressourcen > Vorlagen > Versandvorlagen]** des Explorers gespeichert. In Adobe Campaign können Sie zwei Arten von Vorlagen verwenden:
 
@@ -69,7 +76,7 @@ Versandvorlagen werden im Ordner **[!UICONTROL Ressourcen > Vorlagen > Versandv
 
 >[!NOTE]
 >
->Die verfügbaren Vorlagen hängen von Ihren Zugriffsrechten, Ihrer Instanzkonfiguration und dem Kontext ab. Wenn Sie beispielsweise einen Informations-Service erstellen, können Sie eine Versandvorlage für Bestätigungsnachrichten verknüpfen: Sie können dann nur auf die Vorlagen zugreifen, deren Zielgruppen-Mapping das Abonnement-Mapping ist. Andere Vorlagen sind in diesem Zusammenhang nicht sichtbar. Weitere Informationen hierzu finden Sie unter [Arbeiten mit Zielgruppen-Mappings](../audiences/target-mappings.md) und [Verwalten von Abonnements und Abmeldungen](../start/subscriptions.md).
+>Die verfügbaren Vorlagen hängen von Ihren Zugriffsrechten, Ihrer Instanzkonfiguration und dem Kontext ab. Wenn Sie beispielsweise einen Informations-Service erstellen, können Sie eine Versandvorlage für Bestätigungsnachrichten verknüpfen: Sie können dann nur auf die Vorlagen zugreifen, deren Zielgruppen-Mapping das Abonnement-Mapping ist. Andere Vorlagen sind in diesem Zusammenhang nicht sichtbar. Weitere Informationen hierzu finden Sie unter [Arbeiten mit Zielgruppen-Mappings](../audiences/target-mappings.md) und [Abonnements und Abmeldungen verwalten](../start/subscriptions.md).
 
 
 ## Erstellen einer Vorlage {#create-a-delivery-template}
@@ -88,7 +95,7 @@ Gehen Sie wie folgt vor, um eine Versandvorlage zu duplizieren:
 1. Wählen Sie eine integrierte Versandvorlage aus. Integrierte Vorlagen sind in der Liste fett hervorgehoben.
 1. Klicken Sie mit der rechten Maustaste darauf und wählen Sie **[!UICONTROL Duplizieren]**.
 
-   ![Liste der Versandvorlagen mit dem Kontextmenü, das über eine integrierte Vorlage geöffnet und dupliziert wurde](assets/duplicate-built-in-template.png)
+   ![Liste der Versandvorlagen mit Rechtsklick, die über eine integrierte Vorlage geöffnet und dupliziert wurden](assets/duplicate-built-in-template.png)
 
 1. Definieren Sie die Vorlageneinstellungen und speichern Sie die neue Vorlage.
 
@@ -96,7 +103,7 @@ Gehen Sie wie folgt vor, um eine Versandvorlage zu duplizieren:
 
 Die Vorlage wird der Liste der Versandvorlagen hinzugefügt. Sie können sie jetzt bei der Erstellung eines neuen Versands auswählen.
 
-![Dropdown-Liste „Versandvorlage“ mit integrierten Vorlagen und der neuen benutzerdefinierten E-Mail-Ankündigungsvorlage](assets/select-the-new-template.png)
+![Dropdown-Liste für Versandvorlagen mit integrierten Vorlagen und dem neuen benutzerdefinierten E-Mail-Versand zur Vorlagenankündigung](assets/select-the-new-template.png)
 
 ### Konvertieren eines bestehenden Versands in eine Vorlage {#convert-an-existing-delivery}
 
@@ -108,7 +115,7 @@ Gehen Sie wie folgt vor, um einen Versand in eine Vorlage zu konvertieren:
 
 1. Klicken Sie mit der rechten Maustaste und wählen Sie **[!UICONTROL Aktionen > Als Vorlage speichern...]**.
 
-   ![Kontextmenü der Versandliste mit Aktionen und Als Vorlage speichern](assets/save-as-template.png)
+   ![Rechtsklickmenü der Versandliste mit Aktionen und ausgewählter Option „Als Vorlage speichern“](assets/save-as-template.png)
 
 1. Bearbeiten Sie die Versandeigenschaften und wählen Sie (im Feld **[!UICONTROL Ordner]**) den Ordner aus, in dem die neue Vorlage gespeichert werden soll, sowie den Ordner, in dem die auf dieser Vorlage basierenden Sendungen erstellt werden sollen (im Feld **[!UICONTROL Ausführungsordner]**).
 
@@ -140,11 +147,11 @@ Gehen Sie wie folgt vor, um eine Versandvorlage von Grund auf zu konfigurieren:
 
 Um einen Versand auf Basis einer existierenden Vorlage zu erstellen, wählen Sie diese aus der Liste der Versandvorlagen aus.
 
-![Dropdown-Liste „Versandvorlage“ mit integrierten Vorlagen und der neuen benutzerdefinierten E-Mail-Ankündigungsvorlage](assets/select-the-new-template.png)
+![Dropdown-Liste für Versandvorlagen mit integrierten Vorlagen und dem neuen benutzerdefinierten E-Mail-Versand zur Vorlagenankündigung](assets/select-the-new-template.png)
 
 Wenn Ihre Vorlage nicht angezeigt wird, klicken Sie auf den Ordner **[!UICONTROL Link auswählen]** rechts neben dem Feld, um Campaign-Ordner zu durchsuchen.
 
-![Dialogfeld zur Ordnerauswahl mit Versandvorlagen, über das Feld Versandvorlage geöffnet](assets/browse-templates.png)
+![Dialogfeld zur Ordnerauswahl mit Versandvorlagen, geöffnet über das Feld Versandvorlage](assets/browse-templates.png)
 
 Wählen Sie im Feld **[!UICONTROL Ordner]** das gesuchte Verzeichnis aus oder klicken Sie auf das Symbol **[!UICONTROL Unterordner anzeigen]**.
 
@@ -160,7 +167,7 @@ Gehen Sie wie folgt vor, um eine Vorlage manuell auszuführen:
 
    Sie können auch das Menü **[!UICONTROL Datei > Aktionen > Ausgewählte Versandvorlage ausführen...]** verwenden.
 
-   ![Liste der Versandvorlagen mit ausgewählter Menüoption Versandvorlage ausführen](assets/execute-delivery-template.png)
+   ![Liste der Versandvorlagen mit ausgewählter Menüoption „Versandvorlage ausführen“](assets/execute-delivery-template.png)
 
 1. Geben Sie die Versandparameter an und klicken Sie auf **[!UICONTROL Senden]**.
 

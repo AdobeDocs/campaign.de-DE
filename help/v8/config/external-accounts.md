@@ -34,12 +34,18 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2413'
+source-wordcount: '2443'
 ht-degree: 33%
 ---
 # Externe Konten konfigurieren {#config-external-accounts}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Campaign-spezifische externe Konten, Konten für externe Datenbanken und Konten konfigurieren, die Daten übertragen, damit Sie Verbindungen mit externen Systemen einrichten können.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign verfügt über eine Reihe vordefinierter externer Konten. Um Verbindungen mit externen Systemen einzurichten, können Sie neue externe Konten erstellen.
 
@@ -47,14 +53,14 @@ Externe Konten werden von technischen Prozessen, wie technischen Workflows oder 
 
 Sie können über Adobe Campaign **[!UICONTROL Explorer]** auf externe Konten zugreifen: Navigieren Sie zu **[!UICONTROL Administration]** `>` **[!UICONTROL Plattform]** `>` **[!UICONTROL Externe Konten]**.
 
-![Liste Externe Konten unter Administration > Plattform, wobei das Android-Routing-Konto auf der Registerkarte Allgemein geöffnet ist](assets/external-accounts.png)
+![Liste der externen Konten unter Administration > Platform, wobei das Android-Routing-Konto auf der Registerkarte „Allgemein“ geöffnet ist](assets/external-accounts.png)
 
 
 >[!CAUTION]
 >
 >* Wenn Sie Managed Cloud Services-Benutzer oder -Benutzerin sind, konfiguriert Adobe externe Konten für Ihre Instanz, die nicht geändert werden dürfen.
 >
->* Im Kontext einer [Enterprise (FFDA)-](../architecture/enterprise-deployment.md) verwaltet ein spezielles externes **[!UICONTROL Full FDA]**-Konto (ffda) die Verbindung zwischen der lokalen Campaign-Datenbank und der Cloud-Datenbank ([!DNL Snowflake]).
+>* Im Kontext einer [Enterprise (FFDA)-Bereitstellung](../architecture/enterprise-deployment.md) verwaltet ein bestimmtes externes **[!UICONTROL Full FDA]** (ffda)-Konto die Verbindung zwischen der lokalen Campaign-Datenbank und der Cloud-Datenbank ([!DNL Snowflake]).
 >
 
 ## Campaign-spezifische externe Konten {#ac-external-accounts}
@@ -65,14 +71,14 @@ Die folgenden technischen Konten werden von Adobe Campaign verwendet, um bestimm
 
 >[!NOTE]
 >
->Die Microsoft Exchange Online OAuth 2.0-Authentifizierung für POP3-Funktionen ist ab Campaign v8.3 verfügbar. Informationen zum Überprüfen Ihrer Version finden Sie in der [Kompatibilitätsmatrix für Campaign v8](../start/compatibility-matrix.md).
+>Die Microsoft Exchange Online OAuth 2.0-Authentifizierung für POP3-Funktionen ist ab Campaign v8.3 verfügbar. Informationen zur Überprüfung Ihrer Version finden Sie in der [Kompatibilitätsmatrix für Campaign v8](../start/compatibility-matrix.md).
 >
 
 Das externe Konto **Bounce Messages** gibt das externe POP3-Konto an, das für die Verbindung mit dem E-Mail-Service verwendet werden soll. Alle Server, die für den POP3-Zugriff konfiguriert sind, können für den Empfang von Antwortsendungen verwendet werden.
 
 Weitere Informationen über eingehende E-Mails finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/campaign/automation/workflows/wf-activities/event-activities/inbound-emails.html?lang=de){target="_blank"}.
 
-![Externes Bounce-Mail-Konto (POP3) mit den Feldern Server, Port, Konto, Kennwort, Verschlüsselung und Funktion](assets/bounce_external_1.png)
+![Externes Bounce-Mail-Konto (POP3) mit Server-, Port-, Konto-, Passwort-, Verschlüsselungs- und Funktionsfeldern](assets/bounce_external_1.png)
 
 Um das externe Konto für **[!UICONTROL Bounce-Messages (defaultPopAccount)]** zu konfigurieren, benötigen Sie folgende Informationen:
 
@@ -86,9 +92,9 @@ Um das externe Konto für **[!UICONTROL Bounce-Messages (defaultPopAccount)]** z
 
 * **[!UICONTROL Verschlüsselung]** – Typ der gewählten Verschlüsselung mit den Optionen **[!UICONTROL Standardmäßig]**, **[!UICONTROL POP3 + STARTTLS]**, **[!UICONTROL POP3]** oder **[!UICONTROL POP3S]**.
 
-* **[!UICONTROL Funktion]** - Eingehende E-Mail- oder SOAP-Router.
+* **[!UICONTROL Funktion]** - Eingehende E-Mail oder SOAP-Router.
 
-![Externes Bounce-Mail-Konto mit aktiviertem Microsoft OAuth 2.0, in dem die Felder &quot;Azure-Mandant“, „Client-ID“, „Geheimnis“ und „URL“ angezeigt werden](assets/bounce_external_2.png)
+![Externes Bounce-Mail-Konto mit aktiviertem Microsoft OAuth 2.0, das die Felder Azure-Mandant, Client-ID, Geheimnis und URL anzeigt](assets/bounce_external_2.png)
 
 >[!CAUTION]
 >
@@ -115,13 +121,13 @@ Weitere Informationen zur Verwaltung externer Konten und zur Versandausführung 
 
 ### Ausführungsinstanz {#execution-instance}
 
-Im Zusammenhang mit dem Transaktionsnachrichtenversand ist die Ausführungsinstanz mit der Kontrollinstanz verknüpft und verbindet sie. Transaktionsnachrichten-Vorlagen werden in der Ausführungsinstanz bereitgestellt. Erfahren Sie mehr über die Message Center-Architektur in [Message Center-](../architecture/architecture.md#transac-msg-archi).
+Im Zusammenhang mit dem Transaktionsnachrichtenversand ist die Ausführungsinstanz mit der Kontrollinstanz verknüpft und verbindet sie. Transaktionsnachrichten-Vorlagen werden in der Ausführungsinstanz bereitgestellt. Weitere Informationen zur Message Center-Architektur finden Sie in der [Message Center-Architektur](../architecture/architecture.md#transac-msg-archi).
 
 ## Zugriff auf externe Systemkonten {#external-syst-external-accounts}
 
 ### Federated Data Access (FDA) {#fda-external-accounts}
 
-Ein **externes Konto** Externe Datenbank) wird verwendet, um über Federated Data Access (FDA) eine Verbindung mit einer externen Datenbank herzustellen. Weitere Informationen zur Option Federated Data Access (FDA) finden Sie unter [Arbeiten mit Campaign und externen Datenbanken (FDA)](../connect/fda.md).
+Ein externes Konto vom Typ **Externe Datenbank** wird verwendet, um über Federated Data Access (FDA) eine Verbindung mit einer externen Datenbank herzustellen. Weitere Informationen zur Option „Federated Data Access“ (FDA) finden Sie unter [Arbeiten mit Campaign und externen Datenbanken (FDA)](../connect/fda.md).
 
 >[!NOTE]
 >
@@ -134,24 +140,24 @@ Informationen zur Web-Benutzeroberfläche von Campaign (v8) finden Sie unter:
 * [Externes Konto erstellen](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/create-external-account){target="_blank"}
 * [Externe Datenbankkonten](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database){target="_blank"}
 
-Die Web-Benutzeroberfläche von Campaign bietet eine umfassendere Liste von Anbietertypen **externe Datenbank** einschließlich:
+Die Seite der Web-Benutzeroberfläche von Campaign bietet eine umfassendere Liste von **Anbietertypen für externe Datenbanken**, einschließlich:
 
 * **[Amazon Redshift](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#amazon-redshift){target="_blank"}** / **[Amazon Redshift (veraltet)](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#amazon-redshift-legacy){target="_blank"}** - Campaign mit AWS Redshift Cloud Data Warehouse-Umgebungen verbinden.
 * **[Azure Synapse Analytics](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#azure-synapse-analytics){target="_blank"}** - Campaign mit dedizierten Microsoft Azure Synapse-SQL-Pools verbinden.
-* **[Databricks](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#databricks){target="_blank"}**: Verbinden von Campaign mit Databricks SQL- und Lakehouse-Workloads.
+* **[Databricks](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#databricks){target="_blank"}** - Verbinden von Campaign mit Databricks SQL und Lakehouse-Workloads.
 * **[Google BigQuery](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#google-bigquery){target="_blank"}** - Campaign mit Google Cloud BigQuery Analytics-Datensätzen verbinden.
 * **[Microsoft SQL Server](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#microsoft-sql-server){target="_blank"}** - Campaign mit lokalen oder gehosteten SQL Server-Datenbanken verbinden.
-* **[MySQL](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#mysql){target="_blank"}** - Campaign für Federated Abfragen und Workflows mit MySQL-Datenbanken verbinden.
+* **[MySQL](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#mysql){target="_blank"}** - Verbinden von Campaign mit MySQL-Datenbanken für Federated Abfragen und Workflows.
 * **[Netezza](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#netezza){target="_blank"}** - Campaign mit IBM Netezza-/Performance-Server-Systemen verbinden.
 * **[ODBC (Sybase ASE, Sybase IQ)](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#odbc-sybase-ase-sybase-iq){target="_blank"}** - Campaign über ODBC mit Sybase Database Engines verbinden.
-* **[HTTP-Weiterleitung auf Remote-Datenbank](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#http-relay-to-remote-database){target="_blank"}** - Herstellen einer Verbindung über einen HTTP-Weiterleitungsendpunkt zu einer Remote-Datenbank.
-* **[Oracle](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#oracle){target="_blank"}** - Campaign mit Oracle-Datenbanken für Anwendungsfälle mit Federated Access verbinden.
-* **[PostgreSQL](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#postgresql){target="_blank"}** - Campaign über externe FDA-Konten mit PostgreSQL-Datenbanken verbinden.
-* **[SAP HANA](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#sap-hana){target="_blank"}** - Campaign mit SAP HANA-In-Memory-Datenbankumgebungen verbinden.
+* **[HTTP-Weiterleitung auf Remote-Datenbank](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#http-relay-to-remote-database){target="_blank"}** - Stellen Sie über einen HTTP-Weiterleitungsendpunkt eine Verbindung zu einer Remote-Datenbank her.
+* **[Oracle](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#oracle){target="_blank"}** - Verbinden von Campaign mit Oracle-Datenbanken für Anwendungsfälle mit Federated Access.
+* **[PostgreSQL](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#postgresql){target="_blank"}** - Verbinden von Campaign mit PostgreSQL-Datenbanken mithilfe externer FDA-Konten.
+* **[SAP HANA](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#sap-hana){target="_blank"}** - Campaign mit speicherinternen SAP HANA-Datenbankumgebungen verbinden.
 * **[Snowflake](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#snowflake){target="_blank"}** - Campaign mit Snowflake Cloud Data Platform-Umgebungen verbinden.
 * **[Teradata](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#teradata){target="_blank"}** - Campaign mit Teradata Enterprise Data Warehouse-Systemen verbinden.
 * **[Vertica Analytics](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#vertica-analytics){target="_blank"}** - Campaign mit OpenText Vertica-Analysedatenbanken verbinden.
-* **[Microsoft Fabric](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#fabric){target="_blank"}** - Campaign mit Microsoft Fabric SQL- und Speicher-Services verbinden.
+* **[Microsoft-Fabric](https://experienceleague.adobe.com/de/docs/campaign-web/v8/conf/external-accounts/external-account-database#fabric){target="_blank"}** - Campaign mit Microsoft Fabric SQL und Speicher-Services verbinden.
 
 Weitere Informationen zur alten Client-Konsole und zusätzliche Verweise finden Sie in der [Dokumentation zu Adobe Campaign Classic v7](https://experienceleague.adobe.com/de/docs/campaign-classic/using/installing-campaign-classic/accessing-external-database/external-accounts){target="_blank"}.
 
@@ -159,26 +165,26 @@ Weitere Informationen zur alten Client-Konsole und zusätzliche Verweise finden 
 
 Die Databricks FDA-Verbindung verwendet den Databricks ODBC-Treiber. Ab Campaign v8.9.1 unterstützen externe Datenbricks-Konten die OAuth2-Authentifizierung über den Service-Prinzipal (nicht interaktiver Fluss der Client-Anmeldeinformationen), was eine sichere Authentifizierung für den Federated Data Access bietet.
 
-Weitere Informationen zu Service-Prinzipalen finden Sie in der Dokumentation zu [Microsoft](https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/service-principals){target="_blank"}.
+Weitere Informationen zu Service-Prinzipalen finden Sie in der [Dokumentation zu Microsoft](https://learn.microsoft.com/en-us/azure/databricks/admin/users-groups/service-principals){target="_blank"}.
 
 So konfigurieren Sie die OAuth2-Authentifizierung über einen Service-Prinzipal in Campaign:
 
 1. Der DataBricks Workspace-Administrator aktiviert Service-Prinzipale für den DataBricks Workspace und generiert Anmeldeinformationen. Um den Zugriff auf Ihre Azure-Datenblöcke-Ressourcen mit OAuth zu autorisieren, erstellen Sie ein OAuth-Geheimnis (das zum Generieren von OAuth-Zugriffstoken für die Authentifizierung verwendet wird).
 2. Erstellen oder bearbeiten Sie in Adobe Campaign ein externes Databricks-Konto und öffnen Sie die Registerkarte **OAuth**.
 3. Fügen Sie die Anmeldeinformationen in die Felder der Registerkarte OAuth des externen Datenbricks-Kontos ein.
-4. Verwenden **[!UICONTROL Verbindung testen]** um die Konfiguration zu überprüfen.
+4. Verwenden Sie **[!UICONTROL Verbindung testen]**, um die Konfiguration zu validieren.
 
 #### Externes Snowflake-Konto {#snowflake-external-accounts}
 
 Die Snowflake FDA-Verbindung verwendet den Snowflake ODBC-Treiber. Ab Campaign v8.9.1 unterstützen externe Snowflake-Konten die OAuth2-Authentifizierung, die eine sichere Authentifizierung für den Federated Data Access bietet.
 
-Weitere Informationen zu OAuth in Snowflake finden Sie in der Dokumentation zu [Snowflake](https://docs.snowflake.com/en/user-guide/oauth-intro){target="_blank"}.
+Weitere Informationen zu OAuth in Snowflake finden Sie in der [Dokumentation zu Snowflake](https://docs.snowflake.com/en/user-guide/oauth-intro){target="_blank"}.
 
 Führen Sie zunächst die folgenden Schritte für Snowflake aus:
 
-1. Bevor Sie Ihr externes Snowflake-Konto mit OAuth 2.0 konfigurieren, müssen Sie zunächst eine OAuth-Sicherheitsintegration in Snowflake erstellen. Die **ACCOUNTADMIN**-Rolle ist erforderlich, um die Sicherheitsintegration zu erstellen.
+1. Bevor Sie Ihr externes Snowflake-Konto mit OAuth 2.0 konfigurieren, müssen Sie zunächst eine OAuth-Sicherheitsintegration in Snowflake erstellen. Die Rolle **ACCOUNTADMIN** ist erforderlich, um die Sicherheitsintegration zu erstellen.
 
-   Weitere Informationen zum Erstellen einer OAuth-Sicherheitsintegration finden Sie in der Dokumentation zu [Snowflake](https://docs.snowflake.com/en/sql-reference/sql/create-security-integration-oauth-snowflake){target="_blank"}.
+   Weitere Informationen zum Erstellen der OAuth-Sicherheitsintegration finden Sie in der [Dokumentation zu Snowflake](https://docs.snowflake.com/en/sql-reference/sql/create-security-integration-oauth-snowflake){target="_blank"}.
 
 1. Sie können dann die Client-ID und den geheimen Client-Schlüssel wie folgt abfragen:
 
@@ -188,27 +194,27 @@ Führen Sie zunächst die folgenden Schritte für Snowflake aus:
 
 Gehen Sie wie folgt vor, um die OAuth2-Authentifizierung in Campaign zu konfigurieren:
 
-1. Erstellen oder bearbeiten Sie in Adobe Campaign ein externes Snowflake-Konto und aktivieren Sie die Option **[!UICONTROL Verwenden von OAuth 2.0]** .
+1. Erstellen oder bearbeiten Sie in Adobe Campaign ein externes Snowflake-Konto und aktivieren Sie die Option **[!UICONTROL OAuth 2.0]** verwenden .
 
 1. Legen Sie den Server, die Datenbank und das Schema fest und öffnen Sie die Registerkarte **[!UICONTROL OAuth]**.
 
-1. Die Sicherheitsparameter **[!UICONTROL Client-ID]**, **[!UICONTROL Client-Geheimnis]** und **[!UICONTROL Umleitungs-URL]** festlegen. Diese Parameter werden von Ihrer Snowflake OAuth-Sicherheitsintegration abgerufen. Weitere Informationen finden Sie in der Dokumentation zu [Snowflake](https://docs.snowflake.com/en/user-guide/oauth-custom){target="_blank"}.
+1. Die Sicherheitsintegrationsparameter **[!UICONTROL Client-ID]**, **[!UICONTROL Client-Geheimnis]** und **[!UICONTROL Umleitungs-URL]** festlegen. Diese Parameter werden von Ihrer Snowflake OAuth-Sicherheitsintegration abgerufen. Weitere Informationen finden Sie in der [Dokumentation zu Snowflake](https://docs.snowflake.com/en/user-guide/oauth-custom){target="_blank"}.
 
-1. Klicken Sie **[!UICONTROL Fortfahren, um sich anzumelden]**, um eine manuelle Anmeldung durchzuführen. Ein neues Browser-Fenster wird geöffnet, in dem Sie aufgefordert werden, Ihre Snowflake-Benutzeranmeldeinformationen einzugeben.
+1. Klicken Sie auf **[!UICONTROL Weiter, um sich anzumelden]**, um eine manuelle Anmeldung durchzuführen. Ein neues Browser-Fenster wird geöffnet, in dem Sie aufgefordert werden, Ihre Snowflake-Benutzeranmeldeinformationen einzugeben.
 
-1. Nach Abschluss des Authentifizierungsprozesses wird das Konto für die in Ihrer Snowflake OAuth-Sicherheitsintegration definierte Anzahl von Tagen authentifiziert (mithilfe des `OAUTH_REFRESH_TOKEN_VALIDITY`-Parameters). Das Aktualisierungs-Token wird im externen Konto gespeichert.
+1. Nach Abschluss des Authentifizierungsprozesses wird das Konto für die in Ihrer Snowflake OAuth-Sicherheitsintegration definierte Anzahl von Tagen authentifiziert (mithilfe des Parameters `OAUTH_REFRESH_TOKEN_VALIDITY`). Das Aktualisierungs-Token wird im externen Konto gespeichert.
 
 >[!CAUTION]
 >
->Beachten Sie, dass die Umleitungs-URL immer `oauth.jsp` auf dem Campaign-Anwendungs-Server-Computer über HTTPS (Port 443) adressieren sollte. Außerdem werden Server-Domains mit Unterstrichen bei der Verwendung von OAuth nicht unterstützt. Verwenden von Server-Domains ohne Unterstriche, wenn Sie OAuth verwenden möchten.
+>Beachten Sie, dass die Umleitungs-URL immer `oauth.jsp` auf Ihrem Campaign-Anwendungs-Server-Computer über HTTPS (Port 443) auswählen sollte. Außerdem werden Server-Domains mit Unterstrichen bei der Verwendung von OAuth nicht unterstützt. Verwenden von Server-Domains ohne Unterstriche, wenn Sie OAuth verwenden möchten.
 
 ### X (früher bekannt als Twitter) {#twitter-external-account}
 
-Ein externes **Twitter**-Konto wird verwendet, um Campaign mit Ihrem X-Konto zu verbinden und Nachrichten in Ihrem Namen zu posten. Weitere Informationen zur X-Integration finden Sie unter [Arbeiten mit Campaign und X (Twitter)](../connect/ac-tw.md).
+Ein externes Konto vom Typ **Twitter** wird verwendet, um Campaign mit Ihrem X-Konto zu verbinden und Nachrichten in Ihrem Namen zu posten. Weitere Informationen zur X-Integration in [Arbeiten mit Campaign und X (Twitter)](../connect/ac-tw.md).
 
 ## Externe Konten zur Integration von Adobe-Lösungen {#adobe-integration-external-accounts}
 
-* **Adobe Experience Cloud** - Das externe **[!UICONTROL Adobe Experience Cloud]**-Konto wird verwendet, um Adobe Identity Management Service (IMS) für die Verbindung mit Adobe Campaign zu implementieren. Weitere Informationen zu Adobe Identity Management Service (IMS) finden Sie unter [Bei Adobe Campaign anmelden](../start/connect.md#logon-to-ac).
+* **Adobe Experience Cloud** - Das externe **[!UICONTROL Adobe Experience Cloud]**-Konto wird verwendet, um Adobe Identity Management Service (IMS) für die Verbindung mit Adobe Campaign zu implementieren. Weitere Informationen zu Adobe Identity Management Service (IMS) finden Sie unter [Anmelden bei Adobe Campaign](../start/connect.md#logon-to-ac).
 
 * **Web-Analyse** – Das externe **[!UICONTROL Web-Analyse (Adobe Analytics)]**-Konto wird verwendet, um die Datenübertragung von Adobe Analytics an Adobe Campaign zu konfigurieren. Weitere Informationen zur Integration von Adobe Campaign mit Adobe Analytics in [Arbeiten mit Campaign und Adobe Analytics](../connect/ac-aa.md).
 
@@ -219,7 +225,7 @@ Ein externes **Twitter**-Konto wird verwendet, um Campaign mit Ihrem X-Konto zu 
 
 * **Microsoft Dynamics CRM** – Das externe **[!UICONTROL Microsoft Dynamics CRM]**-Konto ermöglicht den Import und Export von Microsoft Dynamics-Daten in Adobe Campaign. Weitere Informationen zur Integration von Adobe Campaign mit Microsoft Dynamics CRM in [Arbeiten mit Campaign und Microsoft Dynamics](../connect/ac-ms-dyn.md).
 
-* **Salesforce.com** – Das externe **[!UICONTROL Salesforce CRM]**-Konto ermöglicht den Import und Export von Salesforce-Daten in Adobe Campaign. Weitere Informationen zur Integration von Adobe Campaign mit dem CRM Salesforce.com finden Sie unter [Arbeiten mit Campaign und SFDC](../connect/ac-sfdc.md).
+* **Salesforce.com** – Das externe **[!UICONTROL Salesforce CRM]**-Konto ermöglicht den Import und Export von Salesforce-Daten in Adobe Campaign. Weitere Informationen zur Integration von Adobe Campaign mit dem CRM Salesforce.com in [Arbeiten mit Campaign und SFDC](../connect/ac-sfdc.md).
 
 ## Übertragen von Daten an externe Konten {#transfer-data-external-accounts}
 
@@ -235,7 +241,7 @@ Diese externen Konten können mithilfe einer Workflow-Aktivität vom Typ **[!UIC
 
 * **Amazon Simple Storage Service (S3)** – Die **AWS S3**-Verbindung kann zum Importieren oder Exportieren von Daten in Adobe Campaign über die Workflow-Aktivität **[!UICONTROL Datei übertragen]** verwendet werden. Beim Einrichten dieses externen Kontos müssen Sie die folgenden Details angeben:
 
-  * **[!UICONTROL AWS S3-]**: URL Ihres Servers in der `<S3bucket name>.s3.amazonaws.com/<s3object path>`.
+  * **[!UICONTROL AWS S3-Kontoserver]**: URL Ihres Servers in der Form `<S3bucket name>.s3.amazonaws.com/<s3object path>`.
 
   * **[!UICONTROL Kennung des AWS-Zugriffsschlüssels]**: In der [Amazon-Dokumentation](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys){target="_blank"} erfahren Sie, wie Sie die Kennung Ihres AWS-Zugangsschlüssels finden.
 
@@ -243,24 +249,24 @@ Diese externen Konten können mithilfe einer Workflow-Aktivität vom Typ **[!UIC
 
   * **[!UICONTROL AWS-Region]**: Weitere Informationen zu AWS-Regionen finden Sie in der [Amazon-Dokumentation](https://aws.amazon.com/about-aws/global-infrastructure/regions_az/){target="_blank"}.
 
-  * Das **[!UICONTROL Server-seitige Verschlüsselung verwenden]** ermöglicht es Ihnen, Ihre Datei in S3 im verschlüsselten Modus zu speichern. Erfahren Sie in der [Amazon-Dokumentation](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys){target="_blank"}, wie Sie die Kennung des Zugriffsschlüssels und den geheimen Zugriffsschlüssel finden.
+  * Mit dem Kontrollkästchen **[!UICONTROL Server-seitige Verschlüsselung verwenden]** können Sie Ihre Datei im S3-verschlüsselten Modus speichern. Erfahren Sie in der [Amazon-Dokumentation](https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html#access-keys-and-secret-access-keys){target="_blank"}, wie Sie die Kennung des Zugriffsschlüssels und den geheimen Zugriffsschlüssel finden.
 
 * **Azure Blob Storage** – Das externe **Azure**-Konto kann mithilfe einer Workflow-Aktivität vom Typ **[!UICONTROL Dateiübertragung]** zum Importieren oder Exportieren von Daten in Adobe Campaign verwendet werden. Um das externe **Azure**-Konto für die gemeinsame Verwendung mit Adobe Campaign zu konfigurieren, müssen Sie die folgenden Informationen eingeben:
 
   * **[!UICONTROL Server]**: URL Ihres Azure Blob Storage-Servers
 
-  * **[!UICONTROL Encryption]**: Verschlüsselungstyp: **[!UICONTROL None]** oder **[!UICONTROL SSL]**.
+  * **[!UICONTROL Verschlüsselung]**: Verschlüsselungstyp: **[!UICONTROL Keine]** oder **[!UICONTROL SSL]**.
 
   * **[!UICONTROL Zugriffsschlüssel]**: Erfahren Sie in der [Microsoft-Dokumentation](https://docs.microsoft.com/de-de/azure/storage/common/storage-account-keys-manage?tabs=azure-portal){target="_blank"}, wie Sie Ihren **[!UICONTROL Zugriffsschlüssel]** finden.
 
   >[!NOTE]
   >
-  >Der Azure Blob-Speicher filtert Dateien nach Namenspräfix, nicht nach Muster. Ein nachfolgendes Sternchen (`*`) in einer Dateimaske wird entfernt, sodass `TEST_EXPORT_AZURE_*` allen Dateien entspricht, die mit `TEST_EXPORT_AZURE_` beginnen. Zeichen nach dem Sternchen, z. B. in `TEST_EXPORT_AZURE_*.csv`, werden nicht unterstützt. [Weitere Informationen finden Sie in der Dokumentation zu Microsoft](https://learn.microsoft.com/en-us/rest/api/storageservices/list-blobs){target="_blank"}.
+  >Der Azure Blob-Speicher filtert Dateien nach Namenspräfix, nicht nach Muster. Ein nachgestelltes Sternchen (`*`) in einer Dateimaske wird entfernt, sodass `TEST_EXPORT_AZURE_*` für alle Dateien gilt, die mit `TEST_EXPORT_AZURE_` beginnen. Zeichen nach dem Sternchen, z. B. in `TEST_EXPORT_AZURE_*.csv`, werden nicht unterstützt. [Weitere Informationen finden Sie in der Dokumentation zu Microsoft](https://learn.microsoft.com/en-us/rest/api/storageservices/list-blobs){target="_blank"}.
 
-* **Microsoft Fabric** - Das externe **Microsoft Fabric**-Konto ermöglicht den Import und Export von Daten zwischen Microsoft Fabric und Adobe Campaign mithilfe der Workflow-Aktivität **[!UICONTROL Dateiübertragung]**. Um diese Integration zu konfigurieren, geben Sie die folgenden Details an:
+* **Microsoft Fabric** - Das externe **Microsoft Fabric**-Konto ermöglicht den Import und Export von Daten zwischen Microsoft Fabric und Adobe Campaign mithilfe der Workflow-Aktivität **[!UICONTROL Datei übertragen]**. Um diese Integration zu konfigurieren, geben Sie die folgenden Details an:
 
   * **[!UICONTROL Server]**: URL Ihres Microsoft Fabric-Speicher-Servers.
 
   * **[!UICONTROL Anwendungs-ID]**: Die eindeutige Kennung der Anwendung, die zum Authentifizieren und Zugreifen auf Microsoft Fabric-Ressourcen verwendet wird.
 
-  * **[!UICONTROL Client-Geheimnis]**: Der mit der Anwendung verknüpfte Authentifizierungsschlüssel oder das Passwort, der bzw. das für die sichere Verbindung mit Microsoft Fabric erforderlich ist.
+  * **[!UICONTROL Client-Geheimnis]**: Der mit der Anwendung verknüpfte Authentifizierungsschlüssel oder das Passwort, der bzw. das erforderlich ist, um eine sichere Verbindung mit Microsoft Fabric herzustellen.

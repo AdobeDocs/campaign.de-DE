@@ -26,12 +26,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '802'
-ht-degree: 83%
+source-wordcount: '843'
+ht-degree: 79%
 ---
 # Rendering im Posteingang{#inbox-rendering}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Inbox Rendering verwenden, Litmus-Token verstehen und den Inbox Rendering-Bericht lesen, damit Sie überprüfen können, ob Ihre Nachricht auf einer Vielzahl von Web-Clients, Web-Mails und Geräten optimal angezeigt wird.
+
+>[!ENDSHADEBOX]
 
 ## Über Inbox Rendering {#about-inbox-rendering}
 
@@ -72,7 +78,7 @@ Jedes Mal, wenn Sie in einem Versand die Funktion **[!UICONTROL Inbox Rendering]
 
 Die Anzahl der restlichen verfügbaren Token wird im [Inbox-Rendering-Bericht](#inbox-rendering-report) angezeigt.
 
-![Bericht zu Rendering-Ergebnissen für den Posteingang mit hervorgehobener Anzahl der aus dem monatlichen Paket verwendeten Token](assets/s_tn_inbox_rendering_tokens.png)
+![Bericht zu Inbox Rendering-Ergebnissen mit hervorgehobener Anzahl an Token, die aus dem monatlichen Paket verwendet wurden](assets/s_tn_inbox_rendering_tokens.png)
 
 Normalerweise wird die Funktion zum Rendern des Posteingangs verwendet, um das HTML-Framework einer neu entworfenen E-Mail zu testen. Für jedes Rendering sind etwa 70 Token erforderlich (je nach der Anzahl der Umgebungen, in denen üblicherweise getestet wird). In einigen Fällen benötigen Sie jedoch möglicherweise mehrere Berichte über das Rendering des Posteingangs, um Ihren Versand vollständig zu testen. Daher könnten mehr Token erforderlich sein, um mehrere Prüfungen durchzuführen.
 
@@ -87,17 +93,17 @@ Weiterführende Informationen zur Erstellung, Planung und Zielgruppenbestimmung 
 
 1. Wählen Sie **[!UICONTROL Analysieren]** aus, um den Aufnahmeprozess zu starten.
 
-   ![Schaltfläche „Inbox Rendering“ in der Versand-Symbolleiste und Schaltfläche „Analysieren“ im Dialogfeld „Inbox Rendering“](assets/s_tn_inbox_rendering_button.png)
+   ![Schaltfläche für das Inbox Rendering in der Versand-Symbolleiste und Schaltfläche „Analysieren“ im Dialogfeld für das Inbox Rendering](assets/s_tn_inbox_rendering_button.png)
 
    Ein Testversand wird durchgeführt. Die Rendering-Miniaturansichten können wenige Minuten nach dem Versand der E-Mails in diesem Testversand aufgerufen werden. Weitere Informationen zum Testversand finden Sie unter [Testsendungen durchführen](preview-and-proof.md#send-proofs).
 
 1. Nach dem Absenden erscheint der Testversand in der Versandliste. Doppelklicken Sie darauf.
 
-   ![Versandliste mit dem Testversand des E-Mail-Versands, der nach dem Versand ausgewählt wurde](assets/s_tn_inbox_rendering_delivery_list.png)
+   ![Versandliste mit dem Nachweis des E-Mail-Versands, der nach dem Versand ausgewählt wurde](assets/s_tn_inbox_rendering_delivery_list.png)
 
 1. Gehen Sie zum Tab **Inbox Rendering** des Testversands.
 
-   ![Registerkarte „Inbox Rendering“ des Korrekturabzugs mit hervorgehobener Option mit dem Berichtzusammenfassungs- und dem Abschnitt für Mobilgeräte](assets/s_tn_inbox_rendering_tab.png)
+   ![Registerkarte „Inbox Rendering“ des Korrekturabzugs, hervorgehoben, mit dem Abschnitt „Berichtzusammenfassung und Mobilgerät“](assets/s_tn_inbox_rendering_tab.png)
 
    Der Inbox-Rendering-Bericht wird angezeigt.
 
@@ -117,4 +123,4 @@ Der Hauptteil des Berichts ist in drei Teile unterteilt: **[!UICONTROL Mobilger�
 
 Klicken Sie auf eine der Karten, um das entsprechende Rendering im Detail anzusehen. Das Rendering wird für das jeweils ausgewählte Empfangsmedium angezeigt.
 
-![Detailliertes Rendern der E-Mail in Gmail auf Chrome, von der Karte aus im Bericht geöffnet](assets/s_tn_inbox_rendering_example.png)
+![Detailliertes Rendering der E-Mail in Gmail auf Chrome, von der Karte aus im Bericht geöffnet](assets/s_tn_inbox_rendering_example.png)

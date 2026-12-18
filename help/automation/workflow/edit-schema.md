@@ -25,23 +25,27 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '152'
-ht-degree: 77%
+source-wordcount: '187'
+ht-degree: 63%
 ---
 # Schema-Bearbeitung{#edit-schema}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Ausgabespalten umbenennen, ihren Inhalt ändern und Joins über die Registerkarte „Links“ mit der Aktivität „Schema bearbeiten“ erstellen, damit Sie die Datenstruktur in einem Workflow normalisieren können.
+
+>[!ENDSHADEBOX]
 
 Daten können mit der Aktivität **[!UICONTROL Schema bearbeiten]** im Workflow umgewandelt, normalisiert und bei Bedarf angereichert werden. Dies wird in der Regel zum Normalisieren der Datenstruktur gemacht: Sie können die Ausgabespalten umbenennen oder ihren Inhalt verändern, indem Sie beispielsweise die Durchschnittswerte eines Felds oder Aggregats berechnen.
 
 Diese Aktivität verändert nicht die Daten der Arbeitstabelle, sondern nur ihr Schema, d. h. die logische Darstellung der Daten.
 
-![Bearbeiten der Schemaaktivität mit Ausgabespalten und -ausdrücken, einschließlich einer Spalte für den Bestelldurchschnitt, berechnet mit Durchschn](assets/wf_manipulation_box.png)
+![Schemaaktivität mit Ausgabespalten und -ausdrücken bearbeiten, einschließlich einer Spalte für den Bestelldurchschnitt, berechnet mit Durchschn.](assets/wf_manipulation_box.png)
 
 Im Tab **[!UICONTROL Relationen]** können Sie Beziehungen zu anderen Arbeitstabellen herstellen.
 
-![Registerkarte „Verknüpfungen“ von Schema bearbeiten mit dem Dialogfeld „Verknüpfungsdefinition“, das das Zielschema und die Join-Bedingungen anzeigt](assets/wf_manipulation_box_link_tab.png)
+![Registerkarte „Links“ von „Schema bearbeiten“ mit dem Dialogfeld „Linkdefinition“, das das Zielschema und die Join-Bedingungen anzeigt](assets/wf_manipulation_box_link_tab.png)
 
 Im unteren Bereich werden die Joinbedingungen definiert, d. h. die Kriterien festgelegt, die die Abstimmung zwischen den Tabellendaten ermöglichen.

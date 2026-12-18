@@ -25,18 +25,24 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 81%
+source-wordcount: '217'
+ht-degree: 64%
 ---
 # Angebotsmodul{#offer-engine}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Angebotsmodul-Abfrage mit der Platzierung, dem Kontaktdatum und der Anzahl der beizubehaltenden Angebote definieren, damit Sie die Daten der eingehenden Population mit einem vom Modul vor einem Versand berechneten Angebot anreichern können.
+
+>[!ENDSHADEBOX]
 
 Die Aktivität **[!UICONTROL Angebotsmodul]** ermöglicht den Aufruf des Interaction-Angebotsmoduls im Vorfeld eines Versands.
 
 Das Prinzip dieser Aktivität entspricht dem der Anreicherung. Auch hier werden die Daten der Eingangspopulation mit einem vom Modul berechneten Angebot angereichert, bevor die eigentliche Versandaktivität startet.
 
-![Workflow-Diagramm mit der Aktivität Angebotsmodul, die zwischen einer Abfrage und einem Briefpost-Versand platziert wird.](assets/int_offerengine_activity2.png)
+![Workflow-Diagramm mit der Angebotsmodul-Aktivität, die zwischen einer Abfrage und einem Briefpost-Versand platziert wird.](assets/int_offerengine_activity2.png)
 
 Erstellen Sie zunächst Ihre Zielbestimmungsabfrage (siehe diesen [Abschnitt](query.md)). Gehen Sie dann wie folgt vor:
 

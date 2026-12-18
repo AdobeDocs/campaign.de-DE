@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '475'
-ht-degree: 100%
+source-wordcount: '514'
+ht-degree: 92%
 ---
 # Elemente anordnen{#element-layout}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Optionen für jede Seite definieren, eine Kopf- und eine Fußzeile hinzufügen und die Unterregisterkarte Texte verwenden können, damit Sie die im Bericht verwendeten Texte zentralisieren und ihre Übersetzung verwalten können.
+
+>[!ENDSHADEBOX]
 
 Zusätzlich zu den verschiedenen Diagrammen, die [hier](creating-a-chart.md#chart-types-and-variants) beschrieben sind, können Sie die Anzeige anpassen und Elemente zu den Berichtsseiten hinzufügen.
 
