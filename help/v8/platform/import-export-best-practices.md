@@ -35,14 +35,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '545'
-ht-degree: 94%
+source-wordcount: '578'
+ht-degree: 89%
 ---
 # Best Practices beim Import und Export {#import-export-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Workflow-Vorlagen, flache Dateiformate, Komprimierungs- und Delta-Modus verwenden und die Konsistenz gewährleisten können, damit die Daten in der Datenbank konsistent bleiben und gängige Fehler vermieden werden.
+
+>[!ENDSHADEBOX]
 
 Eine sorgfältige Arbeitsweise und die Befolgung der unten stehenden einfachen Regeln helfen Ihnen, die Datenbank konsistent zu halten und gängige Fehler bei der Datenbankaktualisierung oder beim Datenexport zu vermeiden.
 
@@ -56,7 +60,7 @@ In vielen Projekten werden Importe ohne **[!UICONTROL Deduplizierung]** erstellt
 
 Verlassen Sie sich nicht darauf, dass die eingehenden Daten konsistent und korrekt sind oder dass sich die IT-Abteilung oder der Adobe Campaign-Verantwortliche darum kümmert. Führen Sie stattdessen während des Projekts die Datenbereinigung durch. Achten Sie beim Datenimport auf die Deduplizierung, die Abstimmung und die Gewährleistung der Konsistenz.
 
-Beispiele für Importe finden Sie unter [Importbeispiele](import-operations-samples.md). Informationen zur Verwendung des Import-Assistenten finden Sie unter [Verwenden der Import- und Exportassistenten](../start/import.md).
+Beispiele für Importe finden Sie unter [Importbeispiele](import-operations-samples.md). Informationen zur Verwendung des Import-Assistenten finden Sie unter [Verwenden der Import- und Export-Assistenten](../start/import.md).
 
 ## Flache Dateiformate verwenden {#using-flat-file-formats}
 
@@ -81,7 +85,7 @@ Durance;Allison;15/12/1978;allison.durance@example.com;120987
 
 ## Komprimierung verwenden {#using-compression}
 
-Verwenden Sie für Importe und Exporte möglichst ZIP-Dateien. GZIP wird standardmäßig unterstützt. Beim Import von Dateien können Sie über die Workflow-Aktivität **[!UICONTROL Datei laden]** eine Vorbearbeitung hinzufügen. Bei der Datenextraktion können Sie über die Workflow-Aktivität **[!UICONTROL Dateiextraktion]** eine Nachbearbeitung hinzufügen. Weitere Informationen finden Sie unter [Komprimieren und Verschlüsseln von Dateien](compress-encrypt-files.md).
+Verwenden Sie für Importe und Exporte möglichst ZIP-Dateien. GZIP wird standardmäßig unterstützt. Beim Import von Dateien können Sie über die Workflow-Aktivität **[!UICONTROL Datei laden]** eine Vorbearbeitung hinzufügen. Bei der Datenextraktion können Sie über die Workflow-Aktivität **[!UICONTROL Dateiextraktion]** eine Nachbearbeitung hinzufügen. Erfahren Sie mehr in [Dateien komprimieren und verschlüsseln](compress-encrypt-files.md).
 
 **Verwandte Themen:**
 
