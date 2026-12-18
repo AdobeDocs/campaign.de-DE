@@ -82,7 +82,7 @@ Verwenden Sie [SpamAssassin](spamassassin.md), um Ihren E-Mail-Inhalt zu testen 
 >
 >Das Control Panel ist für Benutzende von Campaign v8 Managed Cloud Services verfügbar. Weitere Informationen über das [Control Panel](../config/self-service.md).
 
-Das Control Panel [ von Campaign](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"} bietet Überwachungsfunktionen für die Zustellbarkeit, einschließlich der Verwaltung von Subdomains und Zertifikaten, der Überwachung aktiver Profile sowie von Durchsatz- und Latenzmetriken für Sendungen.
+Das Control Panel [&#x200B; von Campaign](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"} bietet Überwachungsfunktionen für die Zustellbarkeit, einschließlich der Verwaltung von Subdomains und Zertifikaten, der Überwachung aktiver Profile sowie von Durchsatz- und Latenzmetriken für Sendungen.
 
 ## Richtlinien für das Monitoring {#monitoring-guidelines}
 
@@ -102,7 +102,7 @@ Prüfen Sie regelmäßig, ob das [Bounce](delivery-failures.md#bounce-mail-quali
 
 ### Leistungsprüfungen beim Versand
 
-Prüfen Sie, ob die einzelnen Versanddurchsätze (über das [ Versand-Dashboard](delivery-dashboard.md) abrufbar) der Gültigkeit des Versandinhalts entsprechen (&quot;Flash Sales&quot; zum Beispiel sollten innerhalb von Minuten, nicht von Tagen zugestellt werden).
+Prüfen Sie, ob die einzelnen Versanddurchsätze (über das [&#x200B; Versand-Dashboard](delivery-dashboard.md) abrufbar) der Gültigkeit des Versandinhalts entsprechen (&quot;Flash Sales&quot; zum Beispiel sollten innerhalb von Minuten, nicht von Tagen zugestellt werden).
 
 ### Validierung des zeitlichen Verlaufs einer Welle
 

@@ -82,7 +82,7 @@ Gehen Sie wie folgt vor:
 
      Hiermit ist die Konfiguration der Filterbedingung abgeschlossen.
 
-     ![Fenster des Zielelements mit dem Filter: Es gibt keine Versandlogs wie das Ereignisdatum am oder nach 7 Tagen vor dem ](assets/query_editor_nveau_38.png)
+     ![Fenster des Zielelements mit dem Filter: Es gibt keine Versandlogs wie das Ereignisdatum am oder nach 7 Tagen vor dem &#x200B;](assets/query_editor_nveau_38.png)
 
 1. Im Fenster **[!UICONTROL Datenformatierung]** können Sie die Anzeige dahingehend ändern, dass alle Nachnamen in Großbuchstaben angezeigt werden. Klicken Sie hierfür in der Zeile **[!UICONTROL Nachname]** auf **[!UICONTROL Schreibweise]** und wählen Sie **[!UICONTROL Alles in Großbuchstaben]** aus der Dropdownliste.
 

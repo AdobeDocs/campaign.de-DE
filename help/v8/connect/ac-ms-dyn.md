@@ -232,7 +232,7 @@ Um Daten zwischen Adobe Campaign und Microsoft CRM zu synchronisieren, müssen S
 
 Weitere Informationen zur Datensynchronisation finden Sie [auf dieser Seite](crm-data-sync.md).
 
-Weitere Informationen zur Auflistungsverwaltung in Campaign [ finden Sie auf dieser Seite](../config/enumerations.md).
+Weitere Informationen zur Auflistungsverwaltung in Campaign [&#x200B; finden Sie auf dieser Seite](../config/enumerations.md).
 
 ### Unterstützte Felddatentypen {#ms-dyn-supported-types}
 

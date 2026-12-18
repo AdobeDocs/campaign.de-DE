@@ -136,7 +136,7 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
    Weitere Informationen über die Handhabung von Android-App-Links finden Sie in der [Entwicklerdokumentation zu Android](https://developer.android.com/training/app-links).
 
-   ![Tabelle mit einfachen Benachrichtigungsschaltflächen mit einer Web-URL-Schaltfläche namens „Jetzt kaufen“! Erinnern und später ausgefüllte Felder ](assets/rich_push_basic_3.png)
+   ![Tabelle mit einfachen Benachrichtigungsschaltflächen mit einer Web-URL-Schaltfläche namens „Jetzt kaufen“! Erinnern und später ausgefüllte Felder &#x200B;](assets/rich_push_basic_3.png)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 

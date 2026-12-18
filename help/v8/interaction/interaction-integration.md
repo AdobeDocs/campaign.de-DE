@@ -114,7 +114,7 @@ Der Inhalt der Angebotsdarstellung wird durch das Angebotsmodul an die HTML-Seit
 
 ### Angebot für einen identifizierten Kontakt {#presenting-an-identified-offer}
 
-Um einem identifizierten Kontakt ein Angebot zu unterbreiten, läuft der Prozess ähnlich ab wie bei [ in diesem Abschnitt](#presenting-an-anonymous-offer).
+Um einem identifizierten Kontakt ein Angebot zu unterbreiten, läuft der Prozess ähnlich ab wie bei [&#x200B; in diesem Abschnitt](#presenting-an-anonymous-offer).
 
 Im Inhalt der Web-Seite müssen Sie das folgende Skript hinzufügen, das während des Aufrufs an das Modul den Kontakt identifiziert:
 
@@ -367,7 +367,7 @@ Als Antwort auf die Abfrage gibt der SOAP-Dienst folgende Parameter zurück:
 Fügen Sie den Befehl **nms:interaction#UpdateStatus** zur URL hinzu, gefolgt von diesen Parametern:
 
 * **proposition** - die die vom Angebotsmodul ausgegebene Vorschlagskennung enthaltende Zeichenfolge. Siehe [Angebotsvorschläge](#offer-proposition).
-* **status** - Zeichenfolge, die den neuen Status des Angebots angibt. Die möglichen Werte sind in der Auflistung **propositionStatus** [3} im Schema **nms:common** aufgeführt. ](../config/enumerations.md)Beispielsweise entspricht die Zahl 3 werksmäßig dem Status **Akzeptiert**.
+* **status** - Zeichenfolge, die den neuen Status des Angebots angibt. Die möglichen Werte sind in der Auflistung **propositionStatus** [3&rbrace; im Schema **nms:common** aufgeführt. &#x200B;](../config/enumerations.md)Beispielsweise entspricht die Zahl 3 werksmäßig dem Status **Akzeptiert**.
 * **context** - XML-Element, mit dem Sie Kontextdaten zum Platzierungsschema hinzufügen können. Wenn das verwendete Schema **nms:interaction** ist, sollte **`<empty>`** hinzugefügt werden.
 
 ### Anwendungsbeispiel eines SOAP-Aufrufs {#example-using-a-soap-call}

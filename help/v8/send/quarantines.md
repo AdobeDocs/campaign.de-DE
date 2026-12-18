@@ -68,7 +68,7 @@ Andererseits können sich **Profile** auf der **Blockierungsliste** befinden, z.
 
 >[!NOTE]
 >
->Empfänger, die über die [„mailto“-Abmeldemethode ](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#mailto-list-unsubscribe){target="_blank"} abgemeldet wurden, werden nicht in Quarantäne gestellt. Sie haben entweder das Abonnement für den [Service](../start/subscriptions.md) gekündigt, der mit dem Versand verknüpft ist, oder werden an die Blockierungsliste gesendet (im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** des Profils sichtbar), wenn für den Versand kein Service definiert wurde.
+>Empfänger, die über die [„mailto“-Abmeldemethode &#x200B;](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#mailto-list-unsubscribe){target="_blank"} abgemeldet wurden, werden nicht in Quarantäne gestellt. Sie haben entweder das Abonnement für den [Service](../start/subscriptions.md) gekündigt, der mit dem Versand verknüpft ist, oder werden an die Blockierungsliste gesendet (im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** des Profils sichtbar), wenn für den Versand kein Service definiert wurde.
 
 <!--For the mobile app channel, device tokens are quarantined.-->
 
@@ -149,7 +149,7 @@ Adressen, die bestimmte Bedingungen erfüllen, werden durch den integrierten Wor
 In den folgenden Fällen werden die Adressen automatisch aus der Quarantäneliste entfernt:
 
 * Adressen mit dem Status **[!UICONTROL Fehlerhaft]** werden nach einem erfolgreichen Versand aus der Quarantäneliste entfernt.
-* Adressen mit dem Status **[!UICONTROL Fehlerhaft]** werden aus der Quarantäneliste entfernt, wenn der letzte Softbounce mehr als 10 Tage zurückliegt. Weitere Informationen zum Fehler-Management finden Sie unter [Fehler-Management ](#soft-error-management).
+* Adressen mit dem Status **[!UICONTROL Fehlerhaft]** werden aus der Quarantäneliste entfernt, wenn der letzte Softbounce mehr als 10 Tage zurückliegt. Weitere Informationen zum Fehler-Management finden Sie unter [Fehler-Management &#x200B;](#soft-error-management).
 * Adressen mit dem Status **[!UICONTROL Fehlerhaft]**, die mit dem Fehler **[!UICONTROL Postfach voll]** zurückkommen, werden nach 30 Tagen aus der Quarantäneliste entfernt.
 
 Ihr Status ändert sich dann in **[!UICONTROL Gültig]**.

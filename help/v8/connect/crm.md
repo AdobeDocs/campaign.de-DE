@@ -67,7 +67,7 @@ Die wichtigsten Vorteile sind:
 
 ## Kompatible Systeme {#compatible-crm-systems-and-limitations}
 
-Unterstützte CRMs und Versionen werden in der Kompatibilitätsmatrix für Campaign [](../start/compatibility-matrix.md) aufgeführt.
+Unterstützte CRMs und Versionen werden in der Kompatibilitätsmatrix für Campaign [&#128279;](../start/compatibility-matrix.md) aufgeführt.
 
 >[!CAUTION]
 >

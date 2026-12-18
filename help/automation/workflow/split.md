@@ -58,7 +58,7 @@ Gehen Sie wie folgt vor:
 
    Wählen Sie nun den Filtertyp aus.
 
-   Die Vorgehensweise ist mit der der Abfrageaktivität identisch.****
+   Die Vorgehensweise ist mit der der Abfrageaktivität identisch.**&#x200B;**
 
    >[!NOTE]
    >
@@ -70,7 +70,7 @@ Gehen Sie wie folgt vor:
 
    Registerkarte ![Teilmengen mit Teilmenge 1, Begrenzung der ausgewählten Datensätze und des Links „Bearbeiten“, der den Beschränkungs-Assistenten öffnet](assets/s_user_segmentation_partage4.png)
 
-1. **** Durch Klick auf die Schaltfläche **[!UICONTROL Hinzufügen]** können Sie weitere Teilmengen definieren.
+1. **&#x200B;**&#x200B;Durch Klick auf die Schaltfläche **[!UICONTROL Hinzufügen]** können Sie weitere Teilmengen definieren.
 
    Registerkarte ![Teilmengen mit der Schaltfläche „Hinzufügen“ und den Registerkarten „Teilmenge 1“, „Teilmenge 2“ und „Teilmenge 3“ unten](assets/s_user_segmentation_partage_add.png)
 

@@ -56,7 +56,7 @@ Für jede Kampagne zeigt die Registerkarte **[!UICONTROL Tracking]** alle Auftr�
 
 ## Nachverfolgen von Sendungen {#delivery-tracking}
 
-Eine Liste der Sendungen ist über die gleichnamige Schaltfläche in der Kampagnen-Rubrik verfügbar.****
+Eine Liste der Sendungen ist über die gleichnamige Schaltfläche in der Kampagnen-Rubrik verfügbar.**&#x200B;**
 
 ![Versandliste auf der Startseite mit der Dropdown-Liste „Statusfilter“ wird bearbeitet, „In Bearbeitung“ und „Abgeschlossen“](assets/filter-deliveries-from-homepage.png)
 

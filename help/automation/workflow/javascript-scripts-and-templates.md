@@ -136,7 +136,7 @@ In diesem Beispiel wird eine Instanzvariable verwendet, um den auf eine Populati
    activity.transitions.extractOutput[0].limiter.percent = instance.vars.segmentpercent;
    ```
 
-   Registerkarte Erweitert für Aufspaltungsaktivität mit Initialisierungsskript, auf das „limiter.percent“ festgelegt ist: instance.vars.segmentPercent.](assets/js_ex3.png)![
+   Registerkarte Erweitert für Aufspaltungsaktivität mit Initialisierungsskript, auf das „limiter.percent“ festgelegt ist: instance.vars.segmentPercent.![&#128279;](assets/js_ex3.png)
 
 1. Stellen Sie sicher, dass das Komplement in einer separaten Transition der Aufspaltungsaktivität generiert wird, und fügen Sie nach jeder der ausgehenden Transitionen Endaktivitäten hinzu.
 

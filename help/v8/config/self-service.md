@@ -53,7 +53,7 @@ Wichtigste Vorteile:
 
 Sie können das Control Panel von Campaign auch verwenden, um Instanzeinstellungen wie IP-Zulassungsliste und URL-Berechtigungen zu konfigurieren und Informationen über Ihre Instanz abzurufen.
 
-Weitere Informationen finden Sie in der Dokumentation zum Campaign Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"}.[
+Weitere Informationen finden Sie in der Dokumentation zum Campaign Control Panel[&#128279;](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=de){target="_blank"}.
 
 ## Zugriff auf das Control Panel {#ac-control-panel-access}
 
