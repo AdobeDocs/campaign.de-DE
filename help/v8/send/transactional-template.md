@@ -120,7 +120,7 @@ Mit einer Testadresse können Sie eine Vorschau Ihrer Nachricht anzeigen, einen 
 
    ![Dialogfeld für Testadressen mit ausgefüllten Feldern für Titel, E-Mail und externe Kennung](assets/messagecenter_create_seed_2.png)
 
-1. Fügen Sie Testdaten ein. [Weitere Informationen zu Personalisierungsdaten finden Sie in der Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}.
+1. Fügen Sie Testdaten ein. [Weitere Informationen zu Personalisierungsdaten finden Sie in der Dokumentation zu Campaign Classic v7](https://experienceleague.adobe.com/de/docs/campaign-classic/using/transactional-messaging/testing-message-templates#personalization-datal){target="_blank"}.
 
    ![Dialogfeld der Testadresse mit Testdaten im Abschnitt Inhalt, in XML für den Ereigniskontext geschrieben](assets/messagecenter_create_custo_3.png)
 

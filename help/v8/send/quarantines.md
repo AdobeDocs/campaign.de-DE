@@ -68,7 +68,7 @@ Andererseits können sich **Profile** auf der **Blockierungsliste** befinden, z.
 
 >[!NOTE]
 >
->Empfänger, die über die [„mailto“-Abmeldemethode &#x200B;](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#mailto-list-unsubscribe){target="_blank"} abgemeldet wurden, werden nicht in Quarantäne gestellt. Sie haben entweder das Abonnement für den [Service](../start/subscriptions.md) gekündigt, der mit dem Versand verknüpft ist, oder werden an die Blockierungsliste gesendet (im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** des Profils sichtbar), wenn für den Versand kein Service definiert wurde.
+>Empfänger, die über die [„mailto“-Abmeldemethode &#x200B;](https://experienceleague.adobe.com/de/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#mailto-list-unsubscribe){target="_blank"} abgemeldet wurden, werden nicht in Quarantäne gestellt. Sie haben entweder das Abonnement für den [Service](../start/subscriptions.md) gekündigt, der mit dem Versand verknüpft ist, oder werden an die Blockierungsliste gesendet (im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** des Profils sichtbar), wenn für den Versand kein Service definiert wurde.
 
 <!--For the mobile app channel, device tokens are quarantined.-->
 

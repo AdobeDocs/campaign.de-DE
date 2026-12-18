@@ -72,7 +72,7 @@ Eine Authentifizierung ist erforderlich, da die Pipeline in [!DNL Adobe CX Enter
 
 Sie müssen Ihre Organisation mit Adobe Developer-Konto-Token aktivieren, um die Triggers-Integration zu ermöglichen.
 
-Auf [dieser Seite](https://experienceleague.adobe.com/en/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"} erfahren Sie, wie Sie Ihr technisches Adobe-Konto erstellen. Beachten Sie, dass Sie beim Hinzufügen einer API zu den Adobe Developer-Anmeldedaten **[!UICONTROL Adobe Analytics]** auswählen müssen.
+Auf [dieser Seite](https://experienceleague.adobe.com/de/docs/campaign-classic/using/integrating-with-adobe-experience-cloud/oauth-technical-account){target="_blank"} erfahren Sie, wie Sie Ihr technisches Adobe-Konto erstellen. Beachten Sie, dass Sie beim Hinzufügen einer API zu den Adobe Developer-Anmeldedaten **[!UICONTROL Adobe Analytics]** auswählen müssen.
 
 ## Schritt 2: Konfigurieren der Pipeline-Option {#configuring-nmspipeline}
 
