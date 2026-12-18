@@ -25,35 +25,39 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1859'
-ht-degree: 76%
+source-wordcount: '1898'
+ht-degree: 75%
 ---
 # Anreicherung{#enrichment}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit der Aktivität Anreicherung Daten hinzufügen, eine Verknüpfung erstellen, die Datenabstimmung konfigurieren und Angebotsvorschläge einfügen können, damit Sie Informationen zu einer Profilliste hinzufügen und mit einer vorhandenen Tabelle verknüpfen können.
+
+>[!ENDSHADEBOX]
 
 Mit einer Aktivität **[!UICONTROL Anreicherung]** können Sie einer Profilliste Daten hinzufügen und eine vorhandene Tabelle mit Links ergänzen (neuen Join erstellen). Außerdem können Sie Abstimmkriterien für Profile in der Datenbank definieren.
 
-![Workflow-Diagramm mit Anreicherungsaktivitäten, z. B. 3 Newsletter und Label-Service, der eine Top-1000-Aktivität befüllt.](assets/enrichment_design.png)
+![Workflow-Diagramm mit Anreicherungsaktivitäten, z. B. 3 Newslettern und dem Label-Service, das eine Top-1000-Aktivität befüllt.](assets/enrichment_design.png)
 
 ## Definitionen {#definitions}
 
 Die Anreicherungsaktivität bietet verschiedene Optionen zur Hinzufügung von Daten:
 
-![Aktivität „Anreicherung“ Datenlink hinzufügen, mit dem der Assistent „Zusätzliche Daten“ mit den fünf hinzuzufügenden Datentypen geöffnet wird.](assets/enrichment_edit.png)
+![Aktivität „Anreicherung“ Datenlink hinzufügen, die den Assistenten für zusätzliche Daten mit den fünf hinzuzufügenden Datentypen öffnet.](assets/enrichment_edit.png)
 
 Die Option **[!UICONTROL Daten in Relation mit der Filterdimension]** bietet Zugriff auf:
 
 * Daten der Filterdimension: entspricht den Daten der Arbeitstabelle;
 * Daten in Relation mit der Filterdimension: entspricht den Daten in Relation mit der Arbeitstabelle.
 
-![Wählen Sie Felder aus, um eine Seite mit Daten der Filterdimension und mit den Optionen für die Filterdimension verknüpften Daten hinzuzufügen.](assets/wf_enrich_linkoptions.png)
+![Select-Felder zum Hinzufügen einer Seite mit Daten der Filterdimension und Daten, die mit den Filterdimensionsoptionen verknüpft sind.](assets/wf_enrich_linkoptions.png)
 
 Die Option **[!UICONTROL Relation]** ermöglicht die Erstellung eines Joins mit jeder der in der Datenbank enthaltenen Tabellen.
 
-![Seite „Link-Definition“ mit den vier Link-Typen, der Auswahl „Sammlung definieren“ und dem Abschnitt „Link-Ziel“.](assets/wf_enrich_linkstype.png)
+![Seite mit der Link-Definition, auf der die vier Link-Typen aufgelistet sind, die Option „Sammlung definieren“ ausgewählt ist und der Abschnitt „Link-Ziel“.](assets/wf_enrich_linkstype.png)
 
 Vier Relationstypen stehen zur Auswahl:
 
@@ -83,11 +87,11 @@ Wählen Sie im Feld **[!UICONTROL Hauptmenge]** die eingehende Transition aus, d
 
 Klicken Sie auf den Link **[!UICONTROL Daten hinzufügen]** und wählen Sie den Typ der hinzuzufügenden Daten aus. Die Liste der angebotenen Datentypen hängt von den auf Ihrer Plattform installierten Modulen und Optionen ab. In einer minimalen Konfiguration können Sie immer Daten hinzufügen, die mit der Filterdimension und einem Link verknüpft sind.
 
-![Aktivität „Anreicherung“ Datenlink hinzufügen, mit dem der Assistent „Zusätzliche Daten“ mit den fünf hinzuzufügenden Datentypen geöffnet wird.](assets/enrichment_edit.png)
+![Aktivität „Anreicherung“ Datenlink hinzufügen, die den Assistenten für zusätzliche Daten mit den fünf hinzuzufügenden Datentypen öffnet.](assets/enrichment_edit.png)
 
 Im folgenden Beispiel wird die Arbeitstabelle mit Informationen zum Alter der Zielpopulation angereichert.
 
-![Daten zum Hinzufügen einer Seite, wobei das Feld Alter unter der Zielgruppendimension ausgewählt und in den Ausgabespalten aufgeführt ist.](assets/enrichment_add_data.png)
+![Daten zum Hinzufügen einer Seite, wobei das Feld „Alter“ unter der Zielgruppendimension ausgewählt und in den Ausgabespalten aufgeführt ist.](assets/enrichment_add_data.png)
 
 Klicken Sie mit der rechten Maustaste auf die eingehende Transition der Anreicherungsaktivität, um die Daten vor der Anreicherung anzusehen.
 
@@ -99,7 +103,7 @@ Die Arbeitstabelle enthält das zugeordnete Schema und folgende Daten:
 
 Sehen Sie sich nun die Daten nach der Anreicherung an, indem Sie mit der rechten Maustaste auf die ausgehende Transition klicken.
 
-![Kontextmenü auf der Transition nach der Aktivität Anreicherung 3 mit hervorgehobener Option „Zielgruppe anzeigen“.](assets/enrichment_content_after.png)
+![Kontextmenü auf der Transition nach der Aktivität „Anreicherung 3“ mit hervorgehobener Option „Zielgruppe anzeigen“.](assets/enrichment_content_after.png)
 
 Sie stellen fest, dass das Alter hinzugefügt wurde:
 
@@ -111,11 +115,11 @@ Auch das Schema wurde entsprechend angereichert.
 
 Deaktivieren Sie die Option **[!UICONTROL Alle Zusatzdaten der Hauptmenge beibehalten]**, wenn Sie die zuvor definierten zusätzlichen Daten nicht beibehalten möchten. In diesem Fall werden nur die in der Anreicherungsaktivität ausgewählten zusätzlichen Spalten zur ausgehenden Arbeitstabelle hinzugefügt. Die zusätzlichen Informationen, die den vorgelagerten Aktivitäten hinzugefügt werden, werden nicht gespeichert.
 
-![Registerkarte Anreicherung mit Alle zusätzlichen Daten aus der Hauptmenge beibehalten und nur Alter (Zielgruppendimension) aufgelistet.](assets/enrichment_edit_without_additional.png)
+![Registerkarte „Anreicherung“ mit „Alle zusätzlichen Daten aus der Hauptmenge beibehalten“ gelöscht und nur Alter (Zielgruppendimension) aufgelistet.](assets/enrichment_edit_without_additional.png)
 
 Die Daten und das Schema der ausgehenden Arbeitstabelle nach Durchführung der Anreicherung stellen sich dann wie folgt dar:
 
-![Populationsfenster mit der Spalte Alter und dem Schema nach der Anreicherung ohne den Hauptsatz an zusätzlichen Daten anzeigen.](assets/enrichment_content_after_without_additional.png)
+![Populationsfenster mit der Altersspalte und ihrem Schema nach der Anreicherung ohne den Hauptsatz an zusätzlichen Daten anzeigen.](assets/enrichment_content_after_without_additional.png)
 
 ## Relation erzeugen {#creating-a-link}
 
@@ -140,19 +144,19 @@ Gehen Sie hierzu wie folgt vor:
 
 1. Öffnen Sie die Anreicherungsaktivität und klicken Sie auf den Link **Daten hinzufügen...**, um eine Relation zur Ländertabelle herzustellen.
 
-   ![Workflow mit dem Datei-Wächter, Laden (Datei) und Anreicherung, mit dem Link Daten hinzufügen der Aktivität Anreicherung.](assets/enrichment_edit_after_file_box.png)
+   ![Workflow mit dem Datei-Wächter, Laden (Datei) und Anreicherung, mit dem Datenlink „Hinzufügen“ der Anreicherungsaktivität.](assets/enrichment_edit_after_file_box.png)
 
 1. Wählen Sie die Option **[!UICONTROL Link definieren]** aus und klicken Sie auf die Schaltfläche **[!UICONTROL Weiter]**. Geben Sie den Typ des zu erstellenden Links an. In diesem Beispiel soll das Land der die eingehende Datei empfangenden Person mit einem Land aus der entsprechenden Datenbanktabelle abgestimmt werden. Wählen Sie daher die Option **[!UICONTROL Relation durch Suche nach einer Referenz aus mehreren möglichen definieren]**. Wählen Sie im Feld **[!UICONTROL Zielschema]** die Ländertabelle an.
 
-   ![Relationsdefinition mit Relation durch Suche nach einem Verweis zwischen mehreren Optionen und dem Ziel „Land (nms)“ definieren.](assets/enrichment_add_a_link_select_option4.png)
+   ![Relationsdefinition mit Relation definieren durch Suchen nach einer Referenz zwischen mehreren Optionen und dem Ziel „Land (nms)“.](assets/enrichment_add_a_link_select_option4.png)
 
 1. Definieren Sie schließlich das oder die Felder, die die Zuordnung der Werte der Quelldatei zu denen der Datenbank ermöglichen.
 
-   ![Verknüpfungsdefinition Join-Bedingungen, die das Quellland dem englischen Titelfeld des Länderschemas zuordnen.](assets/enrichment_add_a_link_select_join.png)
+   ![Join-Bedingungen für die Relationsdefinition, die das Quellland dem englischen Titelfeld des Länderschemas zuordnen.](assets/enrichment_add_a_link_select_join.png)
 
 Nach Ausführung der Anreicherungsaktivität enthält das temporäre Schema wie zuvor konfiguriert die Relation zur Ländertabelle:
 
-![Registerkarte „Ergebnisfenster-Schema“ mit der generierten Struktur mit dem Fremdschlüssel und dem Länder-Link und seinen Feldern.](assets/enrichment_external_link_schema.png)
+![Registerkarte des Ergebnisfensterschemas mit der generierten Struktur und dem Fremdschlüssel sowie der Länder-Relation und ihren Feldern.](assets/enrichment_external_link_schema.png)
 
 ## Datenabstimmung {#data-reconciliation}
 
@@ -162,7 +166,7 @@ Kreuzen Sie die Option **[!UICONTROL Dokument zur Zielgruppenbestimmung aufgrund
 
 Es können mehrere Abstimmkriterien definiert werden.
 
-![Registerkarte Abstimmung mit Dokument aus den Arbeitsdaten und Quell- und Zielausdrücken identifizieren.](assets/enrichment_reconciliations_tab_01.png)
+![Registerkarte „Abstimmung“ mit „Dokument über die Arbeitsdaten und Quell- und Zielausdrücke identifizieren“.](assets/enrichment_reconciliations_tab_01.png)
 
 Bei mehreren Abstimmkriterien müssen ALLE erfüllt sein, damit die Relation hergestellt werden kann.
 
@@ -182,7 +186,7 @@ Erstellen Sie zunächst Ihre Zielbestimmungsabfrage (siehe diesen [Abschnitt](qu
 1. Wählen Sie **[!UICONTROL Daten hinzufügen]** im Tab **[!UICONTROL Anreicherung]**.
 1. Wählen Sie **[!UICONTROL Angebotsvorschlag]** als hinzuzufügenden Datentyp aus.
 
-   ![Wählen Sie den Datentyp aus, dem die Seite mit einem ausgewählten Angebotsvorschlag hinzugefügt werden soll.](assets/int_enrichment_offer2.png)
+   ![Select gibt den Datentyp an, der hinzugefügt werden soll, wenn eine Seite mit einem Angebotsvorschlag ausgewählt ist.](assets/int_enrichment_offer2.png)
 
 1. Geben Sie eine Kennung und einen Titel für den hinzuzufügenden Vorschlag an.
 1. Geben Sie die Angebotsauswahl an. Dafür stehen zwei Optionen zur Verfügung:
@@ -211,11 +215,11 @@ Gehen Sie dazu wie folgt vor:
 1. Wählen Sie im folgenden Fenster den Datentyp **[!UICONTROL Relation]** aus.
 1. Definieren Sie den Typ und das Ziel der einzurichtenden Relation. In diesem Fall ist das Angebotsschema die Zielgruppe.
 
-   ![Verknüpfungsdefinitionsseite mit einem Link, dessen Ziel immer verfügbar ist, und Marketing-Angebote (nms) als Zielschema.](assets/int_enrichment_link1.png)
+   ![Verknüpfen Sie die Definitionsseite mit einem Link, dessen Ziel immer verfügbar ist, und mit Marketing-Angeboten (nms) als Zielschema.](assets/int_enrichment_link1.png)
 
 1. Definieren Sie die Art der Relation zwischen den Daten der Eingangstabelle der Aktivität „Anreicherung“ (hier die Empfängertabelle) und der Angebotstabelle. Sie können beispielsweise einen Angebots-Code mit einer Empfängerin bzw. einem Empfänger verknüpfen.
 
-   ![Verknüpfungsdefinition Join-Bedingungen, die die cryptedId der Quelle mit dem Angebotscode verknüpfen, mit Angebotskennung.](assets/int_enrichment_link2.png)
+   ![Join-Bedingungen der Relationsdefinition, die die cryptedId der Quelle mit dem Angebotscode verknüpfen, mit der Angebotskennung.](assets/int_enrichment_link2.png)
 
 1. Konfigurieren Sie dann eine Versandaktivität, die dem von Ihnen gewählten Kanal entspricht. Siehe [Kanalübergreifender Versand](cross-channel-deliveries.md).
 
@@ -234,11 +238,11 @@ Gehen Sie wie folgt vor, wenn Sie diese Informationen dennoch speichern möchten
 1. Erstellen Sie eine Angebotsmodul-Abfrage in einer Anreicherungsaktivität, die nach einer Abfrage und vor einer Versandaktivität platziert wird.
 1. Klicken Sie auf der Registerkarte &quot;Anreicherung&quot; der gleichnamigen Aktivität auf den Link **[!UICONTROL Zusätzliche Daten bearbeiten...]**.
 
-   ![Registerkarte „Anreicherung“ mit hervorgehobenen Spalten mit dem Angebotsvorschlag und dem Link „Zusätzliche Daten bearbeiten“.](assets/ita_enrichment_rankweight_1.png)
+   ![Registerkarte „Anreicherung“ mit Liste der Angebotsvorschlags-Spalten und hervorgehobenem Link „Zusätzliche Daten bearbeiten“.](assets/ita_enrichment_rankweight_1.png)
 
 1. Fügen Sie für das Ranking die Spalte **[!UICONTROL @rank]** und für die Gewichtung die Spalte **[!UICONTROL @weight]** hinzu.
 
-   ![Fenster „Zusätzliche Spalten auswählen“ mit Gewichtung und Rangfolge der Spalten, die dem Vorschlag mithilfe von „Unterelement hinzufügen“ hinzugefügt wurden.](assets/ita_enrichment_rankweight_2.png)
+   ![Select-Fenster mit zusätzlichen Spalten, in dem die Gewichtungs- und Rangfolgespalten dem Vorschlag mithilfe von Unterelement hinzufügen hinzugefügt werden.](assets/ita_enrichment_rankweight_2.png)
 
 1. Bestätigen Sie Ihre Wahl und speichern Sie den Workflow.
 

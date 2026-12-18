@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '625'
-ht-degree: 72%
+source-wordcount: '663'
+ht-degree: 67%
 ---
 # Dimensionsänderung{#change-dimension}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine neue Zielgruppendimension auswählen, den Umgang mit Duplikaten konfigurieren und Daten auf der Registerkarte „Ergebnis“ hinzufügen, damit Sie beim Erstellen einer Zielgruppe die Achse der Zielgruppe verschieben können.
+
+>[!ENDSHADEBOX]
 
 Verwenden Sie die Aktivität **[!UICONTROL Dimensionsänderung]**, um die Zielgruppendimension beim Erstellen einer Audience zu ändern. Diese Aktivität verschiebt die Achse je nach Datenvorlage und der eingegebenen Dimension. Sie wechseln beispielsweise von der Dimension &quot;Verträge&quot; zur Dimension &quot;Kunden&quot;.
 
@@ -46,7 +52,7 @@ Um die Aktivität **[!UICONTROL Dimensionsänderung]** zu konfigurieren, führen
 
 1. Bei der Dimensionsänderung können Sie alle Elemente beibehalten oder die in der Ausgabe beizubehalten Elemente auswählen. Im folgenden Beispiel ist der Wert für „Max. Anzahl der Duplikate“ auf 2 gesetzt.
 
-   ![Option Anzahl der Elemente im neuen Dokument in der Zielgruppenbestimmung begrenzen, wobei das Feld Limit auf 2 gesetzt ist](assets/s_user_change_dimension_limit.png)
+   ![Option Begrenzen Sie die Anzahl der Elemente im neuen Dokument der Zielgruppenbestimmung, das mit dem Feld Limit auf 2](assets/s_user_change_dimension_limit.png) ausgewählt wurde
 
    Wenn Sie nur einen Eintrag beibehalten möchten, wird im Arbeitsschema eine Sammlung angezeigt, die alle Einträge enthält, die nicht im Endergebnis enthalten sind (da nur Eintrag beibehalten wird). Wie alle anderen Sammlungen können Sie mit dieser Sammlung Aggregate berechnen oder Informationen in Spalten abrufen.
 
@@ -54,7 +60,7 @@ Um die Aktivität **[!UICONTROL Dimensionsänderung]** zu konfigurieren, führen
 
 1. Wenn Sie nicht alle Datensätze beibehalten, können Sie die Deduplizierungsparameter bestimmen.
 
-   ![Deduplizierungsdialogfeld, in dem die Felder E-Mail und Kontonummer mit den Pfeilen aufgelistet sind, die ihre Priorität festlegen](assets/s_user_change_dimension_param2.png)
+   ![Dialogfeld „Deduplizierung“, in dem die Felder „E-Mail“ und „Kontonummer“ mit den Pfeilen aufgelistet sind, die ihre Priorität festlegen](assets/s_user_change_dimension_param2.png)
 
    Mithilfe der blauen Pfeile lässt sich die Reihenfolge der Duplikatverarbeitung bestimmen.
 
@@ -66,19 +72,19 @@ Um die Aktivität **[!UICONTROL Dimensionsänderung]** zu konfigurieren, führen
 
    * Klicken Sie auf den Link **[!UICONTROL Daten hinzufügen...]** und kreuzen Sie die Option **[!UICONTROL Daten in Relation mit der Filterdimension]** an.
 
-     ![Registerkarte Ergebnis Datenlink hinzufügen, die den Assistenten Zusätzliche Daten mit Daten öffnet, die mit der ausgewählten Filterdimension verknüpft sind](assets/wf_change-dimension_sample_01.png)
+     ![Registerkarte „Ergebnis“ Datenlink hinzufügen, die den Assistenten für zusätzliche Daten mit Daten öffnet, die mit der ausgewählten Filterdimension verknüpft sind](assets/wf_change-dimension_sample_01.png)
 
      >[!NOTE]
      >
      >Weitere Informationen zur Erstellung und Verwendung von Zusatzspalten finden Sie unter [Daten hinzufügen](query.md#adding-data).
 
-   * Wählen Sie die ursprüngliche Zielgruppendimension aus (vor der Dimensionsänderung), markieren Sie die **[!UICONTROL Kundennummer]** und klicken Sie auf **[!UICONTROL Ausdruck bearbeiten]**&#x200B;**[!UICONTROL .]**
+   * Wählen Sie die ursprüngliche Zielgruppendimension aus (vor der Dimensionsänderung), markieren Sie die **[!UICONTROL Kundennummer]** und klicken Sie auf **[!UICONTROL Ausdruck bearbeiten]****[!UICONTROL .]**
 
-     ![Assistent für zusätzliche Daten mit Postleitzahl aus der Unterstruktur „Standort“, die als Ausgabespalte und Bearbeitungsausdruck hinzugefügt wurde](assets/wf_change-dimension_sample_02.png)
+     ![Assistent für zusätzliche Daten mit Postleitzahl aus der Unterstruktur „Standort“ als Ausgabespalte hinzugefügt und Ausdruck bearbeiten](assets/wf_change-dimension_sample_02.png)
 
    * Klicken Sie auf die Schaltfläche **[!UICONTROL Erweiterte Auswahl]** und kreuzen Sie die Option **[!UICONTROL Formel von einem Ausdruck ausgehend erstellen]** an.
 
-     ![Schaltfläche „Erweiterte Auswahl“ öffnet den Formeltyp mit der ausgewählten Option „Formel mit einem Ausdruck bearbeiten“](assets/wf_change-dimension_sample_03.png)
+     ![Schaltfläche für die erweiterte Auswahl öffnet den Formeltyp mit der Option Formel mit einem ausgewählten Ausdruck bearbeiten](assets/wf_change-dimension_sample_03.png)
 
    * Verwenden Sie die Funktionsliste, um die Formel zu erstellen.
 
@@ -86,10 +92,10 @@ Um die Aktivität **[!UICONTROL Dimensionsänderung]** zu konfigurieren, führen
 
    * Geben Sie abschließend einen Titel für die neu erstellte Spalte an.
 
-     ![Ausgabespalten mit der Bezeichnung County und dem Ausdruck Substring(zip/postcode, 1, 2)](assets/wf_change-dimension_sample_05.png)
+     ![Ausgabespalten mit der Bezeichnung „Land“ und dem Ausdruck „Teilzeichenfolge“ (Postleitzahl, 1, 2)](assets/wf_change-dimension_sample_05.png)
 
 1. Führen Sie den Workflow aus, um das Ergebnis dieser Konfiguration anzuzeigen. Die folgenden Abbildungen zeigen die Tabellen vor und nach der Dimensionsänderung sowie die Struktur der Workflow-Tabellen:
 
-   ![Zeigt die Zieloption auf der Dimension Transition vor Änderung mit ihren Daten und ihrem Schema in der Population anzeigen an](assets/wf_change-dimension_sample_06.png)
+   ![Zieloption auf der Dimension „Transition vor Änderung“ mit ihren Daten und dem Schema in der Population anzeigen](assets/wf_change-dimension_sample_06.png)
 
-   ![Zeigt die Zieloption nach der Dimensionsänderung an, wobei die Daten mit der Spalte „Land“ und dem neuen Schema angezeigt werden](assets/wf_change-dimension_sample_07.png)
+   ![Anzeigen der Zieloption nach der Dimensionsänderung, Anzeigen der Daten mit der Spalte „Kreis“ und dem neuen Schema](assets/wf_change-dimension_sample_07.png)
