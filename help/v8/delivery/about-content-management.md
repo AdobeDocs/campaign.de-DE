@@ -36,12 +36,18 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '262'
-ht-degree: 91%
+source-wordcount: '295'
+ht-degree: 81%
 ---
 # Über Content-Management{#about-content-management}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, was das Content-Management-Modul bietet, einschließlich strukturierter Nachrichtenbearbeitung und Dokumenterstellung in verschiedenen Formaten, und welche Einschränkungen es gibt, damit Sie Ihre Nachrichten erstellen, validieren und veröffentlichen können.
+
+>[!ENDSHADEBOX]
 
 Das Adobe Campaign Content Manager-Modul ist ein spezifisches [natives Package](../architecture/built-in-packages.md), das Sie installieren können, um wiederkehrende Newsletter oder Websites zu erstellen. Das Modul unterstützt Sie in der Erstellung, Validierung und Veröffentlichung Ihrer Nachrichten:
 

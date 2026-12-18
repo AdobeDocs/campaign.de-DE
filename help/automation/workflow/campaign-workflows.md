@@ -30,16 +30,22 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '138'
-ht-degree: 69%
+source-wordcount: '175'
+ht-degree: 54%
 ---
 # Kampagnen-Workflows {#campaign-workflows}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Workflows über die Registerkarte Zielgruppenbestimmungen und Workflows einer Kampagne erstellen und im Knoten Kampagnen-Workflows finden, damit Sie Sendungen für alle verfügbaren Kanäle erstellen und konfigurieren können.
+
+>[!ENDSHADEBOX]
+
 Sie können für jede Kampagne Workflows erstellen, die über die Registerkarte **[!UICONTROL Zielgruppenbestimmungen und Workflows]** ausgeführt werden. Diese Workflows sind kampagnenspezifisch.
 
-![Registerkarte Zielgruppenbestimmungen und Workflows einer Kampagne mit der Workflow-Liste und einem Diagramm mit Abfragen, Aufspaltung und Sendungen.](assets/wf-in-op-edit-delivery-tab.png)
+![Registerkarte „Zielgruppenbestimmungen und Workflows“ einer Kampagne, auf der die Workflow-Liste und ein Diagramm mit Abfragen, Aufspaltung und Sendungen angezeigt werden.](assets/wf-in-op-edit-delivery-tab.png)
 
 Dieser Tab enthält dieselben Aktivitäten für alle Workflows. [Mehr dazu](#implementation-steps-)
 
@@ -47,6 +53,6 @@ Zusätzlich zur Zielgruppenbestimmung von Kampagnen ermöglichen Kampagnen-Workf
 
 Alle Kampagnen-Workflows werden zentral im Knoten **[!UICONTROL Administration > Betreibung > Automatisch erstellte Objekte > Kampagnen-Workflows]** gespeichert.
 
-![Explorer mit dem Knoten Administration > Produktion > Automatisch erstellte Objekte > Kampagnen-Workflows ausgewählt.](assets/campaigns_wf.png)
+![Explorer mit ausgewähltem Knoten Administration > Produktion > Automatisch erstellte Objekte > Kampagnen-Workflows .](assets/campaigns_wf.png)
 
-Ausführliche Informationen zu Kampagnen-Workflows und Implementierungsbeispiele finden Sie unter [Zielgruppe einer Marketing-Kampagne](../campaigns/marketing-campaign-target.md).
+Ausführliche Informationen zu Kampagnen-Workflows und Implementierungsbeispiele finden Sie unter [Zielgruppe der Marketing-Kampagne](../campaigns/marketing-campaign-target.md).

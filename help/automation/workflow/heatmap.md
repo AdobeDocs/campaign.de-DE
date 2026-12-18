@@ -28,12 +28,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1356'
-ht-degree: 84%
+source-wordcount: '1396'
+ht-degree: 82%
 ---
 # Workflow-Heatmap {#workflow-heatmap}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie als Campaign-Administrator die Workflow-Heatmap anpassen und interpretieren können, damit Sie die Auslastung der Instanz überwachen, Workflows entsprechend planen und die längsten Workflows finden können, die die Aktivität verlangsamen können.
+
+>[!ENDSHADEBOX]
 
 Campaign Workflow-Heatmap besteht aus einer farbcodierten grafischen Darstellung aller derzeit ausgeführten Workflows. Sie steht nur **Campaign-Administratoren** zur Verfügung.
 
@@ -76,15 +82,15 @@ Die Verwendung der Workflow-Heatmap erfordert ein gutes Verständnis der folgend
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Filter]**.
 
-   ![Campaign Workflow-Heatmap-Seite mit hervorgehobener Schaltfläche „Filter“ neben „Hilfe und Daten laden“.](assets/wkf_monitoring_filters.png)
+   ![Die Heatmap-Seite des Kampagnen-Workflows mit der hervorgehobenen Schaltfläche „Filter“ neben „Hilfe“ und „Daten laden“.](assets/wkf_monitoring_filters.png)
 
 1. Verwenden Sie den Regler, um die Mindestdauer von 0 Sekunden bis 1 Stunde festzulegen. Auf diese Weise können Sie nur nach Workflows suchen, die länger als eine bestimmte Anzahl von Sekunden oder Minuten ausgeführt werden.
 
-   ![Das Bedienfeld „Heatmap-Filter“ mit dem Schieberegler Mindestdauer auf 30 Minuten eingestellt, über den Feldern „Workflows“ und „Workflow-Typ“.](assets/wkf_monitoring_filters_duration.png)
+   ![Heatmap-Filterbedienfeld mit einem Schieberegler für die Mindestdauer von 30 Minuten über den Feldern „Workflows“ und „Workflow-Typ“.](assets/wkf_monitoring_filters_duration.png)
 
 1. Sie können auch einen bestimmten Workflow aus der Dropdown-Liste **[!UICONTROL Workflows]** auswählen.
 
-   ![Dropdown-Liste „Workflows“ in den Heatmap-Filtern, in der alle Workflows, Datenbankbereinigung, Prognosen und andere Workflows angezeigt werden.](assets/wkf_monitoring_filters_workflows.png)
+   ![Die Dropdown-Liste „Workflows“ in den Heatmap-Filtern zeigt alle Workflows, Datenbankbereinigung, Prognosen und andere Workflows.](assets/wkf_monitoring_filters_workflows.png)
 
    >[!NOTE]
    >
@@ -116,11 +122,11 @@ Die Tabelle zeigt alle Workflows an, die für jeden dieser 5-Minuten-Zeiträume 
 
 Im folgenden Beispiel werden zwischen 8:00 und 8:05 Uhr drei Workflows ausgeführt (unabhängig von ihrer individuellen Dauer):
 
-![Heatmap-Raster mit hervorgehobener Zeile 08.00 Uhr, Spaltenzelle 00.00 Uhr, in der drei Workflows zwischen 8.05 Uhr und 8.05 Uhr ausgeführt werden.](assets/wkf_monitoring_ex_8am.png)
+![Heatmap-Raster mit hervorgehobener Zeile 08h und Spaltenzelle 00m, in der drei Workflows angezeigt werden, die zwischen 8 und 8:05 Uhr ausgeführt werden.](assets/wkf_monitoring_ex_8am.png)
 
 1. Klicken Sie auf eine farbige Zelle, um die Details aller gleichzeitigen Workflows anzuzeigen, die während dieses Zeitraums ausgeführt werden.
 
-   ![Heatmap mit ausgewählter 08-Stunden-Zelle und einer Tabelle mit den drei gleichzeitigen Workflows mit Aktivität und Dauer.](assets/wkf_monitoring_details.png)
+   ![Heatmap mit ausgewählter 08-Stunden-Zelle und einer Tabelle, in der die drei gleichzeitigen Workflows mit Aktivität und Dauer aufgelistet sind.](assets/wkf_monitoring_details.png)
 
    Für jeden Workflow werden alle darin enthaltenen Aktivitäten mit ihrer Dauer aufgelistet.
 
@@ -153,7 +159,7 @@ Als Campaign-Administrator hilft Ihnen die Workflow-HeatMap dabei, die längsten
 1. Klicken Sie in der Ansicht **[!UICONTROL Campaign Workflow-Heatmap]** auf die Schaltfläche **[!UICONTROL Filter]**.
 1. Legen Sie die Dauer auf 1 Stunde fest.
 
-   ![HeatMap-Filter mit Schieberegler für Mindestdauer auf maximal 1 Stunde (3.600 Sekunden) eingestellt.](assets/wkf_monitoring_long_duration.png)
+   ![Heatmap-Filter, bei denen der Schieberegler für die Mindestdauer auf den Maximalwert von 1 Stunde (3.600 Sekunden) eingestellt ist.](assets/wkf_monitoring_long_duration.png)
 
 1. Fügen Sie weitere Ergebnisse hinzu, indem Sie den Filter **[!UICONTROL Mindestdauer]** verringern.
 1. Untersuchen Sie die Ergebnisse, um die längsten Workflows zu finden, die möglicherweise größere Auswirkungen auf die Server- und Datenbankressourcen (CPU, RAM, Netzwerk, IOPS usw.) haben können.
@@ -173,7 +179,7 @@ In diesem Fall beschweren sich viele Benutzer über die Workflow-Performance. Si
 1. Setzen Sie den Filter **[!UICONTROL Workflow-Typ]** auf **[!UICONTROL Marketing]**.
 1. Beachten Sie Folgendes in der HeatMap-Tabelle:
 
-   ![Heatmap-Raster ohne den Filter „Dauer“, mit einer Spitze von 50 Workflows in der 10-Stunden-Zeile und wenigen Zellen nach 14 Stunden.](assets/wkf_monitoring_without.png)
+   ![Heatmap-Raster ohne den Dauerfilter, mit einer Spitze von 50 Workflows in der 10-Stunden-Zeile und wenigen Zellen nach 14 Stunden.](assets/wkf_monitoring_without.png)
 
    * Fünfzig langwierige (über 5 Minuten) Kampagnen-Workflows werden um 10 Uhr ausgeführt.
    * Die meisten von ihnen haben den Status „Ausstehend“ (standardmäßig ist der Grenzwert für gleichzeitig laufende Workflows auf 20 festgelegt).
@@ -184,7 +190,7 @@ In diesem Fall beschweren sich viele Benutzer über die Workflow-Performance. Si
 1. Gehen Sie zurück zur Seite **[!UICONTROL Campaign Workflow-Heatmap]** und klicken Sie auf die Schaltfläche **[!UICONTROL Daten neu laden]**.
 1. Beachten Sie jetzt Folgendes:
 
-   ![Heatmap-Raster mit angewendetem Dauerfilter, das eine andere Verteilung zeigt, wobei die Spitze auf 18 Workflows reduziert wird.](assets/wkf_monitoring_with.png)
+   ![Heatmap-Raster mit angewendetem Dauerfilter, das eine andere Verteilung anzeigt, wobei die Spitze auf 18 Workflows reduziert wird.](assets/wkf_monitoring_with.png)
 
    * Um 10 Uhr morgens laufen nur noch achtzehn langwierige Kampagnen-Workflows.
    * Es befinden sich keine Workflows mehr im Status „Ausstehend“ (der Grenzwert für gleichzeitig laufende Workflows ist weiterhin auf 20 festgelegt).

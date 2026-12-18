@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '791'
-ht-degree: 83%
+source-wordcount: '831'
+ht-degree: 79%
 ---
 # Dateiübertragung{#file-transfer}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit der Aktivität „Dateiübertragung“ Dateien herunterladen, hochladen, auf das Vorhandensein von testen und auflisten können, damit Sie Dateien über Azure Blob Storage, S3, FTP oder SFTP auf einem Server empfangen oder senden können.
+
+>[!ENDSHADEBOX]
 
 Mit der Aktivität **Dateiübertragung** können Sie Dateien senden und empfangen, das Vorhandensein von Dateien prüfen oder Dateien auf einem Server auflisten. Hierfür können die Protokolle Azure Blob Storage, Amazon Simple Storage Service (S3), FTP oder SFTP verwendet werden.
 Bei Verwendung einer S3-, Azure Blob Storage- oder SFTP-Verbindung ist es außerdem möglich, Segmentdaten über die Echtzeit-Kundendatenplattform von Adobe in Adobe Campaign zu importieren. Weitere Informationen hierzu finden Sie in [dieser Dokumentation](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/email-marketing/adobe-campaign.html?lang=de){target="_blank"}.
@@ -42,7 +48,7 @@ Bei Verwendung einer S3-, Azure Blob Storage- oder SFTP-Verbindung ist es außer
 
 Wählen Sie im Feld **[!UICONTROL Aktion]** die auszuführende Aktivität aus.
 
-![Dropdown-Liste der Aktivität „Dateiübertragung“: Datei-Download, Datei-Upload, Test, um zu sehen, ob eine Datei vorhanden ist, Dateiauflistung](assets/file_transfert_action.png)
+![Dropdown-Liste für die Aktion der Dateiübertragung: Dateidownload, Dateiupload, Testen auf vorhandene Dateien, Dateiauflistung](assets/file_transfert_action.png)
 
 Die weitere Konfiguration hängt von der gewählten Aktion ab.
 
@@ -54,7 +60,7 @@ Die weitere Konfiguration hängt von der gewählten Aktion ab.
 
    Aktivieren Sie das Kontrollkästchen **[!UICONTROL Externes Konto verwenden]**, um ein Konto aus den Azure Blob Storage-, S3-, FTP- oder SFTP-Konten auszuwählen, die im Knoten **[!UICONTROL Administration > Plattform > Externe Konten]** des Navigationsbaums konfiguriert sind. Geben Sie danach an, welches Verzeichnis auf dem Server die Dateien enthält, die heruntergeladen werden sollen.
 
-   ![Abschnitt „Remote-Server“ mit aktiviertem Kontrollkästchen Externes Konto verwenden, ausgewähltem externen Konto und Server-Ordner](assets/file_transfert_edit_external.png)
+   ![Remote-Server-Bereich mit aktiviertem Feld „Externes Konto verwenden“, ausgewähltem externem Konto und Server-Ordner](assets/file_transfert_edit_external.png)
 
 1. **Dateiübertragung**
 
@@ -62,11 +68,11 @@ Die weitere Konfiguration hängt von der gewählten Aktion ab.
 
    Die Quelldatei kann aus der vorherigen Aktivität stammen. In diesem Fall muss die Option **[!UICONTROL Durch vorhergehende Aktivität erzeugte Datei verwenden]** ausgewählt sein.
 
-   ![Datei-Upload-Aktion mit Aktivieren der von der vorherigen Aktivität generierten Datei und der Remote-Server-URL](assets/file_transfert_edit_send.png)
+   ![Aktion zum Hochladen von Dateien mit Aktivierung der von der vorherigen Aktivität erzeugten Datei und der Remoteserver-URL](assets/file_transfert_edit_send.png)
 
    Dies kann sich auch auf eine oder mehrere andere Dateien beziehen. Um sie auszuwählen, deaktivieren Sie die Option und klicken Sie auf **[!UICONTROL Einfügen]**. Geben Sie den Zugriffspfad der zu sendenden Datei an. Um eine weitere Datei hinzuzufügen, klicken Sie erneut auf **[!UICONTROL Einfügen]**. Die Dateien haben nun alle ihre eigenen Registerkarten.
 
-   ![Source-Abschnitt, in dem die Option „Previous-Activity“ deaktiviert ist, die Schaltfläche „Hinzufügen“ und eine Registerkarte, die den Pfad einer zu sendenden Datei anzeigt](assets/file_transfert_source.png)
+   ![Source-Abschnitt, in dem die Option „Previous-Activity“ geleert war, Schaltfläche „Hinzufügen“ und eine Registerkarte mit dem Pfad einer zu sendenden Datei](assets/file_transfert_source.png)
 
    Verwenden Sie die Pfeile, um die Reihenfolge der Registerkarten zu ändern. Dies entspricht der Reihenfolge, in der die Dateien zum Server gesendet werden.
 
@@ -76,7 +82,7 @@ Die weitere Konfiguration hängt von der gewählten Aktion ab.
 
    Um das Vorhandensein einer Datei zu prüfen, wählen Sie im Feld **[!UICONTROL Aktion]** die Option **[!UICONTROL Existenztest einer Datei]** aus. Die Konfiguration des Remote-Servers entspricht der Konfiguration für den Datei-Download. Weiterführende Informationen hierzu finden Sie in diesem [Abschnitt](#properties).
 
-   ![Aktivität „Dateiübertragung“ mit der Einstellung „Aktion“, um zu testen, ob eine Datei vorhanden ist, einem externen Konto und einem Serverordner](assets/file_transfert_edit_test.png)
+   ![Aktivität „Dateiübertragung“ mit der Einstellung „Aktion“ auf „Testen“, um zu prüfen, ob eine Datei vorhanden ist, einem externen Konto und einem Serverordner](assets/file_transfert_edit_test.png)
 
 1. **Dateiauflistung**
 

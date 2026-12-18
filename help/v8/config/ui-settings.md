@@ -5,6 +5,7 @@ feature: Application Settings
 role: Admin, Developer
 level: Beginner
 exl-id: 9fa6fc42-45be-41db-9b4a-19b3b0c40dcd
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/2hwiutGxqcitRmeG9ceUMCW1rBGNomWMK8aM2ZDAJ-0'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f22ef7562e86372db4c5c05c04acd986d1c557fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1120'
-ht-degree: 72%
+source-wordcount: '1156'
+ht-degree: 70%
 ---
 # Einstellungen der Campaign-Benutzeroberfläche {#ui-settings}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Listen verwalten und anpassen können, indem Sie weitere Datensätze laden, Spalten hinzufügen und entfernen, eine Listenkonfiguration speichern und Daten sortieren, damit Sie weitere Informationen anzeigen oder nicht verwendete Spalten ausblenden können.
+
+>[!ENDSHADEBOX]
 
 ## Standardeinheiten {#default-units}
 
@@ -45,7 +52,7 @@ In Adobe Campaign können Werte für Felder, die eine Dauer angeben (z. B. Gült
 
 Sie können Ordner zu Campaign Explorer hinzufügen, Ansichten erstellen und Berechtigungen zuweisen.
 
-Erfahren Sie, wie Sie Ordner und Ansichten in [Ordner und Ansichten“ &#x200B;](../audiences/folders-and-views.md)
+Erfahren Sie, wie Sie Ordner und Ansichten in [Ordnern und Ansichten](../audiences/folders-and-views.md) verwalten.
 
 ## Verwalten und Anpassen von Listen {#customize-lists}
 
@@ -86,7 +93,7 @@ Die Spalte wird rechts von den bereits angezeigten Spalten hinzugefügt.
 
 Sie können auch den Listenkonfigurationsbildschirm verwenden, um Spalten hinzuzufügen und zu entfernen:
 
-1. Klicken Sie in einer Datensatzliste auf das Symbol **[!UICONTROL Liste konfigurieren]** im rechten unteren Bereich.
+1. Klicken Sie in einer Datensatzliste auf das Symbol **[!UICONTROL Liste konfigurieren]** unten rechts.
 1. Doppelklicken Sie auf die Felder, die der Liste **[!UICONTROL Verfügbare Felder]** hinzugefügt werden sollen, und sie werden zur Liste **[!UICONTROL Ausgabespalten]** hinzugefügt.
 
    ![Listenkonfigurationsbildschirm](assets/list-config-screen.png)
@@ -107,7 +114,7 @@ Wenn Sie eine Spalte entfernen möchten, wählen Sie sie aus und klicken Sie auf
 
 Sie können das Symbol **[!UICONTROL Werteverteilung]** verwenden, um die Aufteilung der Werte für das ausgewählte Feld im aktuellen Ordner anzeigen.
 
-![Dialogfeld „Verteilung der Werte“, in dem jeder Typ mit seiner Anzahl und seinem Prozentsatz für den Ordner „Services und Abonnements“ aufgeführt ist](assets/value-distribution.png)
+![Dialogfeld „Werteverteilung“, in dem jeder Typ mit seiner Anzahl und seinem Prozentsatz für den Ordner „Services und Abonnements“ aufgeführt ist](assets/value-distribution.png)
 
 
 ### Erstellen einer neuen Spalte {#create-a-new-column}
@@ -116,7 +123,7 @@ Sie können neue Spalten erstellen, um zusätzliche Felder in der Liste anzuzeig
 
 Gehen Sie wie folgt vor, um eine Spalte zu erstellen:
 
-1. Klicken Sie in einer Datensatzliste auf das Symbol **[!UICONTROL Liste konfigurieren]** im rechten unteren Bereich.
+1. Klicken Sie in einer Datensatzliste auf das Symbol **[!UICONTROL Liste konfigurieren]** unten rechts.
 1. Klicken Sie auf das Symbol **[!UICONTROL Hinzufügen]**, um ein neues Feld in der Liste anzuzeigen.
 1. Konfigurieren Sie Feld, das in der Spalte hinzugefügt werden soll.
 
@@ -145,7 +152,7 @@ Gehen Sie folgendermaßen vor, um eine Listenkonfiguration zu speichern, damit s
 1. Wählen Sie **[!UICONTROL Erweiterte Parameter]** aus und geben Sie im Feld **[!UICONTROL Konfiguration]** einen Namen ein.
 1. Wählen Sie **[!UICONTROL OK]** und danach **[!UICONTROL Speichern]** aus.
 
-Sie können diese Konfiguration dann auf einen anderen Ordner desselben Typs anwenden. Weitere Informationen zu Ordnern finden Sie unter [Ordner und Ansichten](../audiences/folders-and-views.md).
+Sie können diese Konfiguration dann auf einen anderen Ordner desselben Typs anwenden. Erfahren Sie mehr über Ordner in [Ordnern und Ansichten](../audiences/folders-and-views.md).
 
 ### Exportieren einer Liste {#exporting-a-list}
 
@@ -177,5 +184,5 @@ Sie können auch eine Sortierung konfigurieren oder Sortierkriterien kombinieren
 
 ## Zusätzliche Ressourcen
 
-* **[Erste Schritte mit der Campaign-Benutzeroberfläche](../start/campaign-ui.md)** - Erfahren Sie, wie Sie die Benutzeroberfläche von Adobe Campaign aufrufen und durchsuchen können.
-* **[Arbeiten mit Auflistungen](../config/enumerations.md)** - Standardisieren von Feldwerten mit vordefinierten Dropdown-Listen für eine schnellere, konsistentere Dateneingabe.
+* **[Erste Schritte mit der Campaign-Benutzeroberfläche](../start/campaign-ui.md)** - Erfahren Sie, wie Sie auf die Adobe Campaign-Benutzeroberfläche zugreifen und diese durchsuchen können.
+* **[Arbeiten mit Auflistungen](../config/enumerations.md)** - Standardisieren Sie Feldwerte mit vordefinierten Dropdown-Listen, um eine schnellere, konsistentere Dateneingabe zu ermöglichen.

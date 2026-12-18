@@ -39,12 +39,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1530'
-ht-degree: 91%
+source-wordcount: '1564'
+ht-degree: 89%
 ---
 # Schemastruktur{#schema-structure}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Elemente und Attribute beschreiben, Datentypen, Kennzeichnungen und Standardwerte festlegen und Auflistungen verwenden können, damit Sie Dropdown-Listen für eine einfachere Eingabe und konsistente Daten bereitstellen können.
+
+>[!ENDSHADEBOX]
 
 Die Grundstruktur eines `<srcschema>` sieht wie folgt aus:
 
@@ -196,7 +202,7 @@ Im Folgenden finden Sie unser Schema mit den eingegebenen Typen:
 
 ## Eigenschaften {#properties}
 
-Die **`<elements>`**- und **`<attributes>`** des Datenschemas können mit verschiedenen Eigenschaften angereichert werden. Sie können ein Label ausfüllen, um das aktuelle Element zu beschreiben.
+Die **`<elements>`**- und **`<attributes>`**-Elemente des Datenschemas können mit verschiedenen Eigenschaften angereichert werden. Sie können ein Label ausfüllen, um das aktuelle Element zu beschreiben.
 
 ### Labels und Beschreibungen {#labels-and-descriptions}
 
@@ -251,11 +257,11 @@ Um einen Standardwert mit einem Feld zu verknüpfen, können Sie das `<default> 
 
 `<default>`: ermöglicht es Ihnen, das Feld beim Erstellen von Entitäten mit einem Standardwert vorauszufüllen. Der Wert wird kein SQL-Standardwert sein.
 
-`<sqldefault>`: ermöglicht es Ihnen, beim Erstellen eines Felds einen zusätzlichen Wert zu erhalten. Dieser Wert wird als SQL-Ergebnis angezeigt. Während einer Aktualisierung des Schemas wirkt sich dieser Wert nur auf die neuen Einträge aus.
+`<sqldefault>`: Ermöglicht Ihnen, beim Erstellen eines Felds einen zusätzlichen Wert zu erhalten. Dieser Wert wird als SQL-Ergebnis angezeigt. Während einer Aktualisierung des Schemas wirkt sich dieser Wert nur auf die neuen Einträge aus.
 
 ### Aufzählungen {#enumerations}
 
-Verwenden Sie freie, feste oder datenbankbasierte Auflistungen [Auflistungen](../config/enumerations.md) um Feldwerte zu steuern. Sie bieten Dropdown-Listen für einfachere Eingabe, konsistente Daten und ein flexibles Schema-Design.
+Verwenden Sie freie, feste oder datenbankbasierte [Auflistungen](../config/enumerations.md), um Feldwerte zu steuern. Sie bieten Dropdown-Listen für einfachere Eingabe, konsistente Daten und ein flexibles Schema-Design.
 
 #### Freie Aufzählung {#free-enumeration}
 
@@ -267,7 +273,7 @@ Der Name der Aufzählung kann frei gewählt und für andere Felder freigegeben w
 
 Diese Werte werden in einer Dropdown-Liste im Formular angezeigt:
 
-![Feld „Stadt“ im Formular, das eine Dropdown-Liste mit Werten aus einer Benutzeraufzählung anzeigt.](assets/schema_user_enum.png)
+![Feld „Stadt“ im Eingabeformular mit einer Dropdown-Liste von Werten aus einer Benutzeraufzählung.](assets/schema_user_enum.png)
 
 >[!NOTE]
 >
@@ -281,7 +287,7 @@ Das Attribut **enum** bezieht sich auf die Definition einer Aufzählungsklasse, 
 
 Aufzählungen ermöglichen es dem Benutzer, einen Wert aus einer Dropdown-Liste auszuwählen, anstatt ihn in ein reguläres Eingabefeld einzugeben:
 
-![Dropdown-Liste „Geschlecht“ mit den Werten „Keine Angabe“, „Männlich“ und „Weiblich“.](assets/schema_enum.png)
+![Dropdown-Liste „Geschlecht“ mit den Werten „Keine angegeben“, „Männlich“ und „Weiblich“.](assets/schema_enum.png)
 
 Beispiel für eine Deklaration einer Aufzählung im Datenschema:
 
@@ -317,7 +323,7 @@ Die Werte für die Aufzählung werden im Element **`<value>`** mit den folgenden
 
   Diese Aufzählung dient beispielsweise zur Angabe der Art von Kampagnen.
 
-  ![Das Dialogfeld „Neue Marketing-Kampagne“ mit der Dropdown-Liste „Art“ wird geöffnet und zeigt „Keine angegeben“ und „Remarketing“ an.](assets/schema_dbenum.png)
+  ![Dialogfeld für neue Marketing-Kampagne mit geöffneter Dropdown-Liste „Art“, in der „Keine Angabe“ und „Remarketing“ angezeigt werden.](assets/schema_dbenum.png)
 
 ### Beispiel {#example}
 
@@ -396,7 +402,7 @@ Die Ausdrücke wurden um Funktionen auf hoher Ebene erweitert, um das Potenzial 
 
 In der Adobe Campaign-Client-Konsole können Sie über einen beliebigen Ausdruckseditor auf die Liste der verfügbaren Funktionen zugreifen:
 
-![Funktionsbaum des Ausdruckseditors mit Aggregat-, String-, Datums- und numerischen Gruppen wie ABS, CEIL und ROUND.](assets/schema_function.png)
+![Funktionsbaum des Ausdruckseditors mit Aggregat-, String-, Datums- und numerischen Gruppen wie Abs, Ceil und Round.](assets/schema_function.png)
 
 **Beispiel**:
 

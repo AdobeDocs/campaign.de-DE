@@ -32,16 +32,22 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2368'
-ht-degree: 82%
+source-wordcount: '2394'
+ht-degree: 81%
 ---
 # Überwachen der Workflow-Ausführung {#monitoring-workflow-execution}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Fortschritt anzeigen, Protokolle lesen, Fehler beheben, gleichzeitige Ausführungen verhindern und veraltete Daten löschen können, um das exponentielle Anwachsen der Datenbank zu vermeiden.
+
+>[!ENDSHADEBOX]
+
 Dieser Abschnitt enthält Informationen zur Überwachung der Ausführung Ihrer Workflows.
 
-Ein Anwendungsfall zur Erstellung eines Workflows, mit dem Sie den Status einer Reihe von Workflows überwachen können, die „ausgesetzt“, „angehalten“ oder „fehlerhaft“ sind, ist auch im [Anwendungsfall: Überwachen Ihrer Workflows](workflow-supervision.md#supervising-workflows) verfügbar.
+Ein Anwendungsfall für die Erstellung eines Workflows, mit dem Sie den Status einer Reihe von Workflows überwachen können, die „ausgesetzt“, „angehalten“ oder „fehlerhaft“ sind, ist auch im [Anwendungsfall: Überwachen Ihrer Workflows](workflow-supervision.md#supervising-workflows) verfügbar.
 
 Darüber hinaus können Administratoren der Instanz das **Audit-Protokoll** verwenden, um Aktivitäten und letzte Änderungen an Workflows und somit den Zustand Ihrer Workflows zu überprüfen. Weitere Informationen zum Audit-Protokoll finden Sie auf [dieser Seite](../../v8/reporting/audit-trail.md){target="_blank"}.
 
@@ -55,7 +61,7 @@ Wenn Sie auf das Symbol **[!UICONTROL Fortschritt anzeigen]** klicken, werden Wo
 
 Wenn diese Option ausgewählt ist, werden ausgeführte Aktivitäten blau angezeigt, ausstehende Aktivitäten blinkend, Warnungen orange und Fehler rot. Des Weiteren werden auf den ausgehenden Transitionen die Ergebnisse der Aktivitäten eingeblendet, gefolgt vom in der Aktivität definierten Ergebnistitel sowie der Ausführungsdauer, wenn sie mehr als eine Sekunde beträgt.
 
-![Workflow-Diagramm mit den Ergebniszahlen und Kennzeichnungen, die auf den ausgehenden Transitionen der Aktivitäten angezeigt werden](assets/s_user_segmentation_results.png)
+![Workflow-Diagramm mit den Ergebniszahlen und Kennzeichnungen, die in den ausgehenden Transitionen der Aktivitäten angezeigt werden](assets/s_user_segmentation_results.png)
 
 ## Protokoll anzeigen {#displaying-logs}
 
@@ -63,7 +69,7 @@ Das Protokoll enthält den gesamten Verlauf, d. h. das Audit-Protokoll des Work
 
 * Wählen Sie die Registerkarte **[!UICONTROL Tracking]** in den Details aus. Diese Liste enthält alle Workflow-Nachrichten.
 
-  ![Workflow-Liste mit der Registerkarte Audit des ausgewählten Workflows, auf der die Nachrichten im Protokoll angezeigt werden](assets/new-workflow-display-log-tab.png)
+  ![Workflow-Liste mit der Registerkarte „Audit“ des ausgewählten Workflows, auf der Nachrichten im Protokoll angezeigt werden](assets/new-workflow-display-log-tab.png)
 
 * Filtern Sie die Protokollnachrichten nach Aktivität. Klicken Sie dazu auf **[!UICONTROL Aufgaben und Protokoll anzeigen]** in der Symbolleiste über dem Diagramm, um die Registerkarten **[!UICONTROL Protokoll]** und **[!UICONTROL Aufgaben]** unterhalb des Diagramms anzuzeigen. Wählen Sie eine Aktivität aus, um alle zugehörigen Nachrichten anzuzeigen. Diese Liste enthält alle Nachrichten, wenn keine Aktivität ausgewählt ist.
 
@@ -75,7 +81,7 @@ Das Protokoll enthält den gesamten Verlauf, d. h. das Audit-Protokoll des Work
 
 * Sie können entscheiden, nur die Nachrichten anzuzeigen, die mit einer bestimmten Aufgabe verknüpft sind. Wählen Sie dazu zunächst die Registerkarte **[!UICONTROL Aufgaben]** und anschließend eine Aktivität im Diagramm aus, um die Liste einzuschränken. Doppelklicken Sie auf eine Aufgabe, um die Informationen anzuzeigen. Die letzte Registerkarte im Fenster enthält das Protokoll.
 
-  ![Workflow-Diagramm mit ausgewählter Genehmigungsaktivität und Registerkarte „Aufgaben“, auf der die Aufgaben aufgelistet sind](assets/new-workflow-display-tasks-activity.png)
+  ![Workflow-Diagramm mit ausgewählter Genehmigungsaktivität und Registerkarte „Aufgaben“, in der die Aufgaben aufgelistet sind](assets/new-workflow-display-tasks-activity.png)
 
   Mit der Schaltfläche **[!UICONTROL Details…]** können Sie alle zusätzlichen Informationen zur Aktivitätsausführung anzeigen. Sie können beispielsweise den validierenden Benutzer und ggf. den Kommentar anzeigen, den dieser während der Validierung eingegeben hat.
 
@@ -89,7 +95,7 @@ Die Nachrichten bezüglich der Ausführung der Workflow-Aktivitäten werden im P
 
   Klicken Sie nach einer Zielgruppenbestimmung auf den Tab **[!UICONTROL Verfolgung]**, um die einzelnen Schritte der Ausführung nachzuvollziehen.
 
-  ![Audit-Ansicht eines Workflows, in dem Nachrichten im Protokoll mit Datum, Aktivitätsname und Nachricht aufgelistet sind](assets/s_user_segmentation_journal.png)
+  ![Audit-Ansicht eines Workflows, in dem Nachrichten im Protokoll mit Datum, Aktivitätsnamen und Nachricht aufgelistet sind](assets/s_user_segmentation_journal.png)
 
   Alle Vorgänge, Warnhinweise und Fehler werden protokolliert.
 
@@ -99,7 +105,7 @@ Die Nachrichten bezüglich der Ausführung der Workflow-Aktivitäten werden im P
 
   1. Markieren Sie die gewünschte Aktivität und klicken Sie auf die Schaltfläche **[!UICONTROL Aufgaben und Protokoll anzeigen]**.
 
-     ![Anzeigen der Aufgaben und des Protokollsymbols in der Workflow-Symbolleiste](assets/s_user_segmentation_show_logs.png)
+     ![Aufgaben und das Protokollsymbol in der Workflow-Symbolleiste anzeigen](assets/s_user_segmentation_show_logs.png)
 
      Unter dem Diagramm erscheinen nun die Tabs Protokoll und Aufgaben.
 
@@ -139,7 +145,7 @@ Im Explorer enthält die Listenansicht der Workflows standardmäßig die Spalte 
 
 Wenn ein Workflow fehlerhaft ist, werden die zur Workflow-Überwachungsgruppe gehörenden Benutzenden per E-Mail benachrichtigt, sofern ihre E-Mail-Adresse in ihrem Profil angegeben ist. Diese Gruppe ist im Feld **[!UICONTROL Verantwortliche(r)]** der Workflow-Eigenschaften ausgewählt.
 
-![Workflow-Eigenschaften, Registerkarte „Allgemein“ mit der Liste der Verantwortlichen und den ausgewählten Workflow-Verantwortlichen](assets/wf-properties_select-supervisors.png)
+![Workflow-Eigenschaften, Registerkarte „Allgemein“, mit der Liste der Verantwortlichen(n)-Felder und ausgewählten Workflow-Verantwortlichen](assets/wf-properties_select-supervisors.png)
 
 Der Benachrichtigungsinhalt wird in der Standardvorlage **[!UICONTROL Benachrichtigung des Workflow-Verantwortlichen]** konfiguriert, die in der Registerkarte **[!UICONTROL Ausführung]** der Workflow-Eigenschaften ausgewählt werden kann. Die Benachrichtigung zeigt den Namen des Fehler-Workflows und der betroffenen Aufgabe an.
 
@@ -149,13 +155,13 @@ Beispiel einer Benachrichtigung:
 
 Über den Link können Sie im Web-Modus auf die Adobe Campaign-Client-Konsole zugreifen. Nach Anmeldung können Sie dann den fehlgeschlagenen Workflow bearbeiten.
 
-![Web-Konsolenseite mit den Schaltflächen „Workflow starten“ und „Anhalten“, auf der der Workflow fehlgeschlagen ist](assets/wf-notification_error-console.png)
+![Web-Konsolenseite mit der Meldung, dass der Workflow fehlgeschlagen ist, und den Schaltflächen „Workflow starten“ und „Anhalten“](assets/wf-notification_error-console.png)
 
 Es besteht die Möglichkeit, das Aussetzen des Workflows im Falle von Fehlern zu vermeiden und die sich anschließenden Aufgaben wie geplant auszuführen. Bearbeiten Sie dazu den Workflow **[!UICONTROL Eigenschaften]** und wählen Sie im Abschnitt **[!UICONTROL Umgang mit Fehlern]** die Option **[!UICONTROL Ignorieren]** im Feld **[!UICONTROL Bei Fehler]** aus. Sie können dann die Anzahl der aufeinanderfolgenden Fehler angeben, die ignoriert werden können, bevor der Prozess angehalten wird.
 
 In diesem Fall wird die fehlerhafte Aufgabe abgebrochen. Dieser Modus ist insbesondere für Workflows für spätere Neuversuche der Kampagne (periodische Aktionen) geeignet.
 
-![Workflow-Eigenschaften, Registerkarte „Ausführung“, Abschnitt zum Umgang mit Fehlern mit „Im Fehlerfall“ auf „Ignorieren“ gesetzt](assets/wf_edit_properties_for_error_mgt.png)
+![Workflow-Eigenschaften, Registerkarte „Ausführung“, Abschnitt zum Umgang mit Fehlern mit „Im Fehlerfall ignorieren“](assets/wf_edit_properties_for_error_mgt.png)
 
 >[!NOTE]
 >
@@ -187,15 +193,15 @@ Die Seite **[!UICONTROL Instanz-Monitoring]** bietet die Möglichkeit, den Adobe
 
 Auf diese Seite können Sie über den Tab **[!UICONTROL Monitoring]** zugreifen. Klicken Sie auf die Schaltfläche **[!UICONTROL Übersicht]**.
 
-![Seite „Instanz überwachen“ mit der Liste „Prozesse“ und den Bedienfeldern „Workflows“ und „Sendungen“](assets/wf-monitoring_from-homepage.png)
+![Seite der Überwachungsinstanz mit der Prozessliste und den Bedienfeldern „Workflows“ und „Sendungen“](assets/wf-monitoring_from-homepage.png)
 
 Um alle Workflows anzuzeigen, klicken Sie auf den Link **[!UICONTROL Workflows]**. Um die Workflows auf der Plattform basierend auf ihren Status anzuzeigen, verwenden Sie die Dropdown-Liste.
 
-![Seite „Workflows“ auf der Registerkarte „Monitoring“ mit der Dropdown-Liste „Status“ und der Auswahl „Fehlgeschlagen“](assets/wf-monitoring_edit-wf.png)
+Seite ![Workflows der Registerkarte „Monitoring“ mit der Dropdown-Liste „Status“ und der Auswahl von „Fehlgeschlagen“](assets/wf-monitoring_edit-wf.png)
 
 Durch Klick auf den Namen eines Workflows öffnet sich dieser und Sie können das Protokoll einsehen.
 
-![Fehlgeschlagener Workflow wurde aus der Liste geöffnet und zeigt das zugehörige Diagramm mit der fehlgeschlagenen Aktivität und der zugehörigen Journalmeldung an](assets/wf-monitoring_edit-task-wf.png)
+![Fehlgeschlagener Workflow wurde aus der Liste geöffnet und zeigt sein Diagramm mit der fehlgeschlagenen Aktivität und seiner Journalmeldung an](assets/wf-monitoring_edit-task-wf.png)
 
 ## Mehrere gleichzeitige Ausführungen verhindern {#preventing-simultaneous-multiple-executions}
 
@@ -207,7 +213,7 @@ Wenn vor dem Beginn eines Workflows eine Signalaktivität erfolgt und der Workfl
 
 Allgemein gilt:
 
-![Prinzip der Sperre: Wenn die Sperre festgelegt ist, überspringen; andernfalls die Sperre aufheben, geschützte Schritte ausführen und die Sperre aufheben](assets/workflow-reentrancy-protection-principle.png)
+![Prinzip der Sperre: Wenn die Sperre festgelegt ist, überspringen; andernfalls die Sperre setzen, geschützte Schritte ausführen und die Sperre aufheben](assets/workflow-reentrancy-protection-principle.png)
 
 Die Lösung besteht darin, eine Instanzvariable zu verwenden. Instanzvariablen werden von allen parallelen Ausführungen der Workflows gemeinsam verwendet.
 
@@ -217,7 +223,7 @@ Hier ist ein einfacher Test-Workflow:
 
 Die **[!UICONTROL Planung]** löst jede Minute ein Ereignis aus. Mit der folgenden **[!UICONTROL Test-Aktivität]** wird die Instanzvariable **isRunning** getestet, um zu entscheiden, ob die Ausführung fortgesetzt werden soll oder nicht:
 
-![Testen Sie die Aktivität mit der Bedingung „Ja“ !instance.vars.isRunning und der Standardverzweigung mit der Bezeichnung „Nein“](assets/wkf_simultaneous_execution2.png)
+![Testaktivität mit der Bedingung „Ja“ !instance.vars.isRunning und der Standardverzweigung mit der Bezeichnung „Nein](assets/wkf_simultaneous_execution2.png)&quot;
 
 >[!NOTE]
 >
@@ -279,7 +285,7 @@ Folgende Ansichten stehen zur Verfügung:
 * **[!UICONTROL Fehlgeschlagen]**: listet alle fehlgeschlagenen Workflows auf.
 * ** ).
 
-![Explorer-Struktur, Administration > Audit > Workflow-Status mit den Ansichten „Laufen“, „Start ausstehend“, „Angehalten“ und „Fehlgeschlagen“](assets/workflow-monitoring-views.png)
+![Explorer-Struktur, Administration > Audit > Workflow-Status mit den Ansichten „Laufend“, „Start ausstehend“, „Ausgesetzt“ und „Fehlgeschlagen“](assets/workflow-monitoring-views.png)
 
 Standardmäßig sind diese Ansichten im Ordner **[!UICONTROL Verfolgung]** aufrufbar. Sie können sie jedoch an einer Stelle Ihrer Wahl in der Ordnerstruktur neu erstellen. Auf diese Weise sind sie für Standardbenutzer ohne Administratorrechte verfügbar.
 
@@ -287,7 +293,7 @@ Gehen Sie dazu wie folgt vor:
 
 1. Klicken Sie mit der rechten Maustaste auf den Ordner, in dem Sie die Ansicht hinzufügen möchten.
 1. Wählen Sie unter **[!UICONTROL Ordner hinzufügen]** / **[!UICONTROL Administration]** die Ansicht aus, die Sie hinzufügen möchten.
-1. Nachdem der Ordner zum Baum hinzugefügt wurde, stellen Sie sicher, dass Sie ihn als Ansicht konfigurieren, damit alle Workflows unabhängig vom Ursprungsordner angezeigt werden. Weitere Informationen zum Konfigurieren von Ansichten finden Sie unter [Umwandeln eines Ordners in eine Ansicht](../../v8/audiences/folders-and-views.md#turn-a-folder-to-a-view).
+1. Nachdem der Ordner zum Baum hinzugefügt wurde, stellen Sie sicher, dass Sie ihn als Ansicht konfigurieren, damit alle Workflows unabhängig vom Ursprungsordner angezeigt werden. Weitere Informationen zum Konfigurieren von Ansichten finden Sie unter [Ordner in eine Ansicht umwandeln](../../v8/audiences/folders-and-views.md#turn-a-folder-to-a-view).
 
 Zusätzlich zu diesen Ansichten können Sie Filterordner einrichten, mit denen Sie die Liste der Workflows nach ihrem Ausführungsstatus filtern können. Gehen Sie dazu wie folgt vor:
 

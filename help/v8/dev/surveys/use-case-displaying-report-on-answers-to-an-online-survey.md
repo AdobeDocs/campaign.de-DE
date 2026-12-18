@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '678'
-ht-degree: 67%
+source-wordcount: '717'
+ht-degree: 63%
 ---
 # Anwendungsfall: Bericht zu Antworten auf eine Online-Umfrage anzeigen{#use-case-displaying-report-on-answers-to-an-online-survey}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Workflow erstellen, der Umfrageantworten in einer Liste erfasst, einen Cube aus der Liste erstellen und einen Bericht mit einer Pivot-Tabelle erstellen, damit Sie die Aufschlüsselung der Antworten anzeigen können.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >

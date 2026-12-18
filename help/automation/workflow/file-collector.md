@@ -24,14 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '600'
-ht-degree: 94%
+source-wordcount: '640'
+ht-degree: 88%
 ---
 # Datei-Wächter{#file-collector}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Aktivität „Datei-Wächter“ konfigurieren, Fehler beheben und Dateien nacheinander in einer Schleife verarbeiten können, damit Sie das Eintreffen von Dateien in einem Verzeichnis überwachen und für jede empfangene Datei eine Transition aktivieren können.
+
+>[!ENDSHADEBOX]
 
 Der **Datei-Wächter** überwacht ein Verzeichnis und aktiviert die Transition der Aktivität bei jedem neuen Eingang von Dateien. Für jedes Ereignis ist der vollständige Name der empfangenen Datei in einer **[!UICONTROL filename]**-Variablen angegeben. Die erfassten Dateien werden zu Archivierungszwecken in ein anderes Verzeichnis verschoben, um sicherzustellen, dass sie nur einmal gezählt werden.
 
@@ -43,7 +47,7 @@ Die Dateien müssen sich auf dem Server befinden, auf dem das wfserver-Modul des
 
 Auf dem ersten Tab der Aktivität **[!UICONTROL Datei-Wächter]** können Sie den Quellordner auswählen und die erfassten Dateien bei Bedarf filtern. Die anderen Tabs werden unter [E-Mail-Empfang](inbound-emails.md) (auf den Tabs **[!UICONTROL Planung]** und **[!UICONTROL Ablauf]**) ausführlich beschrieben.
 
-![Registerkarte „Datei-Wächter-Verzeichnis“ mit den Optionen „Verzeichnis“, „Filtern“ und „Anhalten“, sobald eine Datei verarbeitet wurde](assets/file_collect_edit.png)
+![Registerkarte „Datei-Wächter-Verzeichnis“ mit Optionen „Verzeichnis“, „Filtern“ und „Anhalten“, sobald eine Datei verarbeitet wurde](assets/file_collect_edit.png)
 
 1. **Abruf der Dateien**
 
@@ -89,7 +93,7 @@ Auf dem ersten Tab der Aktivität **[!UICONTROL Datei-Wächter]** können Sie de
 
 Die Reihenfolge der Dateiverarbeitung kann nicht beeinflusst werden. Um eine Reihe von Dateien schrittweise zu verarbeiten, kann die Option **[!UICONTROL Stoppen, sobald eine Datei bearbeitet wurde]** in Verbindung mit einer Schlaufe verwendet werden. In diesem Fall werden die Dateien in alphabetischer Reihenfolge verarbeitet. Die Option **[!UICONTROL Fehlen von Dateien bearbeiten]** beendet die Schlaufe.
 
-![Workflow-Schleife vom Import zurück zum Datei-Wächter mit einer Warnaktivität für die Transition „Keine Datei“](assets/file_collect_loop.png)
+![Workflow-Schleife vom Import zurück zum Datei-Wächter, mit einer Warnungsaktivität für die Kein-Dateiübergang](assets/file_collect_loop.png)
 
 ## Ausgabeparameter {#output-parameters}
 

@@ -23,14 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '378'
-ht-degree: 74%
+source-wordcount: '411'
+ht-degree: 68%
 ---
 # Über die Angebotssimulation{#about-offers-simulation}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Simulation mit Ausführungseinstellungen, einem Umfang und Berichtsachsen erstellen, damit Sie Angebotsvorschläge testen und verfeinern können, ohne eine Zielgruppe zu oft oder zu wenig anzusprechen.
+
+>[!ENDSHADEBOX]
 
 Mithilfe von **Simulationen** können Sie die Verteilung der Angebote einer Kategorie oder einer Umgebung evaluieren, bevor Sie den Vorschlag den Empfängern unterbreiten.
 
@@ -38,7 +42,7 @@ Bei einer Simulation werden die Kontexte und Eignungsregeln berücksichtigt, die
 
 Um zu erfahren, wie Sie ein Angebot simulieren können, lesen Sie die folgenden Schritte.
 
-![Video abspielen](assets/how-to-video.png) Sie können sich auch dieses [Video](https://helpx.adobe.com/campaign/classic/how-to/simulate-offer-in-acv6.html?playlist=/ccx/v1/collection/product/campaign/classic/segment/digital-marketers/explevel/intermediate/applaunch/introduction/collection.ccx.js&ref=helpx.adobe.com) ansehen.
+![Video abspielen](assets/how-to-video.png) Sie können sich auch dieses [Video ansehen](https://helpx.adobe.com/campaign/classic/how-to/simulate-offer-in-acv6.html?playlist=/ccx/v1/collection/product/campaign/classic/segment/digital-marketers/explevel/intermediate/applaunch/introduction/collection.ccx.js&ref=helpx.adobe.com).
 
 ## Simulationen erstellen {#main-steps-for-creating-a-simulation}
 
@@ -69,7 +73,7 @@ Gehen Sie wie folgt vor, um eine Angebotssimulation zu erstellen:
 
    Weitere Informationen hierzu finden Sie unter [Berichtsachsen hinzufügen](simulation-scope.md#adding-reporting-axes).
 
-   ![Registerkarte Simulationsberechnungen mit Berichtsachsen zur Zielgruppe und zu den Angeboten sowie Schaltfläche Hinzufügen](assets/offer_simulation_005.png)
+   ![Registerkarte „Simulationsberechnungen“ mit Berichtsachsen zur Zielgruppe und zu den Angeboten sowie Schaltfläche „Hinzufügen“](assets/offer_simulation_005.png)
 
 1. Klicken Sie zum Aufzeichnen der Simulationseinstellungen auf **[!UICONTROL Speichern]**.
 1. Gehen Sie in das Dashboard, um die Simulation zu starten.
@@ -80,4 +84,4 @@ Gehen Sie wie folgt vor, um eine Angebotssimulation zu erstellen:
 
    Weitere Informationen hierzu finden Sie im Abschnitt [Simulationsverfolgung](simulation-tracking.md).
 
-   ![Registerkarte „Ergebnisse“ und Bericht „Aufschlüsselung der Angebote nach Ranking“ mit Ranking-Tabelle und Tortendiagramm](assets/offer_simulation_007.png)
+   ![Registerkarte „Ergebnisse“ und Aufschlüsselung der Angebote nach Ranking-Bericht mit Ranking-Tabelle und Tortendiagramm](assets/offer_simulation_007.png)

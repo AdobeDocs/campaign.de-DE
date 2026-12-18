@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '154'
-ht-degree: 77%
+source-wordcount: '188'
+ht-degree: 63%
 ---
 # Sprung (Start und Ziel){#jump-start-point-and-end-point}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Start- und Endpunktsprünge paaren und nach Zahlen identifizieren können, damit Sie die Lesbarkeit eines komplexen Diagramms verbessern können, insbesondere eines mit sich überschneidenden Transitionen.
+
+>[!ENDSHADEBOX]
 
 **[!UICONTROL Sprung]**-Aktivitäten dienen der besseren Übersichtlichkeit von komplexen Workflow-Diagrammen, insbesondere bei sich überschneidenden Transitionen.
 
@@ -42,6 +46,6 @@ Für jeden Sprung (Start) muss ein Sprung (Ziel) im Diagramm positioniert werden
 
 Sie können mehrere Sprünge zum Start- und Endpunkt in denselben Workflow einfügen. Diese werden durch eine Zahl identifiziert, die in den Parametern eingegeben werden muss:
 
-![Aktivität „Sprung (Startpunkt)“, wobei das Feld „Beschriftung“ und das Feld „Sprungnummer“ auf 1.](assets/s_user_segmentation_jump_in.png) festgelegt sind
+![Aktivität „Sprung“ (Startpunkt), wobei das Feld „Beschriftung“ und das Feld „Sprungnummer“ auf 1 gesetzt sind.](assets/s_user_segmentation_jump_in.png)
 
 Für eine bessere Lesbarkeit des Diagramms können Sie das den Sprüngen zugeordnete Symbol durch die entsprechende Ziffer ersetzen. Siehe [Ändern der Bilder für Aktivitäten](change-activity-images.md).

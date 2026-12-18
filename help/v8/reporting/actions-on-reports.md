@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
-ht-degree: 95%
+source-wordcount: '633'
+ht-degree: 90%
 ---
-# Aktionen mit Berichten{#actions-on-reports}
+# Mit Berichten arbeiten{#actions-on-reports}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Bericht im Excel-, PDF- oder OpenOffice-Format exportieren, drucken und Berichtsarchive erstellen, damit Sie den Bericht zu verschiedenen Zeitpunkten einsehen können.
+
+>[!ENDSHADEBOX]
 
 Während der Anzeige eines Berichts können Sie über die Symbolleiste einige Aktionen ausführen. Diese sind im Folgenden aufgeführt.
 
@@ -102,9 +106,9 @@ In einigen Instanzen ist der Standardwert **maxMB** (**SKMS** für gehostete Ins
 
 Um die Änderungen der Konfiguration zu übernehmen, ist ein Neustart des **nlserver**-Dienstes erforderlich.
 
-Weiterführende Informationen zur Datei **serverConf.xml** finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
+Weiterführende Informationen zur Datei **serverConf.xml** finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/configuration-principle){target="_blank"}.
 
-Weiterführende Informationen zum **nlserver**-Service finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
+Weiterführende Informationen zum **nlserver**-Service finden Sie in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign-classic/using/monitoring-campaign-classic/production-procedures/administration){target="_blank"}.
 
 ## Drucken eines Berichts {#printing-a-report}
 

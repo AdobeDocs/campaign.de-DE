@@ -27,12 +27,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1260'
-ht-degree: 97%
+source-wordcount: '1294'
+ht-degree: 94%
 ---
 # Starten, Pausieren und Stoppen eines Workflows {#starting-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Workflow über die Aktionssymbolleiste starten, anhalten, stoppen und neu starten, die Best Practices für die Workflow-Ausführung befolgen, um die Stabilität Ihrer Instanz zu verbessern, und verwenden Sie das Kontextmenü.
+
+>[!ENDSHADEBOX]
 
 Workflows werden grundsätzlich manuell gestartet, Nach dem Starten können sie jedoch inaktiv bleiben, je nachdem, welche Informationen über eine Planung (siehe [Planung](scheduler.md)) oder Aktivitätsplanung angegeben wurden.
 
@@ -50,7 +56,7 @@ Die im Menü **[!UICONTROL Aktionen]** und im Kontextmenü verfügbaren Befehle 
 
 Die Schaltfläche **[!UICONTROL Aktionen]** in der Symbolleiste bietet Zugriff auf zusätzliche Ausführungsoptionen in ausgewählten Workflows. Sie können auch das Menü **[!UICONTROL Datei > Aktionen]** verwenden oder mit der rechten Maustaste auf einen Workflow klicken und dann **[!UICONTROL Aktionen]** auswählen.
 
-![Workflow-Liste mit dem Aktionsmenü „Öffnen“ und „Verlauf bereinigen“, das unter den Optionen „Starten“, „Pause“, „Stoppen“ und „Neustart“ hervorgehoben ist.](assets/purge_historique.png)
+![Workflow-Liste mit dem Aktionsmenü „Offen“ und „Verlauf bereinigen“, das unter den Optionen „Starten“, „Pause“, „Stoppen“ und „Neustart“ hervorgehoben ist.](assets/purge_historique.png)
 
 * **[!UICONTROL Starten]**
 

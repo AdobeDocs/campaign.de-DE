@@ -32,24 +32,28 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '327'
+source-wordcount: '357'
 ht-degree: 7%
 ---
 # Testadressen{#seed-addresses}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das nms:seedMember-Schema erweitern und das seedMember-Formular ändern, sodass Sie in Testadressen auf die Felder Ihrer benutzerdefinierten Empfängertabelle verweisen können.
+
+>[!ENDSHADEBOX]
 
 Wenn die Empfängertabelle eine benutzerdefinierte Tabelle ist, sind zusätzliche Konfigurationen erforderlich. Das **[!UICONTROL nms:seedMember]**-Schema muss erweitert werden. Zur Definition der entsprechenden Felder wird, wie unten dargestellt, eine zusätzliche Registerkarte zu den Testadressen hinzugefügt:
 
 ![](assets/s_ncs_user_seedlist_new_tab.png)
 
-Weiterführende Informationen zur Verwendung von Testadressen finden Sie [diesem Abschnitt](../audiences/test-profiles.md).
+Weiterführende Informationen zur Verwendung von Testadressen finden Sie [in diesem Abschnitt](../audiences/test-profiles.md).
 
 ## Implementierung {#implementation}
 
-Das **nms:seedMember**-Schema und das verknüpfte Formular, die standardmäßig bereitgestellt werden, sollen für die Kundenkonfiguration erweitert werden, um auf alle erforderlichen Felder zu verweisen. Die Schemadefinition enthält Kommentare, die den Konfigurationsmodus detailliert beschreiben.
+Das Schema **nms:seedMember** und das verknüpfte Formular, die standardmäßig bereitgestellt werden, sollen für die Kundenkonfiguration erweitert werden, um auf alle erforderlichen Felder zu verweisen. Die Schemadefinition enthält Kommentare, die den Konfigurationsmodus detailliert beschreiben.
 
 Definition des erweiterten Schemas der Empfängertabelle:
 
@@ -68,14 +72,14 @@ Definition des erweiterten Schemas der Empfängertabelle:
 
 Gehen Sie wie folgt vor:
 
-1. Erstellen Sie eine Erweiterung des **nms:seedMember**-Schemas. Weitere Informationen hierzu finden Sie unter [Schemata erweitern](../dev/extend-schema.md).
+1. Erstellen Sie eine Erweiterung des Schemas **nms:seedMember**. Weitere Informationen hierzu finden Sie unter [Schemata erweitern](../dev/extend-schema.md).
 1. Fügen Sie in dieser neuen Erweiterung ein neues Element am Stamm von **[!UICONTROL seedMember]** mit den folgenden Parametern hinzu:
 
    ```
    name="custom_customNamespace_customSchema"
    ```
 
-   Dieses Element muss die Felder enthalten, die zum Exportieren der Kampagnen erforderlich sind. Diese Felder sollten denselben Namen wie die entsprechenden Felder im externen Schema haben. Wenn das Schema beispielsweise **[!UICONTROL cus:person]** lautet, sollte das **[!UICONTROL nms:seedMember]**-Schema wie folgt erweitert werden:
+   Dieses Element muss die Felder enthalten, die zum Exportieren der Kampagnen erforderlich sind. Diese Felder sollten denselben Namen wie die entsprechenden Felder im externen Schema haben. Wenn das Schema beispielsweise **[!UICONTROL cus:person]** ist, sollte das Schema **[!UICONTROL nms:seedMember]** wie folgt erweitert werden:
 
    ```
      <srcSchema extendedSchema="nms:seedMember" label="Seed addresses" labelSingular="Seed address" name="seedMember" namespace="cus">
@@ -94,7 +98,7 @@ Gehen Sie wie folgt vor:
 
    >[!NOTE]
    >
-   >Die Erweiterung des **nms:seedMember**-Schemas muss den Strukturen einer Kampagne und eines Versands in Adobe Campaign entsprechen.
+   >Die Erweiterung des Schemas **nms:seedMember** muss den Strukturen einer Kampagne und eines Versands in Adobe Campaign entsprechen.
 
    >[!IMPORTANT]
    >
@@ -103,11 +107,11 @@ Gehen Sie wie folgt vor:
    >    
    >    * Während der Erweiterung müssen Sie einen **SQL-Namen (@sqlname)** für das Feld „E-Mail“ angeben. Der SQL-Name muss sich von der „sEmail“ unterscheiden, die für das Empfängerschema reserviert ist.
    >    * Sie müssen die Datenbankstruktur mit dem Schema aktualisieren, das bei der Erweiterung von **nms:seedMember** erstellt wurde.
-   >    * In der **nms:seedMember**-Erweiterung muss das Feld, das die E-Mail-Adresse enthält **das Attribut name=„email“** haben. Der SQL-Name muss sich von „sEmail“ unterscheiden, der bereits für das Empfängerschema verwendet wird. Dieses Attribut muss sofort unter dem **`<element name="custom_cus_person" />`** deklariert werden.
+   >    * In der **nms:seedMember**-Erweiterung muss das Feld, das die E-Mail-Adresse enthält, **name=„email“** als Attribut enthalten. Der SQL-Name muss sich von „sEmail“ unterscheiden, der bereits für das Empfängerschema verwendet wird. Dieses Attribut muss sofort unter dem Element **`<element name="custom_cus_person" />`** deklariert werden.
    >    
    >
 
-1. Passen Sie das **[!UICONTROL seedMember]**-Formular entsprechend an, um eine neue Registerkarte „Interner Empfänger“ (Testadressen **[!UICONTROL im Fenster]** definieren. Weitere Informationen hierzu finden Sie auf [dieser Seite](../dev/forms.md).
+1. Ändern Sie das Formular **[!UICONTROL seedMember]** entsprechend, um im Fenster **[!UICONTROL Testadressen]** eine neue Registerkarte „Interner Empfänger“ zu definieren. Weitere Informationen hierzu finden Sie auf [dieser Seite](../dev/forms.md).
 
    ```
    <container colcount="2" label="Internal recipient" name="internal"

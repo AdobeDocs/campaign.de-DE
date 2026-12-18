@@ -21,21 +21,25 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '178'
-ht-degree: 74%
+source-wordcount: '214'
+ht-degree: 62%
 ---
 # Ausführungsparameter{#execution-settings}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Simulation für eine Zeit geringer Aktivität planen können, basierend auf Prioritäts- und Protokoll-SQL-Abfragen im Protokoll, um die Adobe Campaign-Leistung zu optimieren und mögliche Fehlfunktionen zu erkennen.
+
+>[!ENDSHADEBOX]
 
 Beim Erstellen einer Simulation können Sie bei Bedarf Ausführungseinstellungen festlegen. Auf diese Weise können Sie die Ausführung der Simulation in Abhängigkeit von ihrer Prioritätsstufe auf einen Zeitpunkt mit geringer Auslastung verschieben und die SQL-Abfragen im Protokoll speichern. Diese Stufe ist optional.
 
 Eine Änderung dieser Parameter ist im späteren Verlauf im Tab **[!UICONTROL Allgemein]** des Simulationsfensters möglich.
 
-![Registerkarte „Allgemein“ einer Simulation mit Ausführungseinstellungen: Planung niedriger Aktivitäten, SQL-Protokollierung und Prioritätenliste.](assets/offer_simulation_008.png)
+![Registerkarte „Allgemein“ einer Simulation mit Ausführungseinstellungen: Planung niedriger Aktivität, SQL-Protokollierung und Prioritätenliste.](assets/offer_simulation_008.png)
 
-* **[!UICONTROL Ausführung auf einen Zeitpunkt mit geringer Aktivität planen]** : dient der Planung der Simulation auf der Grundlage der ausgewählten Priorität (niedrig, Durchschnitt oder hoch), um die Leistung von Adobe Campaign zu optimieren.
+* **[!UICONTROL Ausführung für eine Zeit geringer Aktivität planen]**: dient der Planung der Simulation auf der Grundlage der ausgewählten Priorität (niedrig, mittel oder hoch), um die Leistung von Adobe Campaign zu optimieren.
 * **[!UICONTROL Priorität]**: auf die Simulation angewendete Dringlichkeit, die den Ausführungsbeginn entsprechend verschiebt. Wenn die Option **[!UICONTROL Ausführung auf einen Zeitpunkt mit geringer Auslastung verschieben]** aktiviert wurde, wählt der Workflow der Kampagnenvorgänge einen Zeitpunkt mit geringer Aktivität, um die Simulation zu starten.
 * **[!UICONTROL SQL-Abfragen im Protokoll speichern]**: Diese Funktion ist erfahrenen Benutzenden vorbehalten. Bei Aktivierung wird dem Protokoll eine Registerkarte hinzugefügt, in der die SQL-Abfragen angezeigt werden. Dies erleichtert die Fehlerbehebung, wenn die Simulation fehlschlägt.

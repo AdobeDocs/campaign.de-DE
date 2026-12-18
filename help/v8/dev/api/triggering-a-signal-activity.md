@@ -22,12 +22,18 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '322'
-ht-degree: 84%
+source-wordcount: '360'
+ht-degree: 75%
 ---
 # Auslösen einer Signalaktivität {#triggering-a-signal-activity}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine GET-Anfrage zum Abrufen der Trigger-URL und einer POST-Anfrage mit den Quell- und Parameterattributen ausführen, damit Sie Ihre Campaign-Automatisierungen einfach in Ihr externes System integrieren können.
+
+>[!ENDSHADEBOX]
 
 In einem Adobe Campaign Standard-Workflow kann es eine oder mehrere **externe Signalaktivitäten** geben. Bei diesen Aktivitäten handelt es sich um &quot;Listener&quot;, die auf ihre Auslösung warten.
 
@@ -118,7 +124,7 @@ Um eine Signalaktivität auszulösen, führen Sie eine POST-Anfrage für die Aus
 -d    "audience":"audience",
 -d    "email":"anna.varney@mail.com",
 -d    "template":"05",
--d    "contentURL":"http://www.adobe.com/de",
+-d    "contentURL":"http://www.adobe.com",
 -d    "test":"true",
 -d    "segmentCode":"my segment",
 -d    "attribute":"2019-04-03 08:17:19.100Z"}

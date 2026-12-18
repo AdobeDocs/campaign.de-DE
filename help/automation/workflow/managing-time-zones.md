@@ -29,12 +29,18 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '299'
-ht-degree: 93%
+source-wordcount: '334'
+ht-degree: 84%
 ---
 # Verwalten von Zeitzonen{#managing-time-zones}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Zeitzone geplanter Aktivitäten auswählen und für eine bestimmte Aktivität überschreiben können, z. B. beim Datenimport, damit Sie Datumsangaben mit der richtigen Zeitzone verknüpfen können.
+
+>[!ENDSHADEBOX]
 
 Mit Adobe Campaign können Sie Zeitverschiebungen verschiedener Zeitzonen innerhalb einer Instanz verwalten. Die angewendete Konfiguration wird während der Instanzerstellung konfiguriert.
 
@@ -46,7 +52,7 @@ Sie können die Ausführung von Aufgaben mit der Planung planen (siehe [Planung]
 
 Für alle geplanten Aufgaben, d. h. für alle Aktivitäten mit Planungsoptionen, können Sie die anzuwendende Zeitzone auswählen. Die Zeitzone wird über die Registerkarte **[!UICONTROL Erweitert]** der betreffenden Aktivität ausgewählt:
 
-![Registerkarte Planung - Erweitert mit geöffneter Zeitzonen-Dropdown-Liste, in der die Zeitzonen „Standard“, „Server“, „Benutzer“ und „Datenbank“ aufgelistet sind.](assets/wf-timezone-in-a-box.png)
+![Registerkarte „Planung - Erweitert“ mit geöffneter Zeitzonen-Dropdown-Liste, in der die Zeitzonen „Standard“, „Server“, „Benutzer“ und „Datenbank“ aufgelistet sind.](assets/wf-timezone-in-a-box.png)
 
 Mögliche Werte:
 

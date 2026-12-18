@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '480'
-ht-degree: 73%
+source-wordcount: '516'
+ht-degree: 68%
 ---
 # Planung {#scheduler}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Best Practices für die Planung anwenden, z. B. die Begrenzung der Häufigkeit, um eine Beeinträchtigung der Systemleistung und Datenbanküberlastung zu vermeiden, und konfigurieren Sie die Aktivierungshäufigkeit und den Gültigkeitszeitraum der Planungsaktivität.
+
+>[!ENDSHADEBOX]
 
 Die **Planung** ist eine persistente Aufgabe, die ihre ausgehende Transition zum konfigurierten Zeitpunkt aktiviert.
 
@@ -50,17 +54,17 @@ Eine **[!UICONTROL Planung]** entspricht einem programmierten Start, daher sind 
 
 Die Planung definiert die Aktivierungsplanung der Transition. Doppelklicken Sie zur Konfiguration auf das grafische Objekt und klicken Sie auf **[!UICONTROL Ändern...]**
 
-![Das Dialogfeld Planungsaktivität mit der Schaltfläche Ändern wird verwendet, um die Ausführungsfrequenz zu definieren](assets/s_user_segmentation_scheduler.png)
+Das Dialogfeld für die Aktivität der ![Planung mit der Schaltfläche „Ändern“ wird zum Definieren der Ausführungsfrequenz verwendet](assets/s_user_segmentation_scheduler.png)
 
 Mit einem Assistenten können Sie die Häufigkeit und den Gültigkeitszeitraum der Aktivität definieren. Die Konfiguration stellt sich wie folgt dar:
 
 1. Kreuzen Sie die gewünschte Häufigkeit an und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Planen Sie die Bearbeitung im Assistenten, wählen Sie den Häufigkeitstyp: Mehrmals täglich, Täglich, Wöchentlich, Monatlich, Einmal](assets/s_user_segmentation_scheduler2.png)
+   ![Assistent zur Zeitplanbearbeitung, Select-Häufigkeitstyp: Mehrmals täglich, Täglich, Wöchentlich, Monatlich, Einmal](assets/s_user_segmentation_scheduler2.png)
 
 1. Geben Sie die Aktivierungszeiten und -tage an. Die Parameter für diesen Schritt hängen von der im vorherigen Schritt ausgewählten Häufigkeit ab. Wenn Sie die Aktivität mehrmals täglich starten möchten, sind folgende Konfigurationsoptionen verfügbar:
 
-   ![Planen des Bearbeitungsassistenten, Viele Male am Tag: Stundenauswahl an ausgewählten Stunden und Tagesauswahl an Wochentagen](assets/s_user_segmentation_scheduler3.png)
+   ![Assistenten zur Zeitplanbearbeitung, viele Male am Tag: Stundenauswahl an ausgewählten Stunden und Tagesauswahl an Wochentagen](assets/s_user_segmentation_scheduler3.png)
 
 1. Definieren Sie im nächsten Schritt die Gültigkeit der Planung oder die maximale Anzahl an Ausführungen.
 

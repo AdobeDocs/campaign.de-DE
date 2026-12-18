@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '338'
-ht-degree: 100%
+source-wordcount: '373'
+ht-degree: 90%
 ---
 # Hinzufügen von Personalisierungsfeldern{#personalization-fields}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Personalisierungs-Tag-Syntax schreiben, ein Personalisierungsfeld einfügen und einen E-Mail-Betreff und Textkörper personalisieren können, damit Sie personalisierte Inhalte individuell bereitstellen können.
+
+>[!ENDSHADEBOX]
 
 Verwenden Sie Personalisierungsfelder, um personalisierte Inhalte auf Basis der von Ihnen für eine Empfängerin oder einen Empfänger festgelegten Regeln einzeln bereitzustellen.
 
@@ -81,4 +87,4 @@ Im folgenden Anwendungsbeispiel erfahren Sie, wie Sie den Betreff und Text einer
 
 Im folgenden Video erfahren Sie, wie Sie der Betreffzeile und dem Inhalt eines E-Mail-Versands ein Personalisierungsfeld hinzufügen.
 
->[!VIDEO](https://video.tv.adobe.com/v/30081?captions=ger&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/24925?quality=12)

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '537'
-ht-degree: 100%
+source-wordcount: '574'
+ht-degree: 93%
 ---
 # Verwenden des Kontexts in Ihren Berichten{#using-the-context}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Daten direkt in Tabellen und Diagrammen filtern und Daten aus dem Berichtskontext verwenden können, damit Sie die Daten auswählen können, die in einem Bericht angezeigt werden sollen, ohne zuvor eine andere Abfrage zu verwenden.
+
+>[!ENDSHADEBOX]
 
 Wenn Sie Daten in Form von **[!UICONTROL Tabellen]** oder **[!UICONTROL Diagrammen]** darstellen möchten, können diese aus zwei Quellen stammen: einer neuen Abfrage (siehe [Definieren eines direkten Filters auf Daten](#defining-a-direct-filter-on-data)) oder dem Berichtskontext (siehe [Verwenden von Kontextdaten](#using-context-data)).
 

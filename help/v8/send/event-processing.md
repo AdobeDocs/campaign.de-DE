@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Intermediate
 exl-id: c1deb0a1-aeba-4813-b674-a6a164b98b02
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/Vg4aM-iHsB0c8MagdCuYkyseUBaN-T252-Lk9P5klB8'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -26,14 +27,20 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '760'
-ht-degree: 80%
+source-wordcount: '793'
+ht-degree: 77%
 ---
 # Ereignisverarbeitung {#event-processing}
 
-Im Zusammenhang mit dem Transaktionsnachrichtenversand wird von einem externen Informationssystem ein Ereignis generiert und über die Methoden **[!UICONTROL PushEvent]** und **[!UICONTROL PushEvents]** an Adobe Campaign gesendet. Diese Methoden werden unter &quot;[&#x200B; der Ereignisbeschreibung“ &#x200B;](event-description.md).
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Transaktionsnachrichtenereignisse erfassen, an eine Vorlage übertragen, den Ereignisstatus überprüfen und Ereignisse wiederverwenden können, damit Sie jedem Zielgruppenempfänger eine personalisierte Nachricht senden können.
+
+>[!ENDSHADEBOX]
+
+Im Zusammenhang mit dem Transaktionsnachrichtenversand wird von einem externen Informationssystem ein Ereignis generiert und über die Methoden **[!UICONTROL PushEvent]** und **[!UICONTROL PushEvents]** an Adobe Campaign gesendet. Diese Methoden werden unter [Ereignisbeschreibung verstehen](event-description.md) beschrieben.
 
 Dieses Ereignis enthält Daten, die mit dem Ereignis verknüpft sind, z. B.:
 
@@ -65,7 +72,7 @@ Die vom Informationssystem erzeugten Ereignisse können auf zwei Weisen abgerufe
 
 Wenn sie erfasst sind, werden die Ereignisse von technischen Workflows auf die Echtzeit- und Batch-Warteschlangen der Ausführungsinstanzen verteilt, bis sie mit einer [Nachrichtenvorlage](transactional-template.md) verknüpft werden.
 
-![Message Center-Ordner auf der Ausführungsinstanz: Echtzeit-Ereignisse und Batch-Ereignisse im Standardordner](assets/mc-event-queues.png)
+![Message-Center-Ordner in der Ausführungsinstanz: Echtzeit-Ereignisse und Batch-Ereignisse im Standardordner](assets/mc-event-queues.png)
 
 >[!NOTE]
 >
@@ -79,11 +86,11 @@ Beim Routing-Schritt wird ein Ereignis mit der entsprechenden Nachrichtenvorlage
 
 * dem in den Eigenschaften des Ereignisses angegebenen Ereignistyp:
 
-  ![Batch-Ereignis-XML mit dem Ereignistyp-Attribut auf „purchase_order“ gesetzt](assets/event-type-sample.png)
+  ![Batch-Ereignis-XML mit dem Attribut „Ereignistyp“ auf „Purchase_Order“](assets/event-type-sample.png)
 
 * dem in den Eigenschaften der Nachrichtenvorlage angegebenen Ereignistyp:
 
-  ![Assistent für Nachrichtenvorlagen mit der Liste „Ereignistyp“ mit „Kauf“ und „Purchase_def“](assets/event-type-select.png)
+  Assistent für ![Nachrichtenvorlagen mit der Liste „Ereignistyp“ mit „Kauf und Kauf_def“](assets/event-type-select.png)
 
 Standardmäßig erfolgt das Routing auf Basis folgender Informationen:
 

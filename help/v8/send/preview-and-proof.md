@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: 5b9fa90c-c23e-47a7-b2ca-de75da4da2ab
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/uVVmB-6U7nTrC0ypEHAINNtp5tcE0gr8ambKwDK56ls'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -23,12 +24,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '878'
-ht-degree: 80%
+source-wordcount: '911'
+ht-degree: 77%
 ---
 # Erstellen einer E-Mail-Vorschau und Testen einer E-Mail {#preview-test}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Vorschau Ihres E-Mail-Inhalts anzeigen, Testversand-Empfänger definieren, Testsendungen durchführen und Testversand-Eigenschaften festlegen können, damit Sie mögliche Fehler im Nachrichteninhalt oder in den Personalisierungseinstellungen erkennen können.
+
+>[!ENDSHADEBOX]
 
 Sobald der Nachrichteninhalt definiert worden ist, können Sie ihn mithilfe von Testprofilen in der Vorschau sehen und testen. Wenn Sie [personalisierte Inhalte](personalize.md) eingefügt haben, können Sie mithilfe von Testprofildaten überprüfen, wie diese Inhalte in der Nachricht angezeigt werden. Zusätzlich können Sie Testsendungen an Testprofile durchführen, um mögliche Fehler im Nachrichteninhalt oder in den Personalisierungseinstellungen zu erkennen. Bei jeder Änderung sollte ein Testversand durchgeführt werden, um den aktuellen Inhalt zu validieren.
 
@@ -45,7 +52,7 @@ Gehen Sie wie folgt vor, um eine Vorschau des Nachrichteninhalts anzuzeigen:
 
 1. Die Vorschau wird erzeugt, damit Sie das Rendern der Nachricht überprüfen können. In der Nachrichtenvorschau werden personalisierte Elemente durch die ausgewählten Testprofildaten ersetzt.
 
-   ![E-Mail-Vorschau mit Betreff und Überschrift, die mit dem Vornamen des ausgewählten Testprofils personalisiert wurde](assets/test-personalization-with-a-recipient.png)
+   ![E-Mail-Vorschau mit Betreff und Überschrift, die mit dem ausgewählten Vornamen des Testprofils personalisiert wurden](assets/test-personalization-with-a-recipient.png)
 
 1. Wählen Sie weitere Testprofile aus, um das E-Mail-Rendering für jede Variante Ihrer Nachricht in der Vorschau anzuzeigen.
 
@@ -59,27 +66,27 @@ Ein Testversand dient der Validierung einer Nachricht, bevor sie an die Haupt-Zi
 
 Die Testversand-Zielgruppe kann in der Versandvorlage oder versandspezifisch definiert werden. Navigieren Sie in beiden Fällen über den Link **[!UICONTROL An]** zum Bildschirm der Zielgruppenbestimmung und wählen Sie die Registerkarte **[!UICONTROL Testversand-Zielgruppe]** aus.
 
-![Wählen Sie das Zielgruppen-Dialogfeld, die Registerkarte Testversand-Zielgruppe , mit der Dropdown-Liste Zielgruppenbestimmungsmodus und der Schaltfläche Hinzufügen &#x200B;](assets/target-of-proofs.png)
+![Dialogfeld &quot;Select-Zielgruppe“, Registerkarte „Testversand-Zielgruppe“, mit der Dropdown-Liste „Zielgruppenbestimmungsmodus“ und der Schaltfläche „Hinzufügen“](assets/target-of-proofs.png)
 
 Der Typ der Testversand-Zielgruppe wird aus der Dropdown-Liste **[!UICONTROL Zielgruppenbestimmungsmodus]** ausgewählt.
 
 * Verwenden Sie die Option **[!UICONTROL Bestimmung einer speziellen Testversand-Zielgruppe]**, um die Empfängerinnen und Empfänger in der Datenbank als die Testversand-Zielgruppe auszuwählen.
-* Verwenden Sie die Option **[!UICONTROL Adressersetzung]** zur Eingabe der E-Mail-Adressen und zur Validierung des Inhalts mithilfe der Zielgruppen-Empfängerdaten. Die Ersatzadressen können manuell eingegeben oder aus der Dropdown-Liste ausgewählt werden. Die zugehörige [Auflistung](../config/enumerations.md) ist **Substitutionsadresse (rcpAddress)**.
+* Verwenden Sie die Option **[!UICONTROL Adressersetzung]** zur Eingabe der E-Mail-Adressen und zur Validierung des Inhalts mithilfe der Zielgruppen-Empfängerdaten. Die Ersatzadressen können manuell eingegeben oder aus der Dropdown-Liste ausgewählt werden. Die zugehörige [Auflistung](../config/enumerations.md) ist **Ersatzadresse (rcpAddress)**.
 
   Standardmäßig wird die Ersetzung nach dem Zufallsprinzip durchgeführt. Sie können jedoch eine bestimmte Empfängerin oder einen bestimmten Empfänger aus der Hauptzielgruppe über das **[!UICONTROL Detail]**-Symbol auswählen.
 
-  ![Adressenmodus mit den Testversand-Adressen durch das Detailsymbol zur Auswahl eines bestimmten Profils ersetzen](assets/target-of-proofs-substitution-details.png){width="800"}
+  ![Adressenmodus mit Testversand-Adressen durch das Detailsymbol zur Auswahl eines bestimmten Profils ersetzen](assets/target-of-proofs-substitution-details.png){width="800"}
 
   Wählen Sie die Option **[!UICONTROL Profil auswählen (muss Teil der Zielgruppe sein)]** und wählen Sie eine Empfängerin oder einen Empfänger aus.
 
-  ![Dialogfeld „Standby-Testversand-Empfänger“ mit der Option Profil auswählen und einem aus der Liste ausgewählten Empfänger](assets/target-of-proofs-substitution.png){width="800"}
+  ![Dialogfeld für eigenständige Testversand-Empfänger mit der Profiloption Select a und einer aus der Liste ausgewählten Empfängerin oder einem Empfänger](assets/target-of-proofs-substitution.png){width="800"}
 
 
 * Verwenden Sie die Option **[!UICONTROL Testadressen]** zur Verwendung von Testadressen als Testversand-Zielgruppe. Diese Adressen können aus einer Datei importiert oder manuell eingegeben werden.
 
   >[!NOTE]
   >
-  >Testadressen gehören nicht zur Standard-Empfängertabelle (nms), :recipient werden in einer separaten Tabelle erstellt. Wenn Sie die Empfängertabelle um neue Daten erweitern, müssen Sie die Testadressen-Tabelle ebenfalls um die gleichen Daten erweitern.
+  >Testadressen gehören nicht zur Standard-Empfängertabelle (nms:recipient), sondern werden in einer separaten Tabelle erstellt. Wenn Sie die Empfängertabelle um neue Daten erweitern, müssen Sie die Testadressen-Tabelle ebenfalls um die gleichen Daten erweitern.
 
   Weitere Informationen zu Testadressen finden Sie unter [Erstellen von Testprofilen in Campaign](../audiences/test-profiles.md).
 
@@ -93,7 +100,7 @@ Gehen Sie wie folgt vor, um einen Testversand durchzuführen:
 1. Überprüfen Sie im Fenster **[!UICONTROL Testversand durchführen]** die Empfängerinnen und Empfänger des Testversands.
 1. Klicken Sie auf **[!UICONTROL Analysieren]**, um die Vorbereitung der Testversand-Nachricht zu starten.
 
-   ![Testversand-Fenster mit Ersatzadressen durchführen und das Versandanalyseprotokoll nach dem Klick auf „Analysieren“ ausführen](assets/send-proof-analyze.png){width="800"}
+   ![Durchführen eines Testversands mit Ersatzadressen und Ausführung des Versandanalyseprotokolls nach dem Klicken auf „Analysieren“](assets/send-proof-analyze.png){width="800"}
 
 1. Sobald die Versandvorbereitung abgeschlossen ist, verwenden Sie die Option **[!UICONTROL Versand bestätigen]**, um mit dem Versand von Testversandnachrichten zu beginnen.
 
@@ -107,7 +114,7 @@ Es wird empfohlen, nach jeder Änderung am Nachrichteninhalt Testsendungen durch
 
 ### Eigenschaften des Testversands {#proofs-properties}
 
-Die Eigenschaften des Testversands werden im **[!UICONTROL der Versandeigenschaften auf]** Registerkarte Erweitert festgelegt. Klicken Sie auf den Link **[!UICONTROL Testversandeigenschaften...]**, um die Parameter und den Titel der Testsendungen zu definieren. Sie können wählen, Folgendes beizubehalten:
+Die Eigenschaften des Testversands werden im Fenster mit den Versandeigenschaften auf der Registerkarte **[!UICONTROL Erweitert]** festgelegt. Klicken Sie auf den Link **[!UICONTROL Testversandeigenschaften...]**, um die Parameter und den Titel der Testsendungen zu definieren. Sie können wählen, Folgendes beizubehalten:
 
 * Doppelte Adressen im Testversand
 * Adressen auf der Blockierungsliste im Testversand
@@ -115,11 +122,11 @@ Die Eigenschaften des Testversands werden im **[!UICONTROL der Versandeigenschaf
 
 Standardmäßig werden Testversandnachrichten durch die Variable `Proof #N` im Betreff identifiziert. Dabei ist `N` die Nummer des Testversands. Diese Nummer wird bei jeder Analyse des Testversands erhöht. Sie können das Präfix `proof` bei Bedarf ändern.
 
-![Das Dialogfeld „Eigenschaften von Korrekturabzug“ auf der Registerkarte „Erweitert“ mit Korrekturabzugsoptionen und dem Feld „Titelpräfix“, das auf „Korrekturabzug“ festgelegt ist](assets/proof-parameters.png){width="800"}
+![Dialogfeld „Eigenschaften von Korrekturabzügen“ auf der Registerkarte „Erweitert“ mit Korrekturabzugsoptionen und dem Feld „Titelpräfix“, das auf „Korrekturabzug“ gesetzt ist](assets/proof-parameters.png){width="800"}
 
 
 ## Anleitungsvideo {#video-proof}
 
 Hier erfahren Sie, wie Sie einen E-Mail-Testversand durchführen und validieren.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447008?captions=ger)
+>[!VIDEO](https://video.tv.adobe.com/v/333404)

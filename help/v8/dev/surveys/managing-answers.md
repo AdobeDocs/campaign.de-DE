@@ -19,16 +19,22 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1224'
-ht-degree: 74%
+source-wordcount: '1261'
+ht-degree: 72%
 ---
 # Antworten verwalten{#managing-answers}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie gesammelte Antworten in archivierten Feldern speichern, unbearbeitete Antworten archivieren und Bewertungen zuweisen können, damit Sie eine unbearbeitete Kopie der gesammelten Antworten speichern und Bewertungen in Tests oder Skripten verwenden können.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
->Für Campaign-FFDA[Bereitstellungen sind keine Umfragen &#x200B;](../../architecture/enterprise-deployment.md).
+>Für [Campaign FFDA-Bereitstellungen](../../architecture/enterprise-deployment.md) sind keine Umfragen verfügbar.
 
 
 
@@ -44,7 +50,7 @@ Zusätzlich zu den Standard-Speichermodi, die für alle Webformulare in Adobe Ca
 
 Es ist einfach, die Datenvorlage zu erweitern, indem neue Speicherorte hinzugefügt werden, um die in Umfragen bereitgestellten Antworten zu speichern. Wählen Sie dazu bei der Erstellung des Eingabefelds die Option **[!UICONTROL Antworten auf eine Frage speichern]** aus. Klicken Sie auf **[!UICONTROL Neues Feld...]** und geben Sie seine Eigenschaften an:
 
-![Dialogfeld „Speicherung“ mit „Antworten auf eine Frage speichern“ und dem Dialogfeld „Neues archiviertes Feld erstellen“ für ein Vertragsfeld ausgewählt.](assets/s_ncs_admin_survey_new_space.png)
+![Dialogfeld „Speicherung“ mit Antworten auf eine ausgewählte Frage speichern und Dialogfeld „Neues archiviertes Feld erstellen“ für ein Vertragsfeld.](assets/s_ncs_admin_survey_new_space.png)
 
 Geben Sie den Titel und den Namen des Felds ein und wählen Sie den Typ des Felds aus: Text, boolesch, ganze Zahl oder Dezimalzahl, Datum etc.
 
@@ -66,11 +72,11 @@ Sie können beispielsweise eine Dropdown-Liste erstellen, aus der der Benutzer s
 
 Mit dem Symbol **[!UICONTROL Link bearbeiten]** rechts neben dem Feld können Sie den Inhalt dieser Aufzählung bearbeiten:
 
-![Auflistungssprachen-Editor (Sprache) mit den Werten Englisch, Französisch und Deutsch.](assets/s_ncs_admin_survey_database_values_2c.png)
+![Editor für Auflistungssprache (Sprache), der die Werte Englisch, Französisch und Deutsch auflistet.](assets/s_ncs_admin_survey_database_values_2c.png)
 
 Im Tab **[!UICONTROL Allgemein]** des Felds können Sie über den Link **[!UICONTROL Werteliste aus der Datenbank übernehmen]** automatisch die angebotene Liste der Titel eingeben.
 
-![Dropdown-Feld Registerkarte Allgemein , Initialisieren Sie die Liste der Werte aus dem Datenbank-Link, der die Sprachkennzeichnungen ausfüllt.](assets/s_ncs_admin_survey_database_values_2.png)
+![Dropdown-Feld, Registerkarte „Allgemein“, Initialisieren der Werteliste aus dem Datenbank-Link, der die Sprachkennzeichnungen ausfüllt.](assets/s_ncs_admin_survey_database_values_2.png)
 
 **Beispiel**: Die Verträge eines Empfängers sollen gemeinsam in einem Feld gespeichert werden.
 
@@ -88,21 +94,21 @@ Wenn Benutzer die Umfrage validieren, werden ihre Antworten im Feld **[!UICONTRO
 
 In unserem Beispiel betrifft das die folgenden Antworten:
 
-![Vertragsbefragungsseite mit vier Vertragsfeldern ausgefüllt mit den Werten M, L, T und V.](assets/s_ncs_admin_survey_storage_multi_ex3.png)
+![Umfrageseite zu Verträgen mit vier Vertragsfeldern, ausgefüllt mit den Werten M, L, T und V.](assets/s_ncs_admin_survey_storage_multi_ex3.png)
 
 Die vier eingegebenen Verträge werden im Profil des Benutzers gespeichert.
 
 Die Verträge können im Tab **[!UICONTROL Antworten]** der Umfrage aufgerufen werden, indem die entsprechenden Spalten angezeigt werden.
 
-![Registerkarte „Antworten“ mit Antworten mit den Spalten „Contrat_1“ bis „Contrat_4“, in denen die Werte von Antworten mit mehreren Werten angezeigt werden.](assets/s_ncs_admin_survey_storage_multi_ex4.png)
+Registerkarte ![Antworten mit Antworten auf die Spalten Contrat_1 bis Contrat_4, in denen die Werte von Antworten mit mehreren Werten angezeigt werden.](assets/s_ncs_admin_survey_storage_multi_ex4.png)
 
 Sie können Empfänger auch auf der Basis ihrer Antworten filtern, sodass nur die für Sie interessanten Benutzer angezeigt werden. Erstellen Sie dazu einen Zielgruppen-Workflow unter Verwendung der Box **[!UICONTROL Umfrageantworten]**.
 
-![Zielgruppenbestimmungs-Workflow mit der Aktivität Umfrageantworten , die aus der Zielgruppenbestimmungspalette in das Diagramm gezogen wurde.](assets/s_ncs_admin_survey_read_responses_wf.png)
+![Zielgruppenbestimmungs-Workflow mit der Aktivität „Umfrageantworten“, die aus der Zielgruppenbestimmungspalette in das Diagramm gezogen wurde.](assets/s_ncs_admin_survey_read_responses_wf.png)
 
 Erstellen Sie Ihre Abfrage basierend auf den Profilen, die Sie abrufen möchten. Im folgenden Beispiel können Sie Profile mit mindestens zwei Verträgen einschließlich eines Vetrags des Typs A für die Abfrage auswählen.
 
-![Aktivität „Umfrageantworten“ und ihr Abfrage-Dialogfeld, das nach Contract_1 gleich E und Contract_2 gleich R filtert](assets/s_ncs_admin_survey_read_responses_edit.png)
+![Aktivität „Umfrageantworten“ und ihr Abfrage-Dialogfeld filtern nach Contract_1 gleich E und Contract_2 gleich R.](assets/s_ncs_admin_survey_read_responses_edit.png)
 
 Die bereitgestellten Antworten für jedes Formular können in Feldern oder Titeln verwendet werden. Verwenden Sie die folgende Syntax für Inhalte, die in einem archivierten Feld gespeichert sind:
 
@@ -127,17 +133,17 @@ Gehen Sie dazu wie folgt vor:
 * Öffnen Sie die Umfrageeigenschaften über die Schaltfläche **[!UICONTROL Eigenschaften]** im Tab **[!UICONTROL Bearbeiten]**.
 * Wählen Sie den Link **[!UICONTROL Erweiterte Parameter]** aus und aktivieren Sie die Option **[!UICONTROL Kopie der Originalantworten speichern]**.
 
-![Dialogfeld „Erweiterte Parameter der Web-Anwendung“ mit ausgewählter Option Kopie der unbearbeiteten Antworten speichern.](assets/s_ncs_admin_survey_xml_archive_option.png)
+![Dialogfeld „Erweiterte Parameter der Web-Anwendung“ mit ausgewählter Option „Kopie der unbearbeiteten Antworten speichern“.](assets/s_ncs_admin_survey_xml_archive_option.png)
 
 Sie können sie standardmäßig für alle Umfragen aktivieren (diese Option wird bei der Veröffentlichung der Umfrage angewendet). Erstellen Sie dazu die Option **[!UICONTROL NmsWebApp_XmlBackup]** und weisen Sie den Wert **[!UICONTROL 1]** zu, wie unten gezeigt:
 
-![Optionsknoten in Administration, Platform mit der Option „NmsWebApp_XmlBackup“, erstellt mit dem Wert 1.](assets/s_ncs_admin_survey_xml_global_option.png)
+![Knoten „Optionen“ in Administration, Plattform mit der mit dem Wert 1 erstellten Option „NmsWebApp_XmlBackup“.](assets/s_ncs_admin_survey_xml_global_option.png)
 
 ## Verwaltung der Punktzahl {#score-management}
 
 Sie können den auf den Formularseiten bereitgestellten Optionen eine Punktzahl zuweisen. Punktzahlen können nur mit geschlossenen Fragen verknüpft werden: Kontrollkästchen, Wert aus einer Dropdown-Liste, Abonnement usw.
 
-![Kombinationsfeld Registerkarte „Allgemein“ mit Werten auf der Treuekarte „Standard“ für VIP mit einer Bewertungsspalte von 2,00 bis 10,00.](assets/s_ncs_admin_survey_score_create.png)
+![Kombinationsfeld Registerkarte „Allgemein“ mit Treuekartenwerten „Standard“ für VIP mit einer Bewertungsspalte von 2,00 bis 10,00.](assets/s_ncs_admin_survey_score_create.png)
 
 Die Punkte werden kumuliert und auf dem Server gespeichert, wenn die Seite bestätigt wird, d. h. wenn der Benutzer auf die Schaltfläche **[!UICONTROL Weiter]** oder **[!UICONTROL Beenden]** klickt.
 
@@ -153,7 +159,7 @@ Die Punktzahl kann in Tests oder Scripts verwendet werden.
 
 * Um Punkte in Tests einzubeziehen, verwenden Sie in der Test-Berechnungsformel wie unten gezeigt das Feld **[!UICONTROL Punktzahl]**:
 
-  ![Testen Sie die Aktivität mit einer Bedingung für einen Wert größer als 6, indem Sie das Feld Score im Kontextdokument auswählen.](assets/s_ncs_admin_survey_score_in_a_test.png)
+  ![Testen Sie die Aktivität mit einer Bedingung für einen Score größer als 6, indem Sie das Feld Score im Kontextdokument auswählen.](assets/s_ncs_admin_survey_score_in_a_test.png)
 
 * Sie können die Punktzahl in einem Script verwenden.
 
@@ -165,14 +171,14 @@ Die Punktzahl kann in Tests oder Scripts verwendet werden.
 
 * Diese Punktzahl kann abhängig von der ausgewählten Option mit einem zweiten Wert kombiniert werden:
 
-  ![Multiple-Choice-Feld Sie sind… mit einem Elternteil von 7,00 und einem Schüler von 2,00,](assets/s_ncs_admin_survey_score_exb.png)
+  ![Multiple-Choice-Feld, das Sie sind… mit einem Elternteil von 7,00 und einem Schüler von 2,00.](assets/s_ncs_admin_survey_score_exb.png)
 
 * Wenn der Benutzer die Schaltfläche **[!UICONTROL Weiter]** auswählt, werden die beiden Werte addiert.
 
-  ![Begrüßungsseite mit Junior High in der Level-Liste ausgewählt und der Parent-Option unter Status ausgewählt.](assets/s_ncs_admin_survey_score_exe.png)
+  ![Begrüßungsseite mit ausgewähltem Junior High in der Stufenliste und ausgewählter übergeordneter Option unter Status.](assets/s_ncs_admin_survey_score_exe.png)
 
 * Auf die anzuzeigende Seite können entsprechend der Punktzahl Bedingungen angewendet werden. Dies wird wie folgt konfiguriert:
 
-  ![Testaktivität mit der Bedingung „Verzweigung bearbeiten“: Score größer als 7,00.](assets/s_ncs_admin_survey_score_exd.png)
+  ![Testaktivität mit einer „Verzweigung bearbeiten“-Bedingung: Score größer als 7,00.](assets/s_ncs_admin_survey_score_exd.png)
 
-  ![Die Testaktivität wird zu Stufe 1 weitergeleitet, wenn der Score unter 7 liegt, zu Stufe 2, wenn er gleich 7 ist, und zu Stufe 3 über 7.](assets/s_ncs_admin_survey_score_exg.png)
+  ![Testaktivitätsrouten zu Stufe 1, wenn der Score unter 7 liegt, Stufe 2, wenn er gleich 7 ist, und Stufe 3, wenn er über 7 liegt.](assets/s_ncs_admin_survey_score_exg.png)

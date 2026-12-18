@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Reporting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1215'
-ht-degree: 78%
+source-wordcount: '1250'
+ht-degree: 76%
 ---
 # Versandberichte {#delivery-reports}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie über die Versandübersicht auf Versandberichte zugreifen und die Berichte zu Tracking-Indikatoren, Versandzusammenfassung, Klicks und Tracking-Statistiken lesen können, damit Sie die Ausführung von Sendungen verfolgen können.
+
+>[!ENDSHADEBOX]
 
 Sie können die Ausführung von Sendungen in verschiedenen Berichten verfolgen, auf die über die Versandübersicht zugegriffen werden kann.
 
@@ -80,7 +86,7 @@ Dieser Bericht enthält die wichtigsten Indikatoren, die die Verfolgung des Empf
 * **[!UICONTROL Unterschiedene Öffnungen für die erreichte Population]**: Schätzung der Anzahl der angesprochenen Empfängerinnen und Empfänger, die eine Nachricht mindestens einmal geöffnet haben. Klicks auf getrackte URLs werden berücksichtigt, da E-Mails geöffnet werden müssen, damit auf einen Link geklickt werden kann.
 * **[!UICONTROL Summe der Öffnungen in Bezug auf die erreichte Population]**: Schätzung der Gesamtzahl der Öffnungen durch die angesprochenen Empfängerinnen und Empfänger.
 * **[!UICONTROL Klicks auf den Ausschluss-Link]**: Anzahl der Klicks auf den Link zum Abmelden.
-* **[!UICONTROL Klicks auf den Mirrorseiten-Link]**: Anzahl der Klicks auf den Link [Mirrorseite](../send/mirror-page.md). Um berücksichtigt zu werden, muss der Link im Versand-Assistenten als solcher definiert worden sein (getrackte URLs).
+* **[!UICONTROL Klicks auf den Mirrorseiten-Link]**: Anzahl der Klicks auf den Link der [Mirrorseite](../send/mirror-page.md). Um berücksichtigt zu werden, muss der Link im Versand-Assistenten als solcher definiert worden sein (getrackte URLs).
 * **[!UICONTROL Schätzung der Weiterleitungen]**: Schätzung der Anzahl der E-Mails, die von den Zielgruppenempfängerinnen und -empfängern weitergeleitet werden. Dieser Wert wird berechnet, indem die unterschiedlichen Personen und die unterschiedlichen Empfangenden, die in die E-Mail geklickt haben, subtrahiert werden.
 
   >[!NOTE]
@@ -101,7 +107,7 @@ Die Tabelle zeigt Sendungen, Öffnungen, Klicks und Brutto-Reaktionsraten aufges
 >
 >Die in diesem Bericht dargestellten Domain-Namen werden in der auf Cube-Niveau verwendeten Auflistung definiert. Um Standard-Domains zu ändern, hinzuzufügen oder zu entfernen, bearbeiten Sie die **[!UICONTROL Domains]**-Auflistung und passen Sie die Werte und Aliase an. Die Kategorie **[!UICONTROL Sonstige]** enthält Domain-Namen, die keinem Auflistungswert entsprechen.
 >
->Erfahren Sie, wie Sie in Auflistungen verwalten auf [&#x200B; Auflistungen zugreifen &#x200B;](../config/enumerations.md) sie konfigurieren können.
+>Erfahren Sie, wie Sie in [Auflistungen verwalten](../config/enumerations.md) auf Ihre Auflistungen zugreifen und sie konfigurieren können.
 
 
 **[!UICONTROL 4. Erzeugte Clickstreams]**
@@ -113,7 +119,7 @@ Die Tabelle zeigt Sendungen, Öffnungen, Klicks und Brutto-Reaktionsraten aufges
 * **[!UICONTROL Unique Clicks der erreichten Population]**: Anzahl der unterschiedlichen Personen, die mindestens einmal in einem Versand geklickt haben.
 * **[!UICONTROL Klicks insgesamt]**: Gesamtzahl der Klicks von angesprochenen Empfängerinnen und Empfängern, ausgenommen Abmelde-Links und Mirrorseiten.
 * **[!UICONTROL Empfänger-Klicks]**: Anzahl der unterschiedlichen angesprochenen Empfängerinnen und Empfänger, die mindestens einmal im selben Versand geklickt haben.
-* **[!UICONTROL Geschätzte Empfängerreaktivität]**: Verhältnis der Anzahl der Empfänger, die mindestens einmal in einem Versand geklickt haben, im Vergleich zur geschätzten Anzahl der Empfänger, die mindestens einmal einen Versand geöffnet haben. Klicks auf Opt-out-Links und Mirrorseiten werden nicht berücksichtigt.
+* **[!UICONTROL Geschätzte Empfängerreaktivität]**: Verhältnis der Anzahl an Empfängern, die mindestens einmal auf einen Versand geklickt haben, im Vergleich zur geschätzten Anzahl der Empfänger, die mindestens einmal einen Versand geöffnet haben. Klicks auf Opt-out-Links und Mirrorseiten werden nicht berücksichtigt.
 <!--
 **[!UICONTROL 5. Web tracking]**
 
@@ -168,7 +174,7 @@ This chart shows the breakdown of cumulated clicks per day.
 
 Dieser Bericht zeigt die wichtigsten Informationen zu einem Versand.
 
-![Zusammenfassung des Versandberichts mit der ursprünglichen Zielpopulation, den Abschnitten Ausschlussgründe und Versandstatistiken &#x200B;](assets/user-report-summary.png)
+![Zusammenfassung des Versandberichts mit der ursprünglichen Zielpopulation, den Abschnitten Ausschlussgründe und Versandstatistiken.](assets/user-report-summary.png)
 
 **[!UICONTROL Zielpopulation]**
 
@@ -187,7 +193,7 @@ Dieser Bereich zeigt folgende Indikatoren:
 
 * **[!UICONTROL Zu sendende Nachricht(en)]**: Gesamtzahl der nach erfolgter Versandanalyse zu versendenden Nachrichten.
 * **[!UICONTROL Erfolg]**: Anzahl der erfolgreich verarbeiteten Nachrichten. Die zugehörige Rate wird in Bezug auf die Anzahl der zu versendenden Nachrichten berechnet.
-* **[!UICONTROL Fehler]**: Gesamtzahl der bei Sendungen und automatischer Bounce-Verarbeitung kumulierten Fehler. Die zugehörige Rate wird in Bezug auf die Anzahl der zu versendenden Nachrichten berechnet.
+* **[!UICONTROL Fehler]**: Gesamtzahl der kumulierten Fehler bei Sendungen und der automatischen Bounce-Verarbeitung. Die zugehörige Rate wird in Bezug auf die Anzahl der zu versendenden Nachrichten berechnet.
 * **[!UICONTROL Neue Quarantänen]**: Anzahl der Adressen, die infolge eines fehlgeschlagenen Versands unter Quarantäne gestellt wurden (unbekannter Nutzer, ungültige Domain). Die zugehörige Rate wird in Bezug auf die Anzahl der zu versendenden Nachrichten berechnet.
 
 ## Klicks {#hot-clicks}
@@ -208,7 +214,7 @@ Damit können Sie die Marketing-Wirkung des Versands verfolgen. Sie können konf
 Die Statistiken werden in Form einer Tabelle und eines Pareto-Diagramms dargestellt, das die Dauer angibt, die der Versand benötigt hat, um seine höchste Effizienz zu erreichen. Folgende Indikatoren werden angezeigt:
 
 * **[!UICONTROL Öffnungen]**: Geschätzte Dauer, um einen bestimmten Prozentsatz der Gesamtzahl der geöffneten Nachrichten zu erreichen. E-Mails im Textformat werden nicht berücksichtigt. [Weitere Informationen](metrics-calculation.md#tracking-opens-).
-* **[!UICONTROL Klicks]**: Geschätzte Dauer, um einen bestimmten Anteil an Klicks in Bezug auf die Gesamtzahl der aufgezeichneten Klicks zu erreichen. Klicks auf den Opt-out-Link und die Mirrorseite werden nicht berücksichtigt.
+* **[!UICONTROL Klicks]**: Geschätzte Dauer, um einen bestimmten Prozentsatz der Gesamtzahl der aufgezeichneten Klicks zu erreichen. Klicks auf den Opt-out-Link und die Mirrorseite werden nicht berücksichtigt.
 <!--
 * **[!UICONTROL Transactions]**: Time required to achieve a percentage of the total number of transactions following message reception. In order for a transaction to be taken into account, a transaction type webtracking tag must be inserted into the matching web page. Webtracking configuration is presented in [this section](../../configuration/using/about-web-tracking.md).
 -->

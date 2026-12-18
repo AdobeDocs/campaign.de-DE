@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '346'
-ht-degree: 76%
+source-wordcount: '387'
+ht-degree: 67%
 ---
 # Kanalübergreifender Versand{#cross-channel-deliveries}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Kampagnen-Workflow erstellen, der Empfänger mit einer Abfrage -Aktivität anspricht, sie mit einer Aufspaltungs -Aktivität aufteilt und Sendungen mit einer Warteaktivität auswählt, damit Empfänger nicht zu viele Sendungen gleichzeitig erhalten.
+
+>[!ENDSHADEBOX]
 
 Auf kanalübergreifende Sendungen kann über die Registerkarte **[!UICONTROL Sendungen]** von [Kampagnen-Workflow](campaign-workflows.md)-Aktivitäten zugegriffen werden.
 
@@ -46,7 +52,7 @@ Im folgenden Beispiel erfahren Sie, wie Sie einen Workflow erstellen, um eine E-
    >
    >Verwenden Sie für Push-Benachrichtigungen die Zieldimension **Abonnierte Anwendungen**.
 
-   ![Abfrageaktivität mit dem Schema Abonnierte Anwendungen , das als zu filterndes Dokument ausgewählt wurde.](assets/cross_channel_delivery_1.png)
+   ![Abfrageaktivität mit dem Schema Abonnierte Anwendungen, das als zu filterndes Dokument ausgewählt wurde.](assets/cross_channel_delivery_1.png)
 
 1. Fügen Sie Ihrer Abfrage die Filterbedingungen hinzu. In diesem Fall wählen wir Empfängerinnen und Empfänger aus, die über eine Mobiltelefonnummer oder E-Mail-Adresse verfügen.
 
@@ -57,15 +63,15 @@ Im folgenden Beispiel erfahren Sie, wie Sie einen Workflow erstellen, um eine E-
 
    Erstellen Sie Ihren Versand auf dieselbe Weise wie mit dem klassischen Versand-Assistenten, indem Sie die Versandaktivität in Ihrem Workflow per Doppelklick auswählen.
 
-   ![Kampagnen-Workflow mit einer Abfrage und einer Aufspaltung, die zu einem Mobile- und einem E-Mail-Versand führt.](assets/cross_channel_delivery_3.png)
+   ![Kampagnen-Workflow mit einer Abfrage und einer Aufspaltung, die zu einem mobilen Versand und einem E-Mail-Versand führt.](assets/cross_channel_delivery_3.png)
 
 1. Fügen Sie eine **[!UICONTROL Warten]**-Aktivität hinzu und konfigurieren Sie sie, damit die Empfänger nicht zu viele Sendungen gleichzeitig erhalten.
 1. Fügen Sie eine **[!UICONTROL Aufspaltung]** hinzu, um Abonnenten in Anwender von iOS- und Android-Apps zu unterteilen.
 
    Wählen Sie für jedes Betriebssystem einen Dienst aus.
 
-   ![Dialogfeld „Abfrage“ mit Abonnentenanwendungen als Zielgruppendimension und ausgewählten Abonnenten einer Android-Mobile-App.](assets/cross_channel_delivery_4.png)
+   ![Dialogfeld „Abfrage“ mit Abonnierte Anwendungen als Zielgruppendimension und Abonnenten einer Android Mobile App ausgewählt.](assets/cross_channel_delivery_4.png)
 
 1. Wählen Sie für jedes Betriebssystem einen Mobile-App-Versand aus und konfigurieren Sie ihn.
 
-   ![Workflow mit E-Mail- und SMS-Sendungen, die einer Warteaktivität beitreten, dann eine Aufspaltung, um iOS- und Push-Android-Sendungen zu pushen.](assets/cross_channel_delivery_5.png)
+   ![Workflow mit E-Mail- und SMS-Sendungen, die einer Warteaktivität beitreten, dann einer Aufspaltung, um iOS- und Push-Android-Sendungen zu pushen.](assets/cross_channel_delivery_5.png)

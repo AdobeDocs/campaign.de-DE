@@ -33,18 +33,24 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1746'
-ht-degree: 69%
+source-wordcount: '1781'
+ht-degree: 68%
 ---
 # Erstellen eines LINE-Versands
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den LINE-Kanal einrichten, einen Versand erstellen, den Inhaltstyp definieren und auf Berichte zugreifen können, damit Sie LINE-Nachrichten senden und die Effektivität Ihres Versands messen können.
+
+>[!ENDSHADEBOX]
+
 LINE ist ein Programm für kostenloses Instant Messaging, Sprach- und Videoanrufe, das für alle Mobilgeräte und für Desktop verfügbar ist. Sie können Adobe Campaign verwenden, um LINE-Nachrichten zu senden.
 
-Ebenfalls möglich ist die Kombination von [!DNL LINE] mit dem Transaktionsnachrichten-Modul. Dadurch können Echtzeitnachrichten über die auf Endbenutzergeräten installierte [!DNL LINE]-Mobile-App versendet werden. Weitere Informationen hierzu finden Sie auf dieser [&#x200B; in &#x200B;](https://experienceleague.adobe.com/de/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) Dokumentation zu Campaign Classic v7.
+Ebenfalls möglich ist die Kombination von [!DNL LINE] mit dem Transaktionsnachrichten-Modul. Dadurch können Echtzeitnachrichten über die auf Endbenutzergeräten installierte [!DNL LINE]-Mobile-App versendet werden. Weitere Informationen hierzu finden Sie auf dieser [Seite](https://experienceleague.adobe.com/en/docs/campaign-classic/using/transactional-messaging/configure-transactional-messaging/transactional-messaging-architecture#transactional-messaging-and-line) in der Dokumentation zu Campaign Classic v7.
 
-![LINE-App-Konversation mit einer Textnachricht, die von einem Shop-Konto empfangen wurde](assets/line_message.png)
+![LINE-App-Konversation, in der eine Textnachricht von einem Shop-Konto angezeigt wird](assets/line_message.png)
 
 Die Schritte zur Verwendung des [!DNL LINE]-Kanals lauten wie folgt:
 
@@ -55,7 +61,7 @@ Die Schritte zur Verwendung des [!DNL LINE]-Kanals lauten wie folgt:
 
 ## Einrichten des LINE-Kanals {#setting-up-line-channel}
 
-Bevor Sie ein [!DNL LINE] und ein externes Konto erstellen, muss das LINE-Paket auf Ihrer Instanz installiert werden. Wenden Sie sich an den Adobe-Support.
+Bevor Sie ein [!DNL LINE]-Konto und ein externes Konto erstellen, muss das LINE-Paket auf Ihrer Instanz installiert werden. Wenden Sie sich an den Adobe-Support.
 
 Zunächst müssen Sie ein [!DNL LINE]-Konto erstellen, das Sie anschließend mit Adobe Campaign verknüpfen. Dies ermöglicht es Ihnen schließlich, [!DNL LINE]-Nachrichten an Benutzer zu senden, die Ihr [!DNL LINE]-Konto ihrer Mobile App hinzugefügt haben. Externe Konten sowie das [!DNL LINE]-Konto können nur vom funktionalen Administrator der Plattform verwaltet werden.
 
@@ -69,13 +75,13 @@ So erstellen Sie einen [!DNL LINE]-Dienst:
 
 1. Wählen Sie im Menü auf der linken Seite **[!UICONTROL Dienste und Abonnements]** und danach **[!UICONTROL Erstellen]** aus.
 
-   ![Liste der Services und Abonnements mit hervorgehobener Schaltfläche „Erstellen“](assets/line_service_1.png)
+   ![Liste der Dienste und Abonnements mit hervorgehobener Schaltfläche „Erstellen“](assets/line_service_1.png)
 
 1. Geben Sie für Ihren neuen Dienst einen **[!UICONTROL Titel]** und einen **[!UICONTROL internen Namen]** an.
 
 1. Wählen Sie **[!UICONTROL LINE]** aus der Dropdown-Liste **[!UICONTROL Typ]** aus.
 
-   ![Dialogfeld „Service-Erstellung“ mit ausgewählter LINE in der Dropdown-Liste „Typ“](assets/line_service_2.png)
+   ![Dialogfeld zur Diensterstellung mit ausgewählter LINE in der Dropdown-Liste Typ](assets/line_service_2.png)
 
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
@@ -89,7 +95,7 @@ Nachdem Sie den Dienst [!DNL LINE] erstellt haben, müssen Sie das externe Konto
 
 1. Wählen Sie das native externe Konto **[!UICONTROL LINE V2-Routing]** aus.
 
-   ![Liste der externen Konten mit dem ausgewählten integrierten LINE V2-Routing-Konto](assets/line_config.png)
+   ![Liste der externen Konten mit dem ausgewählten integrierten LINE-V2-Routing-Konto](assets/line_config.png)
 
 1. Wählen Sie in Ihrem externen Konto den Tab **[!UICONTROL LINE]** aus, um mit der Konfiguration Ihres externen Kontos zu beginnen. Füllen Sie die folgenden Felder aus:
 
@@ -122,13 +128,13 @@ Gehen Sie wie folgt vor, um einen [!DNL LINE]-Versand zu erstellen:
 
 1. Wählen Sie die Versandvorlage **[!UICONTROL LINE V2-Versand]** aus.
 
-   ![Dialogfeld „Neuer Versand“ mit ausgewählter LINE V2-Versandvorlage](assets/line_message_01.png)
+   ![Dialogfeld für neuen Versand mit ausgewählter LINE-V2-Versandvorlage](assets/line_message_01.png)
 
 1. Geben Sie für Ihren Versand einen **[!UICONTROL Titel]**, einen **[!UICONTROL Versand-Code]** und eine **[!UICONTROL Beschreibung]** ein. Weitere Informationen hierzu finden Sie unter [Versand erstellen](../../start/create-message.md#create-the-delivery).
 
 1. Bestätigen Sie durch Verwendung der Schaltfläche **[!UICONTROL Fortfahren]** die Versanderstellung.
 
-1. Wählen Sie im Versand-Editor **[!UICONTROL An]** aus, um die Empfänger Ihres [!DNL LINE]-Versands auszuwählen. Die Zielgruppenbestimmung erfolgt auf Basis **[!UICONTROL Besucherabonnements (nms:visitorSub)]**.
+1. Wählen Sie im Versand-Editor **[!UICONTROL An]** aus, um die Empfänger Ihres [!DNL LINE]-Versands auszuwählen. Die Zielgruppenbestimmung erfolgt auf **[!UICONTROL Besucherabonnements (nms:visitorSub)]**.
 
    Weitere Informationen finden Sie unter [Arbeiten mit Zielgruppen-Mappings](../../audiences/target-mappings.md).
 
@@ -136,19 +142,19 @@ Gehen Sie wie folgt vor, um einen [!DNL LINE]-Versand zu erstellen:
 
 1. Wählen Sie mit **[!UICONTROL Hinzufügen]** die **[!UICONTROL Zielpopulation des Versands]** aus.
 
-   ![Wählen Sie das Zielgruppen-Dialogfeld, Registerkarte Hauptzielgruppe mit der Schaltfläche Hinzufügen für die Zielgruppen-Population des Versands](assets/line_message_09.png)
+   ![Dialogfeld &quot;Select-Zielgruppe“, Registerkarte „Hauptzielgruppe“, mit der Schaltfläche „Hinzufügen“ für die Zielgruppen-Population des Versands](assets/line_message_09.png)
 
 1. Wählen Sie aus, ob [!DNL LINE]-Abonnenten direkt als Zielgruppe adressiert oder Benutzer abhängig von ihrem [!DNL LINE]-Abonnement adressiert werden sollen, und wählen Sie **[!UICONTROL Weiter]**. In diesem Beispiel haben wir **[!UICONTROL Nach LINE-V2-Abonnement]** ausgewählt.
 
 1. Wählen Sie **[!UICONTROL Line-V2]** in der Dropdown-Liste **[!UICONTROL Ordner]** und dann Ihren [!DNL LINE]-Dienst aus. Wählen Sie **[!UICONTROL Beenden]** und anschließend **[!UICONTROL OK]**, um mit der Personalisierung Ihres Versands zu beginnen.
 
-   ![Dialogfeld „Target-Element“ mit ausgewähltem LINE-V2-Ordner und LINESVC-Dienst](assets/line_message_10.png)
+   ![Dialogfeld „Zielelement“ mit ausgewähltem LINE-V2-Ordner und LINESVC-Dienst](assets/line_message_10.png)
 
-1. Klicken Sie im Versand-Editor auf **[!UICONTROL Hinzufügen]**, um eine oder mehrere Nachrichten hinzuzufügen und den **[!UICONTROL Inhaltstyp]** auszuwählen.
+1. Klicken Sie im Versand-Editor auf **[!UICONTROL Hinzufügen]**, um eine oder mehrere Nachrichten hinzuzufügen, und wählen Sie dann den **[!UICONTROL Inhaltstyp]** aus.
 
    Weiterführende Informationen zu den verschiedenen verfügbaren **[!UICONTROL Inhaltstypen]** finden Sie unter [Festlegen des Inhaltstyps](#defining-the-content).
 
-   ![LINE-V2-Versand an die Service-Abonnenten mit hervorgehobener Schaltfläche „Hinzufügen“ im Abschnitt „LINE-Nachricht“](assets/line_message_11.png)
+   ![LINE-V2-Versand, der an die Service-Abonnenten gerichtet ist, wobei die Schaltfläche „Hinzufügen“ im Abschnitt „LINE-Nachricht“ hervorgehoben ist](assets/line_message_11.png)
 
 1. Nach Abschluss der Konfiguration Ihres Versands können Sie ihn an die zuvor bestimmte Zielgruppe senden.
 
@@ -160,7 +166,7 @@ Gehen Sie wie folgt vor, um einen [!DNL LINE]-Versand zu erstellen:
 
 ## Festlegen des Inhaltstyps {#defining-the-content}
 
-Um den Inhalt eines [!DNL LINE] Versands festzulegen, müssen Sie Ihrem Versand zunächst einen Nachrichtentyp hinzufügen. Ein [!DNL LINE]-Versand kann bis zu fünf Nachrichten enthalten.
+Um den Inhalt eines [!DNL LINE]-Versands festzulegen, müssen Sie Ihrem Versand zunächst einen Nachrichtentyp hinzufügen. Ein [!DNL LINE]-Versand kann bis zu fünf Nachrichten enthalten.
 
 Es stehen drei Nachrichtentypen zur Auswahl:
 
@@ -218,11 +224,11 @@ Dabei können folgende Elemente verwendet werden:
 
   Im Bereich **[!UICONTROL Links]** können Sie verschiedene Layouts auswählen, entsprechend denen Ihr Bild in mehrere anklickbare Bereiche unterteilt wird. Anschließend können Sie jedem von ihnen eine spezifische **[!UICONTROL Link-URL]** zuweisen.
 
-  ![Link-Abschnitt mit einem ausgewählten Layout mit drei Regionen und einem Feld Link-URL für jede der Regionen A, B und C](assets/line_message_05.png)
+  ![Link-Abschnitt mit einem ausgewählten Drei-Regionen-Layout und einem Link-URL-Feld für jede der Regionen A, B und C](assets/line_message_05.png)
 
 ### Konfigurieren eines Videonachrichten-Versands {#configuring-a-video-message-delivery}
 
-Ein **[!UICONTROL Videoversand]** ist [!DNL LINE] Nachricht, die an Empfänger in Form eines Videos gesendet wird, das eine URL enthalten kann.
+Ein **[!UICONTROL Videonachricht]**-[!DNL LINE]-Versand ist eine Nachricht, die an Empfänger in Form eines Videos gesendet wird, das eine URL enthalten kann.
 
 Im Feld **[!UICONTROL URL des Vorschaubilds]** können Sie die URL eines Vorschaubilds hinzufügen. Für diese besteht eine Zeichenbeschränkung von 1.000. Es werden die Formate JPEG und PNG unterstützt, wobei eine Beschränkung der Dateigröße von 1 MB besteht.
 
@@ -230,7 +236,7 @@ Im Feld **[!UICONTROL URL des Videobilds]** können Sie die URL Ihrer Videodatei
 
 Beachten Sie, dass abhängig von der Breite und Höhe des Videos dessen Ränder bei der Wiedergabe auf einigen Geräten u. U. abgeschnitten sind.
 
-![Inhalt von Videonachrichten mit den Feldern Vorschaubild-URL und Videobild-URL](assets/line_message_06.png)
+![Inhalt von Videonachrichten mit den Feldern „URL des Vorschaubilds“ und „URL des Videobilds“](assets/line_message_06.png)
 
 ## Zugriff auf Berichte {#accessing-reports}
 
@@ -256,19 +262,19 @@ In diesem Beispiel wird aufgezeigt, wie Sie eine Textnachricht und ein Bild, die
 
 1. Wählen Sie die LINE-Versandvorlage **[!UICONTROL LINE V2-Bereitstellung]** aus und benennen Sie Ihren Versand.
 
-   ![Dialogfeld „Neuer Versand“ mit der in der Dropdown-Liste ausgewählten Versandvorlage LINE V2](assets/line_usecase_01.png)
+   ![Dialogfeld „Neuer Versand“ mit ausgewählter LINE-V2-Versandvorlage in der Dropdown-Liste](assets/line_usecase_01.png)
 
 1. Wählen Sie im Konfigurationsfenster Ihres Versands Ihre Zielpopulation aus.
 
    Weiterführende Informationen hierzu finden Sie unter [Zielpopulationen identifizieren](../../start/create-message.md#target-population).
 
-   ![Versand mit dem Link An und dem Dialogfeld Ziel auswählen , das die Schaltfläche Hinzufügen zum Definieren der Zielpopulation anzeigt](assets/line_usecase_02.png)
+   ![Versand mit dem Link An und dem Select-Zieldialogfeld, das die Schaltfläche Hinzufügen zur Definition der Zielpopulation anzeigt](assets/line_usecase_02.png)
 
 1. Wählen Sie **[!UICONTROL Hinzufügen]** aus, um Ihre Nachricht zu erstellen, und wählen Sie danach den **[!UICONTROL Inhaltstyp]** aus.
 
    Hier möchten wir zunächst eine **[!UICONTROL Textnachricht]** erstellen.
 
-   ![LINE-Nachrichteneditor mit dem Nachrichtentyp „Textnachricht“ und einem Begrüßungstext mit einem Promo-Code](assets/line_usecase_03.png)
+   ![LINE-Nachrichteneditor mit dem Nachrichtentyp „Textnachricht“ und einem Begrüßungstext mit Promo-Code](assets/line_usecase_03.png)
 
 1. Platzieren Sie den Cursor an der Position, an der der personalisierte Text eingefügt werden soll, wählen Sie das Symbol für die Dropdown-Liste und danach **[!UICONTROL Besucher]** > **[!UICONTROL Vorname]** aus.
 
@@ -278,7 +284,7 @@ In diesem Beispiel wird aufgezeigt, wie Sie eine Textnachricht und ein Bild, die
 
    Fügen Sie Ihre **[!UICONTROL Bild-URL]** hinzu.
 
-   ![Bild- und Verknüpfungsnachricht mit ausgefülltem Nachrichtentyp, Bild-URL und Alternativtext 20% Rabatt](assets/line_usecase_07.png)
+   ![Bild- und Link-Nachricht mit ausgefülltem Nachrichtentyp, Bild-URL und Alternativtext 20 % Rabatt](assets/line_usecase_07.png)
 
 1. Wählen Sie im Bereich **[!UICONTROL Links]** das Layout aus, gemäß dem Ihr Bild in mehrere anklickbare Bereiche unterteilt wird.
 
@@ -290,5 +296,5 @@ In diesem Beispiel wird aufgezeigt, wie Sie eine Textnachricht und ein Bild, die
 
    Der Versand wird an die Zielgruppe gesendet:
 
-   ![Es wurde eine LINE-Nachricht mit einer personalisierten Begrüßung, einem Promo-Code-Text und einem 20 % Rabatt auf das Schuhbild empfangen](assets/line_usecase_06.png)
+   ![Eine LINE-Nachricht mit einer personalisierten Begrüßung, einem Promo-Code-Text und einem Bild mit 20 % Rabatt auf Schuhe wurde empfangen](assets/line_usecase_06.png)
 

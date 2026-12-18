@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
     internal-label: Measurement
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '553'
-ht-degree: 86%
+source-wordcount: '588'
+ht-degree: 81%
 ---
 # Hypothesenverfolgung{#hypothesis-tracking}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Indikatoren einer Hypothese lesen, Empfängerreaktionen anzeigen und den Hypothesenbericht öffnen können, um die Ergebnisse der in Kampagnen und Sendungen ausgeführten Hypothesen anzuzeigen.
+
+>[!ENDSHADEBOX]
 
 Das Ergebnis der Hypothesenberechnungen kann auf unterschiedlichen Ebenen der Adobe Campaign-Plattform eingesehen werden. So sind die von der Hypothese berechneten Indikatoren und die Reaktionen der Zielpopulation in der Messhypothese selbst verfügbar; sie werden darüber hinaus auch in den betreffenden Kampagnen und Sendungen in Form von Hypothesenberichten anschaulich dargestellt.
 
@@ -50,7 +54,7 @@ Das Ergebnis der Hypothesenberechnungen kann auf unterschiedlichen Ebenen der Ad
 
 Nach Berechnung der Hypothese werden mehrere Messindikatoren automatisch aktualisiert. Diese sind in der Registerkarte **[!UICONTROL Allgemein]** der Hypothese verfügbar.
 
-![Registerkarte „Allgemein“ einer fertigen Hypothese mit hervorgehobenen Indikatoren zur Berechnung der Hypothese.](assets/response_hypothesis_delivery_example_010.png)
+![Registerkarte „Allgemein“ einer fertigen Hypothese mit hervorgehobenen, durch die Hypothese berechneten Indikatoren.](assets/response_hypothesis_delivery_example_010.png)
 
 Es handelt sich um folgende Indikatoren:
 
@@ -62,7 +66,7 @@ Es handelt sich um folgende Indikatoren:
 
 Klicken Sie auf den Link **[!UICONTROL Liste anzeigen]**, um eine Liste aller Indikatoren anzuzeigen:
 
-![Schreibgeschütztes Fenster „Indikatoren“ über die Liste geöffnet, in dem die vollständige Liste der Indikatoren und ihrer Werte angezeigt wird.](assets/response_hypothesis_indicators_002.png)
+![Schreibgeschütztes Fenster für Indikatoren über die Liste geöffnet, in dem die vollständige Liste der Indikatoren und ihrer Werte angezeigt wird.](assets/response_hypothesis_indicators_002.png)
 
 Folgende Informationen werden von den Indikatoren bereitgestellt:
 
@@ -88,7 +92,7 @@ Sie können die durch die Hypothesen generierten Empfängerreaktionen im Tab **[
 1. Gehen Sie nach Abschluss der Hypothesenberechnung in den Knoten **[!UICONTROL Kampagnenverwaltung > Messhypothesen]** des Adobe Campaign-Navigationsbaums.
 1. Wählen Sie die gewünschte Hypothese aus der Liste aus und klicken Sie auf den Tab **[!UICONTROL Reaktionen]**, um die Liste der Empfänger anzuzeigen, die im Anschluss an die Marketing-Kampagne möglicherweise einen Kauf tätigen.
 
-   ![Registerkarte „Reaktionen“ einer Hypothese, in der die Befragten aufgelistet sind und angegeben ist, ob jede zur Kontrollgruppe gehört.](assets/response_hypothesis_reactions_001.png)
+   Registerkarte ![Reaktionen einer Hypothese, auf der die Befragten aufgelistet sind und ob jede zur Kontrollgruppe gehört.](assets/response_hypothesis_reactions_001.png)
 
 ## Berichte {#reports}
 
@@ -100,4 +104,4 @@ Im **[!UICONTROL Hypothesenbericht]** können Sie die Ergebnisse der Hypothesen 
 
 * **Auf Versandebene**: Öffnen Sie zum Aufrufen eines Berichts den entsprechenden Versand, klicken Sie in der Registerkarte **[!UICONTROL Zusammenfassung]** auf **[!UICONTROL Berichte]** und wählen Sie **[!UICONTROL Hypothesenbericht]** aus. Wenn mehrere Hypothesen für denselben Versand berechnet wurden, enthält der Bericht alle Hypothesen.
 
-  ![Hypothesenbericht auf Versandebene mit Details zur Hypothese, dem Status und berechneten Indikatoren.](assets/response_hypothesis_delivery_report_001.png)
+  ![Hypothesenbericht auf Versandebene mit Details zur Hypothese, dem Status und den berechneten Indikatoren.](assets/response_hypothesis_delivery_report_001.png)

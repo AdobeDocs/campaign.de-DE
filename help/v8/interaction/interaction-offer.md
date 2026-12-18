@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 4dc2008d-681c-4a79-8fc8-c270c9224ab9
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/RcdMeKFZIeitseKyZb72sz6O1y7lhtwajxwAr5V9vLo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -29,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1151'
-ht-degree: 70%
+source-wordcount: '1183'
+ht-degree: 68%
 ---
 # Angebot erstellen
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Angebot erstellen, seinen Eignungszeitraum und seine Filter festlegen, dem Modul Gewichtungen zuweisen, damit es zwischen mehreren Angeboten wählen, seinen Inhalt definieren und eine Vorschau anzeigen kann.
+
+>[!ENDSHADEBOX]
 
 Um ein Angebot zu erstellen, gehen Sie wie folgt vor:
 
@@ -60,7 +67,7 @@ Sie können jetzt die Registerkarte **[!UICONTROL Eignung]** verwenden, um Folge
 
 Definieren Sie auf der Registerkarte **[!UICONTROL Eignung]** des Angebots die Gültigkeitsdauer des Angebots. Wählen Sie mithilfe der Dropdown-Listen im Kalender ein Start- und ein Enddatum aus.
 
-![Registerkarte Eignung mit dem Dropdown-Kalender für das Start- und Enddatum für den Eignungszeitraum des Angebots.](assets/offer_eligibility_create_002.png)
+![Registerkarte „Eignung“ mit dem Dropdown-Kalender für das Start- und Enddatum für den Eignungszeitraum des Angebots.](assets/offer_eligibility_create_002.png)
 
 Außerhalb dieses Zeitraums wird das Angebot nicht ausgewählt. Falls Sie auch für die Angebotskategorie einen Eignungszeitraum definiert haben, gilt der restriktivste Zeitraum.
 
@@ -70,11 +77,11 @@ Wenden Sie auf der Registerkarte **[!UICONTROL Eignung]** des Angebots Filter au
 
 Klicken Sie hierzu auf den Link **[!UICONTROL Abfrage bearbeiten]** und definieren Sie den anzuwendenden Filter.
 
-![Der Assistent Filterbedingungen für Zielgruppen auswählen wurde über den Link Abfrage bearbeiten auf der Registerkarte Eignung geöffnet.](assets/offer_eligibility_create_003.png)
+![Assistent für Filterbedingungen für Select-Targeting, geöffnet über den Link Abfrage bearbeiten auf der Registerkarte Eignung.](assets/offer_eligibility_create_003.png)
 
 Wenn bereits vordefinierte Filter erstellt wurden, können Sie diese in der Liste der benutzerdefinierten Filter auswählen. [Weitere Informationen](interaction-predefined-filters.md)
 
-![Benutzerfilterliste im Targeting-Assistenten, auf die der ausgewählte Filter angewendet wurde und die eine Vorschau der übereinstimmenden Empfänger enthält.](assets/offer_eligibility_create_004.png)
+![Benutzerfilterliste im Targeting-Assistenten, auf die der ausgewählte Filter angewendet wurde und eine Vorschau der übereinstimmenden Empfänger.](assets/offer_eligibility_create_004.png)
 
 ### Festlegen der Angebotsgewichtung {#offer-weight}
 
@@ -92,7 +99,7 @@ Gehen Sie wie folgt vor, um eine Gewichtung zu konfigurieren:
 
 1. Klicken Sie auf der Registerkarte **[!UICONTROL Eignung]** des Angebots auf **[!UICONTROL Hinzufügen]**.
 
-   ![Registerkarte Eignung mit der Schaltfläche Hinzufügen zum Öffnen des Dialogfelds Gewichtung, um eine Angebotsgewichtung zu erstellen.](assets/offer_weight_create_001.png)
+   ![Registerkarte „Eignung“ mit der Schaltfläche „Hinzufügen“, die das Dialogfeld „Gewichtung“ öffnet, um eine Angebotsgewichtung zu erstellen.](assets/offer_weight_create_001.png)
 
 1. Ändern Sie die Bezeichnung und weisen Sie eine Gewichtung zu. Der Standardwert ist 1.
 
@@ -104,7 +111,7 @@ Gehen Sie wie folgt vor, um eine Gewichtung zu konfigurieren:
 
 1. Geben Sie gegebenenfalls ein Start- und ein Enddatum ein.
 
-   ![Dialogfeld „Gewichtung“ mit Start- und Enddatum im Abschnitt Eignungsdaten festgelegt.](assets/offer_weight_create_002.png)
+   ![Dialogfeld „Gewichtung“ mit im Abschnitt „Eignungsdaten“ festgelegtem Start- und Enddatum.](assets/offer_weight_create_002.png)
 
 1. Beschränken Sie bei Bedarf die Anwendung der Gewichtung auf eine bestimmte Platzierung.
 
@@ -112,11 +119,11 @@ Gehen Sie wie folgt vor, um eine Gewichtung zu konfigurieren:
 
 1. Konfigurieren Sie einen Zielgruppenfilter.
 
-   ![Dialogfeld „Gewichtung“ mit hervorgehobenem Link „Abfrage bearbeiten“ in „Filter für die Zielgruppe“.](assets/offer_weight_create_004.png)
+   ![Dialogfeld „Gewichtung“ mit hervorgehobenem Link „Abfrage bearbeiten“ in „Zielgruppenfilter“.](assets/offer_weight_create_004.png)
 
 1. Klicken Sie zum Abschluss auf **[!UICONTROL OK]**.
 
-   ![Tabelle mit den Gewichtungen der Registerkarte „Eignung“, in der das neue Premium-Gewicht mit seinen Datumsangaben und seinem Filter aufgeführt ist.](assets/offer_weight_create_005.png)
+   ![Tabelle mit der Gewichtung der Registerkarte „Eignung“, in der die neue Premium-Gewichtung mit ihren Daten und ihrem Filter aufgeführt ist.](assets/offer_weight_create_005.png)
 
    >[!NOTE]
    >
@@ -128,7 +135,7 @@ Im Dashboard des Angebots können Sie auf eine Zusammenfassung der Eignungsregel
 
 Klicken Sie hierfür auf den Link **[!UICONTROL Planung und Eignungsregeln des Angebots]**.
 
-![Angebot-Dashboard mit hervorgehobenem Link zu Zeitplan und Eignungsregeln.](assets/offer_eligibility_create_005.png)
+![Angebots-Dashboard mit hervorgehobenem Link zu Zeitplan und Eignungsregeln.](assets/offer_eligibility_create_005.png)
 
 ## Erstellen von Angebotsinhalten {#creating-the-offer-content}
 
@@ -158,13 +165,13 @@ Definieren Sie auf der Registerkarte **[!UICONTROL Inhalt]** den Angebotsinhalt.
       </div>
    ```
 
-   Erfahren Sie, wie Sie die Annahme-URL unter [Angebotsstatus bei Annahme des Vorschlags“ &#x200B;](interaction-offer-spaces.md#configuring-the-status-when-the-proposition-is-accepted).
+   Erfahren Sie, wie Sie die Annahme-URL im [Angebotsstatus definieren, wenn der Vorschlag akzeptiert wird](interaction-offer-spaces.md#configuring-the-status-when-the-proposition-is-accepted).
 
-   ![Registerkarte „Inhalt“ mit Titel, Ziel-URL und Bild-URL sowie dem Link für Inhaltsdefinitionen ausgefüllt.](assets/offer_content_create_002.png)
+   ![Registerkarte „Inhalt“ ausgefüllt mit einem Titel, einer Ziel-URL und einer Bild-URL sowie dem Link für Inhaltsdefinitionen.](assets/offer_content_create_002.png)
 
    Durch Klick auf den Link **[!UICONTROL Inhaltsdefinition]** können Sie prüfen, welche Felder in der Platzierungskonfiguration als Pflichtfelder definiert wurden. [Weitere Informationen](interaction-offer-spaces.md)
 
-   ![Das Dialogfeld „Inhaltsdefinitionen“ listet für jede Platzierung die erforderlichen Inhaltsfelder auf.](assets/offer_content_create_003.png)
+   ![Dialogfeld für Inhaltsdefinitionen, in dem für jede Platzierung die erforderlichen Inhaltsfelder aufgelistet sind.](assets/offer_content_create_003.png)
 
    In unserem Beispiel muss das Angebot mindestens einen Titel, ein Bild, einen HTML-Inhalt und eine Ziel-URL aufweisen.
 
@@ -176,11 +183,11 @@ Gehen Sie dazu wie folgt vor:
 
 1. Klicken Sie auf den **[!UICONTROL Vorschau]**-Tab.
 
-   ![Registerkarte Vorschau des Angebots mit den für jede Platzierung in der Vorschau anzuzeigenden Darstellungen.](assets/offer_preview_create_001.png)
+   ![Registerkarte „Vorschau“ des Angebots mit den für jede Platzierung in der Vorschau anzuzeigenden Darstellungen.](assets/offer_preview_create_001.png)
 
 1. Wählen Sie die Darstellung aus, die Sie prüfen möchten.
 
-   ![Registerkarte „Vorschau“ mit erweiterter Darstellung „E-Mail /Clients“, um den gerenderten Angebotsinhalt anzuzeigen.](assets/offer_preview_create_002.png)
+   ![Registerkarte „Vorschau“ mit erweiterter Darstellung „E-Mail/Clients“, um den gerenderten Angebotsinhalt anzuzeigen.](assets/offer_preview_create_002.png)
 
 1. Wenn Sie den Inhalt des Angebots personalisiert haben, ist die Auswahl eines Empfängers erforderlich, um die Personalisierung prüfen zu können.
 
@@ -202,13 +209,13 @@ Creating hypotheses is detailed in [this page](../../automation/response/about-r
 
 Nun können Sie das Angebot genehmigen und aktivieren, um es in der **Live**-Umgebung bereitzustellen.
 
-Weitere Informationen hierzu finden Sie unter [&#x200B; von Angebotsinhalten](approving-and-activating-an-offer.md#approving-offer-content).
+Weitere Informationen hierzu finden Sie unter [Angebotsinhalte genehmigen](approving-and-activating-an-offer.md#approving-offer-content).
 
 ## Angebotsunterbreitung verwalten{#offer-presentation}
 
 Campaign ermöglicht die Steuerung des Flusses der Angebotsvorschläge anhand von Unterbreitungsregeln. Diese Regeln, die speziell für Campaign Interaction gelten, heißen **Typologieregeln**. Sie ermöglichen den Ausschluss von Angeboten, die auf dem Verlauf der einem bestimmten Empfänger zuvor unterbreiteten Vorschläge basieren. Diese werden in der Umgebung referenziert.
 
-Weitere Informationen hierzu finden Sie unter [&#x200B; der Angebotsunterbreitung &#x200B;](managing-offer-presentation.md).
+Weitere Informationen hierzu finden Sie unter [Verwalten der Angebotsunterbreitung](managing-offer-presentation.md).
 
 ## Angebotssimulation
 
@@ -216,4 +223,4 @@ Mithilfe von **Simulationen** können Sie die Verteilung der Angebote einer Kate
 
 Bei der Simulation werden die Kontexte und Eignungsregeln berücksichtigt, die bisher für Angebote und deren Unterbreitungsregeln galten. Auf diese Weise können Sie verschiedene Versionen Ihres Angebotsvorschlags testen und verfeinern, ohne tatsächlich ein Angebot zu verwenden oder eine Zielgruppe zu häufig oder zu wenig anzusprechen, da die Simulation keine Auswirkungen auf die Zielgruppenempfänger hat.
 
-Weitere Informationen zur Angebotssimulation finden Sie unter [Über die Angebotssimulation](about-offers-simulation.md).
+Weitere Informationen zur Angebotssimulation finden Sie unter [Informationen zur Angebotssimulation](about-offers-simulation.md).

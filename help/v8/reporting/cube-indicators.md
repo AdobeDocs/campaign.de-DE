@@ -32,18 +32,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1041'
-ht-degree: 71%
+source-wordcount: '1078'
+ht-degree: 68%
 ---
 # Erstellen von Cubes{#create-a-cube}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Arbeitstabelle auswählen, Dimensionen definieren und Indikatoren für einen Cube erstellen können, damit Sie Daten direkt in einen Bericht exportieren oder basierend auf einem Cube eine Pivot-Tabelle einfügen können.
+
+>[!ENDSHADEBOX]
 
 ## Arbeitsbereich Cube {#cube-workspace}
 
 Um auf Cubes zuzugreifen, navigieren Sie vom Campaign-Explorer aus zu **[!UICONTROL Administration > Konfiguration > Cubes]**.
 
-![Knoten Cubes unter Administration > Konfiguration im Explorer mit der Liste der Cubes und den ausgewählten Cube-Details](assets/cube-node.png)
+Knoten ![Cubes unter Administration > Konfiguration im Explorer mit der Liste der Cubes und den ausgewählten Cube-Details](assets/cube-node.png)
 
 Cubes ermöglichen Ihnen Folgendes:
 
@@ -51,17 +57,17 @@ Cubes ermöglichen Ihnen Folgendes:
 
   Erstellen Sie hierzu einen neuen Bericht und wählen Sie den zu verwendenden Cube.
 
-  ![Erstellen eines neuen Berichts aus den verfügbaren Cube-Vorlagen, wobei die Empfänger ausgewählt sind und vor der Erstellung ein Titel eingegeben wird](assets/create-new-cube.png)
+  ![Erstellen eines neuen Berichts aus den verfügbaren Cube-Vorlagen, wobei die Empfänger ausgewählt wurden und vor dem Erstellen ein Titel eingegeben wurde](assets/create-new-cube.png)
 
   Cubes sehen aus wie Vorlagen, auf deren Grundlage Berichte erstellt werden. Nachdem Sie eine Vorlage ausgewählt haben, klicken Sie auf **[!UICONTROL Erstellen]** um den neuen Bericht zu konfigurieren und anzuzeigen.
 
   Sie können die Kennzahlen anpassen, den Anzeigemodus ändern oder eine Tabelle konfigurieren und dann den Bericht über die zentrale Schaltfläche erzeugen.
 
-  ![Neuer Bericht basierend auf einem Cube mit Kennzahlen-, Alter- und Land-/Regionsfeldern und der Schaltfläche zur Anzeige der Pivot-Tabelle](assets/display-cube-table.png)
+  ![Neuer Bericht basierend auf einem Cube mit den Feldern „Kennzahlen“, „Alter“ und „Land/Region“ und der Schaltfläche zur Anzeige der Pivot-Tabelle](assets/display-cube-table.png)
 
 * Referenzieren Sie einen Cube in der **[!UICONTROL Abfrage]**-Box eines Berichts, um seine Indikatoren zu benutzen, wie unten gezeigt:
 
-  ![Abfrageaktivität eines Berichts, bei der die Option Cube verwenden ausgewählt und im Feld Cube ein Cube ausgewählt ist](assets/cube-report-query.png)
+  ![Abfrageaktivität eines Berichts mit ausgewählter Option „Cube verwenden“ und einem im Cube-Feld ausgewählten Cube](assets/cube-report-query.png)
 
 * Fügen Sie eine auf einem Cube basierende Pivot-Tabelle in eine beliebige Seite eines Berichts ein. Referenzieren Sie dazu den Cube, damit er auf der Registerkarte **[!UICONTROL Daten]** der Pivot-Tabelle auf der entsprechenden Seite verwendet wird.
 
@@ -101,7 +107,7 @@ Gehen Sie wie folgt vor, um einen Cube zu erstellen:
 
 1. Klicken Sie auf den Link **[!UICONTROL Quelldaten filtern...]**, um die Berechnungen des Cubes auf Daten in der Datenbank anzuwenden.
 
-   ![Registerkarte Allgemein mit dem Quell-Datenlink Filtern , der das Dialogfeld Filter bearbeiten öffnet, mit der Bedingung Alter größer als 18](assets/cube-filter-source.png)
+   ![Registerkarte „Allgemein“ des Cubes mit dem Datenlink „Filter der Quelle“, der das Dialogfeld „Filter bearbeiten“ mit einer Bedingung von mehr als 18 öffnet](assets/cube-filter-source.png)
 
 ### Definieren von Dimensionen {#define-dimensions}
 
@@ -112,7 +118,7 @@ Gehen Sie zur Erstellung von Dimensionen wie folgt vor:
 1. Navigieren Sie zur Registerkarte **[!UICONTROL Dimension]** des Cubes und klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]**, um eine neue Dimension zu erstellen.
 1. Klicken Sie im **[!UICONTROL Ausdrucksfeld]** auf das Symbol **[!UICONTROL Ausdruck bearbeiten]**, um das Feld auszuwählen, das die betreffenden Daten enthält.
 
-   ![Registerkarte „Dimensionen“ mit der Schaltfläche „Hinzufügen“ und dem Dialogfeld „Neue Dimension“; über das Symbol „Ausdruck bearbeiten“ wird das Feld ausgewählt](assets/cube-add-dimension.png)
+   Registerkarte ![Dimensionen mit der Schaltfläche „Hinzufügen“ und dem Dialogfeld „Neue Dimension“. Mit dem Symbol „Ausdruck bearbeiten“ wird das Feld ausgewählt](assets/cube-add-dimension.png)
 
 1. In diesem Beispiel wählen wir das **Alter** des Empfängers aus. Für dieses Feld können Sie eine Klassierung definieren, um Altersgruppen zu gruppieren und dadurch die Lesbarkeit der Informationen zu vereinfachen. Es wird empfohlen, die Klassierung immer dann zu verwenden, wenn die Wahrscheinlichkeit mehrerer separater Werte besteht.
 
@@ -127,11 +133,11 @@ Im Beispiel sollen nur Jahre, Monate und Tage angezeigt werden. Beachten Sie, da
 
 1. Erstellen Sie eine weitere Dimension, um Daten relativ zur Stadt des Empfängers zu analysieren. Fügen Sie hierzu eine neue Dimension hinzu und wählen Sie im Knoten **[!UICONTROL Geografische Lokalisierung]** des Empfängerschemas das Feld Ort aus.
 
-Sie können die Klassierung aktivieren, um das Lesen von Informationen zu vereinfachen, und die Werte mit einer [Auflistung“ &#x200B;](../config/enumerations.md).
+Sie können die Klassierung aktivieren, um das Lesen von Informationen zu vereinfachen, und die Werte mit einer [Auflistung](../config/enumerations.md) verknüpfen.
 
 Wählen Sie die Aufzählung in der Dropdown-Liste aus. Beachten Sie, dass diese Aufzählung als **[!UICONTROL Reserviert für Klassierung]** definiert werden muss.
 
-![City-Dimension mit Klassierung aktivieren, die Werte dynamisch mit einer Auflistung und einem Titel der anderen Werte verknüpfen](assets/cube-dimension-with-enum.png)
+![Städtedimension mit Klassierung aktivieren, Werte dynamisch mit einer Auflistung und Beschriftung der anderen Werte verknüpfen](assets/cube-dimension-with-enum.png)
 
 Nur die in der Aufzählung vorhandenen Werte werden angezeigt. Alle anderen werden unter einem Titel zusammengefasst, den Sie im Feld **[!UICONTROL Titel der anderen Werte]** definieren können.
 
@@ -156,7 +162,7 @@ Um Indikatoren aufzubauen, gehen Sie wie folgt vor:
 
 1. Geben Sie den Titel der Kennzahl an und speichern Sie sie.
 
-   ![Abgeschlossene Kennzahlen für Frauen mit dem Operator Anzahl , dem Filter Geschlecht gleich Weiblich und dem Feld Titel vor dem Speichern](assets/cube-save-measure.png)
+   ![Abgeschlossene Frauenmessung mit dem Zählungs-Operator, dem Filter-Geschlecht gleich Weiblich und dem Beschriftungsfeld vor dem Speichern](assets/cube-save-measure.png)
 
 1. Speichern Sie den Cube.
 

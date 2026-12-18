@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '197'
-ht-degree: 86%
+source-wordcount: '238'
+ht-degree: 71%
 ---
 # Externes Signal{#external-signal}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Aktivität „Externes Signal“ verwenden, ihre Transition mit einem PostEvent-Aufruf aktivieren und Ablaufereignisse definieren, wenn kein Signal empfangen wird, damit Sie die Ausführung einer Reihe von Aufgaben in einem Workflow mit einem Trigger durchführen können.
+
+>[!ENDSHADEBOX]
 
 Ein **Externes Signal** löst die Ausführung einer Reihe von Aufgaben innerhalb eines Workflows aus.
 
@@ -38,7 +42,7 @@ Weiterführende Hinweise zu SOAP-Aufrufen und der PostEvent-Funktion finden Sie 
 
 Sie können diese Aktivität so konfigurieren, dass Ereignisse definiert werden, wenn kein Signal empfangen wird. Bearbeiten Sie hierzu die Aktivität und klicken Sie auf die Registerkarte **[!UICONTROL Gültigkeit]**. Klicken Sie auf die Schaltfläche **[!UICONTROL Einfügen]**, um ein Ereignis zu erstellen und zu konfigurieren.
 
-![Registerkarte Ablauf des externen Signals mit drei Gültigkeiten, wobei das Detailfenster für die Gültigkeit geöffnet ist](assets/edit_signal.png)
+![Registerkarte „Gültigkeit externer Signale“ mit drei Gültigkeitsdauern, wobei das Detailfenster „Gültigkeit“ geöffnet ist](assets/edit_signal.png)
 
 Die Ablauf-Konfiguration wird im Abschnitt [Timeouts](define-approvals.md) beschrieben.
 

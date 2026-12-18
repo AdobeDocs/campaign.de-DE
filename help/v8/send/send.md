@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Reporting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 6a24d7e3aeb7dad381478821a50835b985e34b62
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '875'
-ht-degree: 88%
+source-wordcount: '904'
+ht-degree: 85%
 ---
 # Senden und Überwachen Ihrer E-Mails  {#send-and-monitor-emails}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Ihren E-Mail-Versand überwachen, den Campaign MTA verstehen und den Status des E-Mail-Feedback-Service befolgen, damit Sie bestätigen können, dass Nachrichten korrekt gesendet wurden.
+
+>[!ENDSHADEBOX]
 
 Stellen Sie sicher, dass Sie nach der Konfiguration des Versands die Versandanalyse ausgeführt haben, bevor Sie den Versand durchführen. [Weitere Informationen](delivery-analysis.md)
 
@@ -45,7 +51,7 @@ Nach dem Versand können Sie im **Versand-Dashboard** den Versandstatus überpr�
 
 Im Versand-Dashboard können Sie außerdem die verarbeiteten Nachrichten und Versand-Auditlogs überprüfen. In den Versandlogs können Sie den Status der Nachrichten feststellen.
 
-Weitere Informationen zu [Versandstatus](delivery-statuses.md).
+Weitere Informationen zum [Versandstatus](delivery-statuses.md).
 
 >[!NOTE]
 >
@@ -77,7 +83,7 @@ Der MTA qualifiziert den SMTP-Bounce und sendet diese Qualifizierung zurück an 
 >
 >Derzeit werden **asynchrone** Bounces durch den inMail-Prozess über die Regeln für **[!UICONTROL eingehende E-Mails]** als solche qualifiziert.
 
-Weitere Informationen zu fehlgeschlagenen Sendungen in [fehlgeschlagene Sendungen in Campaign](delivery-failures.md).
+Erfahren Sie mehr über fehlgeschlagene Sendungen in [fehlgeschlagenen Sendungen in Campaign](delivery-failures.md).
 
 
 ### Spezifische MX-Regeln
@@ -92,7 +98,7 @@ Domain Keys Identified Mail (DKIM) ist eine Authentifizierungsmethode, mit der g
 
 In Adobe Campaign wird die DKIM-E-Mail-Authentifizierungssignatur vom MTA durchgeführt.
 
-Weitere Informationen zu DKIM finden Sie im [Handbuch von Adobe mit den Best Practices zur Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=de#authentication){target="_blank"}.
+Im [Handbuch von Adobe mit den Best Practices zur Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/transition-process/infrastructure.html?lang=de#authentication){target="_blank"} erfahren Sie mehr über DKIM.
 
 ## E-Mail-Feedback-Service {#email-feedback-service}
 
@@ -112,9 +118,9 @@ Wenn Softbounces vom MTA zurückgemeldet werden, bleibt ihr Log-Status unveränd
 
 >[!NOTE]
 >
->Weitere Informationen zu Hard- und Softbounces finden Sie unter [Warum ist der Nachrichtenversand fehlgeschlagen](delivery-failures.md#delivery-failure-reasons).
+>Weitere Informationen zu Hard- und Softbounces finden Sie unter [Warum ist der Nachrichtenversand fehlgeschlagen?](delivery-failures.md#delivery-failure-reasons).
 >
->Weitere Informationen zu weiteren Zustellversuchen nach einem vorübergehend fehlgeschlagenen Versand finden Sie unter [Verwaltung weiterer Zustellversuche](delivery-failures.md#retries).
+>Weitere Informationen zu weiteren Zustellversuchen nach einem vorübergehend fehlgeschlagenen Versand finden Sie unter [Verwaltung von weiteren Zustellversuchen](delivery-failures.md#retries).
 
 Die nachstehende Tabelle zeigt, wie die Status der KPIs und Versandlogs bei jedem Schritt des Versandvorgangs aktualisiert werden.
 

@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '599'
-ht-degree: 87%
+source-wordcount: '634'
+ht-degree: 82%
 ---
 # Best Practices bei der Inhaltsbearbeitung{#content-editing-best-practices}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, welche Richtlinien für HTML-Vorlagen zu befolgen sind, welche Formate und Codeseiten der Digital Content Editor unterstützt und welche Statusmeldungen bedeuten, damit der Editor optimal funktioniert.
+
+>[!ENDSHADEBOX]
 
 Bitte beachten Sie folgende Hinweise, um eine optimale Funktionsweise des Editors zu gewährleisten:
 
@@ -51,13 +55,13 @@ Bitte beachten Sie folgende Hinweise, um eine optimale Funktionsweise des Editor
 
   Das Attribut **type** ist in der Benutzeroberfläche in der folgenden Form sichtbar:
 
-  ![Seitenleistenbereich „Eingabebereich (E-Mail)“ mit dem Abschnitt „Formulardaten“, einer Feldauswahl und dem obligatorischen Umschalter „Ja“ oder „Nein“](assets/dce_sidebar_inputtypechanges.png)
+  ![Randleistenfeld „Eingabebereich (E-Mail)“ mit dem Abschnitt „Formulardaten“, einer Feldauswahl und dem obligatorischen Umschalter „Ja“ oder „Nein“](assets/dce_sidebar_inputtypechanges.png)
 
   Die offizielle Liste der „type“-Attribute ist [auf dieser Website](https://www.w3schools.com/tags/att_input_type.asp) verfügbar.
 
 * Schritte zum Simulieren einer Endseite mit dem DCE:
 
-  ![Formulardiagramm mit den Feldern „Vorausfüllen“, „Seite“, „Speicherung“ und „Seite 2“ in Folge, um eine Endseite zu simulieren](assets/dce_enchainement.png)
+  ![Formulardiagramm mit den Feldern „Vorausfüllen“, „Seite“, „Speicherung“ und „Seite 2“ in Folge, wobei eine Endseite simuliert wird](assets/dce_enchainement.png)
 
 * Achten Sie darauf, dass `<body> </body>` auf der Seite nur einmal vorkommt.
 * Beim Hochladen einer CSS- oder JS-Datei werden die in der ZIP-Datei enthaltenen Bilder nicht hochgeladen. Die Verweise auf diese Bilder im CSS werden daher nicht aktualisiert.

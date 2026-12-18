@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '896'
-ht-degree: 100%
+source-wordcount: '922'
+ht-degree: 97%
 ---
 # Verwalten und Konfigurieren des Analyseberichts {#processing-a-report}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Analysebericht speichern, seine Layout- und Diagrammoptionen konfigurieren und Analysen archivieren können, um Daten zu speichern und Berichtsergebnisse zu vergleichen.
+
+>[!ENDSHADEBOX]
 
 ## Analyseberichte speichern {#saving-an-analysis-report}
 

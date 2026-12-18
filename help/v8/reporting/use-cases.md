@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1434'
-ht-degree: 100%
+source-wordcount: '1469'
+ht-degree: 97%
 ---
 # Anwendungsfälle für das Analyse-Reporting {#use-cases}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit dem Assistenten für deskriptive Analysen eine Population untersuchen, qualitative und quantitative Daten analysieren und Empfänger-Trackinglogs analysieren können, damit Sie Berichte zu anderen Arbeitstabellen erstellen können.
+
+>[!ENDSHADEBOX]
 
 ## Analysieren von Populationen {#analyzing-a-population}
 

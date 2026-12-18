@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Accessibility
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1571'
-ht-degree: 82%
+source-wordcount: '1607'
+ht-degree: 80%
 ---
 # Veröffentlichen eines Web-Formulars{#publishing-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Formulardaten vorab laden, den Lebenszyklus eines Formulars verwalten, veröffentlichen, per E-Mail versenden und Antworten protokollieren können, damit Sie die Auswirkungen Ihres Web-Formulars überwachen können.
+
+>[!ENDSHADEBOX]
 
 ## Formulardaten vorausfüllen {#pre-loading-the-form-data}
 
@@ -49,7 +53,7 @@ Folgende Identifizierungsmöglichkeiten gibt es:
 
 * **[!UICONTROL DES-Verschlüsselung]**
 
-  ![Abschnitt Vorabladen der Identifizierung mit der auf DES-Verschlüsselung gesetzten Methode, einem DES-Schlüsselfeld, und Vorausfüllen überspringen, wenn keine ID vorhanden ist](assets/s_ncs_admin_survey_preload_methods_001.png)
+  ![Identifizierungsabschnitt wird vorab geladen, wobei die Methode auf die DES-Verschlüsselung, ein DES-Schlüsselfeld, eingestellt ist, und das Vorladen wird übersprungen, wenn keine ID vorhanden ist](assets/s_ncs_admin_survey_preload_methods_001.png)
 
   Diese Verschlüsselungsmethode verwendet eine extern bereitgestellte Kennung (ID), die mit einem Schlüssel verknüpft ist, der von Adobe Campaign und dem externen Anbieter gemeinsam verwendet wird. Dieser Schlüssel wird im Feld **[!UICONTROL DES-Schlüssel]** eingegeben.
 
@@ -69,11 +73,11 @@ Folgende Identifizierungsmöglichkeiten gibt es:
 
   In der URL kann die unverschlüsselte E-Mail-Adresse enthalten sein. In diesem Fall haben Benutzer direkten Zugriff auf Seiten.
 
-  ![Web-Formular-URL mit der E-Mail-Adresse, durch direktes Öffnen des vorausgefüllten Formulars für Client-Informationen](assets/s_ncs_admin_survey_preload_methods_003.png)
+  ![Web-Formular-URL mit der E-Mail-Adresse, durch die das vorausgefüllte Client-Informationsformular direkt geöffnet wird](assets/s_ncs_admin_survey_preload_methods_003.png)
 
   Ansonsten werden sie nach ihrem Passwort gefragt.
 
-  ![Web-Formular-URL ohne E-Mail, Öffnen einer Seite zur Kennworteingabe, auf der Sie nach dem Kennwort gefragt werden](assets/s_ncs_admin_survey_preload_methods_004.png)
+  ![Web-Formular-URL ohne E-Mail, auf der eine Seite zur Eingabe des Kennworts geöffnet wird, auf der das Kennwort abgefragt wird](assets/s_ncs_admin_survey_preload_methods_004.png)
 
   >[!CAUTION]
   >
@@ -89,7 +93,7 @@ Mit der Option **[!UICONTROL Ladung zusätzlicher Daten]** können Sie Felder mi
 
 So können Sie beispielsweise das Geschlecht des Empfängers vorausfüllen und ihn über eine Testkomponente automatisch zur entsprechenden Seite weiterleiten.
 
-![Feld wird vorab geladen, das Feld „Geschlecht“ wird geladen, gefolgt von einem Testfeld, das Empfänger zur entsprechenden Seite sendet](assets/s_ncs_admin_survey_preload_ex.png)
+![Feld zum Vorausfüllen wird das Feld für das Geschlecht geladen, gefolgt von einem Testfeld, das Empfänger an die entsprechende Seite sendet](assets/s_ncs_admin_survey_preload_ex.png)
 
 ## Versand und Tracking von Web-Formularen verwalten {#managing-web-forms-delivery-and-tracking}
 
@@ -119,7 +123,7 @@ Der Lebenszyklus eines Formulars besteht aus drei Phasen:
 
    Nach Abschluss der Konzeptionsphase kann das Formular versendet werden.
 
-   Wenn ein Formular den Status **[!UICONTROL In Bearbeitung]** oder **[!UICONTROL Veröffentlichung]** aufweist, muss es [veröffentlicht](#publishing-a-form) sein, damit es online und über die Web-Formular-URL in einem Browser zugänglich ist.
+   Wenn ein Formular den Status **[!UICONTROL In Bearbeitung]** oder **[!UICONTROL Veröffentlichung ausstehend]** hat, muss es [veröffentlicht](#publishing-a-form) sein, um online zu sein und über die Web-Formular-URL in einem Browser zugänglich zu sein.
 
    Nach der Veröffentlichung ist das Formular so lange live, bis seine Gültigkeit erlischt.
 
@@ -143,7 +147,7 @@ Der Veröffentlichungsstatus eines Formulars wird in der Formularliste angezeigt
 
 Um den Status eines Formulars zu ändern, müssen Sie es veröffentlichen. Klicken Sie dazu oberhalb der Liste der Web-Formulare auf die Schaltfläche **[!UICONTROL Veröffentlichung]** und wählen Sie in der Dropdown-Liste den Status aus.
 
-![Web-Formular-Dashboard mit der Schaltfläche Veröffentlichen , das zum Dialogfeld Veröffentlichung der Web-Anwendung mit der Schaltfläche Starten führt](assets/webapp_publish_webform.png)
+![Dashboard des Webformulars mit der Schaltfläche „Veröffentlichen“, das zum Dialogfeld „Veröffentlichung der Webanwendung“ mit der Schaltfläche „Starten“ führt](assets/webapp_publish_webform.png)
 
 ### Formular online verfügbar machen {#making-a-form-available-online}
 
@@ -179,11 +183,11 @@ Das Tracking der Antworten kann auf einer speziellen Registerkarte aktiviert wer
 
 Im Tab **[!UICONTROL Antworten]** sehen Sie die Identität der reagierenden Kontakte.
 
-![Registerkarte Antworten des Web-Formulars mit Datum und Empfänger jeder Formularantwort](assets/s_ncs_admin_survey_trace_tab.png)
+Registerkarte ![Antworten des Web-Formulars mit Datum und Empfänger jeder Formularantwort](assets/s_ncs_admin_survey_trace_tab.png)
 
 Selektieren Sie einen Empfänger und wählen Sie dann die Schaltfläche **[!UICONTROL Details...]** aus, um die Antworten aufzurufen.
 
-![Schaltfläche Details auf der Registerkarte Antworten zum Öffnen eines Fensters Formularantworten mit den von einem Empfänger eingegebenen Antworten](assets/s_ncs_admin_survey_trace_edit.png)
+Schaltfläche ![Detail auf der Registerkarte „Antworten“, durch die ein Fenster mit den von einem Empfänger eingegebenen Antworten für Formularantworten geöffnet wird](assets/s_ncs_admin_survey_trace_edit.png)
 
 Sie können die Antwortprotokolle zu den Fragen verwenden, um beispielsweise Erinnerungen nur an Kontakte zu senden, die nicht geantwortet haben, oder um reagierenden Kontakten spezielle Nachrichten zukommen zu lassen.
 
@@ -203,7 +207,7 @@ Erfahren Sie mehr über die verschiedenen Status eines Web-Formulars in [Lebensz
 
   * Wenn das Web-Formular bereits in der neuen Instanz vorhanden ist, wird es durch die neue Version des Formulars ersetzt und nimmt den Status **[!UICONTROL Veröffentlichung ausstehend]** an, auch wenn die alte Version des Formulars den Status **[!UICONTROL Online]** hatte.
 
-  * Unabhängig davon, ob das Formular vorhanden ist oder nicht, muss das Formular [veröffentlicht](#publishing-a-form) sein, damit es in der neuen Instanz **[!UICONTROL Online]** wird und über die Web-Formular-URL in einem Browser zugänglich ist.
+  * Unabhängig davon, ob das Formular vorhanden ist oder nicht, muss das Formular [veröffentlicht](#publishing-a-form) sein, damit es in der neuen Instanz **[!UICONTROL online]** sein kann und über die Web-Formular-URL in einem Browser zugänglich ist.
 
 * Wenn der Status des Web-Formulars beim Export **[!UICONTROL In Bearbeitung]** war:
 

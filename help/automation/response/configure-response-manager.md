@@ -33,14 +33,18 @@ topic_v2:
     internal-label: Measurement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '856'
-ht-degree: 91%
+source-wordcount: '892'
+ht-degree: 88%
 ---
 # Campaign Response Manager konfigurieren{#configuration}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Schemata konfigurieren und Indikatoren für den Campaign Response Manager verwalten können, damit Sie das Standarddatenmodell an die spezifischen Eigenschaften einer Transaktionstabelle außerhalb von Adobe Campaign anpassen können.
+
+>[!ENDSHADEBOX]
 
 Dieser Abschnitt richtet sich an Personen, die für die Konfiguration der Reaktionsverwaltung zuständig sind. Er setzt ein gewisses Maß an Wissen über die Erweiterung von Schemata, die Definition von Workflows und die SQL-Programmierung voraus.
 
@@ -93,13 +97,13 @@ Die Tabelle mit Reaktionsprotokollen bei **[!UICONTROL nms:remaMatchRcp]**-Empfa
 
 1. Passen Sie gegebenenfalls in dem sich öffnenden Fenster den **[!UICONTROL Erweiterungs-Namespace]** an und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Speicherschritt der Optionen der Zielgruppendimension mit dem Erweiterungs-Namespace und Suffix der Erweiterungsschemafelder](assets/delivery_mapping2.png)
+   ![Speicherschritt der Optionen der Zielgruppendimension mit dem Erweiterungsnamespace und Suffix der Erweiterungsschemafelder](assets/delivery_mapping2.png)
 
 1. Stellen Sie sicher, dass in der Kategorie **[!UICONTROL Reaktionsverwaltung]** die Option **[!UICONTROL Speicherschema für Reaktionen erzeugen]** aktiviert ist.
 
    Klicken Sie dann auf **[!UICONTROL Zusätzliche Felder definieren…]**, um die zugehörigen Transaktionstabellen auszuwählen und die gewünschten Felder zur Erweiterung des nms:remaMatchRcp-Schemas hinzuzufügen.
 
-   ![Schritt „Erweiterungen“ mit aktiviertem Dialogfeld „Speicherschema für Reaktionen generieren“ und „Erweiterung des Reaktionsschemas“](assets/delivery_mapping3.png)
+   Schritt ![Erweiterungen mit aktiviertem Schritt „Speicherschema für Reaktionen generieren“ und aktiviertem Dialogfeld „Erweiterung des Reaktionsschemas“](assets/delivery_mapping3.png)
 
 Folgendes Schema wird daraufhin erstellt:
 

@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '627'
-ht-degree: 95%
+source-wordcount: '668'
+ht-degree: 89%
 ---
 # Virale Marketing-Strategien{#viral-and-social-marketing}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Teilen-Links für soziale Netzwerke hinzufügen, die Weiterleitung einer Nachricht an einen Freund einrichten und die Freigabe in sozialen Netzwerken verfolgen, damit Sie Versandempfängern oder Website-Besuchern ermöglichen können, Informationen mit ihrem Netzwerk auszutauschen.
+
+>[!ENDSHADEBOX]
 
 Mit Adobe Campaign können Sie Tools zur Förderung des viralen Marketings einrichten.
 

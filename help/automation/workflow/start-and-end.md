@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '180'
-ht-degree: 77%
+source-wordcount: '213'
+ht-degree: 65%
 ---
 # Start und Ende{#start-and-end}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Beginn und das Ende eines Workflows mit den Start- und Endaktivitäten markieren, laufende Aufgaben unterbrechen und die letzte Transition deaktivieren, um unnötige Lasten zu vermeiden.
+
+>[!ENDSHADEBOX]
 
 Die Aktivitäten **[!UICONTROL Start]** und **[!UICONTROL Ende]** markieren grafisch den Start- bzw. Endpunkt eines Workflows. Diese Aktivitäten haben keine funktionalen Auswirkungen und sind daher optional.
 
@@ -32,7 +36,7 @@ Die Aktivitäten **[!UICONTROL Start]** und **[!UICONTROL Ende]** markieren graf
 
   Die Ausführung eines Workflows beginnt mit Aktivitäten ohne eingehende Transition oder mit einer Beginnaktivität.
 
-  ![Workflow mit den Aktivitäten „Start“, „Versand“, „Validierung“, „Versandkontrolle“ und „Ende“, davon eine pro Validierungsergebnis.](assets/s_user_segmentation_start_stop.png)
+  ![Workflow mit einer Startaktivität, einem Versand, einer Validierung, einer Versandkontrolle und zwei Endaktivitäten, eine pro Validierungsergebnis.](assets/s_user_segmentation_start_stop.png)
 
 * **[!UICONTROL Ende]**
 

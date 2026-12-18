@@ -27,12 +27,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '197'
-ht-degree: 100%
+source-wordcount: '235'
+ht-degree: 83%
 ---
 # A/B-Tests: Konfigurieren der Testpopulation {#step-2--configuring-population-samples}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Abfrage- und Aufspaltungs-Aktivitäten konfigurieren, die Populationen A und B mit einer Zufallsauswahl erstellen und die verbleibende Population generieren, damit Sie nur einen Teil der Population jedes Versands ansprechen können.
+
+>[!ENDSHADEBOX]
 
 ## Konfigurieren der Abfrageaktivität {#configuring-the-query-activity}
 

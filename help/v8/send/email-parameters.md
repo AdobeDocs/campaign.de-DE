@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1095'
-ht-degree: 55%
+source-wordcount: '1131'
+ht-degree: 53%
 ---
 # E-Mail-Parameter {#email-parameters}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Nachrichtenformate auswählen, die Zeichenkodierung festlegen und die Abmeldung mit einem Klick aktivieren können, damit Sonderzeichen ordnungsgemäß angezeigt werden und die Beschwerderate gesenkt wird, während Sie gleichzeitig Ihren Ruf schützen.
+
+>[!ENDSHADEBOX]
 
 In diesem Abschnitt werden die in den Versandeigenschaften verfügbaren Optionen und Parameter beschrieben, die für den E-Mail-Versand spezifisch sind.
 
@@ -37,7 +43,7 @@ Sie können Adobe Campaign so konfigurieren, dass eine Kopie der von der Plattfo
 
 Sie können das Format der gesendeten E-Mail-Nachrichten ändern. Bearbeiten Sie hierzu die Versandeigenschaften und klicken Sie auf die Registerkarte **[!UICONTROL Versand]**.
 
-![Registerkarte „Versand“ der Versandeigenschaften mit hervorgehobenem Abschnitt „E-Mail-Formate“ und drei Formatoptionen](assets/email-message-format.png)
+![Registerkarte „Versand“ in den Versandeigenschaften mit hervorgehobenem Abschnitt „E-Mail-Formate“ und drei Formatoptionen](assets/email-message-format.png)
 
 Im unteren Bereich des Fensters haben Sie die Wahl zwischen:
 
@@ -73,7 +79,7 @@ Gehen wir davon aus, dass Sie eine E-Mail mit japanischen Zeichen versenden möc
 
 Wählen Sie dazu die Option **[!UICONTROL Nachrichtenkodierung erzwingen (Codepage)]** im Abschnitt **[!UICONTROL Zeichenkodierung]** und wählen Sie eine Kodierung aus der angezeigten Dropdown-Liste.
 
-![Registerkarte SMTP mit der Option Für Nachrichten verwendete Kodierung erzwingen und geöffneter Dropdown-Liste Kodierung](assets/email-smtp-encoding.png)
+![Registerkarte „SMTP“ mit der Option „Kodierung erzwingen“ für ausgewählte Nachrichten und geöffneter Dropdown-Liste „Kodierung“](assets/email-smtp-encoding.png)
 
 ## Verwalten von Bounce Messages {#managing-bounce-emails}
 
@@ -85,17 +91,17 @@ Auf der Registerkarte **[!UICONTROL SMTP]** der Versandeigenschaften lässt sich
 
 Jedes dieser Felder kann mithilfe des dedizierten Symbols personalisiert werden. Weitere Informationen zu Personalisierungsfeldern finden Sie unter [Personalisierungsfelder hinzufügen](personalization-fields.md).
 
-![Registerkarte „SMTP“ mit hervorgehobenem Abschnitt „Bounce Messages“: Felder für Fehler-an-Adresse und Bounce-Adresse](assets/email-smtp-bounce.png)
+![Registerkarte „SMTP“ mit hervorgehobenem Bounce-E-Mail-Abschnitt: Felder für Fehler-an-Adresse und Bounce-Adresse](assets/email-smtp-bounce.png)
 
 Weitere Informationen zur Bounce-Message-Verwaltung finden Sie unter [Bounce-Message-Qualifizierung](delivery-failures.md#bounce-mail-qualification).
 
 ## Abmelde-Liste mit einem Klick aktivieren {#one-click-list-unsubscribe}
 
-Die Abmelde-URL mit einem Klick ist ein Link oder eine Schaltfläche neben den E-Mail-Absenderinformationen, über den bzw. die Empfänger Ihre Mailing-Listen sofort mit einem einzigen Klick abmelden können. <!--[Learn more](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations.html?lang=de#list-unsubscribe){target="_blank"}-->
+Die Abmelde-URL mit einem Klick ist ein Link oder eine Schaltfläche neben den E-Mail-Absenderinformationen, über den bzw. die Empfänger Ihre Mailing-Listen sofort mit einem einzigen Klick abmelden können. <!--[Learn more](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations.html#list-unsubscribe){target="_blank"}-->
 
-Es wird als **Abmelden**-Link in den E-Mail-Schnittstellen der ISPs angezeigt. Beispiel:
+Es wird als **Abmelde**-Link in den E-Mail-Schnittstellen der ISPs angezeigt. Beispiel:
 
-![Die E-Mail-Client-Absenderzeile mit dem Abmelde-Link wird neben der Absenderadresse angezeigt](assets/email-list-unsubscribe-example.png)
+![E-Mail-Client-Absenderzeile mit Abmelde-Link neben der Absenderadresse](assets/email-list-unsubscribe-example.png)
 
 Das Hinzufügen eines SMTP-Headers namens List-Unsubscribe ist obligatorisch, um eine optimale Zustellbarkeitsverwaltung zu gewährleisten, und kann als Alternative zum Symbol „Als SPAM melden“ verwendet werden. Die Verwendung dieser Funktion senkt die Beschwerderate und trägt zum Schutz Ihrer Reputation bei.
 
@@ -103,13 +109,13 @@ Das Hinzufügen eines SMTP-Headers namens List-Unsubscribe ist obligatorisch, um
 >
 >Um die Abmelde-URL mit einem Klick in der E-Mail-Kopfzeile anzuzeigen, muss der E-Mail-Client der Empfänger diese Funktion unterstützen.
 
-Um diese Funktion zu aktivieren, wählen Sie die Option **[!UICONTROL Hinzufügen der Kopfzeile „Ein-Klick-Liste]** auf der Registerkarte **[!UICONTROL SMTP]** der Versandeigenschaften aus.
+Um diese Funktion zu aktivieren, wählen Sie die Option **[!UICONTROL Hinzufügen der Kopfzeile für die Ein-Klick-Liste]** auf der Registerkarte **[!UICONTROL SMTP]** der Versandeigenschaften.
 
 >[!NOTE]
 >
 >Standardmäßig ist diese Option aktiviert.
 
-![Registerkarte SMTP mit dem Abschnitt One-Click List-Unsubscribe und der standardmäßig ausgewählten Header-Option](assets/email-smtp-list-unsubscribe.png)
+![Registerkarte „SMTP“ mit dem Abschnitt „Abmelden von einer Liste mit einem Klick“ und der standardmäßig ausgewählten Kopfzeilenoption](assets/email-smtp-list-unsubscribe.png)
 
 <!--
 >[!WARNING]
@@ -117,21 +123,21 @@ Um diese Funktion zu aktivieren, wählen Sie die Option **[!UICONTROL Hinzufüge
 >If you uncheck this option in the delivery template, it will still be enabled by default in the deliveries created from this template. You need to enable the option again at the delivery level.
 -->
 
-Je nach E-Mail-Client und der Methode, die er zum Opt-out verwendet, kann das Klicken auf den **Abmelden**-Link in der E-Mail-Kopfzeile die folgenden Auswirkungen haben:
+Je nach E-Mail-Client und der Methode, die er zum Opt-out verwendet, kann das Klicken auf den Link **Abmelden** in der E-Mail-Kopfzeile die folgenden Auswirkungen haben:
 
-* Wenn der E-Mail-Client die Methode **Ein-Klick** Listen-Abmelden verwendet, wird der Empfänger direkt abgemeldet.
+* Wenn der E-Mail-Client die Methode **1 mit einem Klick** zur Abmeldung von der Liste verwendet, wird der Empfänger direkt abgemeldet.
 
   >[!NOTE]
   >
-  >Wichtige ISPs wie Google und Yahoo! Absender werden aufgefordert, die Regeln **Liste mit einem Klick - Abmelden** einzuhalten.
+  >Wichtige ISPs wie Google und Yahoo! Absender müssen **Abmelde-Liste mit einem Klick** einhalten.
 
-* Wenn der E-Mail-Client One-Click List-Unsubscribe nicht unterstützt, kann er weiterhin die **„mailto“** List-Unsubscribe-Methode verwenden, die eine vorausgefüllte E-Mail an die in der E-Mail-Kopfzeile angegebene Abmelde-Adresse sendet.
+* Wenn der E-Mail-Client ein Abmelden von einer Liste mit einem Klick nicht unterstützt, kann weiterhin die Methode **„mailto“** zum Abmelden von einer Liste verwendet werden, die eine vorausgefüllte E-Mail an die in der E-Mail-Kopfzeile angegebene Abmelde-Adresse sendet.
 
   Sie können die Adresse entweder explizit in der Kopfzeile angeben oder eine dynamische Adresse verwenden (z. B. mithilfe von &lt;%=errorAddress%> oder der Option &#39;NmsEmail_DefaultErrorAddr&#39;), die über den Bereitstellungsassistenten festgelegt werden kann.
 
 >[!NOTE]
 >
->Sie können auch die Methoden [One-Click List-Unsubscribe](https://experienceleague.adobe.com/de/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#one-click-list-unsubscribe){target="_blank"} und [„mailto“ List-Unsubscribe](https://experienceleague.adobe.com/de/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#mailto-list-unsubscribe){target="_blank"} manuell festlegen. Die detaillierten Schritte werden im Experience Cloud-Handbuch [&#x200B; Best Practices für die Zustellbarkeit &#x200B;](https://experienceleague.adobe.com/de/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#list-unsubscribe){target="_blank"}.
+>Sie können auch die Methoden [Listen-Abmelden mit einem Klick](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#one-click-list-unsubscribe){target="_blank"} und [„mailto“ Listen-Abmelden](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations?lang=en#mailto-list-unsubscribe){target="_blank"} manuell festlegen. Die detaillierten Schritte werden im Experience Cloud-[Handbuch mit den Best Practices zur Zustellbarkeit](https://experienceleague.adobe.com/de/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#list-unsubscribe){target="_blank"} beschrieben.
 
 
 ## Hinzufügen von SMTP-Headern {#adding-smtp-headers}
@@ -148,11 +154,11 @@ Werte werden bei Bedarf automatisch verschlüsselt.
 >
 >Die Syntax des Scripts muss die Anforderungen für diesen Inhaltstyp (keine überflüssigen Leerzeichen, keine Leerzeilen usw.) erfüllen.
 
-![Registerkarte „SMTP“ mit hervorgehobenem Bereich „Zusätzliche SMTP-Kopfzeilen“ unter Verwendung des Namens:valueFormats](assets/email-smtp-headers.png)
+![Registerkarte „SMTP“ mit hervorgehobenem Skriptbereich „Zusätzliche SMTP-Kopfzeilen“ unter Verwendung des Namensformats:value](assets/email-smtp-headers.png)
 
 
 ## Generieren einer Mirrorseite {#generating-mirror-page}
 
 Bei der Mirrorseite handelt es sich um eine HTML-Seite, auf die online über einen Webbrowser zugegriffen werden kann. Sie hat den gleichen Inhalt wie die E-Mail. Dies kann nützlich sein, wenn bei Ihren Empfängerinnen und Empfängern Rendering-Probleme oder fehlerhafte Bilder auftreten, wenn sie versuchen, Ihre E-Mail in ihrem Posteingang anzuzeigen.
 
-Erfahren Sie, wie Sie in einen Link zur Mirrorseite einfügen [einen Link zur Mirrorseite hinzufügen](mirror-page.md)
+Erfahren Sie, wie Sie in [einen Link zur Mirrorseite einfügen](mirror-page.md).

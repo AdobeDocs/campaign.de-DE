@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1304'
-ht-degree: 87%
+source-wordcount: '1336'
+ht-degree: 85%
 ---
 # Einrichten eines Workflows für den wiederkehrenden Import {#setting-up-a-recurring-import}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Workflow-Vorlage mit den Datenaktivitäten Laden, Anreichern, Aufteilen, Deduplizieren und Aktualisieren einrichten, damit Sie regelmäßig Dateien mit derselben Struktur importieren können.
+
+>[!ENDSHADEBOX]
 
 Für den regelmäßigen Import von Dateien derselben Struktur empfiehlt sich die Verwendung einer Workflow-Vorlage.
 
@@ -84,13 +88,13 @@ In diesem Beispiel wird gezeigt, wie ein Workflow für den wiederholten Import v
 
    * Fügen Sie in der ersten Teilmenge auf der Registerkarte **[!UICONTROL Teilmengen]** eine Filterbedingung für die eingehende Population hinzu, damit nur Einträge ausgewählt werden, deren Empfängerprimärschlüssel nicht gleich 0 ist. Auf diese Weise werden in dieser Teilmenge Daten aus der Datei ausgewählt, die mit Empfängerinnen und Empfängern aus der Datenbank abgestimmt sind.
 
-     ![Teilmenge des Primärschlüssels nicht gleich 0 mit der Filterabfrage aufteilen: Primärschlüssel der Empfänger nicht gleich 0.](assets/import_template_example3.png)
+     ![Teilmenge mit Primärschlüssel ungleich 0 aufteilen mit der Filterabfrage: Primärschlüssel der Empfänger ungleich 0.](assets/import_template_example3.png)
 
    * Fügen Sie eine zweite Teilmenge hinzu, die nicht abgestimmte Einträge auswählt, die genügend Informationen für die Aufnahme in die Datenbank aufweisen. Beispiel: E-Mail-Adresse, Vor- und Nachname.
 
      Teilmengen werden in der Reihenfolge ihrer Erstellung verarbeitet. Bei der Verarbeitung dieser zweiten Teilmenge wurden deshalb alle in der Datenbank befindlichen Datensätze bereits in der ersten Teilmenge ausgewählt.
 
-     ![Teilmenge genügend Daten aufteilen, um Filter für E-Mail einzufügen, Vorname und Nachname sind nicht leer.](assets/import_template_example3_2.png)
+     ![Teilmenge mit genügend Daten aufteilen, um Filter für E-Mail, Vorname und Nachname einzufügen.](assets/import_template_example3_2.png)
 
    * Alle nicht in den ersten beiden Teilmengen ausgewählten Datensätze werden im **[!UICONTROL Komplement]** ausgewählt.
 
@@ -100,18 +104,18 @@ In diesem Beispiel wird gezeigt, wie ein Workflow für den wiederholten Import v
    * Wählen Sie im Bereich **[!UICONTROL Eintrags-Identifizierung]** die Option **[!UICONTROL Über Abstimmschlüssel]** aus und definieren Sie einen Schlüssel zwischen der Zielgruppendimension und der in der **[!UICONTROL Anreicherung]** erstellten Verknüpfung. In unserem Beispiel wird das benutzerdefinierte Feld **Kennung im CRM** verwendet.
    * Geben Sie im Abschnitt **[!UICONTROL Zu aktualisierende Felder]** die Felder der Empfängerdimension an, die mit dem Wert der entsprechenden Spalte in der Datei aktualisiert werden sollen. Wenn die Namen der Dateispalten mit den Namen der Dimensionsfelder der Empfänger übereinstimmen oder ihnen sehr ähnlich sind, können Sie die Felder mithilfe des Zauberstab-Symbols automatisch miteinander abstimmen.
 
-     ![Aktualisieren von Daten mit Aktualisierungsvorgang, @crmid von Abstimmschlüsseln für Empfänger und Dateispalten, die Feldern zugeordnet sind.](assets/import_template_example6.png)
+     ![Aktualisieren von Daten mit Aktualisierungsvorgang, @crmid des Abstimmschlüssels für Empfänger und Dateispalten, die Feldern zugeordnet sind.](assets/import_template_example6.png)
 
 1. Konfigurieren Sie die Aktivität **[!UICONTROL Deduplizierung]**, die auf die Transition nicht abgestimmter Empfänger folgt:
 
    * Wählen Sie **[!UICONTROL Konfiguration bearbeiten]** aus und danach für die Zielgruppendimension das temporäre Schema, das von der Aktivität **[!UICONTROL Anreicherung]** des Workflows erstellt wurde.
 
-     ![Bildschirm der Zielgruppendimension der Deduplizierung mit ausgewähltem temporärem Schema und ausgewähltem Anreicherungsschema.](assets/import_template_example4.png)
+     ![Bildschirm für die Zielgruppendimension der Deduplizierung mit ausgewähltem temporärem Schema und ausgewähltem Anreicherungsschema.](assets/import_template_example4.png)
 
    * In diesem Beispiel wird das E-Mail-Feld zum Ermitteln eindeutiger Profile verwendet. Sie können aber auch jedes andere Feld verwenden, das ausgefüllt und Teil einer eindeutigen Kombination ist.
    * Wählen Sie im Bildschirm **[!UICONTROL Deduplizierungsmethode]** die Option **[!UICONTROL Erweiterte Parameter]** und aktivieren Sie die Option **[!UICONTROL Automatischen Filter der Datensätze mit ID=0 deaktivieren]**, um zu gewährleisten, dass Datensätze mit einem Primärschlüssel gleich 0 (d. h. alle Datensätze dieser Transition) nicht ausgeschlossen werden.
 
-   ![Deduplizierungsaktivität für Deduplizierung im E-Mail-Feld mit der Methode „Für mich auswählen“ konfiguriert](assets/import_template_example7.png)
+   ![Die Deduplizierungsaktivität wurde so konfiguriert, dass sie im E-Mail-Feld mit der für mich ausgewählten Methode dedupliziert.](assets/import_template_example7.png)
 
 1. Konfigurieren Sie die Aktivität **[!UICONTROL Daten-Update]**, die auf die zuvor konfigurierte Aktivität **[!UICONTROL Deduplizierung]** folgt.
 
@@ -119,11 +123,11 @@ In diesem Beispiel wird gezeigt, wie ein Workflow für den wiederholten Import v
    * Wählen Sie im Bereich **[!UICONTROL Eintrags-Identifizierung]** die Option **[!UICONTROL Über die Zielgruppendimension]** und dann die Dimension **[!UICONTROL Empfänger]** aus.
    * Geben Sie im Abschnitt **[!UICONTROL Zu aktualisierende Felder]** die Felder der Empfängerdimension an, die mit dem Wert der entsprechenden Spalte in der Datei aktualisiert werden sollen. Wenn die Namen der Dateispalten mit den Namen der Dimensionsfelder der Empfänger übereinstimmen oder ihnen sehr ähnlich sind, können Sie die Felder mithilfe des Zauberstab-Symbols automatisch miteinander abstimmen.
 
-     ![Aktualisieren von Daten 2 mit dem Vorgang „Einfügen“, der Zielgruppendimension „Empfänger“ und den Empfängerfeldern zugeordneten Dateispalten.](assets/import_template_example8.png)
+     ![Daten 2 mit Einfügeoperation aktualisieren, Zielgruppendimension auf Empfänger und Dateispalten anwenden, die Empfängerfeldern zugeordnet sind.](assets/import_template_example8.png)
 
 1. Fügen Sie nach der dritten Transition der Aktivität **[!UICONTROL Aufspaltung]** eine Aktivität des Typs **[!UICONTROL Extraktion (Datei)]** und eine Aktivität des Typs **[!UICONTROL Dateiübertragung]** hinzu, wenn Sie die noch nicht in die Datenbank aufgenommenen Daten verfolgen möchten. Konfigurieren Sie diese Aktivitäten, um die benötigte Spalte zu exportieren und die Datei auf einen FTP- oder SFTP-Server zu übertragen, wo Sie sie abrufen können.
 1. Fügen Sie eine **[!UICONTROL Ende]**-Aktivität an und speichern Sie die Workflow-Vorlage.
 
 Die Vorlage ist jetzt einsatzbereit und kann für jeden neuen Workflow verwendet werden. Dann muss nur noch die Datei spezifiziert werden, deren Daten in der Aktivität **[!UICONTROL Laden (Datei)]** importiert werden sollen.
 
-![Ausgeführter Import-Workflow mit der Anzahl von Datensätzen bei jeder Transition, einschließlich der Ergänzung der Transition zum Ende.](assets/import_template_example9.png)
+![Ausgeführter Import-Workflow mit der Anzahl von Datensätzen bei jeder Transition, einschließlich der komplementären Transition zum Ende.](assets/import_template_example9.png)

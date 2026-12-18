@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '735'
-ht-degree: 91%
+source-wordcount: '774'
+ht-degree: 86%
 ---
 # Verwenden von Aggregaten{#using-aggregates}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das letzte bekannte Erstellungsdatum mit einem Aggregat berechnen, es mit jedem Empfänger verknüpfen und mit einer Aufspaltungsaktivität filtern können, damit Sie automatisch die letzten zur Datenbank hinzugefügten Empfänger identifizieren können.
+
+>[!ENDSHADEBOX]
 
 Ziel des folgenden Anwendungsbeispiels ist es, die zuletzt zur Datenbank hinzugefügten Empfänger zu identifizieren.
 
@@ -37,7 +41,7 @@ Die Konfiguration eines Empfängerfilters vom Typ **Erstellungsdatum = max (Erst
 1. Zuordnung der Empfänger zum Ergebnis des Aggregats im selben Schema.
 1. Filterung der Empfänger mithilfe des Aggregats im bearbeiteten Schema.
 
-![Workflow: Empfänger- und DateMax-Abfragen geben die Aktivität Schema bearbeiten und dann die Aktivität Aufspaltung und Ende ein.](assets/datamanagement_usecase_1.png)
+![Workflow: Bei Empfänger- und DateMax-Abfragen wird zuerst eine Schemaaktivität bearbeiten und dann eine Aufspaltungsaktivität und ein Ende eingegeben.](assets/datamanagement_usecase_1.png)
 
 ## &#x200B;1. Schritt: Berechnung des Aggregats {#step-1--calculating-the-aggregate-result}
 
@@ -65,7 +69,7 @@ Verwenden Sie die Schema-Bearbeitung, um die auf Empfänger bezogene Abfrage mit
    * Aktivieren Sie die Option **[!UICONTROL Einfachen Join verwenden]**, um das Ergebnis des Aggregats zu jedem Empfänger der Hauptmenge zuzuordnen.
    * Geben Sie schließlich an, dass es sich bei der Relation um eine **[!UICONTROL 1:1-Relation]** handelt.
 
-   ![Relationsdefinition mit temporärem Schema DateMax, einen einfachen Join verwenden und einfachen Link vom Typ 11 ausgewählt.](assets/datamanagement_usecase_3.png)
+   ![Relationsdefinition mit temporärem Schema DateMax, Verwendung eines einfachen Joins und Typ 11 des ausgewählten einfachen Links.](assets/datamanagement_usecase_3.png)
 
 Auf diese Weise wird das Ergebnis des Aggregats mit jedem einzelnen der Empfänger verknüpft.
 
@@ -86,7 +90,7 @@ Sobald die Relation hergestellt wurde, bilden das Aggregatergebnis und die Empfa
    * **[!UICONTROL Ausdruck]**: `toDate([target/@created])`.
    * **[!UICONTROL Wert`toDate([datemax/expr####])`]**, wobei expr#### dem in der Aggregatabfrage definierten Aggregat entspricht.
 
-   ![Filter des Zielelements: ToDate/target@created gleich DateOnly(Max(Erstellungsdatum)).](assets/datamanagement_usecase_4.png)
+   ![Filter des Zielelements: ToDate-Ziel/@created ist gleich DateOnly(Max.(Erstellungsdatum).](assets/datamanagement_usecase_4.png)
 
 Das Ergebnis der Aufspaltung entspricht somit den am selben Tag wie die letzte bekannte Erstellung erstellten Empfängern.
 

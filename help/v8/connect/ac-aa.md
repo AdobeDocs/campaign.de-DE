@@ -5,6 +5,7 @@ feature: Analytics Integration, Reporting
 role: Admin, User
 level: Beginner
 exl-id: 11370fb6-e192-4626-944e-b80a7496e50d
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/AdMAot4jNWYNIbQVxEYvvodsffQ-kc405Dk8D5FwHFk'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -36,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2074'
-ht-degree: 67%
+source-wordcount: '2114'
+ht-degree: 66%
 ---
 # Arbeiten mit Campaign und Adobe Analytics {#ac-aa}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Report Suite, Konversionsvariablen, Erfolgsereignisse und einen Klassifizierungssatz in Adobe Analytics erstellen und dann Ihr externes Campaign-Konto konfigurieren, damit Sie Indikatoren und Attribute für E-Mail-Kampagnen an Adobe Analytics senden können.
+
+>[!ENDSHADEBOX]
 
 Sie können Adobe Analytics konfigurieren, um Campaign und Analytics zu integrieren.
 
@@ -49,7 +56,7 @@ Durch diese Integration können Adobe Campaign und Adobe Analytics über das Add
 
 >[!NOTE]
 >
->Als Managed Cloud Services-Anwender können Sie [Adobe kontaktieren](../start/campaign-faq-comprehensive.md#support) um Campaign mit [!DNL Adobe CX Enterprise]-Services und -Lösungen zu verbinden. Das Add-on „Web Analytics-Connector“ muss über das dedizierte Paket in Ihrer Umgebung installiert werden.
+>Als Managed Cloud Services-Anwender [kontaktieren Sie Adobe](../start/campaign-faq-comprehensive.md#support), um Campaign mit [!DNL Adobe CX Enterprise] Services und Lösungen zu verbinden. Das Add-on „Web Analytics-Connector“ muss über das dedizierte Paket in Ihrer Umgebung installiert werden.
 
 Mit Adobe Analytics Connector kann Adobe Campaign die Internet-Zielgruppe (Web Analytics) messen. Die Web-Analyse-Tools von Adobe Campaign ermöglichen die Weiterleitung von Indikatoren und Kampagnenattributen an Analytics.
 
@@ -81,13 +88,13 @@ Gehen Sie wie folgt vor, um Ihre **[!UICONTROL Report Suite]** in [!DNL Adobe An
 
 1. Klicken Sie auf **[!UICONTROL Report Suites]**.
 
-   ![Admin-Seite in Adobe Analytics mit hervorgehobenem Link zu Report Suites](assets/analytics_connnector_2.png)
+   ![Administratorseite in Adobe Analytics mit hervorgehobenem Link zu Report Suites](assets/analytics_connnector_2.png)
 
 1. Klicken Sie auf der Seite **[!UICONTROL Report Suite-Manager]** auf **[!UICONTROL Neu erstellen]** und anschließend auf **[!UICONTROL Report Suite]**.
 
-   Eine detaillierte Anleitung zur Erstellung von **[!UICONTROL Report Suites]** finden Sie in der [Dokumentation zu Adobe Analytics](https://experienceleague.adobe.com/de/docs/analytics/admin/admin-tools/manage-report-suites/c-new-report-suite/t-create-a-report-suite#prerequisites){target="_blank"}.
+   Eine detaillierte Anleitung zur Erstellung von **[!UICONTROL Report Suites]** finden Sie in der [Dokumentation zu Adobe Analytics](https://experienceleague.adobe.com/en/docs/analytics/admin/admin-tools/manage-report-suites/c-new-report-suite/t-create-a-report-suite#prerequisites){target="_blank"}.
 
-   ![Report Suite Manager mit der Option „Neues Menü erstellen“ und „Report Suite öffnen“](assets/analytics_connnector_3.png)
+   ![Report Suite-Manager mit geöffnetem Menü „Neu erstellen“ und Report Suite-Option](assets/analytics_connnector_3.png)
 
 1. Wählen Sie eine Vorlage aus.
 
@@ -146,13 +153,13 @@ Im Anschluss an die Erstellung Ihrer **[!UICONTROL Report Suite]** müssen Sie *
 
 ## Erstellen eines Klassifizierungssatzes {#create-classification-set}
 
-Seit der Migration zur Adobe Analytics 2.0-API müssen Sie auch in Adobe Analytics einen **[!UICONTROL Klassifizierungssatz]** erstellen, bevor Sie Ihr externes Konto in Campaign konfigurieren. Dieser Klassifizierungssatz verknüpft die soeben erstellte Konversionsvariable (Ihren internen Kampagnennamen) mit der Report Suite, sodass Campaign sie automatisch erkennen und verwenden kann, wenn Sie im nächsten Schritt das externe Konto konfigurieren.
+Seit der Migration zur Adobe Analytics 2.0-API müssen Sie auch einen **[!UICONTROL Klassifizierungssatz]** in Adobe Analytics erstellen, bevor Sie Ihr externes Konto in Campaign konfigurieren. Dieser Klassifizierungssatz verknüpft die soeben erstellte Konversionsvariable (Ihren internen Kampagnennamen) mit der Report Suite, sodass Campaign sie automatisch erkennen und verwenden kann, wenn Sie im nächsten Schritt das externe Konto konfigurieren.
 
 So erstellen Sie einen Klassifizierungssatz:
 
 1. Wählen Sie in der oberen Menüleiste von [!DNL Adobe Analytics] **[!UICONTROL Komponenten]** > **[!UICONTROL Klassifizierungssätze]** aus und klicken Sie dann auf **[!UICONTROL Neu]**.
 
-   ![Adobe Analytics-Komponentenmenü mit hervorgehobenen Klassifizierungssätzen](assets/analytics_connnector_16.png)
+   ![Menü &quot;Adobe Analytics-Komponenten“ mit hervorgehobenen Klassifizierungssätzen](assets/analytics_connnector_16.png)
 
 1. Führen Sie im Dialogfeld **[!UICONTROL Neuen Klassifizierungssatz hinzufügen]** Folgendes aus:
 
@@ -179,11 +186,11 @@ Weiterführende Informationen hierzu finden Sie auf der Seite [Produktprofile f�
 
 1. Navigieren Sie im Navigationsbaum von Adobe Campaign zum Ordner **[!UICONTROL Administration]** > **[!UICONTROL Plattform]** > **[!UICONTROL Externe Konten]** und klicken Sie auf **[!UICONTROL Neu]**.
 
-   ![Liste der externen Konten im Campaign Explorer mit der angegebenen Schaltfläche Neu](assets/analytics_connnector_9.png)
+   ![Liste der externen Konten im Campaign-Explorer mit der angegebenen Schaltfläche „Neu“](assets/analytics_connnector_9.png)
 
 1. Wählen Sie in der Dropdown-Liste &quot;Typ&quot; **[!UICONTROL Web Analytics]** und in der Dropdown-Liste **[!UICONTROL Integration]** **[!UICONTROL Adobe Analytics]** aus.
 
-   ![Neues externes Konto mit dem Typ Web Analytics und der Adobe Analytics-Integration, Link konfigurieren](assets/analytics_connnector_10.png)
+   ![Neues externes Konto mit Web Analytics-Typ und Adobe Analytics-Integration, Link konfigurieren](assets/analytics_connnector_10.png)
 
 1. Klicken Sie auf den Link **[!UICONTROL Konfigurieren]**, der sich neben der Dropdown-Liste **[!UICONTROL Integration]** befindet.
 
@@ -201,7 +208,7 @@ Weiterführende Informationen hierzu finden Sie auf der Seite [Produktprofile f�
    >
    >Die Felder Kampagnen-ID und Broadlog-ID werden über JavaScript auf der Landingpage oder durch Verarbeitungsregeln erfasst. [Weitere Informationen zu Verarbeitungsregeln](https://experienceleague.adobe.com/de/docs/analytics/admin/admin-tools/manage-report-suites/edit-report-suite/report-suite-general/c-processing-rules/processing-rules)
 
-   ![Konfigurieren der Integration mit der Adobe Analytics-Tab-Zuordnung für Report Suite, eVars und Erfolgsereignisse](assets/analytics_connnector_11.png)
+   ![Integration mit Adobe Analytics konfigurieren, um Report Suite, eVars und Erfolgsereignisse zuzuordnen](assets/analytics_connnector_11.png)
 
 1. Ordnen Sie unter der Kategorie **[!UICONTROL Ereignisse]** die zehn **[!UICONTROL Erfolgsereignisse]** zu, die in [!DNL Adobe Analytics] konfiguriert sind.
 
@@ -213,7 +220,7 @@ Weiterführende Informationen hierzu finden Sie auf der Seite [Produktprofile f�
 
    Durch Klicken auf die Schaltfläche **[!UICONTROL Synchronisieren]** synchronisiert [!DNL Adobe Campaign] die Namensänderungen, die in [!DNL Adobe Analytics] vorgenommen wurden. Wenn die Komponente in [!DNL Adobe Analytics] gelöscht wird, wird die Komponente in [!DNL Adobe Campaign] durchgestrichen oder es wird für sie die Meldung **Nicht gefunden** angezeigt.
 
-   ![Registerkarte Dateneinstellungen mit der Schaltfläche „Synchronisieren“, auf der die eVars, Ereignisse und Klassifizierungen der Integration aufgelistet sind](assets/analytics_connnector_12.png)
+   Registerkarte ![Dateneinstellungen mit der Liste der Integrations-eVars, Ereignisse und Klassifizierungen, mit der Schaltfläche „Synchronisieren“](assets/analytics_connnector_12.png)
 
    >[!NOTE]
    >
@@ -229,7 +236,7 @@ Weiterführende Informationen hierzu finden Sie auf der Seite [Produktprofile f�
 
 1. Klicken Sie auf **[!UICONTROL Weiter]** und stellen Sie sicher, dass die Domainnamen tatsächlich gespeichert wurden.
 
-   ![Formel-Editor mit der Option Formel überschreiben und Tracking-Script](assets/analytics_connnector_15.png)
+   ![Formeleditor mit der Option Formel überschreiben und Tracking-Script](assets/analytics_connnector_15.png)
 
 1. Bei Bedarf können Sie die Berechnungsformel überschreiben. Aktivieren Sie dazu das Kontrollkästchen und bearbeiten Sie die Formel direkt im Fenster.
 
@@ -240,11 +247,11 @@ Weiterführende Informationen hierzu finden Sie auf der Seite [Produktprofile f�
 1. Auf der Registerkarte **[!UICONTROL Erweitert]** können Sie fortgeschrittene Parameter ändern.
 
    * **[!UICONTROL Lebensdauer]**: Hier können Sie die Verzögerung (in Tagen) angeben, nach der die Web-Ereignisse in Adobe Campaign durch technische Workflows wiederhergestellt werden. Standardmäßig sind das 180 Tage.
-   * **[!UICONTROL Persistenz]**: Hier können Sie den Zeitraum angeben, über den jedes Web-Ereignis (z. B. eine Bestellung) einer Remarketing-Kampagne zugeordnet werden kann. Standard: 7 Tage.
+   * **[!UICONTROL Persistenz]**: Damit können Sie den Zeitraum angeben, über den alle Web-Ereignisse (z. B. eine Bestellung) einer Remarketing-Kampagne zugeordnet werden können. Standardwert: 7 Tage.
 
 >[!NOTE]
 >
->Wenn Sie mehrere Tools zur Messung von Audiences verwenden, können Sie **[!UICONTROL Sonstige]** in der Dropdown-Liste **[!UICONTROL Partner]** beim Erstellen des externen Kontos auswählen. In den Versandeigenschaften darf nur ein einziges externes Konto referenziert werden. Daher ist eine Anpassung der Formel für die getrackten URLs notwendig, indem die von Adobe und allen anderen verwendeten Mess-Tools erwarteten Parameter hinzugefügt werden.
+>Wenn Sie mehrere Tools zur Messung von Audiences verwenden, können Sie beim Erstellen des externen Kontos **[!UICONTROL Sonstige]** in der Dropdown-Liste **[!UICONTROL Partner]** auswählen. In den Versandeigenschaften darf nur ein einziges externes Konto referenziert werden. Daher ist eine Anpassung der Formel für die getrackten URLs notwendig, indem die von Adobe und allen anderen verwendeten Mess-Tools erwarteten Parameter hinzugefügt werden.
 
 ## Technische Workflows der Web-Analyse-Prozesse {#technical-workflows-of-web-analytics-processes}
 
@@ -252,9 +259,9 @@ Der Datenaustausch zwischen Adobe Campaign und Adobe Analytics wird durch einen 
 
 Dieser Workflow ist im Campaign Explorer-Navigationsbaum im Ordner **[!UICONTROL Administration]** > **[!UICONTROL Produktion]** > **[!UICONTROL Technische Workflows]** > **[!UICONTROL Web-Analytics-Prozess]** verfügbar.
 
-![Technischer Workflow des Web Analytics-Prozesses mit Schritten zur Signal-, Delta-Berechnung und zum Senden von Indikatoren](assets/webanalytics_workflows.png)
+![Technischer Workflow des Web-Analytics-Prozesses mit Schritten zum Senden von Signalen, Delta-Berechnungen und Indikatoren](assets/webanalytics_workflows.png)
 
-Der **[!UICONTROL Übermittlung der Kampagnen-Indikatoren und -Attribute]** ermöglicht es, über den Adobe Analytics-Connector Indikatoren zu E-Mail-Kampagnen über Adobe Campaign an die [!DNL CX Enterprise] zu senden. Dieser Workflow wird jeden Tag um 4 Uhr ausgelöst. Es kann 24 Stunden dauern, bis die Daten an Analytics gesendet werden.
+Der Workflow **[!UICONTROL Übermittlung der Kampagnen-Indikatoren und -Attribute]** sendet die Indikatoren der E-Mail-Kampagnen über Adobe Campaign mithilfe des Adobe Analytics-Connectors an [!DNL CX Enterprise]. Dieser Workflow wird jeden Tag um 4 Uhr ausgelöst. Es kann 24 Stunden dauern, bis die Daten an Analytics gesendet werden.
 
 Bitte beachten Sie, dass dieser Workflow nicht neu gestartet werden sollte, da sonst alle vorherigen Daten erneut gesendet werden, was die Analyseergebnisse verfälschen könnte.
 
@@ -297,7 +304,7 @@ Damit die [!DNL CX Enterprise] die Aktivitäten auf den Sites verfolgen kann, so
 1. Öffnen Sie die Versandeigenschaften.
 1. Wählen Sie im Tab **[!UICONTROL Web Analytics]** das zuvor erstellte externe Konto aus. Siehe [Konfigurieren Ihres externen Kontos in Adobe Campaign](#external-account-ac).
 
-   ![Registerkarte „Versandeigenschaften“ Web Analytics mit der Liste der Web Analytics-Konten mit der Adobe Analytics-Integration](assets/webanalytics_delivery_properties_002.png)
+   ![Registerkarte „Web-Analyse“ der Versandeigenschaften mit der Liste des Web-Analytics-Kontos, das die Adobe Analytics-Integration anzeigt](assets/webanalytics_delivery_properties_002.png)
 
 1. Sie können jetzt Ihren Versand durchführen und Ihren Bericht dazu in Adobe Analytics abrufen.
 
@@ -319,7 +326,7 @@ Adobe Campaign bietet personalisierte Versandvorlagen, die Sie zur Kampagnenvorb
 1. Wählen Sie die für diese Remarketing-Kampagne zu verwendende Versandvorlage aus und klicken Sie auf **[!UICONTROL Beenden]**, um das Konfigurationsfenster zu schließen.
 1. Klicken Sie nun auf **[!UICONTROL OK]**, um das Kampagnenfenster zu schließen.
 
-Der **[!UICONTROL Remarketing-Effizienz]**-Bericht wird über die Seite Globale Berichte aufgerufen. Sie zeigt die Anzahl der Kontakte, die konvertiert wurden (d. h., die etwas gekauft haben), im Verhältnis zur Anzahl der Warenkorbabbrüche nach der Remarketing-Kampagne von Adobe Campaign an. Die Konversionsrate wird über die letzten 7 oder 30 Tage bzw. ab der Synchronisation von Adobe Campaign und Adobe Analytics berechnet.
+Der Zugriff auf den Bericht **[!UICONTROL Remarketing-Effizienz]** erfolgt über die Seite Globale Berichte . Sie zeigt die Anzahl der Kontakte, die konvertiert wurden (d. h., die etwas gekauft haben), im Verhältnis zur Anzahl der Warenkorbabbrüche nach der Remarketing-Kampagne von Adobe Campaign an. Die Konversionsrate wird über die letzten 7 oder 30 Tage bzw. ab der Synchronisation von Adobe Campaign und Adobe Analytics berechnet.
 
 **Verwandte Themen**
 

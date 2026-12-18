@@ -34,14 +34,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '441'
-ht-degree: 100%
+source-wordcount: '474'
+ht-degree: 93%
 ---
 # Verwenden einer Inhaltsvorlage{#using-a-content-template}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie in einem Versand auf eine Inhaltsvorlage verweisen, eine Inhaltsinstanz erstellen und bereitstellen können, damit Sie den Versand automatisch auf der Grundlage des ausgewählten Inhalts erstellen können.
+
+>[!ENDSHADEBOX]
 
 ## Über Inhaltsvorlagen {#about-content-templates}
 

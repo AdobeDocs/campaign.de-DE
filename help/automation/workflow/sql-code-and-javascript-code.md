@@ -25,18 +25,24 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '474'
-ht-degree: 61%
+source-wordcount: '515'
+ht-degree: 56%
 ---
 # SQL-Code und JavaScript-Code{#sql-code-and-javascript-code}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein SQL-Script ausführen, befolgen Sie die Best Practices im Fehlerfall, um die reibungslose Ausführung Ihrer Workflows bei der Ausführung von benutzerdefiniertem SQL zu gewährleisten, und führen Sie JavaScript-Code mit einer Ausführungsverzögerung aus, die Sie ändern können.
+
+>[!ENDSHADEBOX]
 
 ## SQL-Code {#sql-code}
 
 Die Aktivität **[!UICONTROL SQL-Code]** führt ein SQL-Skript aus. Das Skript ist eine JST-Vorlage.
 
-![Dialogfeld „SQL-Code-Aktivität“ mit dem Feld „Bezeichnung“, dem SQL-Script-Editor und der Option „Fehler verarbeiten“](assets/sql_code.png)
+![Dialogfeld für die Aktivität „SQL-Code“ mit dem Feld „Bezeichnung“, dem SQL-Script-Editor und der Option „Fehler verarbeiten“](assets/sql_code.png)
 
 * **[!UICONTROL Script]**
 
@@ -54,7 +60,7 @@ Optionen sind unter **[!UICONTROL Administration]** > **[!UICONTROL Plattform]**
 
 **Lösung 1**
 
-Legen Sie `XtkSecurity_FeatureFlag_SqlSensitive` auf `0` fest. Die Funktion ist deaktiviert.
+`XtkSecurity_FeatureFlag_SqlSensitive` auf `0` setzen. Die Funktion ist deaktiviert.
 
 **Lösung 2**
 
@@ -79,7 +85,7 @@ Um diese Begrenzung zu ignorieren, müssen Sie den Wert auf **0** setzen.
 
 ### JavaScript-Code {#js-code-desc}
 
-![Dialogfeld für JavaScript-Code-Aktivität mit der Option Bezeichnung, Ausführung nach und Skript anhalten und Fehler verarbeiten &#x200B;](assets/javascript_code.png)
+![Dialogfeld der JavaScript-Code-Aktivität mit der Option Bezeichnung, Ausführung nach und Skript anhalten und Fehler verarbeiten](assets/javascript_code.png)
 
 * **[!UICONTROL Script]**: Das auszuführende Script wird in den zentralen Bereich des Editors eingefügt.
 
@@ -87,7 +93,7 @@ Um diese Begrenzung zu ignorieren, müssen Sie den Wert auf **0** setzen.
 
 ### Erweiterter JavaScript-Code {#adv-js-code-desc}
 
-![Aktivität „Erweiterter JavaScript-Code“ mit dem Skripteditor Erster Aufruf und Nächster Aufruf und der OK-Transition](assets/advanced_javascript_code.png)
+![Erweiterte JavaScript-Code-Aktivität mit dem Skript-Editor „Erster Aufruf“ und „Nächster Aufruf“ und der OK-Transition](assets/advanced_javascript_code.png)
 
 * **[!UICONTROL Erster Aufruf]**: Das beim ersten Aufruf auszuführende Script wird im oberen Bereich des Editors eingefügt.
 * **[!UICONTROL Nächste Aufrufe]**: Das bei allen weiteren Aufrufen auszuführende Script wird im unteren Bereich des Editors eingefügt.

@@ -30,18 +30,24 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1252'
-ht-degree: 83%
+source-wordcount: '1286'
+ht-degree: 81%
 ---
 # Versand{#delivery}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Versandaktivität konfigurieren können, indem Sie den Versand, die Empfänger, den Inhalt und die auszuführende Aktion auswählen, damit Sie einen Testversand erstellen, vorbereiten, starten oder senden können.
+
+>[!ENDSHADEBOX]
 
 Mit einer Aktivität des Typs **Versand** können Sie eine Versandaktion erstellen. Sie kann mithilfe von ursprünglichen Elementen eingerichtet werden.
 
 Öffnen Sie die Aktivität und wählen Sie in den verschiedenen Bereichen die gewünschten Optionen aus.
 
-![Fenster der Versandaktivität mit Versand, Empfängern, Inhalt und Aktion, um Abschnitte und ausgehende Transitionen auszuführen](assets/edit_diffusion.png)
+![Fenster der Versandaktivität mit Versand, Empfängern, Inhalt und Aktion zur Durchführung von Abschnitten und ausgehenden Transitionen](assets/edit_diffusion.png)
 
 1. **Versand**
 
@@ -53,27 +59,27 @@ Mit einer Aktivität des Typs **Versand** können Sie eine Versandaktion erstell
 
      Im folgenden Beispiel wird der Versand erstmals erstellt. Die Population und der Inhalt werden später definiert. Als Nächstes werden die Informationen dieser drei Elemente mithilfe der eingehenden Transition erneut in eine neue Versandaktivität eingeben, sodass sie gesendet werden können.
 
-     ![Workflow, bei dem eine Aktivität Versand erstellen eine zweite Versandaktivität mit dem in der Transition angegebenen Wert befüllt](assets/specified_transition_option_exemple.png)
+     ![Workflow, bei dem eine Aktivität Versand erstellen eine zweite Versandaktivität speist, die auf in der Transition angegeben ist](assets/specified_transition_option_exemple.png)
 
-   * Wählen Sie den betreffenden Versand direkt aus. Wählen Sie in diesem Fall einen zuvor erstellten Versand aus der Dropdown-Liste des Felds **[!UICONTROL Versand]** aus.**&#x200B;**
+   * Wählen Sie den betreffenden Versand direkt aus. Wählen Sie in diesem Fall einen zuvor erstellten Versand aus der Dropdown-Liste des Felds **[!UICONTROL Versand]** aus.****
 
      Standardmäßig enthält die Liste die im Ordner **Sendungen** gespeicherten Kommunikationen, die noch nicht abgeschlossen sind. Klicken Sie auf das Symbol **[!UICONTROL Verknüpftes Element auswählen]**, um auf andere Ordner zugreifen zu können.
 
-     ![Versandabschnitt mit der Option Explizit und dem Symbol Link auswählen neben dem Feld Versand &#x200B;](assets/diffusion_edit_1.png)
+     ![Versandabschnitt mit ausgewähltem „Explizit“ und dem Link-Symbol von Select neben dem Versandfeld](assets/diffusion_edit_1.png)
 
      Wählen Sie im Feld **[!UICONTROL Ordner]** den gewünschten Ordner aus oder klicken Sie auf **[!UICONTROL Unterordner anzeigen]**, um alle in den Unterordnern enthaltenen Sendungen anzuzeigen:
 
-     ![Fenster zur Versandauswahl mit dem Feld Ordner auf Sendungen und dem Symbol Unterordner anzeigen](assets/diffusion_edit_2.png)
+     ![Fenster zur Versandauswahl mit dem Feld „Ordner“ auf „Sendungen“ und dem Symbol „Unterordner anzeigen“](assets/diffusion_edit_2.png)
 
      Nach der Auswahl des gewünschten Versands können Sie diesen durch Klick auf das Symbol **[!UICONTROL Verknüpftes Element öffnen]** anzeigen.
 
    * Erstellen Sie ein Script zur Berechnung des Versands. Wählen Sie dazu die Option **[!UICONTROL Wird durch ein Script erstellt]** und geben Sie das Script ein. Sie können ein Eingabefenster öffnen, indem Sie auf **[!UICONTROL Bearbeiten...]** klicken. Im folgenden Beispiel wird die Versandkennung wiederhergestellt:
 
-     ![Wird durch eine Skriptoption mit dem Fenster Skript bearbeiten berechnet, das den Ausdruck vars.deliveryId anzeigt](assets/diffusion_edit_3.png)
+     ![Wird durch eine Skriptoption berechnet, wobei im Fenster Skript bearbeiten der Ausdruck vars.deliveryId angezeigt wird](assets/diffusion_edit_3.png)
 
-   * Erstellen Sie einen neuen Versand. Wählen Sie die gewünschte Versandvorlage aus.**&#x200B;**
+   * Erstellen Sie einen neuen Versand. Wählen Sie die gewünschte Versandvorlage aus.****
 
-     ![Neu, basierend auf einer Vorlage erstellt mit einer ausgewählten Versandvorlage und dem Symbol Link bearbeiten](assets/diffusion_edit_4.png)
+     ![Neu, basierend auf einer Vorlagenoption mit ausgewählter Versandvorlage und dem Symbol Link bearbeiten](assets/diffusion_edit_4.png)
 
      Klicken Sie auf das Symbol **[!UICONTROL Verknüpftes Element auswählen]**, um die Ordner zu durchsuchen und auf **[!UICONTROL Verknüpftes Element öffnen]**, um die ausgewählte Vorlage anzuzeigen.
 
@@ -81,19 +87,19 @@ Mit einer Aktivität des Typs **Versand** können Sie eine Versandaktion erstell
 
    Die Empfängerinnen und Empfänger können durch die eingehenden Ereignisse angegeben werden, beispielsweise nach einem Dateiimport oder in einer Versandaktion. Sie können auch in einer oder mehreren Dateien gespeichert werden.
 
-   ![Abschnitt Empfänger mit den durch das/die eingehende(n) Ereignis(e) angegebenen Optionen, die in den Versand- und Datei(en) angegeben sind](assets/diffusion_edit_5.png)
+   ![Empfängerabschnitt mit den durch das/die eingehende(n) Ereignis(e) angegebenen Optionen, angegeben im Versand und Datei(en)](assets/diffusion_edit_5.png)
 
 1. **Content**
 
    Der Versandinhalt kann entweder direkt im Versand oder über das eingehende Ereignis definiert werden.
 
-   ![Inhaltsabschnitt mit „Wird durch das eingehende Ereignis angegeben“ und „Wird in den Versandoptionen angegeben“](assets/diffusion_edit_6.png)
+   ![Inhaltsabschnitt mit Angabe in den Versandoptionen durch das eingehende Ereignis und angegeben](assets/diffusion_edit_6.png)
 
 1. **Auszuführende Aktion**
 
    Der Versand kann gespeichert, vorbereitet oder gestartet werden. Weitere Optionen sind die Schätzung der Zielgruppe und das Auslösen eines Testversands.
 
-   ![Aktion zur Durchführung der Optionen „Speichern“ zum Vorbereiten und Starten und zur Option „Ausgehende Transition erzeugen“](assets/diffusion_edit_7.png)
+   ![Aktion zur Durchführung der Optionen „Speichern“, „Vorbereiten und starten“ und „Ausgehende Transition erzeugen“](assets/diffusion_edit_7.png)
 
    Wählen Sie eine der möglichen Optionen aus:
 
@@ -121,13 +127,13 @@ Mit einer Aktivität des Typs **Versand** können Sie eine Versandaktion erstell
 
    Im Tab **Script** können die Versandparameter angepasst werden.
 
-   ![Registerkarte „Script“ der Versandaktivität mit einem Script zur Änderung des Versandobjekts, das die Versandbezeichnung festlegt](assets/edit_diffusion_fil_script.png)
+   Registerkarte ![Script der Versandaktivität mit einem Script zur Änderung des Versandobjekts, das die Versandbezeichnung festlegt](assets/edit_diffusion_fil_script.png)
 
 ## Beispiel: Versand-Workflow {#example--delivery-workflow}
 
 Erstellen Sie einen neuen Workflow und fügen Sie Aktivitäten aus der unten dargestellten Grafik hinzu:
 
-![Workflow mit Start-, Versand- und Validierungsaktivitäten, dann Versandkontrolle mit Ja und Ende mit Nein](assets/new-workflow-5.png)
+![Workflow mit Start-, Versand- und Validierungsaktivitäten, dann Versandkontrolle auf Ja und Ende auf Nein](assets/new-workflow-5.png)
 
 Öffnen Sie die **Versand**-Aktivität und definieren Sie die Eigenschaften folgendermaßen:
 
@@ -135,7 +141,7 @@ Erstellen Sie einen neuen Workflow und fügen Sie Aktivitäten aus der unten dar
 * Aktivieren Sie im Bereich **[!UICONTROL Empfänger]** die Option **[!UICONTROL Im Versand angegeben]**.
 * Behalten Sie im Bereich **[!UICONTROL Auszuführende Aktion]** die Standardoption **[!UICONTROL Vorbereiten]** bei.
 
-![Versandaktivität mit „Neu“, basierend auf einer Vorlage erstellt, in den Versandempfängern angegeben und ausgewählt „Vorbereiten“](assets/new-workflow-param-delivery.png)
+![Versandaktivität mit Neu, basierend auf einer Vorlage erstellt, in den Versandempfängern angegeben und ausgewählt ](assets/new-workflow-param-delivery.png)
 
 Klicken Sie nun auf **[!UICONTROL OK]**, um das Eigenschaftenfenster zu schließen. Sie haben nun eine Aktivität konfiguriert, mit der ein neuer Versand erstellt und vorbereitet wird, und zwar basierend auf einer Versandvorlage, in der die Zielgruppe angegeben wird.
 

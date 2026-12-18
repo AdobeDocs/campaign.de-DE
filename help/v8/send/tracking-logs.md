@@ -5,6 +5,7 @@ feature: Monitoring
 role: User
 level: Beginner
 exl-id: df494786-5950-4646-aa9c-4dde45845057
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/yiuHvMtsmTULvX9X0ZjlMexNMsXpyGhkosOyMc-VoTs'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,20 +33,26 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '392'
-ht-degree: 10%
+source-wordcount: '423'
+ht-degree: 9%
 ---
 # Zugriff auf Trackinglogs {#accessing-the-tracking-logs}
 
-Wenn der Versand ausgeführt und das Tracking aktiviert wurde, **[!UICONTROL der technische Workflow]** Tracking) für das Abrufen der Tracking-Daten zuständig. Sie wird standardmäßig stündlich ausgeführt.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Tracking in Empfängerprofilen und in Sendungen anzeigen können, und überprüfen Sie den technischen Workflow Tracking , damit Sie das Empfängerverhalten analysieren und Interaktionsmuster identifizieren können.
+
+>[!ENDSHADEBOX]
+
+Wenn der Versand ausgeführt und das Tracking aktiviert wurde, ruft der technische Workflow **[!UICONTROL Tracking]** die Tracking-Daten ab. Sie wird standardmäßig stündlich ausgeführt.
 
 ## Tracking in Empfängerprofilen anzeigen {#recipient-tracking}
 
 Die derart gesammelten Informationen reichern die im **[!UICONTROL Tracking]**-Tab der Versandempfänger angezeigten Daten an:
 
-![Registerkarte „Tracking“ eines Empfängerprofils, in dem verfolgte Klicks aufgelistet und mit Datum, Titel, Typ und Versand geöffnet werden](assets/s_ncs_user_select_tracking_tab_from_recipient.png)
+![Registerkarte „Tracking“ eines Empfängerprofils, auf der Klicks und Öffnungen mit Datum, Titel, Typ und Versand aufgelistet sind](assets/s_ncs_user_select_tracking_tab_from_recipient.png)
 
 Auf dieser Registerkarte werden alle vom Empfänger getrackten und angeklickten URLs angezeigt, darunter:
 
@@ -60,13 +67,13 @@ Sie können diese Informationen filtern und sortieren, um das Empfängerverhalte
 
 Tracking-Informationen sind auch über die Registerkarte **[!UICONTROL Tracking]** des Versands zugänglich.
 
-![Registerkarte „Tracking“ eines Versands mit Trackinglogs mit Datum, Titel, Typ und Empfänger](assets/s_ncs_user_select_tracking_tab_from_del.png)
+![Registerkarte „Tracking“ eines Versands, auf der Trackinglogs mit Datum, Titel, Typ und Empfänger aufgelistet sind](assets/s_ncs_user_select_tracking_tab_from_del.png)
 
 Auf dieser Registerkarte können Sie Folgendes anzeigen:
 
-* **[!UICONTROL Tracking-]**: Bietet einen Überblick über Öffnungen, Klicks und andere Tracking-Ereignisse
+* **[!UICONTROL Tracking-Statistiken]**: Bietet einen Überblick über Öffnungen, Klicks und andere Tracking-Ereignisse
 * **[!UICONTROL URLs und Clickstreams]**: Zeigt an, welche Links wie oft angeklickt wurden
-* **[!UICONTROL Klicks]**: Zeigt visuell an, wo Empfängerinnen und Empfänger auf Ihre Nachricht geklickt haben
+* **[!UICONTROL Klicks]**: Zeigt an, wo Empfängerinnen und Empfänger auf Ihre Nachricht geklickt haben
 * **[!UICONTROL Trackinglogs]**: liefert detaillierte, individuelle Trackinglogs
 
 ## Fehlerbehebung beim Tracking {#troubleshooting}
@@ -81,7 +88,7 @@ Der technische Tracking-Workflow muss ausgeführt werden, um Tracking-Daten zu e
 
 So überprüfen Sie den Workflow:
 
-1. Öffnen des **[!UICONTROL Tracking]**-Workflows
+1. Öffnen des Workflows **[!UICONTROL Tracking]**
 1. Letztes Ausführungsdatum überprüfen
 1. Sicherstellen, dass die Workflow-Protokolle keine Fehler enthalten
 

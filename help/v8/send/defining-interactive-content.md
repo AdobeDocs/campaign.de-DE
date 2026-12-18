@@ -26,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1565'
-ht-degree: 85%
+source-wordcount: '1600'
+ht-degree: 83%
 ---
 # Definieren interaktiver Inhalte{#defining-interactive-content}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie AMP für E-Mail-Inhalte erstellen, die Versandanforderungen erfüllen und eine AMP-E-Mail anvisieren und senden, damit Sie das E-Mail-Erlebnis mit komplexen und verwertbaren Inhalten verbessern können.
+
+>[!ENDSHADEBOX]
 
 Mit Adobe Campaign können Sie das interaktive Format [AMP für E-Mail](https://amp.dev/de/about/email/) verwenden, mit dem Sie unter bestimmten Bedingungen dynamische E-Mails senden können.
 
@@ -39,13 +45,13 @@ Mit AMP für E-Mail können Sie Folgendes tun:
 * Testen Sie den Versand von AMP-E-Mails nur an bestimmte, entsprechend konfigurierte Adressen.
 * Senden Sie AMP-E-Mails an Adressen von Gmail oder Mail.ru, nachdem Sie sich bei den entsprechenden Anbietern registriert haben.
 
-Weitere Informationen zum Testen und Senden von AMP-E-Mails finden Sie unter [Targeting einer AMP-E-](#targeting-amp-email).
+Weitere Informationen zum Testen und Senden von AMP-E-Mails finden Sie unter [Targeting einer AMP-E-Mail](#targeting-amp-email).
 
 Diese Funktion ist über ein dediziertes Package in Adobe Campaign verfügbar. Je nach Ihren Berechtigungen und Ihrem Bereitstellungsmodell können Sie dieses Paket installieren oder sich an Adobe wenden, um es für Sie zu installieren.
 
 ## Informationen zu AMP für E-Mail {#about-amp-for-email}
 
-Verwenden Sie das neue Format **AMP für E**, um AMP-Komponenten in Ihre Nachrichten einzuschließen und das E-Mail-Erlebnis mit komplexen und verwertbaren Inhalten zu verbessern. Über moderne App-Funktionen, die direkt in E-Mails verfügbar sind, können Empfänger dynamisch mit Inhalten in der Nachricht selbst interagieren.
+Verwenden Sie das neue Format von **AMP für E-Mail**, um AMP-Komponenten in Ihre Nachrichten einzuschließen und das E-Mail-Erlebnis mit komplexen und verwertbaren Inhalten zu verbessern. Über moderne App-Funktionen, die direkt in E-Mails verfügbar sind, können Empfänger dynamisch mit Inhalten in der Nachricht selbst interagieren.
 
 Beispiel:
 * Mit AMP geschriebene E-Mails können interaktive Elemente wie Bilderkarussells enthalten.
@@ -56,7 +62,7 @@ AMP for Email ist mit vorhandenen E-Mails kompatibel. Die AMP-Version der Nachri
 
 Weitere Informationen zum AMP for Email-Format, Spezifikationen und Anforderungen finden Sie in der [AMP-Entwicklerdokumentation](https://amp.dev/documentation/guides-and-tutorials/learn/email-spec/amp-email-format/?format=email).
 
-![Wiedergabesymbol für das AMP für E-](assets/do-not-localize/how-to-video.png)-Video[Entdecken Sie diese Funktion im Video](#amp-email-video)
+![Wiedergabesymbol für AMP für E-Mail-Video](assets/do-not-localize/how-to-video.png) [Funktion im Video entdecken](#amp-email-video)
 
 ## Wichtige Schritte bei der Verwendung von AMP for Email mit Adobe Campaign {#key-steps-to-use-amp}
 
@@ -87,7 +93,7 @@ Gehen Sie wie unten beschrieben vor, um eine E-Mail im AMP-Format zu erstellen.
 
 1. Klicken Sie auf den Tab **[!UICONTROL AMP-Inhalt]**.
 
-   ![E-Mail-Versand mit hervorgehobener Registerkarte „AMP-Inhalt“ und angezeigtem AMP-Quell-Code](assets/amp_tab.png)
+   ![E-Mail-Versand mit hervorgehobener Registerkarte „AMP-Inhalt“ und angezeigtem AMP-Quellcode](assets/amp_tab.png)
 
 1. Bearbeiten Sie den AMP-Inhalt entsprechend Ihren Anforderungen.
 
@@ -99,7 +105,7 @@ Gehen Sie wie unten beschrieben vor, um eine E-Mail im AMP-Format zu erstellen.
 
 1. Personalisieren Sie Ihren AMP-Inhalt nach Bedarf, wie Sie es normalerweise mit dem HTML-Format in Adobe Campaign tun würden, mithilfe von Personalisierungsfeldern und Gestaltungsbausteinen.
 
-   ![AMP-Inhaltseditor mit einem im Code hervorgehobenen Personalisierungsfeld mit dem Vornamen des Empfängers](assets/amp_tab_perso.png)
+   ![AMP-Inhaltseditor mit einem hervorgehobenen Personalisierungsfeld für den Vornamen des Empfängers im Code](assets/amp_tab_perso.png)
 
 1. Nachdem Sie die Bearbeitung abgeschlossen haben, wählen Sie den gesamten AMP-Inhalt aus und kopieren Sie ihn in den Web-basierten [AMP-Validator](https://validator.ampproject.org) oder eine ähnliche Website.
 
@@ -107,7 +113,7 @@ Gehen Sie wie unten beschrieben vor, um eine E-Mail im AMP-Format zu erstellen.
    >
    >Wählen Sie **AMP4 EMAIL** aus der Dropdown-Liste oben im Bildschirm.
 
-   ![AMP-Validator mit ausgewähltem AMP4EMAIL-Format und fehlgeschlagener Validierungsstatus-Liste der nicht zulässigen relativen URLs](assets/amp_validator.png)
+   ![AMP-Validator mit ausgewähltem AMP4EMAIL-Format und fehlgeschlagener Validierung mit Liste der nicht zulässigen relativen URLs](assets/amp_validator.png)
 
    Fehler werden inline markiert.
 
@@ -216,4 +222,4 @@ Wenn Sie beispielsweise eine Produktliste in Ihrer E-Mail eingefügt haben und d
 
 Im folgenden Video wird erläutert, wie Sie AMP in Adobe Campaign aktivieren und nutzen können.
 
->[!VIDEO](https://video.tv.adobe.com/v/32952?captions=ger&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/29940?quality=12&learn=on)

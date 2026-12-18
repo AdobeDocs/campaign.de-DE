@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 64%
+source-wordcount: '1520'
+ht-degree: 62%
 ---
 # Quarantäne {#quarantine-management}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie sich die Quarantäne von der Quarantäne unterscheidet, warum eine E-Mail, ein Telefon oder ein Gerät unter Quarantäne gestellt wird und wie Sie auf in Quarantäne befindliche Adressen zugreifen und sie entfernen können, damit Sie nicht von Internetzugangsanbietern zur-Blockierungsliste hinzugefügt werden.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign verwaltet für Online-Kanäle (E-Mail, SMS, Push-Benachrichtigung) eine Liste von unter Quarantäne gestellten Adressen. Teilweise werden E-Mails von Providern automatisch als Spam eingestuft, wenn die Anzahl ungültiger Adressen zu hoch ist. Durch die Quarantäne können Sie daher vermeiden, von diesen Providern zur Blockierungsliste hinzugefügt zu werden. Zusätzlich helfen Ihnen Quarantänen, die Kosten des SMS-Versands zu senken, indem fehlerhafte Telefonnummern aus den Sendungen ausgeschlossen werden.
 
@@ -58,11 +64,11 @@ Wenn die Adresse oder Telefonnummer von Empfängern in Quarantäne ist, werden d
 >
 >Wenn Empfängerinnen oder Empfänger Ihre Nachricht als Spam melden oder auf eine SMS mit einem Schlüsselwort wie „STOP“ antworten, wird ihre Adresse oder Telefonnummer als **[!UICONTROL Auf die Blockierungsliste gesetzt]** unter Quarantäne gestellt. Die jeweiligen Profile werden entsprechend aktualisiert.
 
-Dagegen kann sich **Profile** auf der **&#x200B;**-Seite befinden, z. B. nach einer Abmeldung (Opt-out) für einen bestimmten Kanal: Dies bedeutet, dass sie nicht mehr an einen Versand gebunden sind. Hat ein Profil auf der Blockierungsliste für den E-Mail-Kanal zwei E-Mail-Adressen, werden folglich beide Adressen vom Versand ausgeschlossen. Im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** der Registerkarte **[!UICONTROL Allgemein]** des Profils können Sie überprüfen, ob sich ein Profil auf der Blockierungsliste für einen oder mehrere Kanäle befindet. [Weitere Informationen](../audiences/view-profiles.md)
+Andererseits können sich **Profile** auf der **Blockierungsliste** befinden, z. B. nach einer Abmeldung (Opt-out) von einem bestimmten Kanal: Dies bedeutet, dass sie nicht mehr in einen Versand eingebunden sind. Hat ein Profil auf der Blockierungsliste für den E-Mail-Kanal zwei E-Mail-Adressen, werden folglich beide Adressen vom Versand ausgeschlossen. Im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** der Registerkarte **[!UICONTROL Allgemein]** des Profils können Sie überprüfen, ob sich ein Profil auf der Blockierungsliste für einen oder mehrere Kanäle befindet. [Weitere Informationen](../audiences/view-profiles.md)
 
 >[!NOTE]
 >
->Abgemeldete Empfänger über die [&#x200B; „mailto“ List-Unsubscribe-Methode &#x200B;](https://experienceleague.adobe.com/de/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#mailto-list-unsubscribe){target="_blank"} nicht unter Quarantäne gestellt. Sie haben das Abonnement für den [Service](../start/subscriptions.md), der mit dem Versand verknüpft ist, oder werden an die Blockierungsliste gesendet (sichtbar im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** des Profils), wenn für den Versand kein Service definiert wurde.
+>Empfänger, die über die [„mailto“-Abmeldemethode ](https://experienceleague.adobe.com/en/docs/deliverability-learn/deliverability-best-practice-guide/additional-resources/campaign/acc-technical-recommendations#mailto-list-unsubscribe){target="_blank"} abgemeldet wurden, werden nicht in Quarantäne gestellt. Sie haben entweder das Abonnement für den [Service](../start/subscriptions.md) gekündigt, der mit dem Versand verknüpft ist, oder werden an die Blockierungsliste gesendet (im Abschnitt **[!UICONTROL Nicht mehr kontaktieren]** des Profils sichtbar), wenn für den Versand kein Service definiert wurde.
 
 <!--For the mobile app channel, device tokens are quarantined.-->
 
@@ -86,7 +92,7 @@ Wenn ein Benutzer eine E-Mail als Spam kennzeichnet, wird die Nachricht automati
 
 ## Verwaltung von Softbounces {#soft-error-management}
 
-Im Gegensatz zu Hardbounces senden Softbounces eine Adresse nicht sofort in Quarantäne, sondern erhöhen stattdessen einen Fehlerzähler. Wenn der Fehlerzähler den Grenzwert erreicht, wird die Adresse unter Quarantäne gestellt. Weitere Informationen zu weiteren Zustellversuchen und Fehlertypen finden Sie unter [&#x200B; von fehlgeschlagenen Sendungen &#x200B;](delivery-failures.md).
+Im Gegensatz zu Hardbounces senden Softbounces eine Adresse nicht sofort in Quarantäne, sondern erhöhen stattdessen einen Fehlerzähler. Wenn der Fehlerzähler den Grenzwert erreicht, wird die Adresse unter Quarantäne gestellt. Weitere Informationen zu weiteren Zustellversuchen und Fehlertypen finden Sie unter [Fehlgeschlagene Sendungen analysieren](delivery-failures.md).
 
 Der Fehlerzähler wird erneut initialisiert, wenn der letzte signifikante Fehler vor mehr als 10 Tagen aufgetreten ist. Der Status der Adresse wird auf **[!UICONTROL Gültig]** gesetzt und mithilfe des Workflows **[!UICONTROL Datenbankbereinigung]** wird die Adresse aus der Quarantäneliste gelöscht. [Weitere Informationen zu technischen Workflows](../config/workflows.md).
 
@@ -109,7 +115,7 @@ Weitere Informationen zu Versandberichten finden Sie unter [Erste Schritte mit d
 
 Um die Liste der in Quarantäne befindlichen Adressen **für die gesamte Plattform** anzuzeigen, können Campaign-Administratoren zu **[!UICONTROL Administration > Kampagnenverwaltung > Unzustellbarkeitsverwaltung > Adressen unzustellbarer Sendungen]** gehen. In diesem Abschnitt werden unter Quarantäne gestellte Elemente für die Kanäle **E-Mail**, **SMS** und **Push-Benachrichtigungen** aufgeführt.
 
-![Adresse in Quarantäne mit Status, Fehlerursache, Fehlertext und Versandaktion](assets/tech-quarantine.png)
+![Empfänger in Quarantäne mit Status in Quarantäne, Fehlerursache, Fehlertext und Versandaktion](assets/tech-quarantine.png)
 
 >[!NOTE]
 >
@@ -119,7 +125,7 @@ Um die Liste der in Quarantäne befindlichen Adressen **für die gesamte Plattfo
 >
 >Ende 2. Jahr: ((1,22 &#42; 0,33) + 0,33) / (1,5 + 0,75) = 32,5 %.
 
-Darüber hinaus zeigt der integrierte Bericht **[!UICONTROL Fehler und Bounces]** der im Abschnitt **Berichte** dieser Startseite verfügbar ist, Informationen zu den in Quarantäne befindlichen E-Mail-Adressen, zu den aufgetretenen Fehlertypen und zur Verteilung von Fehlern nach Domain. Sie können Daten nach einem bestimmten Versand filtern oder diesen Bericht nach Bedarf anpassen.
+Darüber hinaus zeigt der integrierte Bericht **[!UICONTROL Fehler und Bounces]**, der im Abschnitt **Berichte** auf dieser Startseite verfügbar ist, Informationen zu den in Quarantäne befindlichen Adressen, zu den aufgetretenen Fehlertypen und zur Verteilung von Fehlern nach Domain. Sie können Daten nach einem bestimmten Versand filtern oder diesen Bericht nach Bedarf anpassen.
 
 Weitere Informationen zu Bounce-Adressen finden Sie im [Handbuch mit den Best Practices zur Zustellbarkeit](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/metrics-for-deliverability/bounces.html?lang=de){target="_blank"}.
 
@@ -131,7 +137,7 @@ Wählen Sie dazu das Empfängerprofil aus und klicken Sie auf die Registerkarte 
 
 Sie können für jeden Ordner mit dem integrierten Filter **[!UICONTROL E-Mail-Adresse in Quarantäne]** nur die Empfänger anzeigen, deren E-Mail-Adresse unter Quarantäne steht (siehe unten):
 
-![Menü „Filter der Empfängerliste“ mit hervorgehobenem Filter „E-Mail-Adresse in Quarantäne“](assets/quarantine-filter.png)
+![Menü „Filter der Empfängerliste“ mit hervorgehobenem Filter „Integrierte E-Mail-Adresse in Quarantäne“](assets/quarantine-filter.png)
 
 
 ## Entfernen einer Adresse aus der Quarantäne {#remove-a-quarantined-address}
@@ -143,7 +149,7 @@ Adressen, die bestimmte Bedingungen erfüllen, werden durch den integrierten Wor
 In den folgenden Fällen werden die Adressen automatisch aus der Quarantäneliste entfernt:
 
 * Adressen mit dem Status **[!UICONTROL Fehlerhaft]** werden nach einem erfolgreichen Versand aus der Quarantäneliste entfernt.
-* Adressen mit dem Status **[!UICONTROL Fehlerhaft]** werden aus der Quarantäneliste entfernt, wenn der letzte Softbounce mehr als 10 Tage zurückliegt. Weitere Informationen zum Fehler-Management finden Sie unter [Verwaltung von Softbounces](#soft-error-management).
+* Adressen mit dem Status **[!UICONTROL Fehlerhaft]** werden aus der Quarantäneliste entfernt, wenn der letzte Softbounce mehr als 10 Tage zurückliegt. Weitere Informationen zum Fehler-Management finden Sie unter [Fehler-Management ](#soft-error-management).
 * Adressen mit dem Status **[!UICONTROL Fehlerhaft]**, die mit dem Fehler **[!UICONTROL Postfach voll]** zurückkommen, werden nach 30 Tagen aus der Quarantäneliste entfernt.
 
 Ihr Status ändert sich dann in **[!UICONTROL Gültig]**.
@@ -156,7 +162,7 @@ Ihr Status ändert sich dann in **[!UICONTROL Gültig]**.
 
 Bei Bedarf können Sie eine Adresse auch manuell aus der Quarantäneliste entfernen. Um eine Adresse manuell aus der Quarantäne zu entfernen, können Sie im Knoten **[!UICONTROL Administration > Kampagnen-Management > Unzustellbarkeitsverwaltung > Adressen unzustellbarer Sendungen]** ihren Status in **[!UICONTROL Gültig]** ändern.
 
-![Adresseneintrag mit geöffneter Dropdown-Liste „Status“ und ausgewähltem Status, um ihn aus der Quarantäne zu entfernen](assets/tech-quarantine-status.png)
+![Adressdatensatz, bei dem die Dropdown-Liste „Status“ geöffnet und der Status Gültig ausgewählt ist, um ihn aus der Quarantäne zu entfernen](assets/tech-quarantine-status.png)
 
 ### Massenaktualisierungen {#unquarantine-bulk}
 
@@ -164,18 +170,18 @@ Möglicherweise müssen Sie in bestimmten Situationen Massenaktualisierungen auf
 
 So führen Sie eine Massenaktualisierung durch:
 
-1. Erstellen eines Workflows und Hinzufügen einer Abfrage in der Quarantänetabelle (**[!UICONTROL nms:address]**), um betroffene Empfänger zu filtern
+1. Erstellen Sie einen Workflow und fügen Sie eine Abfrage für die Quarantänetabelle (**[!UICONTROL nms:address]**) hinzu, um betroffene Empfänger zu filtern
 2. Verwenden Sie Abfragebedingungen, um Adressen zu identifizieren, die nicht in Quarantäne gestellt werden sollen, z. B.:
-   * **E-Mail-Domain (@domain)** ist gleich den betroffenen ISP-Domains
-   * **Aktualisierungsstatus (@lastModified)** innerhalb des Zeitrahmens des Ausfalls
-   * **Status (@status)** entspricht Quarantänestatus
-3. Fügen Sie die Aktivität **[!UICONTROL Daten aktualisieren]** hinzu, um den Adressenstatus auf &quot;**[!UICONTROL &quot;]**
+   * **E-Mail-Domain (@domain)** ist gleich der/den betroffenen ISP-Domain(s)
+   * **Statusaktualisierung (@lastModified)** innerhalb des Zeitrahmens des Ausfalls
+   * **Status (@status)** ist gleich Quarantänestatus
+3. Fügen Sie eine Aktivität vom Typ **[!UICONTROL Daten-Update]** hinzu, um den Adressenstatus auf **[!UICONTROL Gültig]** festzulegen
 
-Die Adressen werden dann durch den Workflow **[!UICONTROL Datenbankbereinigung“ automatisch aus der Quarantäneliste entfernt]** können in zukünftige Sendungen aufgenommen werden.
+Die Adressen werden dann durch den Workflow **[!UICONTROL Datenbankbereinigung]** automatisch aus der Quarantäneliste entfernt und können in zukünftige Sendungen aufgenommen werden.
 
 ## Verwandte Themen
 
-* [Fehlgeschlagene Sendungen verstehen](delivery-failures.md) - Erfahren Sie mehr über die verschiedenen Arten von fehlgeschlagenen Sendungen und darüber, wie Campaign mit Bounces umgeht.
+* [Fehlgeschlagene Sendungen analysieren](delivery-failures.md) - Erfahren Sie mehr über die verschiedenen Arten von fehlgeschlagenen Sendungen und darüber, wie Campaign mit Bounces umgeht.
 * [Sendungen überwachen](delivery-dashboard.md) - Auf Versandlogs zugreifen und die Versandleistung überwachen
-* [Best Practices beim Versand](../start/delivery-best-practices.md) - Best Practices für die Aufrechterhaltung einer guten Zustellbarkeit und das Vermeiden von Quarantänen
+* [Best Practices für den Versand](../start/delivery-best-practices.md) - Best Practices zur Aufrechterhaltung einer guten Zustellbarkeit und zur Vermeidung von Quarantänen
 

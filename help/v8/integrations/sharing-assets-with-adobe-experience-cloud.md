@@ -28,12 +28,18 @@ subfeature_v2:
     internal-label: Target integration
   - id: 2e08b477-1993-5928-975d-5f4cabe8fbe0
     internal-label: Asset Sharing
-source-git-commit: 7061094293c7c6c0d43219463dd81edf76a9e3fb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '158'
-ht-degree: 100%
+source-wordcount: '193'
+ht-degree: 81%
 ---
-# Freigeben von Assets mit Adobe Experience Cloud{#sharing-assets-with-adobe-experience-cloud}
+# Assets mit Adobe Marketing Cloud freigeben{#sharing-assets-with-adobe-experience-cloud}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie beim Bearbeiten eines E-Mail-Versands oder einer Landingpage Assets aus Ihren Adobe Experience Cloud-Bibliotheken platzieren, damit Sie ein zentralisiertes Repository Marketing-fähiger Assets verwenden können.
+
+>[!ENDSHADEBOX]
 
 [Experience Cloud Assets](https://experienceleague.adobe.com/de/docs/core-services/interface/services/audiences/overview){target="_blank"} bietet ein zentrales Repository Marketing-fähiger Elemente, die Sie in allen Lösungen gemeinsam nutzen können. Ein Asset ist ein digitales Dokument, Bild, Video oder eine Audiodatei.
 

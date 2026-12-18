@@ -38,12 +38,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1484'
-ht-degree: 98%
+source-wordcount: '1515'
+ht-degree: 96%
 ---
 # Formatierung{#formatting}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie JavaScript-Vorlagen und XSL-Stylesheets, Referenzbilder und Datumsformate erstellen, damit Sie jederzeit eine Vorschau des Ausgabedokuments generieren können.
+
+>[!ENDSHADEBOX]
 
 ## JavaScript-Templates {#javascript-templates}
 
@@ -590,7 +596,7 @@ Im Formular wird das Bildauswahlfeld mit folgender Syntax deklariert:
 
 >[!NOTE]
 >
->Konfiguration und Verwendung **[!UICONTROL öffentlicher Ressourcen]** werden in [diesem Abschnitt](https://experienceleague.adobe.com/de/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"} beschrieben.
+>Konfiguration und Verwendung **[!UICONTROL öffentlicher Ressourcen]** werden in [diesem Abschnitt](https://experienceleague.adobe.com/en/docs/campaign-classic/using/installing-campaign-classic/install-campaign-on-prem/initial-configuration/deploying-an-instance#managing-public-resources){target="_blank"} beschrieben.
 
 ## Datumsangaben {#date-display}
 

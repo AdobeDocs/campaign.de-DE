@@ -31,14 +31,18 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1109'
-ht-degree: 100%
+source-wordcount: '1150'
+ht-degree: 96%
 ---
 # Allgemeine Beispiele für den Import {#import-operations-samples}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Empfängerliste importieren, neue Datensätze aus einer Textdatei importieren und Datensätze aktualisieren, einfügen oder anreichern können, damit Sie den Werten in der Datenbank oder in der Textdatei Priorität einräumen können.
+
+>[!ENDSHADEBOX]
 
 ## Import aus einer Empfängerliste {#example--import-from-a-list-of-recipients}
 

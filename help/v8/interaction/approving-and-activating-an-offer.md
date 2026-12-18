@@ -21,20 +21,24 @@ feature_v2:
     internal-label: Interaction
   - id: ea08db70-4682-59a2-9408-9aedd9548e07
     internal-label: Offers
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '887'
-ht-degree: 73%
+source-wordcount: '917'
+ht-degree: 71%
 ---
 # Genehmigen und Aktivieren eines Angebots{#approving-and-activating-an-offer}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Angebotsinhalte und -eignungen genehmigen, Genehmigungen verfolgen und ein Angebot veröffentlichen können, damit es in die Live-Umgebung dupliziert und bereitgestellt werden kann.
+
+>[!ENDSHADEBOX]
 
 Nach Erstellung des Angebotsinhalts müssen Sie ihn validieren, damit er in die Live-Umgebung dupliziert und bereitgestellt werden kann. Die Validierung betrifft den Angebotsinhalt und seine Eignung.
 
 Ein Banner im Dashboard zeigt den Validierungsstatus an.
 
-![Dashboard-Banner des Angebots, das angibt, dass die Genehmigung für das Angebot aussteht, mit der Schaltfläche Genehmigung.](assets/offer_validate_001.png)
+![Banner des Angebots-Dashboards, das angibt, dass die Genehmigung für das Angebot aussteht, mit der Schaltfläche „Genehmigung“.](assets/offer_validate_001.png)
 
 ## Angebotsinhalte validieren {#approving-offer-content}
 
@@ -50,9 +54,9 @@ Sie haben daher die Möglichkeit, den Inhalt eines Angebots für gewisse Platzie
 
 Gehen Sie wie folgt vor, um den Inhalt eines Angebots zu validieren:
 
-1. Klicken Sie auf **[!UICONTROL Genehmigung]** und wählen Sie **[!UICONTROL Popup]** Inhalt genehmigen“ aus.
+1. Klicken Sie auf die Schaltfläche **[!UICONTROL Genehmigung]** und wählen Sie **[!UICONTROL Inhalt genehmigen]** im Popup.
 
-   ![Menü „Genehmigung“ mit ausgewähltem „Inhalt genehmigen“, über das die Aktion im Angebotsdialogfeld geöffnet wird.](assets/offer_validate_002.png)
+   ![Genehmigungsmenü mit ausgewähltem Inhalt genehmigen, wodurch die Aktion im Angebotsdialogfeld geöffnet wird.](assets/offer_validate_002.png)
 
 1. Geben Sie für jede Angebotsdarstellung mithilfe der Dropdown-Liste an, ob sie in der Live-Umgebung veröffentlicht oder in der Design-Umgebung in Bearbeitung gelassen werden soll. Bestätigen Sie Ihre Wahl durch Klick auf die Schaltfläche **[!UICONTROL Inhaltsvalidierung]**.
 
@@ -60,7 +64,7 @@ Gehen Sie wie folgt vor, um den Inhalt eines Angebots zu validieren:
 
    Nach erfolgter Validierung werden die Informationen im Angebots-Dashboard aktualisiert.
 
-   ![Angebot-Dashboard nach der Genehmigung: Darstellungsform zeigt Aktiviert und der Abschnitt Genehmigungen zeigt Inhalte genehmigt an.](assets/offer_validate_004.png)
+   ![Das Angebots-Dashboard nach der Genehmigung: Die Darstellung zeigt Aktiviert an, und der Abschnitt Genehmigungen zeigt genehmigte Inhalte.](assets/offer_validate_004.png)
 
    >[!NOTE]
    >
@@ -80,7 +84,7 @@ Die Eignungsvalidierung umfasst die Prüfung der Gewichtung sowie der im Angebot
 
 * Falls Sie die Eignungsregeln ändern möchten, müssen Sie die Eignung zunächst **[!UICONTROL Ablehnen]**. Bestätigen Sie Ihre Wahl durch Klick auf die Schaltfläche **[!UICONTROL Eignungsvalidierung]**.
 
-  ![Dialogfeld für die Eignungsvalidierung mit ausgewählter Option „Ablehnen“, einem Kommentar und der Schaltfläche für die Eignungsvalidierung.](assets/offer_validate_007.png)
+  ![Dialogfeld für die Eignungsvalidierung mit ausgewählter Option „Ablehnen“, Kommentar und Schaltfläche für die Eignungsvalidierung.](assets/offer_validate_007.png)
 
   Die diversen Status werden im Angebots-Dashboard aktualisiert.
 
@@ -88,7 +92,7 @@ Die Eignungsvalidierung umfasst die Prüfung der Gewichtung sowie der im Angebot
 
 * Um die Eignung eines Angebots zu akzeptieren, klicken Sie auf die Schaltfläche **[!UICONTROL Eignung validieren]**.
 
-  ![Schaltfläche „Berechtigung übermitteln“, die die Aktion im Angebotsdialogfeld mit den Optionen „Genehmigen“ und „Ablehnen“ öffnet.](assets/offer_validate_008.png)
+  ![Schaltfläche „Berechtigung übermitteln“, mit der die Aktion im Angebotsdialogfeld mit den Optionen „Genehmigen“ und „Ablehnen“ geöffnet wird.](assets/offer_validate_008.png)
 
   Kreuzen Sie die Option Akzeptieren an, geben Sie gegebenenfalls einen Kommentar ein und klicken Sie zur Bestätigung auf **[!UICONTROL Eignungsvalidierung]**.
 
@@ -102,7 +106,7 @@ Die Eignungsvalidierung umfasst die Prüfung der Gewichtung sowie der im Angebot
 
 Der Validierungsverlauf kann im Dashboard nachvollzogen werden. Klicken Sie hierfür auf den Link **[!UICONTROL Protokoll anzeigen/ausblenden]**.
 
-![Angebots-Dashboard mit den angezeigten Validierungsprotokollen nach dem Klicken auf Protokolle ausblenden/anzeigen, Listenaktion, Typ und genehmigende Person.](assets/offer_validate_012.png)
+![Angebots-Dashboard mit den angezeigten Validierungsprotokollen, nachdem auf „Protokolle ausblenden/anzeigen“ geklickt wurde, Listenaktion, Typ und genehmigende Person.](assets/offer_validate_012.png)
 
 >[!NOTE]
 >
@@ -124,11 +128,11 @@ Sobald Inhalt und Eignung eines Angebots validiert wurden, wird das Angebot durc
 
 Das Angebots-Dashboard in der Design-Umgebung enthält alle Informationen bezüglich seiner Veröffentlichung in der Live-Umgebung, insbesondere den dortigen Angebotstitel.
 
-![Design-Angebots-Dashboard: Bereitstellungsdatum, Banner für Online-Angebote mit dem Status „Veröffentlicht“, Live-Darstellung online.](assets/offer_golive_001.png)
+![Dashboard des Angebots entwerfen: Bereitstellungsdatumsbanner, Online-Link für Angebote mit dem Status „Veröffentlicht“, Live-Darstellung online.](assets/offer_golive_001.png)
 
 Bei freigegebenen Angeboten werden Sie durch Klick auf den Angebotstitel in die Live-Umgebung weitergeleitet. Das dort angezeigte Dashboard enthält alle relevanten Informationen.
 
-![Link zum Dashboard des Live-Angebots, das den Online-Status, die Umgebung sowie den Zeitplan und die Eignungsregeln anzeigt.](assets/offer_golive_002.png)
+![Link zum Dashboard des Live-Angebots, das den Online-Status, die Umgebung, den Zeitplan und die Eignungsregeln anzeigt.](assets/offer_golive_002.png)
 
 ## Angebote deaktivieren {#disabling-an-offer}
 
@@ -142,4 +146,4 @@ Sie können darüber hinaus auch ganze Angebotskategorien deaktivieren. Gehen Si
 >
 >Wenn Sie ein freigegebenes Angebot löschen, wird es in der verknüpften Live-Umgebung automatisch deaktiviert. Nach Ablauf der Aufbewahrungsdauer für Vorschläge werden die deaktivierten Angebote aus der Live-Umgebung gelöscht.
 
-![Bereitstellung des Angebots-Dashboards steht aus, wobei die Schaltfläche Angebot deaktivieren zum Deaktivieren des Angebots verwendet wird.](assets/offer_preview_deactivate.png)
+![Bereitstellung des Angebots-Dashboards steht aus, wobei die Schaltfläche „Angebot deaktivieren“ verwendet wird, um das Angebot zu deaktivieren.](assets/offer_preview_deactivate.png)

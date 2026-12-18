@@ -26,12 +26,18 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '156'
-ht-degree: 79%
+source-wordcount: '194'
+ht-degree: 63%
 ---
 # Durchführen eines SMS-Versands an die Zielgruppe {#sms-send-audience}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen validierten SMS-Versand an die Zielgruppe senden, eine Sendeaktion auswählen und die Analyse ausführen, damit Sie das tatsächliche Volumen der Zielgruppe sehen können, bevor der Versand bestätigt wird.
+
+>[!ENDSHADEBOX]
 
 Nach Validierung Ihrer SMS können Sie diese nun an die entsprechende Zielgruppe senden.
 
@@ -40,7 +46,7 @@ Wählen Sie im daraufhin geöffneten Fenster die für Sie geeignete Aktion aus.
 
    Im folgenden Beispiel wird durch Auswahl von **[!UICONTROL Sendungen schnellstmöglich abschicken]** die Schaltfläche **[!UICONTROL Analysieren]** angezeigt. Klicken Sie auf die Schaltfläche **[!UICONTROL Analysieren]**.
 
-   ![Senden an Hauptzielgruppe des Versands, wobei die Option Versand so bald wie möglich ausgewählt und Analyse hervorgehoben ist](assets/send_action.png){zoomable="yes"}
+   ![An Hauptzielgruppe des Versands senden, wobei „Versand so bald wie möglich ausführen“ ausgewählt und „Analysieren“ hervorgehoben ist](assets/send_action.png){zoomable="yes"}
 
    Adobe Campaign führt die gesamte Kontrolle aus, bevor der Testversand validiert wird. Es wird dabei der tatsächliche Umfang der Zielgruppe angezeigt. Am Ende der Analyse kann auf die Schaltfläche **[!UICONTROL Absendung bestätigen]** geklickt werden.
 

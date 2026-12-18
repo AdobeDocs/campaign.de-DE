@@ -32,14 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '740'
-ht-degree: 82%
+source-wordcount: '781'
+ht-degree: 78%
 ---
 # Opt-out vom Web-Anwendungs-Tracking{#web-application-tracking-opt-out}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Opt-out-Banner konfigurieren und das Opt-out-Cookie mithilfe der -API festlegen, damit Sie das Tracking von Webverhaltensweisen von Endbenutzern stoppen können, die sich über Cookies oder Web-Beacons vom Verhaltens-Tracking abmelden.
+
+>[!ENDSHADEBOX]
 
 Mit Adobe Campaign können Sie das Tracking des Webverhaltens von Endbenutzern stoppen, die das Verhaltens-Tracking über Cookies oder Web-Beacons deaktivieren. Die Funktion bietet auch die Möglichkeit, Endbenutzenden ein Banner mit dieser Option anzuzeigen. Diese Banner können zu Web-Anwendungen oder Landingpages hinzugefügt werden.
 
@@ -66,7 +70,7 @@ Wenn Webtracking aktiviert ist, haben Sie folgende Möglichkeiten:
 * Kein Banner
 * Banner manuell in jeder Seite konfigurieren: Aktivieren Sie diese Option und wählen Sie das Banner in den Seiteneigenschaften auf jeder Seite aus.
 
-  ![Dialogfeld „Seiteneigenschaften“ mit aktivierter Option Ausgehende Transitionen aktivieren.](assets/pageproperties.png)
+  ![Dialogfeldkopfzeile „Seiteneigenschaften“ mit aktivierter Option „Ausgehende Transitionen aktivieren“.](assets/pageproperties.png)
 
 * Banner automatisch in jede Seite einfügen: Wählen Sie das Banner direkt in den Eigenschaften der Webanwendung aus.
 
@@ -106,7 +110,7 @@ Die verfügbaren clientseitigen APIs zur individuellen Anpassung des Banners sin
 
 * **NL.ClientWebTracking.allow()**: Stellt den Wert des Opt-out-Cookies so ein, dass Webtracking erlaubt ist. Webtracking ist standardmäßig erlaubt.
 * **NL.ClientWebTracking.forbid()**: Stellt den Wert des Opt-out-Cookies so ein, dass Webtracking nicht erlaubt ist. Um Webtracking zu verbieten, muss eine Benutzereingabe erfolgen.
-* **NL.ClientWebTracking.closeOptOutBanner(bannerDomElt)**: Schließt das Opt-out-Cookie-Banner, nachdem auf die Schaltfläche Akzeptieren oder Ablehnen geklickt wurde (während der Bubbling-Phase des Klickereignisses).
+* **NL.ClientWebTracking.closeOptOutBanner(bannerDomElt)**: Schließt das Opt-out-Cookie-Banner, nachdem der Benutzer auf die Schaltfläche Akzeptieren oder Ablehnen geklickt hat (während der Bubbling-Phase des Klickereignisses).
 
   bannerDomElt {DOMElement} ist das Stamm-DOM-Element des Cookie-Banners, das entfernt werden muss
 

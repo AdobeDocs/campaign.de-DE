@@ -26,14 +26,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '248'
-ht-degree: 81%
+source-wordcount: '286'
+ht-degree: 70%
 ---
 # Laden (DBMS){#data-loading-rdbms}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Datenquelle und eine Tabelle auswählen, die zu erfassenden Daten auswählen und einen Filter definieren, sodass Sie direkt auf die externe Datenbank zugreifen und nur die für die Zielgruppenbestimmung erforderlichen Daten erfassen können.
+
+>[!ENDSHADEBOX]
 
 Die Aktivität **[!UICONTROL Laden (DBMS)]** dient dem Abruf von für die Zielgruppenbestimmung erforderlichen Daten durch Zugriff auf externe Datenbanken.
 
@@ -43,15 +47,15 @@ Gehen Sie wie folgt vor:
 
 1. Wählen Sie aus der Dropdown-Liste die Datenquelle aus und geben Sie den Namen der Tabelle an, die die zu extrahierenden Daten enthält.
 
-   ![Aktivität Laden (RDBMS) mit einer ausgewählten freigegebenen externen Datenquelle und dem Tabellennamen nmsrecipient.](assets/s_advuser_wf_sgbd_sample_1.png)
+   ![Aktivität „Laden (RDBMS)“ mit ausgewählter freigegebener externer Datenquelle und dem Tabellennamen „nmsrecipient“.](assets/s_advuser_wf_sgbd_sample_1.png)
 
    Der im zugehörigen Feld eingegebene Name der Tabelle dient als Vorlage zum Erfassen der Daten in der externen Datenbank. Der Name der vom Workflow verarbeiteten Tabelle kann berechnet oder von der eingehenden Transition der Datenladeaktivität übermittelt werden. Um die zu verwendende Tabelle auszuwählen, klicken Sie auf den Link **[!UICONTROL Erweitert…]** und wählen Sie die Option **[!UICONTROL Wird durch die Transition angegeben]** oder **[!UICONTROL Explizit]** aus.
 
-   ![Erweiterte Parameter für die Auswahl von Tabellennamen: identisch mit der Vorlage, in der Transition angegeben, explizit.](assets/s_advuser_wf_sgbd_sample_5.png)
+   ![Erweiterte Parameter für die Auswahl von Tabellennamen: Identisch mit der Vorlage, in der Transition angegeben, explizit.](assets/s_advuser_wf_sgbd_sample_5.png)
 
 1. Klicken Sie auf den Link **[!UICONTROL Zu extrahierende Spalten auswählen...]**, um die abzurufenden Daten auszuwählen.
 
-   ![Im Fenster „Zusätzliche Spalten auswählen“ werden die verfügbaren Felder und die für die Extraktion ausgewählten Ausgabespalten aufgelistet.](assets/s_advuser_wf_sgbd_sample_2.png)
+   ![Select-Fenster für zusätzliche Spalten mit einer Liste der verfügbaren Felder und der für die Extraktion ausgewählten Ausgabespalten.](assets/s_advuser_wf_sgbd_sample_2.png)
 
 1. Sie können einen Filter für diese Daten definieren. Klicken Sie dazu auf den Link **[!UICONTROL Abfrage bearbeiten…]**.
 

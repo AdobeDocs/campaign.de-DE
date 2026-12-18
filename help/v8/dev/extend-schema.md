@@ -36,12 +36,18 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '368'
-ht-degree: 67%
+source-wordcount: '401'
+ht-degree: 61%
 ---
 # Schema erweitern{#extend-schemas}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein Erweiterungsschema erstellen, die Datenbankstruktur aktualisieren und das Eingabeformular anpassen, damit Sie das Campaign-Datenmodell an die Anforderungen Ihrer Implementierung anpassen können.
+
+>[!ENDSHADEBOX]
 
 Als technischer Anwender können Sie das Campaign-Datenmodell an die Anforderungen Ihrer Implementierung anpassen: So können Sie Elemente zu einem vorhandenen Schema hinzufügen, ein Element in einem Schema ändern oder Elemente löschen.
 
@@ -54,26 +60,26 @@ Die wichtigsten Schritte zum Anpassen des Campaign-Datenmodells sind:
 >[!CAUTION]
 >Das integrierte Schema darf nicht direkt geändert werden. Wenn Sie ein integriertes Schema anpassen möchten, müssen Sie es erweitern.
 
-Genauere Informationen zu den integrierten Campaign-Tabellen und ihrer Interaktion finden Sie unter [Erste Schritte mit dem Campaign-Datenmodell](datamodel.md). Siehe auch Empfehlungen zum Erstellen eines neuen Schemas in [Neues Schema in Campaign erstellen](create-schema.md).
+Genauere Informationen zu den integrierten Campaign-Tabellen und ihrer Interaktion finden Sie unter [Erste Schritte mit dem Campaign-Datenmodell](datamodel.md). Siehe auch Empfehlungen zum Erstellen eines neuen Schemas in [Erstellen eines neuen Schemas in Campaign](create-schema.md).
 
 Gehen Sie wie folgt vor, um ein Schema zu erweitern:
 
 1. Navigieren Sie im Explorer zum Ordner **[!UICONTROL Administration > Konfiguration > Datenschemata]**.
 1. Klicken Sie auf die Schaltfläche **Neu** und wählen Sie **[!UICONTROL Daten in einer Tabelle mit einem Erweiterungsschema erweitern]**.
 
-   ![Schritt vom Typ Schema mit der Option Daten in der Tabelle mit einem Erweiterungsschema erweitern](assets/extend-schema-option.png)
+   Schritt vom Typ ![Schema mit der Option „Daten in der Tabelle mithilfe eines Erweiterungsschemas erweitern“](assets/extend-schema-option.png)
 
 1. Identifizieren Sie das integrierte Schema, um es zu erweitern und auszuwählen.
 
-   ![Dialogfeld zur Source-Schemaauswahl nach Empfänger gefiltert, mit ausgewählten Empfängern (nms)](assets/extend-schema-select.png)
+   ![Dialogfeld zur Source-Schemaauswahl nach Empfänger gefiltert, Empfänger (nms) ausgewählt](assets/extend-schema-select.png)
 
    Benennen Sie das Erweiterungsschema standardmäßig genauso wie das integrierte Schema und verwenden Sie einen benutzerdefinierten Namespace.  Beachten Sie, dass einige Namespaces nur zur internen Verwendung verfügbar sind. [Weitere Informationen](schemas.md#reserved-namespaces)
 
-   ![Schritt „Schemaparameter“ für das Erweiterungsschema mit Namespace cus, Name recipient und Titel Recipients](assets/extend-schema-validate.png)
+   Schritt mit den ![Schemaparametern für das Erweiterungsschema mit Namespace cus, Empfängername und Empfängerbezeichnung](assets/extend-schema-validate.png)
 
 1. Fügen Sie im Schema-Editor über das Kontextmenü die benötigten Elemente hinzu und speichern Sie sie.
 
-   ![Schema-Editor mit geöffnetem Menü „Einfügen“ für Attribute, mit Auflistung von String, Boolean, Integer, Date und anderen Typen](assets/extend-schema-edit.png)
+   ![Schema-Editor mit geöffnetem Menü „Einfügen“ unter „Attribut“, mit Liste von String, Boolean, Integer, Date und anderen Typen](assets/extend-schema-edit.png)
 
    Im untenstehenden Beispiel fügen wir das Attribut **MembershipYear** hinzu, legen eine Längenbegrenzung für den Nachnamen fest (dieser Grenzwert überschreibt den Standardwert) und entfernen das Geburtsdatum aus dem integrierten Schema.
 
@@ -93,7 +99,7 @@ Gehen Sie wie folgt vor, um ein Schema zu erweitern:
 
 1. Trennen Sie die Verbindung zu Campaign und stellen Sie sie wieder her, um die Aktualisierung der Schemastruktur auf der Registerkarte **[!UICONTROL Struktur]** zu überprüfen.
 
-   ![Registerkarte Struktur des Schemas cus:recipient, in dem die Felder einschließlich des Felds „Neues Mitglied seit“ aufgelistet sind](assets/extend-schema-structure.png)
+   Registerkarte ![Struktur des Schemas cus:recipient mit den Feldern, einschließlich des neuen Mitglieds seit dem Feld](assets/extend-schema-structure.png)
 
 1. Aktualisieren Sie die Datenbankstruktur, um Ihre Änderungen anzuwenden. [Weitere Informationen](update-database-structure.md)
 

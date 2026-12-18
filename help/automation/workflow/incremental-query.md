@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '433'
-ht-degree: 87%
+source-wordcount: '467'
+ht-degree: 81%
 ---
 # Inkrementelle Abfrage{#incremental-query}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine inkrementelle Abfrage planen und ihren Verlauf in Tagen festlegen, sodass Sie regelmäßig eine Zielgruppe anhand eines Kriteriums auswählen und dabei die bereits ausgewählten Personen ausschließen können.
+
+>[!ENDSHADEBOX]
 
 Inkrementelle Abfragen ermöglichen die regelmäßig wiederkehrende Auswahl einer Zielgruppe nach bestimmten Kriterien unter Ausschluss der Population, die in früheren Durchgängen bereits aufgrund dieser Kriterien ausgewählt wurde.
 
@@ -54,15 +58,15 @@ Gehen Sie dazu wie folgt vor:
 
    Im sich öffnenden **[!UICONTROL Planungsassistent]**-Fenster können Sie den Ausführungsrhythmus und den Gültigkeitszeitraum definieren.
 
-   ![Assistent zur Zeitplanbearbeitung: Wöchentliches Intervall, ausgewählter Donnerstag und ein Gültigkeitszeitraum mit den Datumsangaben „Gültig von“ und „Bis“.](assets/s_user_segmentation_wizard_11.png)
+   ![Assistent zur Zeitplanbearbeitung: Wöchentliche Häufigkeit, Donnerstag ausgewählt und ein Gültigkeitszeitraum mit einem gültigen Von- und Bis-Datum.](assets/s_user_segmentation_wizard_11.png)
 
 1. Klicken Sie zur Bestätigung Ihrer Eingaben auf **[!UICONTROL Beenden]**.
 
-   ![Seite mit der Zusammenfassung des Assistenten zur Zeitplanbearbeitung mit der Zeitplanbeschreibung, der Liste der Startzeiten und der Schaltfläche Beenden.](assets/s_user_segmentation_wizard_valid.png)
+   ![Seite mit der Zusammenfassung des Assistenten zur Zeitplanbearbeitung mit der Zeitplanbeschreibung, der Liste der Startzeiten und der Schaltfläche „Beenden“.](assets/s_user_segmentation_wizard_valid.png)
 
 1. Im unteren Bereich des Tabs **[!UICONTROL Planung &amp; Verlauf]** können Sie nähere Angaben zum Verlauf machen.
 
-   ![Registerkarte „Planung und Verlauf“ der inkrementellen Abfrage mit ausgewählter Ausführung des Plans und dem Feld „Verlauf in Tagen“ auf 10.](assets/edit_request_inc.png)
+   ![Registerkarte „Planung und Verlauf von inkrementellen Abfragen“ mit ausgewählter Ausführung des Plans und dem Feld „Verlauf in Tagen“ auf 10.](assets/edit_request_inc.png)
 
    * **[!UICONTROL Verlaufsumfang (Tage)]**
 

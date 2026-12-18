@@ -23,14 +23,18 @@ feature_v2:
     internal-label: Offers
   - id: baf8e746-117b-5e73-b179-0a83edc0295f
     internal-label: Templates
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 76%
+source-wordcount: '237'
+ht-degree: 67%
 ---
 # Angebotsvorlagen{#managing-offer-templates}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Angebotsvorlage erstellen und eine vorhandene duplizieren, damit die Vorlage beim Erstellen eines Angebots angeboten wird.
+
+>[!ENDSHADEBOX]
 
 Angebotsvorlagen sind nativ in Adobe Campaign verfügbar. Sie können sie verwenden, nachdem Sie Ihre Angebote erstellt, dupliziert oder ihre Konfiguration an Ihre Anforderungen angepasst haben. Sie können auch eigene Vorlagen erstellen. Vorlagenangebote werden im Knoten **Ressourcen** > **Vorlagen** > **Angebotsvorlagen** gespeichert.
 
@@ -41,7 +45,7 @@ Gehen Sie wie folgt vor, um eine Angebotsvorlage zu erstellen:
 1. Gehen Sie in den Knoten **Ressourcen** > **Vorlagen** > **Angebotsvorlagen**.
 1. Klicken Sie auf **Neu**.
 
-   ![Ordner „Angebotsvorlagen“ im Explorer, mit hervorgehobener Schaltfläche „Neu“ und der neuen Registerkarte „Allgemein“ des Angebots](assets/offer_model_001.png)
+   ![Ordner der Angebotsvorlagen im Explorer, mit hervorgehobener Schaltfläche „Neu“ und der neuen Registerkarte „Allgemein“ des Angebots](assets/offer_model_001.png)
 
 1. Konfigurieren Sie die Vorlage auf die gleiche Weise wie ein Angebot und bestätigen Sie die Konfiguration durch Klick auf die Schaltfläche **Speichern**.
 

@@ -28,12 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '200'
-ht-degree: 100%
+source-wordcount: '233'
+ht-degree: 85%
 ---
 # Informationen zur deskriptiven Analyse {#about-descriptive-analysis}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit dem Assistenten quantitative oder qualitative beschreibende Analyseberichte erstellen und diese dann freigeben oder exportieren können, damit Sie Statistiken zu den Daten in der Datenbank erstellen können.
+
+>[!ENDSHADEBOX]
 
 Um Statistiken über Daten Ihrer Datenbank zu erzeugen, können Sie Berichte mit deskriptiven Analysen über einen dedizierten Assistenten erstellen und Inhalt und Darstellung entsprechend Ihren Vorstellungen anpassen.
 

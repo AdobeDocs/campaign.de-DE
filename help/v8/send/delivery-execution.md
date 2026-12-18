@@ -5,6 +5,7 @@ feature: Transactional Messaging
 role: User
 level: Beginner, Intermediate
 exl-id: 084607f6-47d8-40c0-89ba-bfbb88fc2e53
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/lF4AHDlqHrKUs5Vp5ycT8aCX-EzMzJG5mdULfZIl0ZY'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -32,12 +33,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '904'
-ht-degree: 86%
+source-wordcount: '938'
+ht-degree: 83%
 ---
 # Senden und Überwachen von Transaktionsnachrichten {#delivery-execution}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Transaktionsnachrichten senden und überwachen und die Message-Center-Berichte und Schwellenwerte verwenden können, damit Sie die Aktivität und den reibungslosen Ablauf der Ausführungsinstanzen steuern können.
+
+>[!ENDSHADEBOX]
 
 ## Senden von Nachrichten{#send-transactional-msg}
 
@@ -86,15 +93,15 @@ Sie haben zudem die Möglichkeit, für jeden Zeitraum die Daten jedes Ereignisse
 
 Die **[!UICONTROL Verarbeitungszeit des Message Centers]** zeigt die wichtigsten Indikatoren im Zusammenhang mit der Echtzeit-Warteschlange an. Auf diesen Bericht kann auch über die Registerkarte **[!UICONTROL Überwachung]** der Kontrollinstanz zugegriffen werden.
 
-![Message Center-Verarbeitungszeitbericht mit Kanal-, Instanz- und Periodenfiltern, Indikatoren und Diagramm](assets/mc-processing-time-report.png)
+![Message-Center-Verarbeitungszeitbericht mit Kanal-, Instanz- und Periodenfiltern, Indikatoren und Diagramm](assets/mc-processing-time-report.png)
 
 Sie können globale Statistiken oder Statistiken anzeigen, die sich auf eine bestimmte Ausführungsinstanz beziehen. Sie können die Daten auch nach Kanal und nach einem bestimmten Zeitraum filtern.
 
 Die im Bereich **[!UICONTROL Kennzahlen über den Zeitraum]** angezeigten Indikatoren werden für den ausgewählten Zeitraum berechnet:
 
-* **[!UICONTROL Durchschnittliche Verweildauer in der Warteschlange]**: Durchschnittliche Dauer, die erfolgreich verarbeitete Ereignisse in Message Center verbringen. Dabei wird nur die Verarbeitungszeit berücksichtigt.
-* **[!UICONTROL Durchschnittliche Sendungsdauer(en)]**: Durchschnittliche Dauer, die erfolgreich verarbeitete Ereignisse in Message Center verbringen. Nur die MTA-Versandzeit wird berücksichtigt.
-* **[!UICONTROL Durchschnittliche Verarbeitungszeit(en)]**: Durchschnittliche Zeit, die erfolgreich verarbeitete Ereignisse in Message Center verbringen. Die Berechnung berücksichtigt die Verarbeitungszeit und MTA-Versanddauer.
+* **[!UICONTROL Durchschnittliche Verweildauer in der Warteschlange]**: Durchschnittliche Dauer, die erfolgreich verarbeitete Ereignisse in Message Center verbracht haben. Dabei wird nur die Verarbeitungszeit berücksichtigt.
+* **[!UICONTROL Durchschnittliche Sendungsdauer]**: Durchschnittliche Dauer, die erfolgreich verarbeitete Ereignisse in Message Center verbracht haben. Nur die MTA-Versandzeit wird berücksichtigt.
+* **[!UICONTROL Durchschnittliche Verarbeitungsdauer]**: Durchschnittliche Dauer, die erfolgreich verarbeitete Ereignisse in Message Center verbracht haben. Die Berechnung berücksichtigt die Verarbeitungszeit und MTA-Versanddauer.
 * **[!UICONTROL Maximale Anzahl an Ereignissen in der Warteschlange]**: Maximale Anzahl der zum gleichen Zeitpunkt in der Message-Center-Warteschlange vorhandenen Ereignisse.
 * **[!UICONTROL Minimale Anzahl an Ereignissen in der Warteschlange]**: Minimale Anzahl der zum gleichen Zeitpunkt in der Message-Center-Warteschlange vorhandenen Ereignisse.
 * **[!UICONTROL Durchschnittliche Anzahl an Ereignissen in der Warteschlange]**: Durchschnittliche Anzahl der zum gleichen Zeitpunkt in der Message-Center-Warteschlange vorhandenen Ereignisse.
@@ -120,7 +127,7 @@ Die im Bereich **[!UICONTROL Kennzahlen über den Zeitraum]** angezeigten Indika
 * **[!UICONTROL Ausgehend (Durchsatz/Std.)]**: Durschnittliche Anzahl der pro Stunde erfolgreich aus Message Center entlassenen Ereignisse (über einen Versand).
 * **[!UICONTROL Ausgehend (Nachrichtenanz.)]**: Anzahl der erfolgreich aus Message Center versandten Nachrichten (über einen Versand).
 * **[!UICONTROL Durchschnittliche Sendungsdauer (Sekunden)]**: Durchschnittliche Dauer, die erfolgreich verarbeitete Ereignisse in Message Center verbringen. Die Berechnung berücksichtigt die Verarbeitungszeit und MTA-Versanddauer.
-* **[!UICONTROL Fehlerrate]**: Anzahl fehlerhafter Ereignisse im Vergleich zur Anzahl der Neuzugänge in der Message-Center-Warteschlange. Folgende Fehler werden berücksichtigt: Routing-Fehler, abgelaufene Ereignisse (Ereignis verbleibt zu lange in der Warteschlange), Versandfehler, vom Versand ignorierte Ereignisse (Quarantäne usw.).
+* **[!UICONTROL Fehlerrate]**: Anzahl der fehlerhaften Ereignisse im Vergleich zur Anzahl der Ereignisse, die in die Message-Center-Warteschlange eingereiht wurden. Folgende Fehler werden berücksichtigt: Routing-Fehler, abgelaufene Ereignisse (Ereignis verbleibt zu lange in der Warteschlange), Versandfehler, vom Versand ignorierte Ereignisse (Quarantäne usw.).
 
 >[!NOTE]
 >

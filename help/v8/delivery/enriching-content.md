@@ -42,12 +42,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '668'
-ht-degree: 100%
+source-wordcount: '702'
+ht-degree: 95%
 ---
 # Anreicherung von Inhalten{#enriching-content}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit Aggregatoren generische Abfragen hinzufügen, Inhalte oder externe Tabellen verknüpfen und Links mit einem JavaScript-Skript anreichern können, damit Sie den Inhalt mit externen Daten anreichern können.
+
+>[!ENDSHADEBOX]
 
 Aggregatoren ermöglichen es Ihnen, den Inhalt mit externen Daten anzureichern. Diese Daten stammen aus generischen Abfragen oder verknüpften Tabellen.
 

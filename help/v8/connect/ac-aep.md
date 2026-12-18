@@ -23,12 +23,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: df8d8e17c486122e23a6db0e44263f9f9632a204
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 78%
+source-wordcount: '682'
+ht-degree: 73%
 ---
 # Freigeben und Synchronisieren von Zielgruppen mit Adobe Experience Platform {#gs-ac-aep}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Adobe Experience Platform-Zielgruppen an Campaign senden, Versand- und Trackinglogs zur Analyse an Adobe Experience Platform zurücksenden und Profilattribute synchronisieren, damit sie regelmäßig aktualisiert werden können.
+
+>[!ENDSHADEBOX]
 
 Die Ziel- und Quell-Connectoren für Adobe Campaign Managed Cloud Service ermöglichen eine nahtlose Integration zwischen Adobe Campaign und Adobe Experience Platform. Diese Integration ermöglicht Ihnen Folgendes:
 
@@ -44,21 +50,21 @@ Die wichtigsten Schritte zum Senden von Adobe Experience Platform-Zielgruppen an
   1. Greifen Sie auf den Adobe Experience Platform-Zielkatalog zu und erstellen Sie eine neue **[!UICONTROL Adobe Campaign Managed Cloud Services]**-Verbindung.
   1. Geben Sie Details zur zu verwendenden Campaign-Instanz an und wählen Sie **[!UICONTROL Zielgruppen-Synchronisierung]** als Synchronisierungstyp.
 
-     ![Konfigurieren Sie die neue Zielseite in Experience Platform, wobei der Synchronisierungstyp „Auswählen“ auf „Zielgruppensynchronisierung“ gesetzt ist](assets/aep-audience-sync.png){width="800" align="center"}
+     ![Konfigurieren der neuen Zielseite in Experience Platform mit dem Synchronisierungstyp &quot;Select&quot; auf „Zielgruppensynchronisierung“](assets/aep-audience-sync.png){width="800" align="center"}
 
   1. Wählen Sie die Segmente aus, die an Adobe Campaign gesendet werden sollen.
   1. Konfigurieren Sie die Attribute, die Sie in die Zielgruppe exportieren möchten.
   1. Sobald der Ablauf konfiguriert wurde, stehen die ausgewählten Zielgruppen zur Aktivierung in Adobe Campaign zur Verfügung.
 
-     ![Adobe Campaign-Konsolenliste des AEP-Zielgruppenordners mit synchronisierten Segmenten und Zielgruppendetails](assets/aep-destination.png){width="800" align="center"}
+     ![Liste der Adobe Campaign-Konsole des AEP-Zielgruppenordners mit synchronisierten Segmenten und Zielgruppendetails](assets/aep-destination.png){width="800" align="center"}
 
-  Detaillierte Informationen zum Konfigurieren des Ziels finden Sie in der Dokumentation zur Adobe Campaign Managed Cloud Services-Verbindung [&#128279;](https://www.adobe.com/go/destinations-adobe-campaign-managed-cloud-services-en){target="_blank"}
+  Detaillierte Informationen zum Konfigurieren des Ziels finden Sie in der [Dokumentation zur Adobe Campaign Managed Cloud Services-Verbindung](https://www.adobe.com/go/destinations-adobe-campaign-managed-cloud-services-en){target="_blank"}
 
 * Verwenden Sie eine **Quellverbindung** von Adobe Campaign Managed Cloud Services, um die Versand- und Trackinglogs von Adobe Campaign an Adobe Experience Platform zu senden:
 
-  Konfigurieren Sie dazu eine neue Adobe Campaign Managed Cloud Services **Source-Verbindung** um Campaign-Ereignisse in Adobe Experience Platform aufzunehmen. Geben Sie Details zur Campaign-Instanz und zu dem zu verwendenden Schema an, wählen Sie einen Datensatz aus, in den Daten aufgenommen werden sollen, und konfigurieren Sie die abzurufenden Felder. [Erfahren Sie, wie Sie eine Quellverbindung für Adobe Campaign Managed Cloud Services erstellen](https://www.adobe.com/go/sources-campaign-ui-en)
+  Konfigurieren Sie eine neue Adobe Campaign Managed Cloud Services **Source-Verbindung**, um Campaign-Ereignisse in Adobe Experience Platform aufzunehmen. Geben Sie Details zur Campaign-Instanz und zu dem zu verwendenden Schema an, wählen Sie einen Datensatz aus, in den Daten aufgenommen werden sollen, und konfigurieren Sie die abzurufenden Felder. [Erfahren Sie, wie Sie eine Quellverbindung für Adobe Campaign Managed Cloud Services erstellen](https://www.adobe.com/go/sources-campaign-ui-en)
 
-  ![Dataset-Aktivitätsseite der Adobe Campaign-Trackinglogs mit aufgenommenen Datensätzen, Batches und Erfolgsstatus](assets/aep-logs.png){width="800" align="center"}
+  ![Seite mit Dataset-Aktivitäten in Adobe Campaign-Trackinglogs mit aufgenommenen Datensätzen, Batches und Erfolgsstatus](assets/aep-logs.png){width="800" align="center"}
 
 ## Synchronisieren von Profilattributen zwischen Adobe Experience Platform und Adobe Campaign {#profile}
 
@@ -75,10 +81,10 @@ Die wichtigsten Schritte zum Synchronisieren von Adobe Experience Platform-Profi
 1. Greifen Sie auf den Adobe Experience Platform-Zielkatalog zu und erstellen Sie eine neue **[!UICONTROL Adobe Campaign Managed Cloud Services]**-Verbindung.
 1. Geben Sie Details zur zu verwendenden Campaign-Instanz an und wählen Sie **[!UICONTROL Profilsynchronisation (nur Aktualisieren)]** als Synchronisierungstyp.
 
-   ![Konfigurieren Sie die neue Zielseite in Experience Platform mit dem Synchronisierungstyp „Auswählen“ und der Einstellung „Profilsynchronisierung“ (nur Update)](assets/aep-profile-sync.png){width="800" align="center"}
+   ![Konfigurieren der neuen Zielseite in Experience Platform mit dem Synchronisierungstyp &quot;Select&quot; auf „Profilsynchronisierung“ (nur Update)](assets/aep-profile-sync.png){width="800" align="center"}
 
 1. Wählen Sie die Segmente aus, die auf die in der Adobe Campaign-Datenbank zu aktualisierenden Profile abzielen.
 1. Konfigurieren Sie die Profilattribute, die Sie in Adobe Campaign aktualisieren möchten.
 1. Sobald der Ablauf konfiguriert wurde, werden die ausgewählten Profilattribute mit Adobe Campaign synchronisiert und für alle Profile aktualisiert, die auf die im Ziel konfigurierten Segmente ausgerichtet sind.
 
-Detaillierte Informationen zum Konfigurieren des Ziels finden Sie in der Dokumentation zur Adobe Campaign Managed Cloud Services-Verbindung [&#128279;](https://www.adobe.com/go/destinations-adobe-campaign-managed-cloud-services-en){target="_blank"}
+Detaillierte Informationen zum Konfigurieren des Ziels finden Sie in der [Dokumentation zur Adobe Campaign Managed Cloud Services-Verbindung](https://www.adobe.com/go/destinations-adobe-campaign-managed-cloud-services-en){target="_blank"}

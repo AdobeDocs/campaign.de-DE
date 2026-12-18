@@ -15,16 +15,22 @@ feature_v2:
 subfeature_v2:
   - id: ed29abcd-b6a8-4d4b-ab8b-b7e746973281
     internal-label: Web Forms
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1034'
-ht-degree: 77%
+source-wordcount: '1071'
+ht-degree: 74%
 ---
 # Umfrage entwerfen{#building-a-survey}
 
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Umfrage erstellen, Felder hinzufügen und Multiple-Choice-Steuerelemente und Fragencontainer konfigurieren, damit Sie die Umfrage für Benutzer verfügbar machen und Antworten in der Datenbank erfassen und archivieren können.
+
+>[!ENDSHADEBOX]
+
 >[!AVAILABILITY]
 >
->Für Campaign-FFDA[Bereitstellungen sind keine Umfragen &#x200B;](../../architecture/enterprise-deployment.md).
+>Für [Campaign FFDA-Bereitstellungen](../../architecture/enterprise-deployment.md) sind keine Umfragen verfügbar.
 
 
 
@@ -48,7 +54,7 @@ Die Seiten des Formulars werden mit einem speziellen Editor erstellt, der die De
 
 Über Formularfelder können Benutzer Informationen eingeben und Optionen auswählen. Diese Felder werden für jede Formularseite mit der ersten Schaltfläche der Symbolleiste im Menü **[!UICONTROL Mithilfe des Assistenten hinzufügen]** erstellt.
 
-![Der Assistent zur Felderstellung wurde im Assistenten über Hinzufügen geöffnet. Es stehen vier Feldoptionen zur Verfügung, mit denen Sie eine zu importierende Frage beantworten können.](assets/s_ncs_admin_survey_add_field_menu.png)
+![Der Assistent zur Felderstellung wurde unter „Hinzufügen“ mithilfe des Assistenten geöffnet. Es stehen vier Feldoptionen unter „Zu importierende Frage beantworten“ zur Verfügung.](assets/s_ncs_admin_survey_add_field_menu.png)
 
 >[!NOTE]
 >
@@ -65,13 +71,13 @@ Wenn Sie einer Umfrage ein Feld hinzufügen, müssen Sie den Typ auswählen. Fol
 
    >[!NOTE]
    >
-   >Speichermodi und Feldimporte werden unter &quot;[&#x200B; Antworten speichern“ &#x200B;](managing-answers.md#storing-collected-answers).
+   >Speichermodi und Feldimporte werden im Abschnitt [Erfasste Antworten speichern](managing-answers.md#storing-collected-answers) beschrieben.
 
 Die Art des hinzuzufügenden Felds (Dropdown-Liste, Textfeld, Kontrollkästchen usw.) hängt vom ausgewählten Speichermodus ab. Der Feldtyp kann im Feld **[!UICONTROL Typ]** auf der Registerkarte **[!UICONTROL Allgemein]** geändert werden. Achten Sie dabei aber darauf, dass der Feldtyp zum Datentyp passt.
 
 ![Registerkarte „Allgemein“ des Seiteneditors mit geöffneter Typenliste, auf der Multiple Choice, das Kombinationsfeld und andere Feldtypen angezeigt werden.](assets/s_ncs_admin_survey_change_type.png)
 
-Die verschiedenen verfügbaren Feldtypen werden unter „Erste [&#x200B; mit Web-Formularen“ &#x200B;](../web/about-web-forms.md).
+Die verschiedenen verfügbaren Feldtypen werden im Abschnitt [Erste Schritte mit Web-Formularen](../web/about-web-forms.md) beschrieben.
 
 ## Elemente einer Umfrage {#survey-specific-elements}
 
@@ -85,7 +91,7 @@ Für Steuerelemente des Typs **[!UICONTROL Multiple Choice]** können Sie eine M
 
 Wenn die Anzahl der ausgewählten Optionen zu groß oder zu klein ist, wird eine entsprechende Nachricht angezeigt.
 
-![Interessensbefragungsseite mit der Fehlermeldung Bitte wählen Sie nicht mehr als vier Interessen.](assets/s_ncs_admin_survey_multichoice_ex2.png)
+![Die Seite der Interessensbefragung zeigt die Fehlermeldung. Bitte wählen Sie nicht mehr als vier Interessen aus.](assets/s_ncs_admin_survey_multichoice_ex2.png)
 
 >[!NOTE]
 >
@@ -93,7 +99,7 @@ Wenn die Anzahl der ausgewählten Optionen zu groß oder zu klein ist, wird eine
 
 Die entsprechende Konfiguration sieht folgendermaßen aus:
 
-![Feld für Mehrfachauswahl, das mehrere Auswahlmöglichkeiten zulässt, wobei 2 Auswahlmöglichkeiten erforderlich und 4 zulässig sind.](assets/s_ncs_admin_survey_multichoice_ex3.png)
+![Feld für Mehrfachauswahl ist so festgelegt, dass mehrere Auswahlen zulässig sind, wobei 2 Auswahlen erforderlich und 4 zulässig sind.](assets/s_ncs_admin_survey_multichoice_ex3.png)
 
 Zusätzlich muss der Speicherort für dieses Eingabefeld ein **archiviertes Feld** vom Typ **[!UICONTROL Mehrfachwerte]** sein:
 
@@ -114,7 +120,7 @@ Verwenden Sie einen Container des Typs **Frage**, um der Seite eine Frage hinzuz
 >
 >Fügen Sie niemals einen **Frage-** Container unterhalb eines anderen **Frage**-Containers in der Hierarchie ein.
 
-![Registerkarte „Fragencontainer - Allgemein“, auf der die Option Titel im HTML-Format eingeben aktiviert ist und der HTML-Editor angezeigt wird.](assets/s_ncs_admin_question_label.png)
+![Registerkarte „Allgemein“ des Fragencontainers mit aktivierter Option „Titel im HTML-Format eingeben“ und angezeigtem HTML-Editor.](assets/s_ncs_admin_question_label.png)
 
 Der Titel der Frage wird im Titelfeld eingegeben. In diesem Fall wird der Stil des Stylesheets des Formulars angewendet. Wählen Sie die Option **[!UICONTROL Titel im HTML-Format angeben]** aus, um die Frage zu personalisieren. Dadurch erhalten Sie Zugriff auf den HTML-Editor.
 
@@ -124,7 +130,7 @@ Der Titel der Frage wird im Titelfeld eingegeben. In diesem Fall wird der Stil d
 
 Beispiel:
 
-![Seitenstruktur mit Fragen-Containern für E-Mail-Format und Verträge und den Registerkarten-Einstellungen der Seite „Allgemein“.](assets/s_ncs_admin_survey_containers_qu_arbo.png)
+![Seitenstruktur mit Fragen-Containern für E-Mail-Format und Verträge und den Registerkarteneinstellungen der Seite „Allgemein“.](assets/s_ncs_admin_survey_containers_qu_arbo.png)
 
 Im obigen Beispiel wird das Rendering wie folgt ausgeführt:
 
@@ -136,11 +142,11 @@ Im obigen Beispiel wird das Rendering wie folgt ausgeführt:
 
 Sie können die Zufallsziehung von Fragen durch Adobe Campaign aktivieren. Dabei können Sie im Feld unten im Konfigurationsfenster die auf der Seite anzuzeigende Anzahl an Fragen angeben.
 
-![Registerkarte „Allgemein“ der Seite mit zufällig ausgewählter Anzeige und der Anzahl der anzuzeigenden Fragen ist auf 1 gesetzt.](assets/s_ncs_admin_survey_containers_qu_display.png)
+![Registerkarte „Allgemein“ der Seite mit zufällig ausgewählter Anzeige und der Anzahl der anzuzeigenden Fragen auf 1 gesetzt.](assets/s_ncs_admin_survey_containers_qu_display.png)
 
 Die Grafik stellt sich folgendermaßen dar:
 
-![Gerenderte Seite mit nur zwei zufällig ausgewählten Fragen, Frage 2 und Frage 3, mit der Schaltfläche Weiter.](assets/s_ncs_admin_survey_containers_qu_display_rendering.png)
+![Gerenderte Seite, auf der nur zwei zufällig ausgewählte Fragen (Frage 2 und Frage 3) mit der Schaltfläche „Weiter“ angezeigt werden.](assets/s_ncs_admin_survey_containers_qu_display_rendering.png)
 
 Wenn die Seite aktualisiert wird, ändert sich die Anzeige der Fragen.
 

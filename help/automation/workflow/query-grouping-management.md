@@ -23,14 +23,18 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '387'
-ht-degree: 78%
+source-wordcount: '425'
+ht-degree: 71%
 ---
 # Abfrage mit Gruppierungsverwaltung {#querying-using-grouping-management}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie den generischen Abfrage-Editor öffnen, Ausgabespalten mit einer Primärschlüsselanzahl auswählen und „Gruppieren nach &quot; + „anwenden, damit Sie Daten gruppieren und eine Auswahl der Gruppierungen treffen können.
+
+>[!ENDSHADEBOX]
 
 Im folgenden Beispiel werden die E-Mail-Domains gesucht, die bei früheren Sendungen mehr als 30-mal kontaktiert wurden.
 
@@ -56,7 +60,7 @@ Gehen Sie wie folgt vor:
 
 1. Kreuzen Sie die Option **[!UICONTROL Gruppierungen verwalten (GROUP BY + HAVING)]** an.
 
-   ![Daten zum Extrahieren des Bildschirms mit den Spalten „E-Mail-Domain“ und „Anzahl (Primärschlüssel)“, Gruppierungen verwalten (GRUPPIEREN NACH + HAVING) aktiviert.](assets/query_editor_nveau_29.png)
+   ![Daten zum Extrahieren des Bildschirms mit den Spalten „E-Mail-Domain“ und „Anzahl (Primärschlüssel)“, „Gruppierungen verwalten“ (GROUP BY + HAVING) aktiviert.](assets/query_editor_nveau_29.png)
 
 1. Ordnen Sie im Fenster **[!UICONTROL Sortierung]** die E-Mail-Domains in absteigender Reihenfolge. Kreuzen Sie hierfür in der Spalte **[!UICONTROL Absteigende Sortierung]** die Option **[!UICONTROL Ja]** an. Klicken Sie auf **[!UICONTROL Weiter]**.
 
@@ -73,9 +77,9 @@ Gehen Sie wie folgt vor:
 
    Dieses Fenster wird ebenfalls nur angezeigt, wenn die Option **[!UICONTROL Gruppierungen verwalten (GROUP BY + HAVING)]** angekreuzt wurde. Hier erfolgt die Filterung des Ergebnisses der Gruppierung (HAVING).
 
-   ![Bildschirm für Gruppierungsbedingungen mit count(primary key) größer als 30 für die HAVING-Klausel.](assets/query_editor_blocklist_05.png)
+   ![Bildschirm für Gruppierungsbedingungen mit einer Anzahl (Primärschlüssel) größer als 30 für die HAVING-Klausel.](assets/query_editor_blocklist_05.png)
 
 1. Da in unserem Beispiel keine spezielle Formatierung erforderlich ist, können Sie im Fenster **[!UICONTROL Datenformatierung]** direkt auf **[!UICONTROL Weiter]** klicken.
 1. Klicken Sie anschließend auf **[!UICONTROL Datenvorschau starten]**. Das Ergebnis zeigt nur eine E-Mail-Domain, die mehr als 30-mal kontaktiert wurde.
 
-   ![Datenvorschau-Bildschirm gibt zwei E-Mail-Domains zurück, nachdem die Vorschau gestartet wurde.](assets/query_editor_blocklist_06.png)
+   ![Datenvorschau-Bildschirm, der zwei E-Mail-Domains zurückgibt, nachdem die Vorschau gestartet wurde.](assets/query_editor_blocklist_06.png)

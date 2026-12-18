@@ -29,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '342'
-ht-degree: 63%
+source-wordcount: '370'
+ht-degree: 58%
 ---
 # SMS-Inhalt erstellen {#sms-content}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie SMS-Text eingeben, Personalisierungsfelder einfügen und eine Vorschau der Nachricht anzeigen, indem Sie einen Empfänger auswählen, damit Sie Ihre Personalisierungseinstellungen überprüfen können.
+
+>[!ENDSHADEBOX]
 
 So konfigurieren Sie den Inhalt Ihres SMS-Versands:
 
@@ -44,13 +50,13 @@ So konfigurieren Sie den Inhalt Ihres SMS-Versands:
 
 1. Sie können Ihre Nachricht personalisieren, indem Sie Personalisierungsfelder einfügen (z. B. den Vornamen hinzufügen) oder vordefinierte Personalisierungsblöcke einfügen (z. B. die Grußformeln hinzufügen). Klicken Sie auf die Schaltfläche „Personalisierung“, um diese hinzuzufügen:
 
-   ![Personalization-Menü, das im Untermenü SMS-Textinhalt geöffnet ist und den Vornamen und andere Felder enthält](assets/sms_perso.png){zoomable="yes"}
+   ![Personalization-Menü öffnen, um den SMS-Textinhalt zu öffnen, wobei das Untermenü „Empfänger“ den Vornamen und andere Felder anzeigt](assets/sms_perso.png){zoomable="yes"}
 
    Nachdem Sie beispielsweise auf **[!UICONTROL Empfänger]** > **[!UICONTROL Vorname]** geklickt haben, wird der SMS-Inhalt mit dem Feld „Personalisierung“ wie folgt personalisiert:
 
-   ![SMS-Textinhalt mit dem in die Nachricht eingefügten Personalisierungsfeld Vorname](assets/sms_perso_recipient.png){zoomable="yes"}
+   ![SMS-Textinhalt mit dem Personalisierungsfeld Vorname, das in die Nachricht eingefügt wurde](assets/sms_perso_recipient.png){zoomable="yes"}
 
-   Weitere Informationen zur Personalisierung in Adobe Campaign finden Sie unter [Erste Schritte mit der Personalisierung](../personalize.md).
+   Weitere Informationen zur Personalisierung in Adobe Campaign finden Sie in [Erste Schritte mit der Personalisierung](../personalize.md).
 
 1. Sie können eine Vorschau Ihres Versandinhalts über die Registerkarte **[!UICONTROL Vorschau]** anzeigen. Um Ihre Personalisierungseinstellungen zu überprüfen, klicken Sie auf die Dropdown-Liste **[!UICONTROL Personalisierung testen]** und wählen Sie eine Empfängerin oder einen Empfänger aus.
 
@@ -58,7 +64,7 @@ So konfigurieren Sie den Inhalt Ihres SMS-Versands:
 
    Anschließend können Sie die Vorschau Ihrer SMS mit der Personalisierung überprüfen:
 
-   ![SMS-Vorschau mit dem Vornamen wird durch den Empfängerwert ersetzt, angezeigt als Text und in einem Telefon-Mock-up](assets/sms_preview_phone.png){zoomable="yes"}
+   ![SMS-Vorschau, bei der der Vorname durch den Empfängerwert ersetzt wurde, angezeigt als Text und in einer Telefonnachbildung](assets/sms_preview_phone.png){zoomable="yes"}
 
 >[!NOTE]
 >

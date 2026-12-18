@@ -37,13 +37,19 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1288'
-ht-degree: 80%
+source-wordcount: '1329'
+ht-degree: 77%
 ---
 
 # Komprimieren und Verschlüsseln von Dateien {#compress-and-encrypt-files}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Dateien vor dem Export komprimieren oder verschlüsseln und vor dem Import dekomprimieren oder entschlüsseln können, damit Sie Daten in einer verschlüsselten Datei auf einen SFTP-Server exportieren und in einem externen System verschlüsselte Daten importieren können.
+
+>[!ENDSHADEBOX]
 
 Mit Adobe Campaign können Sie komprimierte oder verschlüsselte Dateien exportieren und komprimierte oder verschlüsselte Dateien importieren. Sie wenden eine Nachbearbeitung auf die Datei an, wenn Sie sie exportieren, oder eine Vorverarbeitung, bevor Sie sie laden.
 
@@ -51,16 +57,16 @@ Mit Adobe Campaign können Sie komprimierte oder verschlüsselte Dateien exporti
 
 So komprimieren, dekomprimieren, verschlüsseln oder entschlüsseln Sie Dateien:
 
-1. Verwenden Sie das [Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=de){target="_blank"} um Ihre GPG-Schlüssel zu verwalten:
+1. Verwenden Sie das [Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=de){target="_blank"}, um Ihre GPG-Schlüssel zu verwalten:
 
-   * Um **exportierten** zu verschlüsseln, installieren Sie ein GPG-Schlüsselpaar für Ihre Instanz. [Weitere Informationen](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=de#encrypting-data){target="_blank"}
-   * Um **Daten** entschlüsseln, generieren Sie ein Schlüsselpaar aus öffentlichem/privatem Schlüssel. [Weitere Informationen](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=de#decrypting-data){target="_blank"}
+   * Um **exportierte Daten zu** verschlüsseln, installieren Sie ein GPG-Schlüsselpaar für Ihre Instanz. [Weitere Informationen](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=de#encrypting-data){target="_blank"}
+   * Um **importierte**-Daten zu entschlüsseln, generieren Sie ein Schlüsselpaar aus öffentlichem/privatem Schlüssel. [Weitere Informationen](https://experienceleague.adobe.com/docs/control-panel/using/instances-settings/gpg-keys-management.html?lang=de#decrypting-data){target="_blank"}
 
    >[!NOTE]
    >
    >Das Control Panel ist nur für Administratoren zugänglich. Die Schritte, um einem Benutzer Administratorzugriff zu gewähren, finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=de#discover-control-panel){target="_blank"}. [Weitere Informationen über das Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/key-features.html?lang=de){target="_blank"}.
 
-1. Wenden Sie sich an die [Adobe](https://helpx.adobe.com/de/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"}Kundenunterstützung, um die erforderlichen Dienstprogramme (z. B. GPG oder GZIP) auf dem Server zu installieren.
+1. Wenden Sie sich an die [Adobe-Kundenunterstützung](https://helpx.adobe.com/de/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"}, um die erforderlichen Dienstprogramme (z. B. GPG oder GZIP) auf dem Server zu installieren.
 
 ## Komprimieren oder Verschlüsseln von Dateien vor dem Export {#zipping-or-encrypting-a-file}
 
@@ -126,7 +132,7 @@ Die Schritte zum Ausführen dieses Anwendungsfalls lauten wie folgt:
 
 In diesem Video wird gezeigt, wie Daten mithilfe eines GPG-Schlüssels verschlüsselt werden.
 
->[!VIDEO](https://video.tv.adobe.com/v/41328?captions=ger&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36399?quality=12)
 
 ## Entpacken oder Entschlüsseln einer Datei vor dem Import {#unzipping-or-decrypting-a-file-before-processing}
 
@@ -173,7 +179,7 @@ Die Schritte zum Ausführen dieses Anwendungsfalls lauten wie folgt:
 
    ![](assets/gpg_import_workflow.png)
 
-   * **[!UICONTROL Dateiübertragung]** Aktivität: Überträgt die Datei von einer externen Quelle an Campaign. In diesem Beispiel soll die Datei von einem SFTP-Server übertragen werden.
+   * **[!UICONTROL Dateiübertragung]**: Überträgt die Datei von einer externen Quelle an Campaign. In diesem Beispiel soll die Datei von einem SFTP-Server übertragen werden.
    * Aktivität **[!UICONTROL Laden (Datei)]**: Lädt die Daten aus der Datei in die Datenbank und entschlüsselt sie mithilfe des im Control Panel generierten privaten Schlüssels.
 
 1. Öffnen Sie die Aktivität **[!UICONTROL Dateiübertragung]** und geben Sie das externe Konto an, aus dem Sie die verschlüsselte GPG-Datei importieren möchten.
@@ -203,4 +209,4 @@ Die Schritte zum Ausführen dieses Anwendungsfalls lauten wie folgt:
 
 In diesem Video wird gezeigt, wie Daten mithilfe eines GPG-Schlüssels entschlüsselt werden.
 
->[!VIDEO](https://video.tv.adobe.com/v/41359?captions=ger&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/36482?quality=12)

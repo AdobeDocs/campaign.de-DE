@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '147'
-ht-degree: 70%
+source-wordcount: '182'
+ht-degree: 56%
 ---
 # Aggregat-Update{#update-aggregate}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den zu aktualisierenden Cube und das Aggregat auswählen, eine vollständige oder teilweise Aktualisierung konfigurieren und eine Planungsaktivität hinzufügen können, damit Sie die Aktualisierungshäufigkeit der Berechnungen festlegen können.
+
+>[!ENDSHADEBOX]
 
 Die in [Cubes](../../v8/reporting/gs-cubes.md) für Berichtszwecke definierten Aggregate können mit einer bestimmten Aktivität aktualisiert werden. Bei der Konfiguration des Aggregats ist ein **[!UICONTROL Workflow]** verfügbar.
 
@@ -45,10 +51,10 @@ Um ein Aggregat zu aktualisieren, bearbeiten Sie die Aktivität **[!UICONTROL Ag
 
 Sie können eine **vollständige Aktualisierung** oder eine **partielle Aktualisierung** durchführen.
 
-![Aggregat-Aktivität mit den Feldern Cube und Aggregat sowie den Optionen Vollständige Aktualisierung oder Teilaktualisierung aktualisieren.](assets/update-aggregate-details.png)
+![Aggregataktivität mit den Feldern „Cube“ und „Aggregat“ sowie den Optionen „Vollständige Aktualisierung“ oder „Teilaktualisierung“ aktualisieren.](assets/update-aggregate-details.png)
 
 Standardmäßig wird bei jeder Berechnung eine vollständige Aktualisierung ausgeführt. Um eine partielle Aktualisierung zu aktivieren, wählen Sie die entsprechende Option aus und definieren Sie die Aktualisierungsbedingungen.
 
-![Bearbeiten des Fensters Aktualisierungsbedingung mit einem Filter für das Erstellungsdatum nach dem aktuellen Datum abzüglich 1 Monat.](assets/update-aggregate-partial.png)
+![Das Fenster für die Aktualisierungsbedingung mit einem Filter für das Erstellungsdatum nach dem aktuellen Datum abzüglich 1 Monat bearbeiten.](assets/update-aggregate-partial.png)
 
 Es empfiehlt sich, eine **[!UICONTROL Planungsaktivität]** hinzuzufügen, um die Aktualisierungshäufigkeit der Berechnungen festzulegen.

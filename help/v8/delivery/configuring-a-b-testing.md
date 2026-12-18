@@ -31,12 +31,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '270'
-ht-degree: 100%
+source-wordcount: '306'
+ht-degree: 88%
 ---
-# Konfigurieren von A/B-Tests {#configuring-a-b-testing}
+# A/B-Tests konfigurieren {#configuring-a-b-testing}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Workflow mit Abfrage- und Aufspaltungsaktivitäten, der Option „Komplement erzeugen“ und Versandversionen erstellen, damit Sie das Verhalten der Untergruppen in den Versandlogs verfolgen können.
+
+>[!ENDSHADEBOX]
 
 In diesem Abschnitt wird beschrieben, wie Sie einen Workflow zum Durchführen von A/B-Tests erstellen.
 

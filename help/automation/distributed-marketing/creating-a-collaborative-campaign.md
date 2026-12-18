@@ -23,16 +23,20 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: cdc2fbe67fe123c895c8d3d71daffe022ba5c030
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1226'
-ht-degree: 79%
+source-wordcount: '1264'
+ht-degree: 77%
 ---
 # Erstellen einer partizipativen Kampagne{#creating-a-collaborative-campaign-intro}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine partizipative Kampagne erstellen können, und zwar nach Formular, Kampagne, Zielgruppenvalidierung oder als einfache Kampagne. Außerdem erfahren Sie, wie Sie ein Kampagnenkit erstellen, um eine Kampagne für Lokalstellen verfügbar zu machen.
 
-Die Zentralstelle erstellt partizipative Kampagnen basierend auf Kampagnenvorlagen des **verteilten Marketings**. Siehe [Erste Schritte mit dezentralem Marketing](about-distributed-marketing.md).
+>[!ENDSHADEBOX]
+
+Die Zentralstelle erstellt partizipative Kampagnen basierend auf Kampagnenvorlagen des **verteilten Marketings**. Siehe [Erste Schritte mit verteiltem Marketing](about-distributed-marketing.md).
 
 ## Erstellen einer partizipativen Kampagne {#creating-a-collaborative-campaign}
 
@@ -48,7 +52,7 @@ Der Konfigurationsprozess für eine Datenbank einer partizipativen Kampagne ähn
 
 Wählen Sie die Vorlage **[!UICONTROL Partizipative Kampagne (Formular) (opCollaborativeByForm)]** aus, um diese Kampagne zu erstellen.
 
-![Dialogfeld „Neue Marketing-Kampagne“ mit ausgewählter Vorlage „Partizipative Kampagne (Formular)“.](assets/mkg_dist_mutual_op_form2.png)
+![Dialogfeld für neue Marketing-Kampagne mit ausgewählter Vorlage „Partizipative Kampagne (Formular)“.](assets/mkg_dist_mutual_op_form2.png)
 
 Klicken Sie auf der Registerkarte **[!UICONTROL Bearbeiten]** auf den Link **[!UICONTROL Erweiterte Kampagnenparameter...]**, um die Registerkarte **Verteiltes Marketing** aufzurufen.
 
@@ -58,13 +62,13 @@ Speichern Sie Ihre Kampagne. Sie steht Ihnen nun in der Ansicht **Kampagnenkits*
 
 Die **[!UICONTROL Kampagnenkit]**-Liste ermöglicht Ihnen die Verwendung von lokalen Kampagnenvorlagen (native oder duplizierte) sowie Referenzkampagnen für partizipative Kampagnen. So können Sie Kampagnen für unterschiedliche Unternehmenseinheiten erstellen.
 
-![Die Kampagnenkit-Liste mit dem Dialogfeld zur Paketerstellung und der Dropdown-Liste der Referenzkampagnen wird geöffnet.](assets/mkg_dist_mutual_op_form1b.png)
+![Die Kampagnenkit-Liste mit dem Dialogfeld zur Paketerstellung und der Dropdown-Liste „Referenzkampagne“ ist geöffnet.](assets/mkg_dist_mutual_op_form1b.png)
 
 ### Partizipative Kampagne (Kampagnenzugriff) {#by-campaign}
 
 Wählen Sie die Vorlage **[!UICONTROL Partizipative Kampagne (Kampagnenzugriff) (opCollaborativeByCampaign)]** aus.
 
-![Dialogfeld „Neue Marketing-Kampagne“ mit ausgewählter Vorlage Partizipative Kampagne (nach Kampagne).](assets/mkg_dist_mutual_op_by_op2.png)
+![Dialogfeld für neue Marketing-Kampagne mit ausgewählter Vorlage „Partizipative Kampagne (nach Kampagne)“.](assets/mkg_dist_mutual_op_by_op2.png)
 
 Die Lokalstelle kann bei der Kampagnenbestellung die von der Zentralstelle festgelegten Kriterien erfassen und die Kampagne vor der Bestellung auswerten.
 
@@ -78,13 +82,13 @@ Die untergeordnete Kampagne wird von der Lokalstelle ausgeführt. Die übergeord
 
 Über den Link **Liste der verknüpften Kampagnen...** im Kampagnen-Dashboard kann die Zentralstelle alle untergeordneten Kampagnen der **[!UICONTROL partizipativen Kampagne mit Kampagnenzugriff]** einsehen.
 
-![Dashboard der partizipativen Kampagne mit dem Link Liste der verknüpften Kampagnen , über den die Liste der verknüpften Kampagnen geöffnet wird.](assets/mkg_dist_mutual_op_by_op.png)
+![Dashboard der partizipativen Kampagne mit Link zur Liste der verknüpften Kampagnen öffnet die Liste der verknüpften Kampagnen.](assets/mkg_dist_mutual_op_by_op.png)
 
 ### Partizipative Kampagne (Zielgruppenvalidierung) {#by-target-approval}
 
 Wählen Sie die Vorlage **[!UICONTROL Partizipative Kampagne (Zielgruppenvalidierung) (opCollaborativeByValidation)]** aus.
 
-![Dialogfeld „Neue Marketing-Kampagne“ mit ausgewählter Vorlage Partizipative Kampagne (Zielgruppenvalidierung).](assets/mkg_dist_mutual_op_by_valid.png)
+![Dialogfeld für neue Marketing-Kampagne mit ausgewählter Vorlage „Partizipative Kampagne (Zielgruppenvalidierung)“.](assets/mkg_dist_mutual_op_by_valid.png)
 
 >[!NOTE]
 >
@@ -98,7 +102,7 @@ Der Kampagnen-Workflow muss die Aktivität **Lokale Validierung** beinhalten. Di
 
 Eine Datenverteilung des Typs **Lokalstellenverteilung** muss erstellt werden. Mit der Datenverteilungsvorlage können Sie die Anzahl der Einträge aus einer Liste von Gruppierungswerten begrenzen. Klicken Sie unter **[!UICONTROL Ressourcen > Kampagnen-Management > Datenverteilung]** auf das Symbol **[!UICONTROL Neu]**, um eine neue **[!UICONTROL Datenverteilung]** zu erstellen. Für weitere Informationen zur Datenverteilung,
 
-![Datenverteilungsformular mit Zielgruppendimension, Verteilungsfeld und Zuweisungstyp der Lokalstelle.](assets/mkg_dist_data_distribution.png)
+![Datenverteilungsformular mit Zielgruppendimension, Verteilungsfeld und Lokalstellen-Zuweisungstyp.](assets/mkg_dist_data_distribution.png)
 
 Geben Sie die **Zielgruppendimension** sowie das **[!UICONTROL Verteilungsfeld]** an. Wählen Sie als **[!UICONTROL Zuweisungstyp]** die Option **Lokalstelle** aus.
 
@@ -114,7 +118,7 @@ In der Bestätigungs-E-Mail der Kampagnenerstellung erhält die Lokalstelle eine
 
 Der Lokalstelle steht es frei, je nach Kampagneninhalt bestimmte Kontakte zu entfernen.
 
-![Target-Validierungsseite mit einigen gelöschten Kontakten, einem Kommentar und der Schaltfläche Zielgruppe validieren.](assets/mkg_dist_mutual_op_by_valid2.png)
+![Validierungsseite der Zielgruppe mit einigen geleerten Kontakten, einem Kommentar und der Schaltfläche „Zielgruppe validieren“.](assets/mkg_dist_mutual_op_by_valid2.png)
 
 ### Partizipative Kampagne (ohne Konfiguration) {#simple}
 
@@ -142,13 +146,13 @@ Für **partizipative Kampagnen** muss die Zentralstelle einen Anmeldeschluss und
 >
 >Mit der Option **[!UICONTROL Übergabe-Deadline]** kann die Zentralstelle eine Deadline auswählen, bis zu der die Lokalstellen die für die Konfiguration der Kampagne verwendeten Dokumente (Tabellen, Bilder) bereitstellen muss. Dies ist keine obligatorische Option. Das Versäumen dieses Datums hat keine Auswirkungen auf die Kampagnenimplementierung.
 
-![Der Kampagnenkit-Dialog mit dem Abschnitt Ausführungsplanung , einschließlich der Personalisierungs- und Registrierungsfristen.](assets/s_advuser_mkg_dist_create_mutual_entry.png)
+![Das Kampagnenkit-Dialogfeld mit dem Abschnitt „Ausführungsplanung“, einschließlich der Personalisierungs- und Registrierungsfristen.](assets/s_advuser_mkg_dist_create_mutual_entry.png)
 
 ### Zielgruppe {#audience}
 
 Die Zentralstelle muss für die Teilnahme an der Kampagne vorgesehenen Lokalstellen bei der Erstellung der partizipativen Kampagne angeben, außer bei Kampagnen mit Zielgruppenvalidierung.
 
-![Das Dialogfeld Kampagnenkit mit der Schaltfläche Hinzufügen öffnet die Auswahl von Lokalstellen für die Audience.](assets/s_advuser_mkg_dist_create_mutual_entry2.png)
+![Dialogfeld des Kampagnenkits mit der Schaltfläche Hinzufügen zum Öffnen der Auswahl von Lokalstellen für die Audience.](assets/s_advuser_mkg_dist_create_mutual_entry2.png)
 
 >[!CAUTION]
 >
@@ -158,13 +162,13 @@ Die Zentralstelle muss für die Teilnahme an der Kampagne vorgesehenen Lokalstel
 
 In **partizipativen Kampagnen** kann der Validierungsmodus für Bestellungen ausgewählt werden:
 
-![Registerkarte Kampagnenkit bearbeiten mit der Dropdown-Liste Validierungsmodus , die manuelle und automatische Vorgänge bietet.](assets/mkg_dist_edit_kit1.png)
+![Registerkarte „Package bearbeiten“ der Kampagne mit der Dropdown-Liste „Validierungsmodus“, die „Manuell“ und „Automatisch“ anbietet.](assets/mkg_dist_edit_kit1.png)
 
 Im manuellen Modus muss sich die Lokalstelle für die Kampagne anmelden, um teilnehmen zu können.
 
 Im automatischen Modus wird die Lokalstelle im Voraus für die Kampagne angemeldet. Sie kann sich von der Kampagne abmelden oder die Parameter ändern, ohne dass Validierung von der Zentralstelle notwendig ist.
 
-![E-Mail zu Kampagnenabonnement mit den Links Abmelden und Bestellungsparameter ändern](assets/mkg_dist_edit_kit2.png)
+![E-Mail zu Kampagnen-Abonnements mit den Links Abonnement ablehnen und Auftragsparameter ändern.](assets/mkg_dist_edit_kit2.png)
 
 ### Benachrichtigungen {#notifications}
 
@@ -174,7 +178,7 @@ Die Konfiguration der Benachrichtigungen entspricht der für lokale Kampagnen. S
 
 Wenn der Kampagnenkit-Liste eine partizipative Kampagne hinzugefügt wird, werden die Lokalstellen in der von der Zentralstelle definierten Zielgruppe hiervon benachrichtigt (**partizipative Kampagnen (Zielgruppenvalidierung)** haben keine vordefinierte Zielgruppe). Die gesendete Nachricht enthält einen Link, über den Sie sich für die Kampagne registrieren können, wie unten dargestellt:
 
-![E-Mail zu Kampagnenabonnement mit dem Link Für Kampagne registrieren und den Paketdetails.](assets/mkg_dist_mutual_op_notification.png)
+![E-Mail zu Kampagnenabonnement mit dem Link „Für Kampagne registrieren“ und den Paketdetails.](assets/mkg_dist_mutual_op_notification.png)
 
 Diese Nachricht ermöglicht Lokalstellen auch die Anzeige der Beschreibung von der zentralen Benutzerin bzw. dem zentralen Benutzer, die bzw. der das Kit erstellt hat, sowie der mit der Kampagne verknüpften Dokumente. Diese gehören nicht zur Kampagne selbst, stellen jedoch zusätzliche Informationen dazu bereit.
 
@@ -190,4 +194,4 @@ Weitere Informationen hierzu finden Sie im Abschnitt [Validierungsprozess](creat
 
 ## Validieren einer Bestellung {#approving-an-order}
 
-Die Validierung der Bestellung eines partizipativen Kampagnen-Kits entspricht der von lokalen Kampagnen. Siehe &quot;[&#x200B; einer Bestellung](creating-a-local-campaign.md#approving-an-order).
+Die Validierung der Bestellung eines partizipativen Kampagnen-Kits entspricht der von lokalen Kampagnen. Siehe [Validieren einer Bestellung](creating-a-local-campaign.md#approving-an-order).

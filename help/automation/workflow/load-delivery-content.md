@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '401'
-ht-degree: 82%
+source-wordcount: '442'
+ht-degree: 75%
 ---
 # Laden des Versandinhalts{#loading-delivery-content}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein externes Konto definieren, eine HTML-Datei von einem S3-, FTP- oder SFTP-Server herunterladen und mit einem Versandaktivitätsskript laden, damit Sie diesen Inhalt einfach in Adobe Campaign-Sendungen laden können.
+
+>[!ENDSHADEBOX]
 
 Wenn Ihr Versandinhalt in einer auf einem Amazon-S3-, FTP- oder SFTP-Server gespeicherten HTML-Datei verfügbar ist, können Sie diesen Inhalt einfach in Adobe Campaign-Sendungen laden.
 
@@ -47,7 +53,7 @@ Gehen Sie dazu wie folgt vor:
    * das zu verwendende externe Konto für die Verbindung mit dem S3- oder (S)FTP-Server.
    * den Pfad der Datei auf dem S3- oder (S)FTP-Server.
 
-   ![Dateiübertragungsaktivität auf „Datei herunterladen“ eingestellt, wobei ein externes Konto und ein Serverordnerpfad zu einer HTML-Datei verwendet werden](assets/delivery_loadcontent_filetransfertexample.png)
+   ![Dateiübertragungsaktivität auf „Dateidownload“ eingestellt, wobei ein externes Konto und ein Serverordnerpfad zu einer HTML-Datei verwendet werden](assets/delivery_loadcontent_filetransfertexample.png)
 
 1. Fügen Sie eine Aktivität **[!UICONTROL Versand]** hinzu und verbinden Sie sie mit der ausgehenden Transition der Aktivität **[!UICONTROL Dateiübertragung]**. Konfigurieren Sie wie folgt:
 
@@ -56,7 +62,7 @@ Gehen Sie dazu wie folgt vor:
    * Inhalt: Selbst wenn der Inhalt in der vorherigen Aktivität importiert wurde, wählen Sie **[!UICONTROL Im Versand angegeben]** aus. Da der Inhalt direkt aus einer auf einem Remote-Server gespeicherten Datei importiert wird, besitzt er keine Kennung, wenn er vom Workflow verarbeitet wird, und kann nicht als vom Eingangsereignis stammend identifiziert werden.
    * Auszuführende Aktion: Wählen Sie **[!UICONTROL Speichern]**, um den Versand zu speichern und darauf über **[!UICONTROL Kampagnenverwaltung]** > **[!UICONTROL Sendungen]** zugreifen zu können, wenn der Workflow ausgeführt wird.
 
-   ![Versandaktivität mit einem neuen Versand aus einer Vorlage, in der Versandaktion angegebener Inhalt und Speicheraktion](assets/delivery_loadcontent_activityexample.png)
+   ![Versandaktivität mit einem neuen Versand aus einer Vorlage, der in Versand und Aktion angegeben ist Speichern](assets/delivery_loadcontent_activityexample.png)
 
 1. Fügen Sie in der Aktivität **[!UICONTROL Versand]** im Tab **[!UICONTROL Script]** den folgenden Befehl hinzu, um den Inhalt der importierten Datei in den Versand zu laden:
 
@@ -64,7 +70,7 @@ Gehen Sie dazu wie folgt vor:
    delivery.content.html.source=loadFile(vars.filename)
    ```
 
-   ![Registerkarte „Script“ der Versandaktivität mit dem Befehl delivery.content.html.source=loadFile(vars.filename)](assets/delivery_loadcontent_script.png)
+   Registerkarte ![Script der Versandaktivität mit dem Befehl delivery.content.html.source=loadFile(vars.filename)](assets/delivery_loadcontent_script.png)
 
 1. Speichern und starten Sie den Workflow. Unter **[!UICONTROL Kampagnenverwaltung]** > **[!UICONTROL Sendungen]** wird ein neuer Versand mit dem geladenen Inhalt erstellt.
 

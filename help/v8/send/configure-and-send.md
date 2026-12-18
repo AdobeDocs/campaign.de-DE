@@ -5,6 +5,7 @@ feature: Email
 role: User
 level: Beginner
 exl-id: 36033255-1e75-41c1-9816-126777f7330a
+version: Campaign v8, Campaign Classic v7
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
     internal-label: Campaign
@@ -19,14 +20,20 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1530'
-ht-degree: 77%
+source-wordcount: '1563'
+ht-degree: 76%
 ---
 # Konfigurieren und Durchführen des Versands {#configure-delivery}
 
-Greifen Sie auf die Versandparameter zu, um weitere Einstellungen zu konfigurieren und festzulegen, wie Ihre Nachrichten gesendet werden. Sie können für den Versand eine [Priorität](#delivery-priority) definieren, [Schübe](#sending-using-multiple-waves) einrichten und den Versand testen. Sobald diese Konfiguration abgeschlossen ist, können Sie den Versand wie in [Versand bestätigen) &#x200B;](#confirm-delivery). Nachrichten werden dann entweder sofort oder basierend auf dem für den Versand festgelegten [Zeitplan](#schedule-delivery-sending) gesendet.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Versandpriorität festlegen, den Versand in mehreren Schüben durchführen, den Versand bestätigen und planen, damit Sie die Last ausgleichen und eine übermäßige Population vermeiden können.
+
+>[!ENDSHADEBOX]
+
+Greifen Sie auf die Versandparameter zu, um weitere Einstellungen zu konfigurieren und festzulegen, wie Ihre Nachrichten gesendet werden. Sie können für den Versand eine [Priorität](#delivery-priority) definieren, [Schübe](#sending-using-multiple-waves) einrichten und den Versand testen. Sobald diese Konfiguration abgeschlossen ist, können Sie den Versand bestätigen, wie in [Versand bestätigen](#confirm-delivery) beschrieben. Nachrichten werden dann entweder sofort oder basierend auf dem für den Versand festgelegten [Zeitplan](#schedule-delivery-sending) gesendet.
 
 ## Festlegen zusätzlicher Parameter {#delivery-additional-parameters}
 
@@ -81,23 +88,23 @@ Sie können entweder die Größe jeder Welle definieren oder sie zu einem Kalend
 
   Geben Sie im Feld **[!UICONTROL Zeitraum]** die Verzögerung zwischen dem Start zweier aufeinanderfolgender Schübe an. Wenn Sie zum Beispiel **[!UICONTROL 2d]** eingeben, startet der erste Schub sofort, der zweite Schub startet in zwei Tagen, der dritte in vier Tagen usw.
 
-  ![Dialogfeld für die Wellendefinition mit gleich großen Wellen, die auf 30 % eingestellt sind, und einem 2D-Zeitraum zwischen den Wellen](assets/delivery-waves-size.png)
+  Dialogfeld für die ![Wellendefinition mit gleich großen Wellen, die auf 30 % eingestellt sind, und einem 2D-Zeitraum zwischen den Wellen](assets/delivery-waves-size.png)
 
 * **Definieren Sie einen Kalendereintrag für den Versand jedes Schubs**.  Beispielsweise beinhaltet der erste Schub 25 % der Gesamtzahl der im Versand enthaltenen Nachrichten und beginnt sofort. Die beiden nächsten Schübe vervollständigen den Versand und starten in Sechs-Stunden-Intervallen.
 
   Geben Sie in der Spalte **[!UICONTROL Start]** die Verzögerung zwischen dem Start zweier aufeinanderfolgender Schübe an. Geben Sie in der Spalte **[!UICONTROL Größe]** eine feste Zahl oder einen Prozentsatz ein.
 
-  ![Dialogfeld für die Wellendefinition mit einem Kalender mit drei Wellen: 25 % bei 0s, 50 % bei 6h und 25 % bei 6h](assets/delivery-waves-calendar.png)
+  Dialogfeld zur Definition von ![Schüben mit einem Kalender von drei Schüben: 25 % bei 0s, 50 % bei 6h und 25 % bei 6h](assets/delivery-waves-calendar.png)
 
 ### Prüfung der Schub-Planung {#check-waves}
 
-Eine spezifische Typologieregel (**[!UICONTROL Prüfung der Schub-Planung]**) stellt sicher, dass der letzte Schub vor der Versand-Deadline eingeplant ist. Kampagnentypologien und ihre Regeln, die auf der Registerkarte **[!UICONTROL Typologie]** der Versandeigenschaften konfiguriert sind, werden unter „Typologieregeln [&#x200B; Typologien“ &#x200B;](../../automation/campaign-opt/campaign-typologies.md#typology-rules)<!--ref TBC-->.
+Eine spezifische Typologieregel (**[!UICONTROL Prüfung der Schub-Planung]**) stellt sicher, dass der letzte Schub vor der Versand-Deadline eingeplant ist. Kampagnentypologien und ihre Regeln, die auf der Registerkarte **[!UICONTROL Typologie]** der Versandeigenschaften konfiguriert sind, werden in [Typologieregeln und Typologien](../../automation/campaign-opt/campaign-typologies.md#typology-rules)<!--ref TBC--> angezeigt.
 
 >[!IMPORTANT]
 >
 >* Achten Sie darauf, dass die letzten Schübe nicht die Versandgültigkeit überschreiten, die in der Registerkarte **[!UICONTROL Gültigkeit]** festgelegt ist. Anderenfalls werden einige Nachrichten möglicherweise nicht gesendet. Erfahren Sie mehr über den Gültigkeitszeitraum eines Versands in [Gültigkeitszeitraum](delivery-failures.md#valid-period).
 >
->* Planen Sie beim Konfigurieren der letzten Schübe zudem genügend Zeit für weitere Zustellversuche ein. Weitere Informationen zu weiteren Zustellversuchen finden Sie unter [Verwaltung &#x200B;](delivery-failures.md#retries) Zustellversuche).
+>* Planen Sie beim Konfigurieren der letzten Schübe zudem genügend Zeit für weitere Zustellversuche ein. Weitere Informationen zu weiteren Zustellversuchen finden Sie unter [Verwaltung von erneuten Zustellversuchen](delivery-failures.md#retries).
 >
 >* Die Schübe werden ab dem Kontaktdatum des Versands geplant. Wenn der Versand nach der geplanten Zeit einer oder mehrerer Schübe beginnt, werden diese überfälligen Schübe alle zusammen gesendet, anstatt mit Abständen angeordnet zu werden.
 
@@ -120,7 +127,7 @@ Im Folgenden finden Sie die häufigsten Anwendungsbeispiele für Schübe.
 
   Verwenden Sie dazu die Option **[!UICONTROL Schübe in einem Kalender definieren]**. Wählen Sie beispielsweise für den ersten Schub 10 %, für den zweiten 15 % usw. aus.
 
-  ![Schub-Definitionskalender mit fünf Schüben zunehmender Größe, von 10% bis 30%, 12h Abstand](assets/delivery-waves-ex-ramp-up.png)
+  ![Kalender der Wellendefinition mit fünf Wellen zunehmender Größe von 10 % bis 30 %, 12 Stunden Abstand](assets/delivery-waves-ex-ramp-up.png)
 
 * **Kampagnen mit Callcentern**
 
@@ -130,7 +137,7 @@ Im Folgenden finden Sie die häufigsten Anwendungsbeispiele für Schübe.
 
   Wählen Sie dazu die Option **[!UICONTROL Mehrere Schübe derselben Größe planen]**. Geben Sie **[!UICONTROL 20]** als Schubgröße und **[!UICONTROL 1d]** im Feld **[!UICONTROL Zeitraum]** ein.
 
-  ![Dialogfeld für die Wellendefinition mit gleich großen Wellen von 20 Nachrichten und einem 1D-Zeitraum](assets/delivery-waves-ex-call-center.png)
+  Dialogfeld zur Definition von ![Schüben mit gleich großen Schüben von 20 Nachrichten und einem 1D-Zeitraum](assets/delivery-waves-ex-call-center.png)
 
 ## Bestätigen des Versands {#confirm-delivery}
 
@@ -145,11 +152,11 @@ Gehen Sie dazu wie folgt vor:
 
 1. Klicken Sie auf **[!UICONTROL Analysieren]**. Weitere Informationen hierzu finden Sie unter [Versandanalyse](delivery-analysis.md).
 
-   ![Senden an Hauptzielgruppe des Versands, wobei die Schaltfläche „Analysieren“ und die Option „Sendungen schnellstmöglich abschicken“ hervorgehoben sind](assets/delivery-send-analyze.png)
+   ![Senden an die Hauptzielgruppe des Versands, wobei „Versand so bald wie möglich ausführen“ ausgewählt und die Schaltfläche „Analysieren“ hervorgehoben ist](assets/delivery-send-analyze.png)
 
 1. Klicken Sie abschließend auf **[!UICONTROL Versand bestätigen]**, um den Versand der Nachrichten zu starten.
 
-   ![Senden an die Hauptzielgruppe des Versands nach der Analyse, mit hervorgehobener Schaltfläche „Versand bestätigen“](assets/delivery-send-confirm.png)
+   ![Nach der Analyse an das Hauptzieldialogfeld des Versands senden, wobei die Schaltfläche „Versand bestätigen“ hervorgehoben ist](assets/delivery-send-confirm.png)
 
 1. Nun können Sie den Versand-Assistenten schließen und die Durchführung des Versands auf der Registerkarte **[!UICONTROL Versand]** verfolgen (entweder in der Detailansicht des Versands oder in der Versandliste).
 
@@ -176,13 +183,13 @@ Sie können das Senden der Nachrichten auf einen späteren Zeitpunkt verschieben
    >
    >Sobald Sie die Analyse gestartet haben, wird das von Ihnen definierte Kontaktdatum fixiert. Wenn Sie dieses Datum ändern, müssen Sie die Analyse neu starten, damit Ihre Änderungen berücksichtigt werden.
 
-   ![Nachricht Versandvorbereitung abgeschlossen mit Angabe des geplanten Versands für das Datum und der Schaltfläche Versand bestätigen](assets/delivery-send-scheduled.png)
+   ![Nachricht zum Abschluss der Versandvorbereitung mit dem geplanten Datum des Versands und der Schaltfläche Versand bestätigen](assets/delivery-send-scheduled.png)
 
 In der Versandliste erscheint der Versand mit dem Status **[!UICONTROL Ausstehend]**.
 
 Die Terminierung kann auch vorab über die Schaltfläche **[!UICONTROL Planung]** erfolgen.
 
-![Über die Schaltfläche Planung wird ein Dialogfeld Planung geöffnet, wobei die Option Versand planen (keine automatische Ausführung) ausgewählt ist](assets/delivery-scheduling-button.png)
+![Dialogfeld „Planung“ über die Schaltfläche „Planung“ geöffnet, mit ausgewählter Option „Versand planen“ (keine automatische Ausführung)](assets/delivery-scheduling-button.png)
 
 Dies bietet die Möglichkeit, den Versand auf einen späteren Zeitpunkt zu verschieben und ihn im Planungskalender zu verzeichnen.
 
@@ -198,7 +205,7 @@ Datum und Uhrzeit beziehen sich jeweils auf den aktuellen Benutzer. Die unter de
 
 Wenn Sie also beispielsweise einen Versand für 8 Uhr Brüsseler Zeit terminieren, wird die Uhrzeit automatisch in die ausgewählte Zeitzone konvertiert:
 
-![Das Dialogfeld Planung mit der Dropdown-Liste Zeitzone wird geöffnet, um das Kontaktdatum in eine andere Zeitzone zu konvertieren](assets/delivery-schedule-time-zone.png)
+![Das Dialogfeld „Planung“ mit der Dropdown-Liste „Zeitzone“ ist geöffnet, um das Kontaktdatum in eine andere Zeitzone zu konvertieren](assets/delivery-schedule-time-zone.png)
 
 <!--
 ## Adjust delivery failure management {#delivery-failure-management}

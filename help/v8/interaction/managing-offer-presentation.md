@@ -24,14 +24,18 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1289'
-ht-degree: 84%
+source-wordcount: '1326'
+ht-degree: 82%
 ---
 # Verwalten der Angebotsunterbreitung{#managing-offer-presentation}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Regel zur Angebotsunterbreitung erstellen und referenzieren und die Anwendungskriterien, den Zeitraum und die Vorschläge so festlegen, dass sie gezählt werden, damit Sie Angebote auf der Grundlage des Verlaufs der bereits unterbreiteten Vorschläge ausschließen können.
+
+>[!ENDSHADEBOX]
 
 ## Unterbreitungsregeln – Überblick {#presentation-rules-overview}
 
@@ -42,7 +46,7 @@ Interaction ermöglicht die Steuerung des Flusses der Angebotsvorschläge anhand
 1. Gehen Sie in den Knoten **[!UICONTROL Administration]** > **[!UICONTROL Kampagnen]** > **[!UICONTROL Typologieverwaltung]** > **[!UICONTROL Typologieregeln]**.
 1. Erstellen Sie eine neue Typologieregel und wählen Sie den Typ **[!UICONTROL Angebotsunterbreitung]**.
 
-   ![Knoten „Typologieregeln“ mit einem neuen Regelformular und der Liste „Regeltyp“, die die Angebotsunterbreitung anzeigt](assets/offer_typology_001.png)
+   ![Knoten für Typologieregeln mit einem neuen Regelformular und Regeltypliste, die die Angebotsunterbreitung anzeigt](assets/offer_typology_001.png)
 
 1. Geben Sie gegebenenfalls den Kanal an, auf den die Regel angewendet werden soll.
 
@@ -51,15 +55,15 @@ Interaction ermöglicht die Steuerung des Flusses der Angebotsvorschläge anhand
 1. Konfigurieren Sie die Anwendungskriterien der Regel. Weitere Informationen hierzu finden Sie unter [Parameter der Unterbreitungsregeln](#presentation-rule-settings).
 1. Gehen Sie in den Knoten **[!UICONTROL Administration]** > **[!UICONTROL Kampagnen]** > **[!UICONTROL Typologieverwaltung]** > **[!UICONTROL Typologien]** und erstellen Sie eine Typologie, um alle Regeln des Typs **[!UICONTROL Angebotsunterbreitung]** zusammenzufassen.
 
-   ![Knoten Typologien, auf dem die Typologie Angebote ausgewählt und die Registerkarte Allgemein angezeigt wird](assets/offer_typology_003.png)
+   ![Knoten „Typologien“, auf dem die Typologie „Angebote“ ausgewählt und die Registerkarte „Allgemein“ angezeigt wird](assets/offer_typology_003.png)
 
 1. Kehren Sie nun zurück zu den Regeln und ordnen Sie sie der zuvor erstellten Typologie zu.
 
-   ![Registerkarte Typologien der Regel mit dem Dialogfeld Typologien hinzufügen, in dem die ausgewählte Typologie Angebote aufgeführt ist](assets/offer_typology_004.png)
+   ![Registerkarte „Typologien“ der Regel mit dem Dialogfeld „Typologien hinzufügen“, in dem die ausgewählte Typologie „Angebote“ aufgeführt ist](assets/offer_typology_004.png)
 
 1. Weisen Sie abschließend auf Ebene der Angebotsumgebung die Typologie zu.
 
-   ![Registerkarte Eignung der Umgebung - Angebotsumgebung für Besucher, Typologieliste der Angebotsunterbreitung mit Angeboten](assets/offer_typology_005.png)
+   ![Registerkarte „Eignung“ der Umgebung - Besucherangebotsumgebung, Typologieliste der Angebotsunterbreitung mit Angeboten](assets/offer_typology_005.png)
 
 ## Parameter der Unterbreitungsregeln {#presentation-rule-settings}
 
@@ -75,7 +79,7 @@ Interaction ermöglicht die Steuerung des Flusses der Angebotsvorschläge anhand
 
    Dieser kann beispielsweise eine Angebotskategorie betreffen.
 
-   ![Abfrage einer Kategorie, die einer ausgewählten Angebotskategorie in der Angebotsstruktur entspricht](assets/offer_typology_008.png)
+   ![Abfrage bezüglich der Kategorie, die einer ausgewählten Angebotskategorie in der Angebotsstruktur entspricht](assets/offer_typology_008.png)
 
 ### Angebotsdimensionen {#offer-dimensions}
 
@@ -83,7 +87,7 @@ Die im Tab **[!UICONTROL Angebotsunterbreitung]** konfigurierten Dimensionen fü
 
 Die **[!UICONTROL Zielgruppendimension]** entspricht der Tabelle (standardmäßig: `nms:recipients`) mit den Empfängern , die die Angebotsvorschläge erhalten. Die **[!UICONTROL Speicherdimension]** entspricht der Tabelle (standardmäßig: `nms:propositionRcp`), die den mit der Zielgruppendimension verknüpften Vorschlagsverlauf enthält.
 
-![Registerkarte „Angebotsunterbreitung“ mit hervorgehobenen Feldern der Zielgruppendimension und Speicherdimension](assets/offer_typology_009.png)
+![Registerkarte „Angebotsunterbreitung“ mit hervorgehobenen Feldern für Zielgruppendimension und Speicherdimension](assets/offer_typology_009.png)
 
 >[!NOTE]
 >
@@ -108,7 +112,7 @@ An dieser Stelle können Sie angeben, wie oft die Angebote maximal vorgeschlagen
 
 Verwenden Sie die Pfeile des Felds, um die Anzahl zu ändern, oder geben Sie direkt die gewünschte Zahl ein.
 
-![Registerkarte „Angebotsunterbreitung“ mit hervorgehobener Option „Maximale Vorschlagsanzahl“ und Feld „Menge“](assets/offer_typology_011.png)
+![Registerkarte „Angebotsunterbreitung“ mit hervorgehobener Höchstzahl an Vorschlägen und hervorgehobenem Feld „Menge“](assets/offer_typology_011.png)
 
 ## Vorschläge und Empfänger konfigurieren {#defining-propositions-and-recipients}
 
@@ -118,7 +122,7 @@ Im Bereich **[!UICONTROL Zu zählende Vorschläge]** können Sie die Angebote un
 
 Standardmäßig kann nach Kanal, betroffenen Angeboten und Vorschlagstatus gefiltert werden.
 
-![Zu zählende Vorschläge (Abschnitt nur auf demselben Kanal, hervorgehobene Filter für Angebote und Vorschlagsstatus](assets/offer_typology_014.png)
+![Zu zählende Vorschläge mit hervorgehobenen Filtern für Angebote und Vorschlagsstatus, die sich nur auf demselben Kanal befinden](assets/offer_typology_014.png)
 
 Hierbei handelt es sich um die gängigsten Anwendungen für Unterbreitungsregeln. Wenn Sie andere Kriterien verwenden möchten, haben Sie die Möglichkeit, mithilfe des Links **[!UICONTROL Vorschläge begrenzen...]** eine Abfrage zu konfigurieren. Lesen Sie diesbezüglich auch den Abschnitt [Abfrage bezüglich der Vorschläge erstellen](#creating-a-query-on-propositions).
 
@@ -164,7 +168,7 @@ Hierbei handelt es sich um die gängigsten Anwendungen für Unterbreitungsregeln
 
 Klicken Sie auf den Link **[!UICONTROL Abfrage von der Zielgruppendimension ausgehend bearbeiten...]** und wählen Sie die von der Regel betroffenen Empfänger aus.
 
-![Assistent zum Bearbeiten von Filterabfragen mit der Auswahl von in einem Ordner enthaltenen Empfängern als Zielgruppenbestimmungsabfrage](assets/offer_typology_012.png)
+![Filterabfrage bearbeiten-Assistent zur Auswahl von in einem Ordner enthaltenen Empfängern als Zielgruppenbestimmungsabfrage](assets/offer_typology_012.png)
 
 ### Abfrage bezüglich der Vorschläge erstellen {#creating-a-query-on-propositions}
 
@@ -172,4 +176,4 @@ Um die zu zählenden Vorschläge über eine Abfrage zu definieren, klicken Sie a
 
 In unten stehendem Beispiel werden ab der zweiten Unterbreitung die Angebote der Kategorie **Spezialangebote** in der Platzierung **Callcenter** mit einer Gewichtung von unter **20** gezählt.
 
-![Angebotsabfrage zur Gewichtung, Platzierung und Gewichtung unter 20 für die zu zählenden Vorschläge begrenzen](assets/offer_typology_013.png)
+![Abfrage zur Gewichtung, Platzierung und Gewichtung der Vorschläge auf unter 20 begrenzen](assets/offer_typology_013.png)

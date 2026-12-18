@@ -20,12 +20,18 @@ subfeature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1088'
-ht-degree: 79%
+source-wordcount: '1126'
+ht-degree: 76%
 ---
 # Senden einer Geburtstags-E-Mail{#sending-a-birthday-email}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Empfänger identifizieren, deren Geburtstag das aktuelle Datum ist, die am 29. Februar geborenen Empfänger einbeziehen und einen wiederkehrenden Versand erstellen, damit Sie Ihren Empfängern zu deren Geburtstag eine E-Mail senden können.
+
+>[!ENDSHADEBOX]
 
 Im folgenden Anwendungsbeispiel wird aufgezeigt, wie sich der wiederkehrende Versand einer E-Mail an Empfänger zu deren Geburtstag planen lässt.
 
@@ -48,15 +54,15 @@ Gehen Sie hierzu wie folgt vor:
 1. Ziehen Sie eine **[!UICONTROL Abfrage]** in den Workflow-Arbeitsbereich und öffnen Sie sie per Doppelklick.
 1. Klicken Sie auf den Link **Abfrage bearbeiten** und wählen Sie **[!UICONTROL Filterbedingungen]** aus.
 
-   ![Fenster der Zielgruppen- und Filterdimension mit ausgewählten Empfängern und hervorgehobenen Filterbedingungen.](assets/s_ncs_user_create_exp_exple00.png)
+   ![Fenster der Zielgruppenbestimmungs- und Filterdimension mit ausgewählten Empfängern und hervorgehobenen Filterbedingungen.](assets/s_ncs_user_create_exp_exple00.png)
 
 1. Klicken Sie in die erste Zelle der Spalte **[!UICONTROL Ausdruck]** und anschließend auf die Schaltfläche **[!UICONTROL Ausdruck bearbeiten]**, um den Ausdruckseditor zu öffnen.
 
-   ![Editor für Filterbedingungen mit einer leeren Ausdruckszelle und angezeigter Schaltfläche „Ausdruck bearbeiten“](assets/s_ncs_user_create_exp_exple.png)
+   ![Editor für Filterbedingungen mit einer leeren Ausdruckszelle und angezeigter Schaltfläche „Ausdruck bearbeiten“.](assets/s_ncs_user_create_exp_exple.png)
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Erweiterte Auswahl]**, um den Filtermodus auszuwählen.
 
-   ![Feld zur Auswahl der Felder für die Fensterliste der Empfänger mit hervorgehobener Schaltfläche für die erweiterte Auswahl.](assets/s_ncs_user_create_exp_exple_a.png)
+   ![Feld zur Auswahl der Felder für die Fensterliste der Empfänger, mit hervorgehobener Schaltfläche für die erweiterte Auswahl.](assets/s_ncs_user_create_exp_exple_a.png)
 
 1. Wählen Sie die Option **[!UICONTROL Formel von einem Ausdruck ausgehend erstellen]** und klicken Sie auf die Schaltfläche **[!UICONTROL Weiter]**.
 1. Wählen Sie aus der Funktionsliste über den Knoten **[!UICONTROL Datum]** mit einem Doppelklick die Funktion **[!UICONTROL Day]** aus. Diese Funktion gibt die Zahl aus, die dem Tag des als Parameter übergebenen Datums entspricht.
@@ -71,9 +77,9 @@ Gehen Sie hierzu wie folgt vor:
 
    Klicken Sie zur Bestätigung auf **[!UICONTROL Beenden]**.
 
-1. Wählen Sie nun aus der Dropdown-Liste den **[!UICONTROL Operator]**&#x200B;**[!UICONTROL gleich aus]**.
+1. Wählen Sie nun aus der Dropdown-Liste den **[!UICONTROL Operator]****[!UICONTROL gleich aus]**.
 
-   ![Filterbedingungen mit Geburtsdatum als Ausdruck und geöffneter Dropdown-Liste „Operator“ mit „Ausgewählt“.](assets/s_ncs_user_create_exp_exple02.png)
+   ![Bedingungen mit Geburtsdatum als Ausdruck filtern und die Dropdown-Liste „Operator“ mit „Ausgewählt“ öffnen.](assets/s_ncs_user_create_exp_exple02.png)
 
 1. Klicken Sie anschließend in die erste Zelle der Spalte **[!UICONTROL Werte]** und auf die Schaltfläche **[!UICONTROL Ausdruck bearbeiten]**, um den Ausdruckseditor zu öffnen.
 1. Wählen Sie aus der Funktionsliste über den Knoten **[!UICONTROL Datum]** mit einem Doppelklick die Funktion **[!UICONTROL Day]** aus.
@@ -121,7 +127,7 @@ Konfigurieren Sie zunächst die **[!UICONTROL Planung]** für eine tägliche Aus
 >
 >Sollte es sich bei dem laufenden Jahr um ein Schaltjahr handeln, werden alle Empfänger, deren Geburtstag auf den 29. Februar fällt, automatisch mit eingeschlossen.
 
-![Filter der Abfrageaktivität mit dem Namen Geburtsmonat+Geburtsdatum ist gleich dem aktuellen Datum und entspricht dem aktuellen Geburtsdatum von Monat und Tag.](assets/birthday-workflow_usecase_2.png)
+![Aktivitätsfilter für die Abfrage mit dem Namen „Geburtsmonat+Geburtsdatum“ ist gleich dem aktuellen Datum, wobei Monat und Tag des Geburtsdatums mit dem heutigen übereinstimmen.](assets/birthday-workflow_usecase_2.png)
 
 Die Auswahl der Empfänger, deren Geburtstag dem aktuellen Datum entspricht, wird im Abschnitt [Identifizieren von Empfängern, die Geburtstag haben](#identifying-recipients-whose-birthday-it-is) beschrieben.
 
@@ -175,7 +181,7 @@ vars.firstOfMarch = 1;
 }
 ```
 
-![Registerkarte Erweitert der Testaktivität mit einem Initialisierungsskript, das die isLeapYear-Funktion definiert.](assets/birthday-workflow_usecase_3.png)
+![Registerkarte „Erweitert“ der Testaktivität mit einem Initialisierungsskript, das die isLeapYear-Funktion definiert.](assets/birthday-workflow_usecase_3.png)
 
 Fügen Sie im Bereich **[!UICONTROL Bedingte Verzweigung]** die folgende Bedingung hinzu:
 
@@ -183,7 +189,7 @@ Fügen Sie im Bereich **[!UICONTROL Bedingte Verzweigung]** die folgende Bedingu
 vars.currentIsALeapYear == 0 && vars.firstOfMarch == 1
 ```
 
-![Registerkarte Test, 1. März und KEIN Schaltjahr, mit True condition vars.currentIsALeapYear == 0 &amp;&amp; vars.firstOfMarch == 1.](assets/birthday-workflow_usecase_4.png)
+![Registerkarte „Test“, 1. März und KEIN Schaltjahr, mit „True condition vars.currentIsALeapYear“ == 0 und&amp; vars.firstOfMarch == 1.](assets/birthday-workflow_usecase_4.png)
 
 ### &#x200B;3. Schritt: Auswahl der Empfänger, die am 29. Februar Geburtstag haben {#step-3--select-any-recipients-born-on-february-29th}
 

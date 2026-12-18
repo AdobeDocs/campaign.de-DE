@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2570'
-ht-degree: 76%
+source-wordcount: '2603'
+ht-degree: 75%
 ---
 # Definieren des E-Mail-Inhalts {#defining-the-email-content}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Absender, den Betreff und den Nachrichteninhalt definieren, Emoticons und Bilder einfügen und einen personalisierten Barcode hinzufügen und dann Ihren Inhalt auf der Registerkarte „Vorschau“ überprüfen, um Fehler zu vermeiden.
+
+>[!ENDSHADEBOX]
 
 ## Absender {#sender}
 

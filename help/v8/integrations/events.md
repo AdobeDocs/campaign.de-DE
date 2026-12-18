@@ -38,14 +38,18 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 328a684d48416caff692ff4348b3fda82a7a3e4a
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1210'
-ht-degree: 99%
+source-wordcount: '1247'
+ht-degree: 96%
 ---
 # Konfigurieren von Ereignissen für eine benutzerdefinierte Implementierung {#events}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Ereignisse in JavaScript verarbeiten, in einer Pipeline-Ereignistabelle speichern und mit Empfängern abstimmen können, damit Sie Marketing-Kampagnen für die Zielgruppenbestimmung von Kundinnen und Kunden aktivieren und E-Mails mithilfe von Triggern anreichern können.
+
+>[!ENDSHADEBOX]
 
 Diese Konfiguration enthält benutzerspezifische Anpassungen. Sie erfordert:
 

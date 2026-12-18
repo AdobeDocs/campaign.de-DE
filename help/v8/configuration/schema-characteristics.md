@@ -25,14 +25,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: a7d19cbea494f72fbde74a2de74edd1598ed1a05
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '383'
-ht-degree: 2%
+source-wordcount: '424'
+ht-degree: 1%
 ---
 # Schemamerkmale{#schema-characteristics}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Ansichtsattribut festlegen und die SQL-Namen von Tabellen und Spalten erzwingen und dann indizierte Felder deklarieren, damit Sie beim Sortieren der Datensätze einer Liste über die Client-Konsole eine bessere Leistung erzielen können.
+
+>[!ENDSHADEBOX]
 
 Ein Schema, das auf eine vorhandene Tabelle verweist, weist die folgenden Merkmale auf:
 
@@ -46,16 +50,16 @@ Ein Schema, das auf eine vorhandene Tabelle verweist, weist die folgenden Merkma
 
 ## Das Attribut view {#the-view-attribute}
 
-Source-Schemata akzeptieren das **view**-Attribut für das **srcSchema**-Stammelement. Sie muss verwendet werden, wenn Adobe Campaign in benutzerdefinierten Tabellen bearbeitet wird. Das Attribut **view=„true“** weist den Datenbankstruktur-Aktualisierungsassistenten an, dieses Schema zu ignorieren. Die Anwendung darf daher die Tabelle, ihre Spalten und ihre Indizes nicht mit dem entsprechenden Schema synchronisieren.
+Source-Schemata akzeptieren das Attribut **view** für das Stammelement **srcSchema**. Sie muss verwendet werden, wenn Adobe Campaign in benutzerdefinierten Tabellen bearbeitet wird. Das Attribut **view=„true“** teilt dem Datenbankstruktur-Aktualisierungsassistenten mit, dieses Schema zu ignorieren. Die Anwendung darf daher die Tabelle, ihre Spalten und ihre Indizes nicht mit dem entsprechenden Schema synchronisieren.
 
-Wenn dieses Attribut auf &quot;**&quot; gesetzt**, wird das Schema nur zum Generieren von SQL-Abfragen verwendet, um auf die Daten dieser Tabelle zuzugreifen.
+Wenn dieses Attribut auf **true** gesetzt ist, wird das Schema nur zum Generieren von SQL-Abfragen verwendet, um auf die Daten dieser Tabelle zuzugreifen.
 
 ## Namen von Tabellen und Spalten {#names-of-tables-and-columns}
 
 Wenn Tabellen vom Assistenten zur Tabellenaktualisierung erstellt werden, werden die Namen der Tabellen und Spalten automatisch auf der Grundlage der Namen der jeweiligen Schemata und Attribute generiert. Es ist jedoch möglich, die Verwendung der SQL-Namen zu erzwingen, indem die folgenden Attribute eingegeben werden:
 
-* **sqltable** innerhalb des Hauptelements des Schemas verwenden, um die Tabelle anzugeben.
-* **sqlname** innerhalb jedes Attributs, um die Spalten anzugeben.
+* **sqltable** innerhalb des Hauptelements des Schemas, um die Tabelle anzugeben,
+* **SQLName** innerhalb jedes Attributs, um die Spalten anzugeben.
 
 **Beispiel**:
 
@@ -94,7 +98,7 @@ In einem Schema wird ein Index wie folgt definiert:
 
 Daher ist es wichtig, vorhandene Indizes der benutzerdefinierten Tabelle im entsprechenden Schema zu deklarieren.
 
-Implizit wird für jede Schlüssel- und Linkdeklaration des Quellschemas ein Index deklariert. Die Indexdeklaration kann verhindert werden, indem das Attribut **noDbIndex=„true“** angegeben wird:
+Implizit wird für jede Schlüssel- und Linkdeklaration des Quellschemas ein Index deklariert. Die Indexdeklaration kann durch Angabe des Attributs **noDbIndex=„true“** verhindert werden:
 
 **Beispiel**:
 

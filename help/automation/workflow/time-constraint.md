@@ -17,12 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '125'
-ht-degree: 56%
+source-wordcount: '163'
+ht-degree: 42%
 ---
 # Zeitliche Beschränkung{#time-constraint}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Zeitrahmen einer Zeitbeschränkungsaktivität festlegen und auswählen können, ob die Aufgabe außerhalb dieser Aktivität neu gestartet werden soll, damit Sie die Ausführung einer Aufgabe verschieben oder abbrechen können.
+
+>[!ENDSHADEBOX]
 
 Mit der Aktivität **Zeitliche Beschränkung** können Sie die Ausführung einer Aufgabe verschieben oder abbrechen.
 
@@ -30,4 +36,4 @@ Geben Sie einen Titel für die Aktivität an und geben Sie den Zeitrahmen an, in
 
 Wenn die Option **[!UICONTROL Erneut versuchen, wenn außerhalb der Ausführungsperiode]** ausgewählt ist, können Sie die Aufgabe außerhalb des Zeitrahmens für die Ausführung erneut starten. Wenn Sie möchten, dass die Workflow-Aktion nach dem Aussetzen endgültig eingestellt wird, deaktivieren Sie diese Option.
 
-![Aktivität „Zeitbeschränkung“ mit Start- und Endzeiten und später erneut versuchen, wenn diese Option außerhalb des Ausführungszeitraums aktiviert ist.](assets/s_user_scheduled_wait.png)
+![Zeitbeschränkungsaktivität mit Start- und Endzeiten und später erneut versuchen, wenn außerhalb des Ausführungszeitraums aktiviert.](assets/s_user_scheduled_wait.png)

@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 092262c7-768c-4e86-9b2b-c52516f6a030
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/XWkWbgrMASz-9FfrXC23tTwiw54oQH5U4iWM9fa2FDQ'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 60%
+source-wordcount: '289'
+ht-degree: 52%
 ---
 # Erstellen vordefinierter Filter{#creating-pre-defined-filters}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie vordefinierte Filter erstellen, indem Sie ein Feld, einen Operator und einen Wert auswählen und eine Vorschau des Ergebnisses anzeigen, damit Sie Eignungsregeln definieren können, die bei der Angebotserstellung einfach wiederverwendet werden können.
+
+>[!ENDSHADEBOX]
 
 Erstellen Sie vordefinierte Filter, um Eignungsregeln für die Zielpopulation zu definieren, die bei der Erstellung von Angeboten einfach wiederverwendet werden können. Vordefinierte Filter sind für jede Umgebung spezifisch und berücksichtigen die Angebotsparameter.
 
@@ -45,7 +52,7 @@ Gehen Sie wie folgt vor, um einen Filter zu erstellen:
 
 1. Markieren Sie im Ordner **[!UICONTROL Administration]** der jeweiligen Umgebung den Knoten **[!UICONTROL Vordefinierte Angebotsfilter]**.
 
-   ![Angebote - Design-Baumstruktur mit dem Knoten Vordefinierte Angebotsfilter unter „Administration“ &#x200B;](assets/offer_filter_create_005.png)
+   ![Angebote - Design-Baumstruktur mit dem Knoten Vordefinierte Angebotsfilter unter Administration](assets/offer_filter_create_005.png)
 
 1. Klicken Sie auf **[!UICONTROL Neu]**.
 
@@ -57,12 +64,12 @@ Gehen Sie wie folgt vor, um einen Filter zu erstellen:
 
 1. Wählen Sie nun das Feld aus, auf das sich die Filterbedingung beziehen soll.
 
-   ![Wählen Sie ein Ausdrucksdialogfeld mit dem aus den Empfängerfeldern ausgewählten E-Mail-Feld aus](assets/offer_filter_create_003.png)
+   ![Select führt ein Ausdrucksdialogfeld mit dem aus den Empfängerfeldern ausgewählten E-Mail-Feld aus](assets/offer_filter_create_003.png)
 
 1. Geben Sie den Operator und gegebenenfalls einen Wert an und speichern Sie die Abfrage.
 
-   ![Filterbedingung im E-Mail-Ausdruck, für den der Operator auf gesetzt ist, ist nicht leer](assets/offer_filter_create_004.png)
+   ![Filterbedingung für den E-Mail-Ausdruck, für den der Operator auf gesetzt ist, ist nicht leer](assets/offer_filter_create_004.png)
 
 1. Durch Klick auf die Registerkarte **[!UICONTROL Vorschau]** können Sie das Ergebnis des Filters prüfen.
 
-   ![Registerkarte Vorschau des E-Mail-Kanal-Filters, in der die Empfänger aufgelistet sind, die dem Filter entsprechen](assets/offer_filter_create_006.png)
+   ![Registerkarte „Vorschau“ des E-Mail-Kanal-Filters, in der die Empfänger aufgelistet sind, die dem Filter entsprechen](assets/offer_filter_create_006.png)

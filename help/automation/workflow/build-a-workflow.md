@@ -18,12 +18,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1035'
-ht-degree: 83%
+source-wordcount: '1071'
+ht-degree: 80%
 ---
 # Erstellen eines Workflows {#build-a-workflow}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Workflow erstellen, Aktivitäten hinzufügen und verknüpfen, Aktivitäten mit Kommentaren konfigurieren und Workflows duplizieren, um die Konflikte und Fehler zu vermeiden, die das Kopieren und Einfügen von Aktivitäten in Workflows verursachen könnte.
+
+>[!ENDSHADEBOX]
 
 ## Erstellen eines neuen Workflows {#create-a-new-workflow}
 
@@ -47,7 +53,7 @@ Benennen Sie den Workflow und klicken Sie auf **[!UICONTROL Speichern]**.
 
 Definieren Sie jetzt die verschiedenen Aktivitäten und verbinden Sie sie in einem Diagramm. In diesem Schritt der Konfiguration sehen wir den Diagrammtitel und den Workflow-Status (Bearbeitung läuft). Der untere Bereich des Fensters dient nur zur Bearbeitung des Diagramms. Er enthält eine Symbolleiste, eine Palette von Aktivitäten (links) und das Diagramm selbst (rechts).
 
-![Workflow-Editor mit Titel, Status In Bearbeitung, Symbolleiste, Aktivitätspalette und leerem Diagrammbereich](assets/new-workflow-2.png)
+![Workflow-Editor mit Titel, Bearbeitungsstatus, Symbolleiste, Aktivitätspalette und leerem Diagrammbereich](assets/new-workflow-2.png)
 
 >[!NOTE]
 >
@@ -70,7 +76,7 @@ So erstellen Sie das Diagramm
 
 1. Verbinden Sie die beiden Aktivitäten, indem Sie die Transition des **Beginns** über den **Versand** ziehen und ablegen.
 
-   ![Startaktivität in Verbindung mit einer Übergabe an die Versandaktivität](assets/new-workflow-4.png)
+   ![Startaktivität, mit der eine Transition auf die Versandaktivität verweist](assets/new-workflow-4.png)
 
    Zwei Aktivitäten werden automatisch miteinander verbunden, wenn Sie die zweite Aktivität direkt am Ende der ersten platzieren.
 
@@ -88,7 +94,7 @@ Die Darstellung und das Layout des Diagramms kann mithilfe der folgenden Element
 
   Über die Symbolleiste des Workflow-Editors besteht Zugriff auf Funktionen zur Formatierung und Ausführung der Workflows.
 
-  ![Symbolleiste zur Diagrammbearbeitung, die oben in einem Workflow mit Abfragen, Vereinigung, Deduplizierung, Aufspaltung und Sendungen hervorgehoben ist](assets/wf-toolbar.png)
+  ![Symbolleiste zur Diagrammbearbeitung, die oben über einem Workflow mit Abfragen, Vereinigung, Deduplizierung, Aufspaltung und Sendungen hervorgehoben wurde](assets/wf-toolbar.png)
 
   Sie können den Editor anpassen, indem Sie z. B. die Palette und die Übersicht ein- oder ausblenden oder die Größe und Ausrichtung der grafischen Objekte verändern.
 
@@ -115,17 +121,17 @@ Doppelklicken Sie auf eine Aktivität, um sie zu konfigurieren oder klicken Sie 
 
 >[!NOTE]
 >
->Die Workflow-Aktivitäten von Campaign werden im Abschnitt [Über Workflow-Aktivitäten](activities.md) beschrieben.
+>Die Workflow-Aktivitäten von Campaign werden im Detail in [Informationen zu Workflow-Aktivitäten](activities.md) beschrieben.
 
 Die erste Registerkarte enthält die grundlegende Konfiguration. Die Registerkarte **[!UICONTROL Erweitert]** enthält zusätzliche Parameter, die insbesondere für die Bestimmung des Verhaltens bei auftretenden Fehlern, die Angabe der Ausführungsdauer einer Aktivität und die Eingabe eines Initialisierungsskripts verwendet werden.
 
 Um die Aktivitäten besser zu verstehen und die Lesbarkeit des Workflows zu verbessern, können Sie in die Aktivitäten Kommentare einfügen.
 
-![Registerkarte „Erweitert“ der Abfrageaktivität mit einem Kommentar, der in das Feld „Kommentar“ eingegeben wurde](assets/example1-comment.png)
+![Registerkarte „Erweitert“ der Abfrageaktivität mit einem Kommentar, der in das Kommentarfeld eingegeben wurde](assets/example1-comment.png)
 
 Diese Kommentare werden automatisch angezeigt, wenn Benutzer über die Aktivität scrollen.
 
-![Kommentartext, der in einer QuickInfo angezeigt wird, wenn sich der Zeiger über der Aufspaltungsaktivität im Diagramm befindet](assets/example2-comment.png)
+![Kommentartext wird in einer QuickInfo angezeigt, wenn sich der Zeiger über der Aufspaltungsaktivität im Diagramm befindet](assets/example2-comment.png)
 
 
 ## Workflow-Vorlagen {#workflow-templates}
@@ -138,7 +144,7 @@ Workflow-Vorlagen werden im Knoten **[!UICONTROL Ressourcen > Vorlagen > Workflo
 
 Neben den gängigen Workflow-Parametern können Sie in den Eigenschaften der Vorlage auch die Ausführungsdatei der auf Basis der Vorlage erstellten Workflows definieren.
 
-![Registerkarte „Allgemein“ der Workflow-Eigenschaften, wobei die Ausführungsordnerauswahl im Ordner „Workflows“ geöffnet ist](assets/wf-template-properties.png)
+![Registerkarte „Allgemein“ der Workflow-Eigenschaften, auf der die Ausführungsordnerauswahl im Workflow-Ordner geöffnet ist](assets/wf-template-properties.png)
 
 ## Duplizieren von Workflows {#duplicate-workflows}
 
@@ -149,7 +155,7 @@ Adobe empfiehlt, einen Workflow zu duplizieren, anstatt Aktivitäten zu kopieren
 1. Klicken Sie mit der rechten Maustaste auf einen Workflow.
 1. Klicken Sie auf **Duplizieren**.
 
-   ![Liste der Workflows mit dem Kontextmenü „Öffnen“ und hervorgehobener Option „Duplizieren“](assets/duplicate-workflows.png)
+   ![Liste der Workflows, bei der das Kontextmenü geöffnet und die Option „Duplizieren“ hervorgehoben ist](assets/duplicate-workflows.png)
 
 1. Ändern Sie den Workflow-Titel im Workflow-Fenster.
 1. Klicken Sie auf **Speichern**.

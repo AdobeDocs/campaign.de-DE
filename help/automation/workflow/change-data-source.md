@@ -25,12 +25,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '403'
-ht-degree: 85%
+source-wordcount: '439'
+ht-degree: 78%
 ---
 # Datenquelle ändern {#change-data-source}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Arbeitstabelle in die standardmäßige lokale Campaign-Datenbank verschieben und zurück zur Cloud-Datenbank wechseln können, damit Sie Daten in verschiedenen Datenquellen flexibler verwalten können.
+
+>[!ENDSHADEBOX]
 
 Verwenden Sie die Aktivität **[!UICONTROL Datenquelle ändern]**, um die Datenquelle einer [Workflow-Arbeitstabelle](use-workflow-data.md#work-table) zu ändern. Diese Aktivität bietet mehr Flexibilität bei der Verwaltung von Daten aus verschiedenen Datenquellen, z. B. Federated Data Access (FDA), Campaign-Cloud-Datenbank (FFDA) und lokale Campaign-Datenbank.
 
@@ -61,13 +67,13 @@ So verwenden Sie die Aktivität **[!UICONTROL Datenquelle ändern]**:
 
 1. Fügen Sie die Aktivität **[!UICONTROL Datenquelle ändern]** hinzu.
 
-   ![Workflow mit Start und Abfrage und die Aktivität „Daten-Source ändern“ in der Palette hervorgehoben](assets/change-data-source.png)
+   ![Workflow mit Start und Abfrage und der in der Palette hervorgehobenen Aktivität „Daten-Source ändern“](assets/change-data-source.png)
 
 1. Bearbeiten Sie die Aktivität **[!UICONTROL Datenquelle ändern]** und wählen Sie **[!UICONTROL Standarddatenquelle]** aus.
 
    Die Arbeitstabelle, die das Ergebnis Ihrer Abfrage enthält, wird dann in die standardmäßige lokale Campaign-Datenbank verschoben.
 
-   ![Aktivität „Daten-Source ändern“ mit ausgewählter Option „Standardmäßige Datenquelle“](assets/change-data-source_2.png)
+   ![Aktivität „Data Source&quot; ändern, wobei die Option „Standardmäßige Datenquelle“ ausgewählt ist](assets/change-data-source_2.png)
 
 1. Fügen Sie eine **[!UICONTROL JavaScript-Code]**-Aktivität hinzu, um Einzeloperationen an der Arbeitstabelle durchzuführen.
 

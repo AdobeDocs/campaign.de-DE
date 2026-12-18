@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1398'
-ht-degree: 88%
+source-wordcount: '1436'
+ht-degree: 86%
 ---
 # Scripts/JavaScript-Templates{#javascript-scripts-and-templates}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die globalen Objekte, die Instanz-, Aufgaben- und Ereignisvariablen und das Initialisierungsskript in Workflow-JavaScript verwenden können, um Werte zu berechnen und Daten zwischen verschiedenen Aufgaben im Prozess auszutauschen.
+
+>[!ENDSHADEBOX]
 
 Scripts dienen zur Berechnung von Werten, dem Austausch von Daten zwischen verschiedenen Aufgaben des Prozesses und der Ausführung von spezifischen Aktionen mithilfe von SOAP-Calls.
 
@@ -63,7 +67,7 @@ Die verfügbaren Eigenschaften dieser Objekte sind über die Dropdown-Liste rech
 
 Für das vorliegende Beispiel und die folgenden wird wie unten dargestellt ein Workflow mit einer **JavaScript-Code**-Aktivität und einem **Ende** benötigt.
 
-![Workflow mit einer JavaScript-Code-Aktivität, die durch eine OK-Transition mit einer Ende-Aktivität verbunden ist.](assets/script-1.png)
+![Workflow mit einer JavaScript-Code-Aktivität, die durch eine OK-Transition mit einer End-Aktivität verbunden ist.](assets/script-1.png)
 
 Öffnen Sie die **JavaScript-Code**-Aktivität und fügen Sie das folgende Script ein:
 
@@ -74,7 +78,7 @@ logInfo("Start date: " + task.creationDate)
 
 Die Funktion **[!UICONTROL logInfo(message)]** erstellt einen Eintrag im Protokoll.
 
-Klicken Sie **[!UICONTROL OK]**, um den Erstellungsassistenten zu schließen, und starten Sie dann den Workflow mithilfe der Aktionsschaltflächen oben rechts in der Liste der Workflows. Rufen Sie am Ende der Ausführung das Protokoll auf. Bei korrekter Ausführung werden zwei dem Script entsprechende Nachrichten angezeigt: Ein Eintrag zeigt den Workflow-Titel, der zweite das Datum der Script-Aktivierung.
+Klicken Sie auf **[!UICONTROL OK]**, um den Erstellungsassistenten zu schließen, und starten Sie den Workflow dann mithilfe der Aktionsschaltflächen oben rechts in der Liste der Workflows. Rufen Sie am Ende der Ausführung das Protokoll auf. Bei korrekter Ausführung werden zwei dem Script entsprechende Nachrichten angezeigt: Ein Eintrag zeigt den Workflow-Titel, der zweite das Datum der Script-Aktivierung.
 
 ## Variablen {#variables}
 
@@ -104,7 +108,7 @@ Bestimmte Ereignisvariablen werden von den verschiedenen Aktivitäten geändert 
 
 >[!NOTE]
 >
->Weitere Anwendungsfälle für Workflows sind unter &quot;[-Anwendungsfälle“ &#x200B;](workflow-use-cases.md).
+>Weitere Anwendungsfälle für Workflows sind in [Anwendungsfällen für Workflows](workflow-use-cases.md) verfügbar.
 
 **Beispiel 1**
 
@@ -124,7 +128,7 @@ In diesem Beispiel wird eine Instanzvariable verwendet, um den auf eine Populati
 
    Dieser Prozentsatz wird dank der zuvor definierten Instanzvariablen dynamisch aktualisiert.
 
-   ![Registerkarte Teilmengen der Aktivität aufteilen mit aktivierter Option „Ausgewählte Datensätze begrenzen“ und auf 50 % begrenzter Stichprobe.](assets/js_ex2.png)
+   Registerkarte ![Aktivitätsuntergruppen aufteilen mit aktivierter Option „Ausgewählte Datensätze begrenzen“ und auf 50 % begrenzter Stichprobe.](assets/js_ex2.png)
 
 1. Definieren Sie im Abschnitt „Initialisierungs-Script“ auf dem Tab „Erweitert“ der Aufspaltungsaktivität eine JS-Bedingung. Die JS-Bedingung wählt den zufälligen Stichprobenprozentsatz der ersten Transition aus der Aufspaltungsaktivität aus und aktualisiert ihn auf einen Wert, der von der zuvor erstellten Instanzvariablen festgelegt wurde.
 
@@ -132,7 +136,7 @@ In diesem Beispiel wird eine Instanzvariable verwendet, um den auf eine Populati
    activity.transitions.extractOutput[0].limiter.percent = instance.vars.segmentpercent;
    ```
 
-   ![Registerkarte Erweitert für Aufspaltungsaktivität mit der Einstellung „Initialisierungsskript“ limiter.percent auf instance.vars.segmentPercent.](assets/js_ex3.png)
+   Registerkarte Erweitert für Aufspaltungsaktivität mit Initialisierungsskript, auf das „limiter.percent“ festgelegt ist: instance.vars.segmentPercent.](assets/js_ex3.png)![
 
 1. Stellen Sie sicher, dass das Komplement in einer separaten Transition der Aufspaltungsaktivität generiert wird, und fügen Sie nach jeder der ausgehenden Transitionen Endaktivitäten hinzu.
 

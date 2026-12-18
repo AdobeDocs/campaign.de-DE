@@ -5,6 +5,7 @@ feature: Personalization
 role: User
 level: Beginner
 exl-id: d0e00b40-e7dd-4484-b37c-fd3f3ac70fda
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/db52FJQfk-8DNGpeaGfqvs-SSXNbgngxpqUNzWqNfrc'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -25,12 +26,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '642'
-ht-degree: 48%
+source-wordcount: '676'
+ht-degree: 46%
 ---
 # Nachverfolgen von personalisierten Links {#tracking-personalized-links}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Anweisungen zur Vorab-Bearbeitung schreiben, die URL-Erkennung verstehen, URL-Parameter kodieren und mit foreach schleifen können, damit Sie die Links verfolgen können, die Personalisierung in Ihrem E-Mail-Inhalt enthalten.
+
+>[!ENDSHADEBOX]
 
 Die Links in E-Mail-Inhalten, die eine Personalisierung enthalten, benötigen eine bestimmte Syntax, um nachverfolgt zu werden.
 
@@ -41,7 +48,7 @@ Durch die Verwendung von JavaScript in E-Mail-Inhalten (HTML oder Text) können 
 
 ## Anweisungen zur Vorab-Bearbeitung {#pre-processing-instructions}
 
-Sie können spezifische Anweisungen zur Vorab-Bearbeitung hinzufügen, um die URL zu skripten und zu tracken. Diese Anweisungen müssen in JavaScript geschrieben sein und mit `<%@` beginnen.
+Sie können spezifische Anweisungen zur Vorab-Bearbeitung hinzufügen, um die URL zu skripten und zu tracken. Diese Anweisungen müssen in JavaScript geschrieben werden und mit `<%@` beginnen.
 
 Beispiel:
 
@@ -49,7 +56,7 @@ Beispiel:
 <%@ value object="myObject" xpath="@myField" %>
 ```
 
-Diese Anweisung ruft den Wert des Felds `myField` aus dem `myObject` ab.
+Diese Anweisung ruft den Wert des Felds `myField` aus dem Objekt `myObject` ab.
 
 ## URL-Erkennung {#url-detection}
 
@@ -79,7 +86,7 @@ In diesem Fall wird die Seite während der Analyse vor der Tracking-Erkennung he
 
 ### Empfohlenes Muster {#recommended-pattern}
 
-Nach der Verarbeitung `<%@` Anweisungen sollte die zu trackende URL die folgende Syntax aufweisen:
+Nach der Verarbeitung von `<%@` Anweisungen sollte die zu verfolgende URL die folgende Syntax aufweisen:
 
 ```xml
 <a href="http://myurl.com/a.php?param1=aaa&param2=<%=escapeUrl(recipient.xxx)%>&param3=<%=escapeUrl(recipient.xxx)%>">
@@ -91,7 +98,7 @@ Nach der Verarbeitung `<%@` Anweisungen sollte die zu trackende URL die folgende
 
 ## URL-Parameter {#url-parameters}
 
-Um sicherzustellen, dass personalisierte URLs korrekt getrackt werden, müssen Sie die `escapeUrl()`-Funktion oder die entsprechende Kodierungsmethode für die Parameter in Ihren URLs verwenden.
+Um sicherzustellen, dass personalisierte URLs korrekt verfolgt werden, müssen Sie die Funktion `escapeUrl()` oder die entsprechende Kodierungsmethode für die Parameter in Ihren URLs verwenden.
 
 **Beispiel:**
 
@@ -101,9 +108,9 @@ Um sicherzustellen, dass personalisierte URLs korrekt getrackt werden, müssen S
 
 Dadurch wird sichergestellt, dass der personalisierte Parameter von Adobe Campaign korrekt codiert und verfolgt wird.
 
-## Looping mit `<%@ foreach %>` {#foreach}
+## Schleife mit `<%@ foreach %>` {#foreach}
 
-Mit der `<%@ foreach %>` können Sie Arrays von Objekten durchlaufen, die im Versand geladen werden, um einzelne Links zu den Objekten zu verfolgen.
+Mit der Anweisung `<%@ foreach %>` können Sie Arrays von Objekten durchlaufen, die in den Versand geladen wurden, um einzelne Links zu den Objekten zu verfolgen.
 
 ### Syntax
 
@@ -118,7 +125,7 @@ Mit der `<%@ foreach %>` können Sie Arrays von Objekten durchlaufen, die im Ver
 * **`object`**: Name des Objekts, von dem aus gestartet werden soll (normalerweise ein zusätzliches Scriptobjekt, es kann sich jedoch auch um einen Versand handeln)
 * **`xpath`** (optional): XPath der Sammlung, die durchlaufen werden soll. Der Standardwert ist &quot;.“, was bedeutet, dass das Objekt das Array ist, in dem eine Schleife erzeugt werden soll
 * **`index`** (optional): Wenn xpath nicht &quot;.“ ist und Objekt ist ein Array selbst, Elementindex des Objekts (beginnt bei 0)
-* **`item`** (optional): Name eines neuen Objekts, auf das mit `<%@ value %>` innerhalb der foreach-Schleife zugegriffen werden kann. Standard ist der Name der Relation im Schema
+* **`item`** (optional): Name eines neuen Objekts, auf das über `<%@ value %>` in der foreach-Schleife zugegriffen werden kann. Standard ist der Name der Relation im Schema
 
 ### Beispiel
 
@@ -138,7 +145,7 @@ Auf diese Weise kann Adobe Campaign verfolgen, auf welchen Artikel die einzelnen
 
 ## Best Practices {#best-practices}
 
-* Verwenden Sie immer die `escapeUrl()` für dynamische URL-Parameter
+* Verwenden Sie immer die Funktion `escapeUrl()` für dynamische URL-Parameter
 * Verwenden Sie `<%@ foreach %>`, wenn Sie einzelne Elemente in Sammlungen verfolgen müssen
 * Testen des Trackings vor dem Versand, um sicherzustellen, dass alle Links ordnungsgemäß funktionieren
 * Überprüfen, ob personalisierte Links im Versandinhalt korrekt formatiert sind

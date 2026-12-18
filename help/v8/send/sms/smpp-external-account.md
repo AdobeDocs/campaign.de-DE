@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3734'
+source-wordcount: '3767'
 ht-degree: 89%
 ---
 # Einstellungen für externe SMPP-Konten {#smpp-external-account}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Verbindungs-, Kanal-, Durchsatz-, Kodierungs-, Zuordnungs- und SMSC-Einstellungen eines externen SMPP-Kontos festlegen, damit der Connector mit den meisten SMPP-Anbietern kompatibel gemacht werden kann.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign verwendet das SMPP-Protokoll, um SMS an einen Dienstleister zu senden.
 
@@ -78,13 +84,13 @@ Im Modus **Transceiver** ist dies die Gesamtzahl der Verbindungen.
 Im Modus **Transmitter + Receiver** wird dadurch die Anzahl der Transmitter-/Receiver-Paare definiert (ein Paar = ein Transmitter + ein Receiver).
 Es gibt keine Möglichkeit, das Gleichgewicht zwischen Transmittern und Receivern zu verändern.
 
-* **Senden von Nachrichten über einen speziellen Prozess**:
+* **Nachrichten über einen speziellen Prozess senden**:
 Für Adobe Campaign v8.7.2 und höher sollte diese Option immer aktiviert sein. Dies hat zahlreiche Auswirkungen auf die Verarbeitung von Nachrichten.
-* **SMPP-**:
+* **SMPP-Verbindungsmodus**:
 Stellen Sie die Verbindung im Transceiver-Modus oder im getrennten Modus Transmitter + Receiver ein.
   * Transmitter + Receiver (oder TX + RX): Es werden zwei separate TCP-Verbindungen zum Senden und Empfangen von Nachrichten verwendet.
   * Transceiver (oder TRX): Es wird eine einzelne TCP-Verbindung zum Senden und Empfangen von Nachrichten verwendet.
-* **Verwenden Sie verschiedene Parameter für den Empfänger**:
+* **Andere Parameter für den Empfänger verwenden**:
 Nur im Modus Transmitter + Receiver verfügbar.
 Wenn das Kontrollkästchen deaktiviert ist, werden für Transmitter und Receiver dieselben Einstellungen verwendet. Wenn das Kontrollkästchen aktiviert ist, gelten die Standardeinstellungen nur für den Transmitter, während die Receiver-Einstellungen nur für den Receiver gelten.
 * **Receiver-Server, Port, Konto, Kennwort, Systemtyp**
@@ -94,7 +100,7 @@ Wenn diese Option aktiviert ist, werden zusätzliche Protokolle an die Protokoll
 
 ## Parameter des SMPP-Kanals {#smpp-channel-settings}
 
-![Registerkarte „SMPP-Kanaleinstellungen“: Transliterationsoption, Quellnummer, Quell- und Ziel-TON/NPI, Servicetyp](assets/smpp_channel_settings.png){zoomable="yes"}
+Registerkarte ![SMPP-Kanaleinstellungen: Transliterationsoption, Quellnummer, Quell- und Ziel-TON/NPI, Servicetyp](assets/smpp_channel_settings.png){zoomable="yes"}
 
 ### Transliteration der Zeichen zulassen {#smpp-transliteration}
 
@@ -199,7 +205,7 @@ Wenn die Nachricht nicht in GSM codiert werden kann, wird sie in UCS-2 codiert u
 
 ## SMSC-Besonderheiten {#smsc-specificities}
 
-![Registerkarte SMSC-Besonderheiten mit message_payload, bind-TON/NPI, Status-Regexe, ID-Formaten und TLS-Optionen](assets/smsc_specificities.png){zoomable="yes"}
+Registerkarte ![SMSC-Besonderheiten mit message_payload, Bind-TON/NPI, Status-Regexe, ID-Formaten und TLS-Optionen](assets/smsc_specificities.png){zoomable="yes"}
 
 ### message_payload aktivieren
 
@@ -229,7 +235,7 @@ Wird im Feld address_range der BIND PDU unverändert gesendet. Dieser Wert sollt
 
 ### Anzahl ungültiger ID-Quittierungen
 
-Begrenzt die DELIVER_SM_RESP-Anzahl mit ungültiger Nachrichten-ID, die für einen einzelnen SR gesendet werden können. **Dies sollte nur zur Fehlerbehebung verwendet werden, um dieses Problem zu umgehen** und unter normalen Bedingungen auf 0 gesetzt werden.
+Begrenzt die DELIVER_SM_RESP-Anzahl mit ungültiger Nachrichten-ID, die für einen einzelnen SR gesendet werden können. **Dies sollte nur zur Fehlerbehebung verwendet werden, da dies eine Problemumgehung darstellt**, und unter normalen Bedingungen auf 0 gesetzt werden kann.
 
 Ausführliche Erklärung: Angenommen, Sie legen diese Einstellung auf den Wert „2“ fest:
 
@@ -347,7 +353,7 @@ Wenn diese Option aktiviert ist, werden alle Verbindungen zum SMSC mit TLS versc
 
 ## Eingehender Traffic {#incoming-traffic}
 
-![Registerkarte „Eingehender Traffic“: Optionale SMPP-Parameter (TLV) in MO und automatische Antworttabelle für den MO](assets/incoming_traffic.png){zoomable="yes"}
+Registerkarte ![Eingehender Traffic: Optionale SMPP-Parameter (TLV) in MO und die automatische Antworttabelle für MO](assets/incoming_traffic.png){zoomable="yes"}
 
 ### Optionale SMPP-Parameter (TLV) in MO
 

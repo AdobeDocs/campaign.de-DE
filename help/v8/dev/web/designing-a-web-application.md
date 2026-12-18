@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '360'
-ht-degree: 83%
+source-wordcount: '392'
+ht-degree: 76%
 ---
 # Entwerfen eines Web-Programms{#designing-a-web-application}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit der Unterregisterkarte „Vorschau“ Fehler beim Entwerfen von Web-Anwendungen überprüfen, Diagramme und Tabellen einfügen sowie Web-Anwendungen vom Typ „Übersicht“ erkennen und bearbeiten können.
+
+>[!ENDSHADEBOX]
 
 Web-Anwendungen werden nach dem gleichen Prinzip wie [Web-Formulare](about-web-forms.md) erstellt und verwaltet.
 
@@ -47,7 +51,7 @@ Web-Anwendungen werden nach dem gleichen Prinzip wie [Web-Formulare](about-web-f
 
 Sie können Diagramme in Web-Anwendungen einbeziehen. Wählen Sie hierzu den einzufügenden Diagrammtyp aus der Dropdown-Liste der Diagramme in der Symbolleiste aus.
 
-![Dropdown-Liste des Seiteneditor-Symbolleistendiagramms mit Histogramm, Torte, Radar, Flächen, Kurven und Funnel.](assets/s_ncs_admin_webapps_bar_graph.png)
+![Diagramm in der Symbolleiste des Seiteneditors mit Dropdown-Liste für Histogramm, Torte, Radar, Flächen, Kurven und Funnel.](assets/s_ncs_admin_webapps_bar_graph.png)
 
 Sie können auch das Menü **[!UICONTROL Grafik hinzufügen]** verwenden.
 
@@ -57,7 +61,7 @@ Sie können auch das Menü **[!UICONTROL Grafik hinzufügen]** verwenden.
 
 Wenn Sie eine Tabelle hinzufügen möchten, verwenden Sie die Tabellen-Dropdown-Liste in der Symbolleiste und wählen Sie den Typ der einzufügenden Tabelle aus.
 
-![Dropdown-Liste der Symbolleistentabellen im Seiteneditor mit Pivot-Tabelle, Liste mit Gruppe und Verteilung.](assets/s_ncs_admin_webapps_bar_table.png)
+![Dropdown-Liste der Tabellen der Seiteneditor-Symbolleiste Pivot-Tabelle, Liste mit Gruppe und Verteilung.](assets/s_ncs_admin_webapps_bar_table.png)
 
 Sie können den Tabellentyp auch im Dropdown-Menü auswählen.
 

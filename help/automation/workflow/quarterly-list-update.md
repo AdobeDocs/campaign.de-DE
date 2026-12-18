@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 94%
+source-wordcount: '334'
+ht-degree: 85%
 ---
 # Vierteljährliches Listen-Update mithilfe einer inkrementellen Abfrage {#quarterly-list-update}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Verlauf für eine inkrementelle Abfrage festlegen, deren wiederkehrende Ausführung planen und eine Liste aktualisieren, damit Sie die Eignungshäufigkeit der Empfänger ausgleichen können.
+
+>[!ENDSHADEBOX]
 
 Im folgenden Beispiel wird eine [inkrementelle Abfrage](incremental-query.md) verwendet, um eine Empfängerliste automatisch zu aktualisieren. Diese Empfangenden werden im Rahmen von saisonalen Marketing-Kampagnen angesprochen.
 
@@ -48,6 +52,6 @@ Da diese Kampagnen zu Beginn jeder Saison gestartet werden, um relevante sportli
 1. Wählen Sie im nächsten Bildschirm die Monate März, Juni, September und Dezember aus. Wählen Sie als Tag den 20. des Monats und geben Sie die Uhrzeit an, an der der Workflow gestartet werden soll.
 1. Geben Sie abschließend den Gültigkeitszeitraum der Abfrage an. Im vorliegenden Beispiel wurde **[!UICONTROL Dauerhaft gültig]** ausgewählt.
 
-1. Konfigurieren Sie nun die Aktivität Listen-Update (wie im Abschnitt [&#128279;](list-update.md)Listen-Update beschrieben).
+1. Konfigurieren Sie nun die Aktivität Listen-Update (wie im Abschnitt ](list-update.md)Listen-Update[ beschrieben).
 
 Der Workflow startet automatisch kurz vor Saisonbeginn. Die Liste wird jeweils mit den neuen Angebotsempfangenden aktualisiert.

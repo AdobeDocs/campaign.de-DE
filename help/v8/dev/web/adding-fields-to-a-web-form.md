@@ -26,14 +26,18 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3231'
-ht-degree: 74%
+source-wordcount: '3264'
+ht-degree: 73%
 ---
 # Hinzufügen von Feldern zu einem Web-Formular{#adding-fields-to-a-web-form}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Eingabefelder, Dropdown-Listen, Kontrollkästchen, Optionsschaltflächen, Raster und Captchas zu einem Web-Formular hinzufügen können, damit Benutzer Informationen eingeben und Optionen auswählen können.
+
+>[!ENDSHADEBOX]
 
 Über Felder in einem Web-Formular können Benutzende Informationen eingeben und Optionen auswählen. Web-Formulare können Eingabefelder, Auswahlfelder sowie statische und erweiterte Inhalte (Captchas, Abonnements usw.) enthalten.
 
@@ -47,7 +51,7 @@ Folgende Feldtypen sind verfügbar:
 
 * Text-/Zahleneingabe. Siehe [Eingabefelder hinzufügen](#adding-input-fields).
 * Auswahl per Dropdown-Liste. Siehe [Dropdown-Listen hinzufügen](#adding-drop-down-lists).
-* Multiple Choice über Checkboxes. Siehe [Checkboxes hinzufügen &#x200B;](#adding-checkboxes).
+* Multiple Choice über Checkboxes. Siehe [Checkboxes hinzufügen ](#adding-checkboxes).
 * Auswahl über Radiobuttons. Siehe [Radiobuttons hinzufügen](#adding-radio-buttons).
 * Abstimmungsoptionen in einer Tabelle. Siehe [Tabellen hinzufügen](#adding-grids).
 * Zahlen und Daten. Siehe [Datum und Zahlen hinzufügen](#adding-dates-and-numbers).

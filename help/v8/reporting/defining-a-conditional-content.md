@@ -28,14 +28,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '294'
-ht-degree: 100%
+source-wordcount: '331'
+ht-degree: 88%
 ---
 # Definieren von bedingten Inhalten{#defining-a-conditional-content}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie Sichtbarkeitsbedingungen für Berichtselemente festlegen und eine Testaktivität verwenden können, um die Seitensequenz zu ändern, damit Sie steuern können, welche Elemente und Seiten abhängig von Bedingungen angezeigt werden.
+
+>[!ENDSHADEBOX]
 
 Sie können die Anzeige bestimmter Elemente in einem Bericht oder einer Berichtsseite an Bedingungen knüpfen.
 

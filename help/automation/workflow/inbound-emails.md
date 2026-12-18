@@ -23,18 +23,22 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '412'
-ht-degree: 90%
+source-wordcount: '449'
+ht-degree: 82%
 ---
 # E-Mail-Empfang{#inbound-emails}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die POP3-Server-Parameter eingeben, die Verarbeitung jeder Nachricht skripten und einen Zeitplan und eine Gültigkeit festlegen, damit Sie E-Mail-Nachrichten von einem POP3-E-Mail-Server herunterladen und verarbeiten können.
+
+>[!ENDSHADEBOX]
 
 Die Aktivität **E-Mail-Empfang** ermöglicht den Abruf und die Verarbeitung von E-Mails aus Mailboxen, die über POP3 abgefragt werden können.
 
-![Dialog Aktivität „Eingehende E-Mails“ mit den Feldern POP3-Server, Externes Konto und Skript](assets/email_rec_edit_1.png)
+![Aktivitätsdialog „Eingehende E-Mails“ mit den Feldern „POP3-Server“, „Externes Konto“ und „Skript“](assets/email_rec_edit_1.png)
 
 In der ersten Registerkarte der Aktivität **Eingehende E-Mails** können Sie die POP3-Parameter sowie das bei Empfang jeder Nachricht auszuführende Skript angeben. In der zweiten Registerkarte können Sie der Aktivität einen Zeitplan zuweisen und in der dritten Registerkarte die Ablaufbedingungen der Aktivität definieren.
 
@@ -46,7 +50,7 @@ In der ersten Registerkarte der Aktivität **Eingehende E-Mails** können Sie di
 
      Wenn die zuvor beschriebene Option nicht aktiviert wurde, sind folgende Parameter anzugeben:
 
-     ![POP3-Serverbereich mit den Feldern POP3-Server, POP3-Konto, Kennwort und Port](assets/email_rec_edit_1b.png)
+     ![POP3-Serverabschnitt mit den Feldern „POP3-Server“, „POP3-Konto“, „Kennwort“ und „Port“](assets/email_rec_edit_1b.png)
 
      * **[!UICONTROL POP3-Server]**
 
@@ -91,6 +95,6 @@ In der ersten Registerkarte der Aktivität **Eingehende E-Mails** können Sie di
 
    Im **[!UICONTROL Ablauf]**-Tab können Ablauffristen für die Aktivität definiert werden.
 
-   ![Registerkarte „Gültigkeit eingehender E-Mails“ mit der Liste „Ablauftyp“ mit den Optionen für Verzögerung und Ablauf](assets/email_rec_edit_3.png)
+   ![Registerkarte für die Gültigkeit eingehender E-Mails mit der Liste für den Ablauftyp mit den Versand- und Ablaufoptionen](assets/email_rec_edit_3.png)
 
    Die Konfiguration erfolgt analog zum Planungsassistenten. Siehe [Timeouts](define-approvals.md).

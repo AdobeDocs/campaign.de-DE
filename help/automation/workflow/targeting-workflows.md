@@ -29,12 +29,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2765'
-ht-degree: 84%
+source-wordcount: '2800'
+ht-degree: 83%
 ---
 # Erstellen eines Zielgruppen-Workflows{#target-data}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Zielgruppen- und Filterdimensionen festlegen, Abfragen mit zusätzlichen Daten erstellen, Daten mit Vereinigung, Schnittmenge, Ausschluss und Aufspaltung segmentieren und Daten verwalten, damit Sie mehrere Versandziele erstellen können.
+
+>[!ENDSHADEBOX]
 
 Workflows können für die Abfrage einer Datenbank und die Segmentierung von Daten verwendet werden. Das Workflow-Modul von Campaign ist ein leistungsstarkes Tool, um Daten-Management-Aktivitäten durchzuführen, Daten zu extrahieren, anzureichern und umzuwandeln, Zielgruppen zu verwalten und Populationen zu verfeinern.
 
@@ -46,11 +52,11 @@ Alle diese Aktivitäten sind im ersten Tab der Workflow-Palette enthalten.
 
 >[!NOTE]
 >
->Zielgruppenbestimmungsaktivitäten werden im Abschnitt [Über Workflow-Aktivitäten](activities.md) beschrieben.
+>Zielgruppenbestimmungsaktivitäten werden in [Informationen zu Workflow-Aktivitäten](activities.md) beschrieben.
 
 Der Zugriff auf Zielgruppen-Workflows erfolgt im Navigationsbaum über den Knoten **[!UICONTROL Profile und Zielgruppen > Aufträge > Zielgruppen-Workflows]** oder auf der Startseite über die Rubrik **[!UICONTROL Profile und Zielgruppen]**.
 
-![Liste der Zielgruppen-Workflows in der Client-Konsole unter Profile und Zielgruppen mit vorhandenen Workflows und der Schaltfläche Erstellen.](assets/target_wf.png)
+![Liste der Zielgruppen-Workflows in der Client-Konsole unter „Profile und Zielgruppen“ mit vorhandenen Workflows und einer Schaltfläche „Erstellen“.](assets/target_wf.png)
 
 Im Gegensatz dazu werden die im Rahmen einer Kampagne erstellten Zielgruppen-Workflows zusammen mit den anderen Kampagnen-Workflows gespeichert.
 
@@ -76,19 +82,19 @@ Diese beiden Dimensionen müssen miteinander verknüpft sein. Der Inhalt der Lis
 
 Bei Auswahl der Empfängerinnen und Empfänger (**Empfänger**) stehen folgende Filterdimensionen zur Verfügung:
 
-![Das Dialogfeld Abfrage mit der Zielgruppendimension Empfänger und der Liste Filterdimension wird geöffnet, wobei das Versandprotokoll des Empfängers angezeigt wird.](assets/query-filter-dimensions.png)
+![Das Dialogfeld „Abfrage“ mit den Empfängern der Zielgruppendimension und der Liste der Filterdimensionen wird geöffnet. Es wird das Versand-Log der Empfänger angezeigt.](assets/query-filter-dimensions.png)
 
 Für **Besuchende** dagegen enthält die Liste die folgenden Filterdimensionen:
 
-![Das Dialogfeld „Abfrage“ mit der Zielgruppendimension „Besucher“ und der Filterdimensions-Liste wird geöffnet, wobei das Besucherabonnement angezeigt wird.](assets/query-filter-dimension-2.png)
+![Das Dialogfeld „Abfrage“ mit der Zielgruppendimension „Besucher“ und der Liste der Filterdimensionen wird geöffnet und zeigt das Besucherabonnement an.](assets/query-filter-dimension-2.png)
 
 ## Erstellen von Abfragen {#create-queries}
 
 ### Arbeiten mit zusätzlichen Daten {#select-data}
 
-Mit einer **[!UICONTROL Abfrageaktivität]** können Sie grundlegende Daten zum Aufbau der Zielpopulation auswählen. Weitere Informationen hierzu finden Sie unter [Erstellen einer Abfrage](query.md#creating-a-query).
+Mit einer **[!UICONTROL Abfrageaktivität]** können Sie grundlegende Daten zum Aufbau der Zielpopulation auswählen. Weitere Informationen hierzu finden Sie unter [Abfragen erstellen](query.md#creating-a-query).
 
-Sie können auch mithilfe der folgenden Aktivitäten Daten aus der Datenbank abfragen und weiter filtern: [Inkrementelle Abfrage &#x200B;](incremental-query.md), [Liste lesen](read-list.md).
+Sie können auch mithilfe der folgenden Aktivitäten Daten aus der Datenbank abfragen und weiter filtern: [Inkrementelle Abfrage ](incremental-query.md), [Liste lesen](read-list.md).
 
 Es ist möglich, zusätzliche Daten zu sammeln, die während des gesamten Lebenszyklus des Workflows weitergeleitet und verarbeitet werden. Weitere Informationen hierzu finden Sie unter [Hinzufügen von Daten](query.md#adding-data) und [Bearbeiten von zusätzlichen Daten](#edit-additional-data).
 
@@ -98,19 +104,19 @@ Nach Hinzufügung der zusätzlichen Daten können Sie diese bearbeiten oder zur 
 
 Über den Link **[!UICONTROL Zusätzliche Daten bearbeiten...]** können Sie die hinzugefügten Daten anzeigen und sie gegebenenfalls ändern oder ergänzen.
 
-![Abfrageaktivität mit dem hervorgehobenen Link „Zusätzliche Daten bearbeiten“ unter „Ergänzende Informationen“.](assets/edit-additional-data.png)
+![Abfrageaktivität mit hervorgehobenem Link „Zusätzliche Daten bearbeiten“ unter „Ergänzende Informationen“.](assets/edit-additional-data.png)
 
 Um Daten zu den zuvor definierten Ausgabespalten hinzuzufügen, wählen Sie sie in der Liste der verfügbaren Felder aus. Um eine neue Ausgabespalte zu erstellen, klicken Sie auf das Symbol **[!UICONTROL Hinzufügen]**, wählen Sie das Feld aus und klicken Sie auf **[!UICONTROL Ausdruck bearbeiten]**.
 
-![Fenster „Zusätzliche Spalten“ mit Hervorhebung verfügbarer Felder, Ausgabespalten und des Symbols „Hinzufügen“, um eine Ausgabespalte zu erstellen.](assets/query_add_an_output_column.png)
+![Fenster mit zusätzlichen Spalten mit verfügbaren Feldern, Ausgabespalten und dem hervorgehobenen Symbol „Hinzufügen“, um eine Ausgabespalte zu erstellen.](assets/query_add_an_output_column.png)
 
 Klicken Sie auf die Schaltfläche **Erweiterte Auswahl**.
 
-![Wählen Sie ein Ausdrucksfenster aus, in dem Empfängerfelder aufgelistet sind, mit der Schaltfläche Erweiterte Auswahl am unteren Rand.](assets/query_add_an_output_column_formula.png)
+![Select ist ein Ausdrucksfenster, in dem Empfängerfelder aufgelistet sind, mit der Schaltfläche „Erweiterte Auswahl“ am unteren Rand.](assets/query_add_an_output_column_formula.png)
 
 Kreuzen Sie den gewünschten Formeltyp an, beispielsweise Aggregat.
 
-![Schritt vom Typ Formel, bei dem die Option Prozess für eine Aggregatfunktion und Summe ausgewählt ist.](assets/query_add_aggregate.png)
+![Schritt vom Typ Formel mit ausgewählter Option Prozess für eine Aggregatfunktion und Summe.](assets/query_add_aggregate.png)
 
 Über die Option **[!UICONTROL Unterelement hinzufügen]** können Sie berechnete Daten an die Sammlung anhängen. Sie können zusätzliche Daten aus der Sammlung auswählen oder Aggregatberechnungen aus den Sammlungselementen definieren.
 
@@ -128,17 +134,17 @@ Mit den gesammelten zusätzlichen Daten können Sie die Datenfilterung in der Da
 
 Bei Aktivitäten des Typs **[!UICONTROL Vereinigung]** oder **[!UICONTROL Schnittmenge]** können Sie auswählen, nur gemeinsam verwendete Zusatzdaten zu übernehmen, um die Daten konsistent zu halten. In diesem Fall enthält die resultierende temporäre Arbeitstabelle dieser Aktivität nur die zusätzlichen Daten, die in allen eingehenden Teilmengen vorkommen.
 
-![Schnittmenge mit der hervorgehobenen und ausgewählten Option „Nur allgemeine zusätzliche Daten verwenden“.](assets/use-common-add-data-only.png)
+![Schnittmenge mit der hervorgehobenen und ausgewählten Option „Nur allgemeine Zusatzdaten verwenden“.](assets/use-common-add-data-only.png)
 
 ### Abstimmen mit zusätzlichen Daten {#reconciliation-with-additional-data}
 
 In den Phasen der Datenabstimmung (**[!UICONTROL Vereinigung]**, **[!UICONTROL Schnittmenge]** etc.) können Sie die zur Abstimmung zu verwendenden Spalten aus den Zusatzdatenspalten auswählen. Konfigurieren Sie hierzu eine Abstimmung über eine Auswahl von Spalten und geben Sie die Hauptmenge an. Wählen Sie dann in der unteren Spalte des Fensters die Spalten wie im folgenden Beispiel gezeigt aus:
 
-![Schnittmenge aus einer Auswahl von Spalten, einer Hauptmenge und den für die Join-Liste verwendeten Spalten.](assets/select-column-and-join.png)
+![Aktivität „Schnittmenge“ mit einer Auswahl von Spalten, einer Hauptmenge und den für die Join-Liste verwendeten Spalten.](assets/select-column-and-join.png)
 
 Wählen Sie einen Ausdruck aus und bestätigen Sie Ihre Auswahl.
 
-![Wählen Sie ein Ausdrucksfenster für eine Schnittmenge aus und listen Sie die Felder unter der Zielgruppendimension mit ausgewählter Kontonummer auf.](assets/select-column-and-join-2.png)
+![Select: Ein Ausdrucksfenster für eine Schnittmenge, in dem Felder unter der Zielgruppendimension mit ausgewählter Kontonummer aufgelistet werden.](assets/select-column-and-join-2.png)
 
 
 ### Erstellen von Teilmengen {#create-subsets}
@@ -147,7 +153,7 @@ Mit der Aktivität **[!UICONTROL Aufspaltung]** können Sie Teilmengen aus Krite
 
 Sie können eine Zielgruppe in mehrere Teilmengen unterteilen, indem Sie als Filterbedingungen nur zusätzliche Daten oder aber diese zusätzlich zu den Zielgruppendaten verwenden. Sie können auch externe Daten nutzen, wenn Sie die Option **Federated Data Access** besitzen.
 
-Weitere Informationen hierzu finden Sie unter [&#x200B; von Teilmengen mithilfe der Aufspaltungsaktivität](#create-subsets-using-the-split-activity).
+Weitere Informationen hierzu finden Sie unter [Erstellen von Teilmengen mithilfe der Aufspaltungsaktivität](#create-subsets-using-the-split-activity).
 
 ## Segmentieren von Daten {#segment-data}
 
@@ -155,7 +161,7 @@ Weitere Informationen hierzu finden Sie unter [&#x200B; von Teilmengen mithilfe 
 
 Über die Vereinigungsaktivität können Sie die Ergebnisse verschiedener Aktivitäten in einer Transition zusammenfassen. Teilmengen müssen nicht unbedingt homogen sein.
 
-![Aktivität Vereinigung nur mit den Abstimmoptionen Schlüssel, Alle freigegebenen Spalten und Eine Auswahl von Spalten.](assets/union-keys-only.png)
+![Aktivität „Vereinigung“ nur mit den Abstimmoptionen „Schlüssel“, „Alle freigegebenen Spalten“ und „Eine Auswahl von Spalten“.](assets/union-keys-only.png)
 
 Zur Abstimmung der Daten stehen folgende Optionen zur Verfügung:
 
@@ -175,7 +181,7 @@ Zur Abstimmung der Daten stehen folgende Optionen zur Verfügung:
 
   Wählen Sie zunächst die die Quelldaten enthaltende Hauptmenge aus und anschließend die Spalten, die den Join herstellen sollen.
 
-  ![Aktivität „Vereinigung“ mit Auswahl von Spalten, einer Primären Gruppe und Auswahl des Kontos und der Herkunft der Join-Spalten.](assets/join-reconciliation-options.png)
+  ![Aktivität „Vereinigung“ mit Auswahl von Spalten, einer Primären Gruppe und dem Konto und der Herkunft der verbundenen Spalten.](assets/join-reconciliation-options.png)
 
   >[!CAUTION]
   >
@@ -187,11 +193,11 @@ Zur Abstimmung der Daten stehen folgende Optionen zur Verfügung:
 
   Die beibehaltenen Datensätze stammen zunächst aus der ersten eingehenden Transition und werden, falls die gewünschte Anzahl noch nicht erreicht ist, durch die Population der folgenden Transitionen ergänzt.
 
-  ![Unionstätigkeit mit Begrenzung der Größe der erzeugten Population und der Prioritäten der Eingangspopulationen.](assets/join_limit_nb_priority.png)
+  ![Aktivität der Vereinigung mit der Option Größe der erzeugten Population begrenzen und die Prioritäten der eingehenden Populationen überprüfen.](assets/join_limit_nb_priority.png)
 
 ### Extrahieren gemeinsamer Daten (Schnittmenge) {#extract-joint-data--intersection-}
 
-![Populationen A, B und C mit Umrissen der von der Vereinigung, der Schnittmenge und dem Ausschluss erfassten Gebiete.](assets/traitements.png)
+![Populationen A, B und C mit Umrissen, die die von Vereinigung, Schnittmenge und Ausschluss abgedeckten Gebiete kennzeichnen.](assets/traitements.png)
 
 Über die Schnittmenge lassen sich nur die Zeilen abrufen, die alle Populationen der eingehenden Transitionen gemeinsam haben. Diese Aktivität muss wie die Vereinigungsaktivität konfiguriert werden.
 
@@ -207,7 +213,7 @@ Bei Bedarf können Sie die eingehenden Tabellen ändern. Um eine Zielgruppe aus 
 
 Die Abstimmung der Daten kann über die Kennungen, eine Achsenänderung oder einen Join erfolgen.
 
-![Aktivität „Ausschluss“ mit geöffnetem Dialogfeld „Ausnahmendefinition“, in dem die Optionen „Ausschluss festlegen“ und „Dimensionsänderung“ verfügbar sind.](assets/exclusion-add-rule.png)
+![Ausschluss-Aktivität, bei der das Dialogfeld für die Ausnahmendefinition geöffnet ist, mit den Optionen „Ausschluss festlegen“ und „Dimensionsänderung“.](assets/exclusion-add-rule.png)
 
 ### Erstellen von Teilmengen mithilfe der Aufspaltungs-Aktivität {#create-subsets-using-the-split-activity}
 
@@ -221,15 +227,15 @@ Zur Konfiguration wählen Sie zunächst die Bedingungen aus:
 1. Wählen Sie im Tab **[!UICONTROL Allgemein]** die gewünschte Option aus: **[!UICONTROL Zielgruppendaten und zusätzliche Daten nutzen]**, **[!UICONTROL Nur zusätzliche Daten nutzen]** oder **[!UICONTROL Externe Daten nutzen]**.
 1. Bei Auswahl der Option **[!UICONTROL Zielgruppendaten und zusätzliche Daten nutzen]** erlaubt die Zielgruppendimension die Verwendung aller von der eingehenden Transition übermittelten Daten.
 
-   ![Registerkarte „Allgemein“ der Aufspaltungsaktivität mit der Option Daten aus der Zielgruppe und zusätzliche Daten verwenden und Liste der Filterdimensionen.](assets/split-general-tab-options.png)
+   ![Registerkarte „Allgemein“ der Aufspaltungsaktivität mit der Option Daten aus der Zielgruppe und zusätzlichen Daten verwenden und der Liste der Filterdimensionen.](assets/split-general-tab-options.png)
 
    Bei der Erstellung von Teilmengen werden die zuvor definierten Filterparameter genutzt.
 
    Um Filterbedingungen zu definieren, wählen Sie die Option **[!UICONTROL Filterbedingung für die Eingangspopulation hinzufügen]** und klicken Sie auf den Link **[!UICONTROL Bearbeiten…]**. Geben Sie dann die Filterbedingungen für die Erstellung dieser Teilmenge an.
 
-   ![Registerkarte Teilmengen der Aktivität aufteilen mit Filterbedingung hinzufügen für die ausgewählte eingehende Population und Link bearbeiten.](assets/split-subset-config-all-data.png)
+   ![Registerkarte „Aktivitätsuntergruppen aufteilen“ mit Filterbedingung hinzufügen für die ausgewählte eingehende Population und Link bearbeiten.](assets/split-subset-config-all-data.png)
 
-   Ein Beispiel für die Verwendung von Filterbedingungen in der Aktivität **[!UICONTROL Aufspaltung]** zur Segmentierung der Zielgruppe in verschiedene Populationen finden Sie [Workflow für einen kanalübergreifenden Versand](cross-channel-delivery-workflow.md).
+   Ein Beispiel für die Verwendung von Filterbedingungen in der Aktivität **[!UICONTROL Aufspaltung]** zur Segmentierung der Zielgruppe in verschiedene Populationen wird im Workflow [Kanalübergreifender Versand](cross-channel-delivery-workflow.md) beschrieben.
 
    Im Feld **[!UICONTROL Titel]** können Sie die erstellte Teilmenge benennen. Der Titel wird auf der ausgehenden Transition angezeigt.
 
@@ -237,7 +243,7 @@ Zur Konfiguration wählen Sie zunächst die Bedingungen aus:
 
    Bei Bedarf können die Zielgruppenbestimmungs- und Filterungsdimensionen für jede Teilmenge, die Sie erstellen wollen, einzeln angepasst werden. Bearbeiten Sie dazu die Filterbedingung der Teilmenge und aktivieren Sie die Option **[!UICONTROL Spezifische Filterdimension verwenden]**.
 
-   ![Abfrage-Dialogfeld mit aktivierter Option Spezifische Filterdimension verwenden , das über den Zielgruppen- und Filterdimensionen liegt.](assets/split-subset-config-specific-filtering.png)
+   ![Dialogfeld „Abfrage“ mit aktivierter Option „Spezifische Filterdimension verwenden“ oberhalb der Zielgruppen- und Filterdimensionen.](assets/split-subset-config-specific-filtering.png)
 
 1. Wenn die Option **[!UICONTROL Nur Zusatzdaten verwenden]** aktiviert wurde, stehen nur die zusätzlichen Daten zur Filterung der Teilmengen zur Verfügung.
 
@@ -247,11 +253,11 @@ Danach müssen neue Teilmengen hinzugefügt werden:
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Hinzufügen]** und definieren Sie die Filterbedingungen.
 
-   ![Registerkarte „Teilmengen aufteilen“ mit hervorgehobener Schaltfläche „Hinzufügen“, um neben Teilmengen eine neue Registerkarte „Teilmengen“ zu erstellen.](assets/wf_split_add_a_tab.png)
+   ![Registerkarte „Aktivitätsuntergruppen aufteilen“ mit hervorgehobener Schaltfläche „Hinzufügen“, um neben „Untergruppe“ eine neue Registerkarte für Untergruppen zu erstellen.](assets/wf_split_add_a_tab.png)
 
 1. Definieren Sie die Filterdimension im **[!UICONTROL Allgemein]**-Tab (siehe oben). Sie gilt automatisch für alle Teilmengen.
 
-   ![Registerkarte Teilmengen aufteilen mit den Registerkarten A, B und C der Teilmengen und den Filterbedingungen für Teilmenge B.](assets/wf_split_edit_filtering.png)
+   ![Registerkarte „Aktivitätsuntergruppen aufteilen“ mit den Registerkarten „Untergruppe A“, „B“ und „C“ und den Filterbedingungsoptionen für Untergruppe B.](assets/wf_split_edit_filtering.png)
 
 1. Bei Bedarf können Sie die Filterdimension für jede Teilmenge einzeln ändern. Auf diese Weise können Sie etwa mithilfe derselben Aktivität „Aufspaltung“ eine Teilmenge für alle Kundinnen und Kunden mit einer Gold-Karte erstellen, eine zweite für alle Empfängerinnen und Empfänger, die im letzten Newsletter geklickt haben, und eine dritte für Kundinnen und Kunden zwischen 18 und 25 Jahren, die in den letzten 30 Tagen einen Kauf in einem Ihrer Geschäfte getätigt haben. Wählen Sie dazu die Option **[!UICONTROL Spezifische Filterdimension verwenden]** und wählen Sie den Kontext der Datenfilterung aus.
 
@@ -261,7 +267,7 @@ Nach der Erstellung von Teilmengen zeigt die Aufspaltungsaktivität standardmä�
 
 Sie können alle diese Teilmengen in einer einzigen Ausgabetransition gruppieren. In diesem Fall ist die Verknüpfung mit den entsprechenden Teilmengen beispielsweise im Segment-Code sichtbar. Wählen Sie dazu die Option **[!UICONTROL Alle Teilmengen in derselben Tabelle erzeugen]**.
 
-![Registerkarte „Allgemein“ der Aktivität „Aufspaltung“ mit aktivierter und hervorgehobener Option „Alle Teilmengen in derselben Tabelle generieren“.](assets/wf_split_single_output.png)
+![Registerkarte „Allgemein“ der Aufspaltungsaktivität mit aktivierter und hervorgehobener Option „Alle Teilmengen in derselben Tabelle generieren“.](assets/wf_split_single_output.png)
 
 Dies ist beispielsweise dann interessant, wenn Sie eine einzige Versandaktivität anschließen, den Inhalt aber je nach Segment-Code der Empfänger-Teilmenge personalisieren möchten.
 

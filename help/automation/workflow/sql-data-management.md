@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Data management
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '468'
-ht-degree: 84%
+source-wordcount: '503'
+ht-degree: 78%
 ---
 # SQL-Daten-Management{#sql-data-management}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Voraussetzungen überprüfen, die SQL-Daten-Management-Aktivität konfigurieren und die Skriptbeispiele verwenden können, damit Sie Ihre eigenen SQL-Skripte schreiben können, um Arbeitstabellen zu erstellen und aufzufüllen.
+
+>[!ENDSHADEBOX]
 
 Die Aktivität **SQL-Daten-Management** ermöglicht Ihnen das Schreiben eigener SQL-Scripts zum Erstellen und Auffüllen von Arbeitstabellen.
 
@@ -49,10 +55,10 @@ Ab 8.9.1 wurden die Workflow-Aktivitäten **[!UICONTROL SQL-Code]** und **[!UICO
 
 Bei Fehlern stehen zwei Lösungen zur Verfügung:
 
-* Lösung 1 — `XtkSecurity_FeatureFlag_SqlSensitive`
-* Lösung 2 — `XtkSecurity_SqlSensitive_Methods`
+* Lösung 1 - `XtkSecurity_FeatureFlag_SqlSensitive`
+* Lösung 2 - `XtkSecurity_SqlSensitive_Methods`
 
-Weitere Informationen [&#x200B; Best Practices finden &#x200B;](sql-code-and-javascript-code.md#important-notes) unter SQL-Code .
+Weitere Informationen und Best Practices finden Sie unter [SQL-Code](sql-code-and-javascript-code.md#important-notes).
 
 ## SQL-Daten-Management-Aktivität konfigurieren {#configuring-the-sql-data-management-activity}
 

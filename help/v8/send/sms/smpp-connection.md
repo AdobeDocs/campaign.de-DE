@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9548dde346f10c57350f21e5946690f2f988b939
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '4454'
+source-wordcount: '4490'
 ht-degree: 83%
 ---
 # Validieren einer SMPP-Verbindung {#validate-smpp-connection}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie externe Konten auf Konflikte überprüfen, reale und PDU-Tests durchführen und Verbindungs-, Kodierungs- und Leistungsprobleme beheben können, damit Sie Ihr SMPP-Setup vor der Live-Schaltung validieren können.
+
+>[!ENDSHADEBOX]
 
 Im Folgenden finden Sie einige Prüfungen, um sicherzustellen, dass Ihre SMPP-Verbindung in Ordnung ist.
 
@@ -196,12 +202,12 @@ Es gibt einen Konflikt zwischen den Konten. Adobe Campaign behandelt die Konten 
 *Sie verwenden verschiedene Anmelde-/Kennwortkombinationen für alle Ihre Konten*
 Sie müssen sich an den Provider wenden, um mögliche Konflikte auf seiner Seite zu diagnostizieren.
 
-*Einige der externen Konten verwenden dieselbe Kombination aus Anmelde-/Kennwort*
+*Einige externe Konten verwenden dieselbe Kombination aus Anmelde-/Kennwort*
 Der Anbieter kann nicht erkennen, von welchem externen Konto eine BIND-PDU stammt. Sie behandeln alle Verbindungen aus mehreren Konten als eine einzige, sodass sie MO und SR wahrscheinlich zufällig über die zwei Konten leiten. Dies verursacht scheinbar zufällige Probleme.
 
 Wenn der Provider mehrere Kurzwahlnummern für dieselbe Benutzernamen-/Passwortkombination unterstützt, müssen Sie ihn fragen, wo diese Kurzwahlnummer in die BIND-PDU eingefügt werden soll. Beachten Sie, dass diese Information in die BIND-PDU und nicht in SUBMIT_SM eingefügt werden muss, da nur in der BIND-PDU eine korrekte Weiterleitung von MOs möglich ist.
 
-Die in der [-PDU verfügbaren Felder finden Sie &#x200B;](#pdu) Abschnitt „Informationen in jeder PDU-Art weiter oben. Im Allgemeinen würden Sie den Kurzwahlcode in *address_range* einfügen, dies erfordert jedoch spezielle Unterstützung vom Anbieter. Kontaktieren Sie sie, um herauszufinden, wie sie mehrere Kurzwahlnummern unabhängig voneinander weiterleiten möchten.
+Die in der BIND-PDU verfügbaren Felder finden Sie in den [Informationen in den einzelnen PDU-Typen](#pdu) oben. Im Allgemeinen würden Sie die Kurzwahlnummer in *address_range* einfügen, dies erfordert jedoch spezielle Unterstützung vom Anbieter. Kontaktieren Sie sie, um herauszufinden, wie sie mehrere Kurzwahlnummern unabhängig voneinander weiterleiten möchten.
 
 Adobe Campaign unterstützt die Verarbeitung mehrerer Kurzwahlnummern in demselben externen Konto, sodass es häufig problemlos funktioniert, nur ein einziges Konto für den gesamten Traffic zu verwenden.
 
@@ -229,7 +235,7 @@ Es wird empfohlen, mit dem Provider in Kontakt zu bleiben, denn häufig werden w
 * Überprüfen Sie, ob das Netzwerk ordnungsgemäß konfiguriert ist, damit die TCP-Verbindung zum Provider hergestellt werden kann.
 * Bitten Sie den Provider, zu überprüfen, ob die IP-Adressen der Adobe Campaign-Instanz ordnungsgemäß zugelassen wurden (bei den meisten Providern erforderlich).
 * Überprüfen Sie die Einstellungen für externe Konten. Fragen Sie den Provider, falls Sie beim Wert bestimmter Felder unsicher sind.
-* Wenn die Verbindung erfolgreich, aber instabil ist, lesen Sie den Abschnitt [Probleme mit instabilen Verbindungen](#unstable-connections) unten.
+* Wenn die Verbindung erfolgreich, aber instabil ist, überprüfen Sie den Abschnitt [Probleme mit instabilen Verbindungen](#unstable-connections) weiter unten.
 * Wenn Verbindungsprobleme schwer zu diagnostizieren sind, liefert Ihnen eine Netzwerkaufzeichnung viele Informationen. Achten Sie darauf, dass die Netzwerkaufzeichnung während des Auftretens des Problems durchgeführt wird, damit es effizient analysiert werden kann. Sie sollten auch den genauen Zeitpunkt notieren, zu dem das Problem auftritt, damit das Problem einfacher in der Netzwerkaufzeichnung gefunden werden kann.
 
 #### Probleme mit instabilen Verbindungen {#unstable-connections}

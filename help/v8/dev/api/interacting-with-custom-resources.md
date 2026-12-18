@@ -25,12 +25,18 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '145'
-ht-degree: 93%
+source-wordcount: '180'
+ht-degree: 75%
 ---
 # Interagieren mit benutzerdefinierten Ressourcen {#interacting-with-custom-resources}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit dem customResources-Endpunkt benutzerdefinierte Campaign-Ressourcen in REST bereitstellen können, damit Sie benutzerdefinierte Entitäten in externe Endpunkte integrieren können, und wie Sie sie erstellen, aktualisieren oder löschen.
+
+>[!ENDSHADEBOX]
 
 Über den Endpunkt **/customResources** können Sie die benutzerdefinierten Campaign-Ressourcen in REST verfügbar machen. Auf Grundlage dieser API ist eine Integration zwischen benutzerdefinierten Entitäten und externen Endpunkten möglich.
 

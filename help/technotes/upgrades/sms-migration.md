@@ -15,12 +15,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7fd43a8d3d6afe9f4d3fb000d925cc6185ba9f40
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '225'
+source-wordcount: '267'
 ht-degree: 0%
 ---
 # Wechsel zum neuen SMS-Connector v2
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, warum Sie auf den neuen SMS-Connector v2 umsteigen sollten, damit Sie von einer geringeren Latenz, einem höheren Durchsatz und einem SMS-Prozess profitieren können, der die Fehlerbehebung vereinfacht, und wie Sie die Migration von Adobe mit Managed Cloud Services anfordern.
+
+>[!ENDSHADEBOX]
 
 Adobe Campaign v8 führt einen neuen **dedizierten SMS-Prozess-Connector** (v2) ein, der im Vergleich zum alten MTA-basierten SMS-Connector eine verbesserte Leistung und Zuverlässigkeit bietet.
 
@@ -34,4 +40,4 @@ Bei Adobe Campaign Managed Cloud Services werden die Serverkonfiguration und die
 
 Wenn Sie zum neuen SMS-Connector v2 migrieren müssen, wenden Sie sich an Ihren Adobe-Support-Mitarbeiter oder die Adobe-Kundenunterstützung. Sie planen und führen die erforderlichen Aktualisierungen für Ihre Instanz durch.
 
-Weitere Informationen zum SMS-Kanal in Campaign v8 finden Sie in der [SMS-](../../v8/send/sms/sms.md).
+Weitere Informationen zum SMS-Kanal in Campaign v8 finden Sie in der [SMS-Dokumentation](../../v8/send/sms/sms.md).

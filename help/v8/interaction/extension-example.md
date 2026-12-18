@@ -26,14 +26,18 @@ feature_v2:
 subfeature_v2:
   - id: e739ee2b-6228-412e-878f-45de0791417d
     internal-label: Use cases
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '193'
-ht-degree: 85%
+source-wordcount: '228'
+ht-degree: 72%
 ---
 # Beispiel einer Erweiterung{#extension-example}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie das nms:interaction-Schema mit neuen Attributen erweitern, in Eignungskriterien verwenden und in SOAP-Aufrufen darauf verweisen können, damit Sie die Eignungskriterien Ihrer Angebote anreichern können.
+
+>[!ENDSHADEBOX]
 
 Im Fall eines eingehenden Kontakts (Callcenter oder Webseite) bestimmt das Angebotsmodul die besten zu unterbreitenden Angebote anhand einer Reihe von Eignungsregeln. Um die Eignungskriterien Ihrer Angebote anzureichern, erweitern Sie das **nms:interaction**-Schema.
 
@@ -41,12 +45,12 @@ Im Fall eines eingehenden Kontakts (Callcenter oder Webseite) bestimmt das Angeb
 
   Im folgenden Beispiel wurden der Ländercode und die zuletzt besuchte Webseite hinzugefügt:
 
-  ![Schema für Interaktionsdaten mit Ländercode und Attributen für zuletzt besuchte Seiten hinzugefügt.](assets/s_ncs_configuration_offer_schemas.png)
+  ![Datenschema für Interaktionen mit Ländercode und Attributen für die zuletzt besuchte Seite hinzugefügt.](assets/s_ncs_configuration_offer_schemas.png)
 
 * Im Anschluss an die Erweiterung können Sie die neuen Attribute in der Definition der Eignungsregeln verwenden.
 
   Im vorliegenden Beispiel werden Eignungskriterien erstellt, die das Land und die zuletzt besuchte Seite des Kontakts berücksichtigen.
 
-  ![Eignungsabfrage-Editor mit den Feldern „Länder-Code“ und „Zuletzt besuchte Seiten-Interaktion“, die als Kriterien auswählbar sind.](assets/s_ncs_configuration_offer_context.png)
+  ![Eignungsabfrage-Editor mit den Feldern „Ländercode“ und „Zuletzt besuchte Seiteninteraktionen“, die als Kriterien auswählbar sind.](assets/s_ncs_configuration_offer_context.png)
 
 * Fügen Sie bei der Konfiguration der SOAP-Aufrufe das XML-Element **context** ein, um die kontextbezogenen Informationen, um die Sie zuvor das Interaction-Schema erweitert haben, zu referenzieren. Weitere Informationen hierzu finden Sie unter [Integration mittels SOAP (Server-seitig)](https://experienceleague.adobe.com/de/docs/campaign/campaign-v8/offers/inbound/interaction-integration){target="_blank"} (Dokumentation zu Campaign v8).

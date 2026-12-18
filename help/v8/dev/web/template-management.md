@@ -25,20 +25,24 @@ subfeature_v2:
     internal-label: Web Forms
   - id: d7be2b01-dc9c-40f7-aace-a151707504ed
     internal-label: Landing pages
-source-git-commit: d3b34546c1b08190772154efe6f818b98cc1094c
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '148'
-ht-degree: 68%
+source-wordcount: '181'
+ht-degree: 55%
 ---
 # Vorlagenverwaltung{#template-management}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Standardvorlage für eine Web-Anwendung vom Typ Landingpage auswählen und einen Versand als Vorlage speichern, um ihn für zukünftige Sendungen wiederzuverwenden.
+
+>[!ENDSHADEBOX]
 
 Der Digital Content Editor bietet **Standardvorlagen** für Webanwendungen und Sendungen.
 
 Bei der Erstellung einer Web-Anwendung des Typs „Landingpage“ können Sie eine dieser Vorlagen auswählen. Sie können auch eine HTML-Vorlage importieren, die außerhalb von Adobe Campaign erstellt wurde.
 
-![Wählen Sie ein Inhaltsdialogfeld aus, in dem die verfügbaren Inhaltsvorlagen wie „Aus einer Datei“, „Kontakt“ und „Clickthrough“ aufgelistet werden](assets/dce_popup_templatechoice.png)
+![Wählen Sie ein Inhaltsdialogfeld aus, in dem verfügbare Inhaltsvorlagen wie „Aus einer Datei“, „Kontakt“ und „Clickthrough“ aufgeführt sind](assets/dce_popup_templatechoice.png)
 
 Weiterführende Informationen zum Hinzufügen einer Vorlage finden Sie im Abschnitt [Globale Optionen](content-editor-interface.md#global-options).
 

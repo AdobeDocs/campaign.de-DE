@@ -24,18 +24,24 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '762'
-ht-degree: 94%
+source-wordcount: '802'
+ht-degree: 89%
 ---
 # Workflow-Eigenschaften{#workflow-properties}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Kampagnen-Workflows nach Priorität oder Zeiträumen geringer Aktivität planen, SQL-Abfragen im Protokoll protokollieren und das Fehler-Management konfigurieren können, damit Sie Supervisoren per E-Mail benachrichtigen können, wenn sich der Workflow-Status in „Fehlgeschlagen“ ändert.
+
+>[!ENDSHADEBOX]
 
 ## Ausführungs-Tab {#execution-tab}
 
 Der Tab **[!UICONTROL Ausführung]** im Fenster der Workflow-**[!UICONTROL Eigenschaften]** enthält drei Bereiche:
 
-![Registerkarte „Ausführung“ mit den Abschnitten Planung, Ausführung und Fehlermanagement der Workflow-Eigenschaften.](assets/wf_execution_tab.png)
+![Registerkarte „Ausführung“ mit den Abschnitten „Planung“, „Ausführung“ und „Umgang mit Fehlern“ der Workflow-Eigenschaften.](assets/wf_execution_tab.png)
 
 ### Planung {#scheduler}
 
@@ -102,7 +108,7 @@ Dieser Bereich wird nur in Kampagnen-Workflows angezeigt.
 
   Die betroffenen Benutzenden werden per E-Mail benachrichtigt, wenn ihr Profil eine E-Mail-Adresse enthält. Um Workflow-Verantwortliche zu definieren, gehen Sie in den Eigenschaften zum Feld **[!UICONTROL Verantwortliche]** (Registerkarte **[!UICONTROL Allgemein]**).
 
-  ![Registerkarte „Allgemein“ mit hervorgehobener Dropdown-Liste „Verantwortliche(r)“ und hervorgehobener Option „Workflow-Verantwortliche“](assets/wf-properties_select-supervisors.png)
+  ![Registerkarte „Allgemein“ mit hervorgehobener Dropdown-Liste der Verantwortlichen und hervorgehobener Option „Workflow-Verantwortliche“.](assets/wf-properties_select-supervisors.png)
 
   Die Standardvorlage **[!UICONTROL Benachrichtigung an einen Workflow-Verantwortlichen]** enthält einen Link für den Zugriff auf die Adobe Campaign-Client-Konsole über das Web, damit die empfangende Person das Problem bearbeiten kann, sobald sie angemeldet ist.
 

@@ -17,14 +17,18 @@ feature_v2:
 subfeature_v2:
   - id: fcb46c0f-76e1-48bc-9dd0-fcf9d97526cf
     internal-label: Workflows
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '531'
-ht-degree: 84%
+source-wordcount: '570'
+ht-degree: 78%
 ---
 # Unter-Workflow{#sub-workflow}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie einen Unter-Workflow mit Sprungaktivitäten erstellen, ihn über einen primären Workflow aufrufen und überprüfen, was mit ihm passiert, sobald er ausgeführt wird, damit Sie komplexe Workflows unter Verwendung einer vereinfachten Oberfläche verwenden können.
+
+>[!ENDSHADEBOX]
 
 Mit der Aktivität **[!UICONTROL Unter-Workflow]** kann die Ausführung eines anderen Workflows ausgelöst und dessen Ergebnis abgerufen werden. Diese Aktivität ermöglicht die Verwendung komplexer Workflows in einer vereinfachten Benutzeroberfläche.
 
@@ -36,7 +40,7 @@ Im folgenden Beispiel ruft ein primärer Workflow einen Unter-Workflow mithilfe 
 1. Fügen Sie am Anfang des Workflows eine Aktivität vom Typ **[!UICONTROL Sprung (Ziel)]** mit der Priorität 1 ein. Wenn mehrere &quot;Ziel&quot;-Sprünge vorhanden sind, verwendet Adobe Campaign den &quot;Ziel&quot;-Sprung mit der niedrigsten Nummer.
 1. Fügen Sie am Ende des Workflows eine Aktivität vom Typ **[!UICONTROL Sprung (Start)]** mit der Priorität 2 ein. Wenn mehrere &quot;Start&quot;-Sprünge vorhanden sind, verwendet Adobe Campaign den &quot;Start&quot;-Sprung mit der höchsten Nummer.
 
-   ![Unter-Workflow-Diagramm, das mit dem Sprung (Endpunkt) 1 beginnt und mit dem Sprung (Startpunkt) 2 um Abfragen und eine Vereinigung endet.](assets/subworkflow_jumps.png)
+   ![Unter-Workflow-Diagramm, das mit Sprung (Endpunkt) 1 beginnt und mit Sprung (Startpunkt) 2 um Abfragen und eine Vereinigung endet.](assets/subworkflow_jumps.png)
 
    >[!NOTE]
    >
@@ -49,7 +53,7 @@ Im folgenden Beispiel ruft ein primärer Workflow einen Unter-Workflow mithilfe 
 1. Fügen Sie die Aktivität **[!UICONTROL Unter-Workflow]** ein und öffnen Sie sie.
 1. Wählen Sie in der Dropdown-Liste der **[!UICONTROL Workflow-Vorlagen]** den gewünschten Workflow aus.
 
-   ![Aktivität Unter-Workflow mit der Dropdown-Liste „Workflow-Vorlage“, die die verfügbaren Workflows auflistet, Unterworkflow (WKF55) ausgewählt.](assets/subworkflow_selection.png)
+   ![Aktivität „Unter-Workflow“ mit Dropdown-Liste „Workflow-Vorlage“, die verfügbaren Workflows auflistet, ausgewählter Unter-Workflow (WKF55).](assets/subworkflow_selection.png)
 
 1. Es besteht auch die Möglichkeit, ein Konfigurationsscript hinzuzufügen, um die Funktionsweise des referenzierten Workflows anzupassen.
 1. Klicken Sie auf **[!UICONTROL OK]**. Dadurch wird automatisch eine ausgehende Transition mit dem Titel der Aktivität **[!UICONTROL Sprung (Start)]** aus dem ausgewählten Workflow erstellt.
@@ -64,7 +68,7 @@ Nach der Ausführung befindet sich der Workflow, der als Unter-Workflow gestarte
 * Es kann kein Zwischenergebnis der Populationsgröße angezeigt werden.
 * Die Logs des Unter-Workflows werden im primären Workflow angezeigt.
 
-  ![Registerkarte „Audit“ des primären Workflows mit Sub-Workflow-Protokollmeldungen für die Ergebnisabfrage.](assets/subworkflow_logs.png)
+  ![Registerkarte „Audit“ des primären Workflows mit Protokollmeldungen zu Unter-Workflows für die Ergebnisabfrage.](assets/subworkflow_logs.png)
 
 >[!NOTE]
 >

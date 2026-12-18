@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1332'
-ht-degree: 78%
+source-wordcount: '1374'
+ht-degree: 76%
 ---
 # Erstellen einer zusammenfassenden Liste{#creating-a-summary-list}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Datei laden, die Daten über einen Link zu einer Referenztabelle anreichern, die Datenbank nach einer Abstimmung aktualisieren und eine Zusammenfassungsliste erstellen, damit Sie eine globale Ansicht der angereicherten Daten erstellen können.
+
+>[!ENDSHADEBOX]
 
 Das folgende Anwendungsbeispiel erläutert die Erstellung eines Workflows zum Abruf und zur Anreicherung von Dateien mit dem Ziel, eine zusammenfassende Liste zu erstellen. Das Beispiel basiert auf einer Liste von Kontakten, die in einem Geschäft Einkäufe getätigt haben.
 
@@ -37,7 +43,7 @@ Das folgende Anwendungsbeispiel erläutert die Erstellung eines Workflows zum Ab
 
 Die Datenstruktur stellt sich wie folgt dar:
 
-![Datenstruktur: Verknüpfte Kauf- und Kontakttabellen sowie eine separate Stores-Tabelle mit refStoreName und zipCodeRef.](assets/uc2_enrich_data.png)
+![Datenstruktur: Käufe und Kontakttabellen sind verknüpft und eine separate Stores-Tabelle mit refStoreName und zipCodeRef.](assets/uc2_enrich_data.png)
 
 Sie ermöglicht Ihnen Folgendes:
 
@@ -73,17 +79,17 @@ Die Daten stammen aus der Datei &quot;Verkauf.txt&quot;
 
    Der **Datei-Wächter** sammelt Dateien und sendet sie auf den Adobe Campaign-Server.
 
-   Die Aktivität **Laden (Datei)** lädt die gesammelten Daten in die Arbeitstabelle des Workflows. Weitere Informationen zu dieser Aktivität finden Sie unter [&#x200B; (Datei)](data-loading-file.md).
+   Die Aktivität **Laden (Datei)** lädt die gesammelten Daten in die Arbeitstabelle des Workflows. Weitere Informationen zu dieser Aktivität finden Sie unter [Laden (Datei)](data-loading-file.md).
 
 1. Konfigurieren Sie die Aktivität **Datei-Wächter** so, dass Textdateien (&#42;.txt) aus dem ausgewählten Verzeichnis gesammelt werden.
 
-   ![Datei-Wächter-Aktivität: Registerkarte „Verzeichnis“ mit aktiviertem *.txt-Filter und der Option „Datei-Nichtexistenz verarbeiten“.](assets/uc2_enrich_collecteur.png)
+   ![Aktivität „Datei-Wächter“: Registerkarte „Verzeichnis“ mit aktiviertem *.txt-Filter und aktivierter Option „Datei-Nichtvorhandensein verarbeiten“.](assets/uc2_enrich_collecteur.png)
 
    Mit der Aktivität **Datei-Wächter** können Sie die Abwesenheit einer Datei im Quellverzeichnis verwalten. Kreuzen Sie hierzu die Option **[!UICONTROL Fehlen von Dateien bearbeiten]** an. In diesem Workflow wurde eine Aktivität **Warten** hinzugefügt, um eine weitere Dateisammlung zu versuchen, wenn sie zum Zeitpunkt der Sammlung im Verzeichnis fehlt.
 
 1. Konfigurieren Sie die Aktivität **Laden (Datei)**, indem Sie eine Beispieldatei angeben, die die gleiche Datenstruktur wie die zu importierenden Daten aufweist.
 
-   Aktivität ![Laden (Datei) mit „Purchases.txt“ als Beispieldatei und eine Vorschau von „productName“, „productPrice“ und „storeName.](assets/uc2_enrich_chargement1.png)&quot;
+   ![Aktivität zum Laden (Datei) von Daten mit Purchases.txt als Beispieldatei und einer Vorschau von productName, productPrice, storeName.](assets/uc2_enrich_chargement1.png)
 
    Klicken Sie auf den Link **[!UICONTROL Zur Formatänderung hier klicken...]**, um die Spaltenbezeichnungen denen der Verkauf-Tabelle anzupassen.
 
@@ -95,22 +101,22 @@ Ziehen Sie die Aktivität „Anreicherung“ in das Diagramm und konfigurieren S
 
 1. Definieren Sie als Hauptmenge die aus der Aktivität **Laden (Datei)** stammenden Daten.
 
-   ![Anreicherungsaktivität mit Laden (Datei) als Primärem Satz sowie den Links Daten hinzufügen und Zusätzliche Daten bearbeiten &#x200B;](assets/uc2_enrich_enrich1.png)
+   ![Anreicherungsaktivität mit Laden (Datei) von Daten als Primärem Satz sowie Verknüpfungen „Daten hinzufügen“ und „Zusätzliche Daten bearbeiten“.](assets/uc2_enrich_enrich1.png)
 
 1. Klicken Sie auf **[!UICONTROL Daten hinzufügen]** und wählen Sie die Option **[!UICONTROL Relation]** aus.
 
-   ![Wählen Sie den Datentyp aus, dem das Fenster hinzugefügt werden soll, wobei die Option „Link A“ ausgewählt ist.](assets/uc2_enrich_enrich2.png)
+   ![Select : Der Datentyp, der hinzugefügt werden soll, wenn die Option „Link A“ ausgewählt ist.](assets/uc2_enrich_enrich2.png)
 
 1. Aktivieren Sie die Option **[!UICONTROL Sammlung definieren]**.
 1. Wählen Sie das Schema &quot;Geschäfte&quot; als Zielschema aus.
 
-   ![Relationsdefinition: Definiert eine Sammlung, die als Link-Typ ausgewählt ist, mit dem Speicherschema als Zielschema.](assets/uc2_enrich_enrich3.png)
+   ![Linkdefinition: Definieren Sie eine Sammlung, die als Link-Typ ausgewählt wurde, mit dem Schema „Speichert“ als Zielschema.](assets/uc2_enrich_enrich3.png)
 
 Weitere Informationen zu den verschiedenen Link-Typen finden Sie unter [Daten anreichern und ändern](targeting-workflows.md#enrich-and-modify-data).
 
 Im nächsten Bildschirm ist der Join zu erstellen, der die Abstimmung zwischen den Daten erlaubt. Wählen Sie aus der Hauptmenge die Quelle und aus dem Schema &quot;Geschäfte&quot; den Zieldatensatz aus.
 
-![Verknüpfungsdefinition Join-Bedingungen, die dem Quellfeld „storeName“ mit dem Zielfeld „refStoreName“ entsprechen](assets/uc2_enrich_enrich4.png)
+![Join-Bedingungen für die Relationsdefinition, die dem Quellfeld „storeName“ mit dem Zielfeld „refStoreName“ entsprechen.](assets/uc2_enrich_enrich4.png)
 
 Dank des Joins ist es nun möglich, die Workflow-Arbeitstabelle um eine aus dem Schema &quot;Geschäfte&quot; stammende Spalte zu erweitern: hier &quot;Referenz-Postleitzahl&quot;.
 
@@ -118,17 +124,17 @@ Dank des Joins ist es nun möglich, die Workflow-Arbeitstabelle um eine aus dem 
 1. Klicken Sie auf **[!UICONTROL Zusätzliche Daten bearbeiten...]**
 1. Fügen Sie &quot;Referenz-Postleitzahl&quot; zu den **[!UICONTROL Ausgabespalten]** hinzu.
 
-![Feld „Postleitzahl-Referenz“ aus dem Link Stores wurde den Ausgabespalten der Anreicherung hinzugefügt.](assets/uc2_enrich_enrich5.png)
+![Feld für die Postleitzahl-Referenz aus dem Speicher-Link wurde den Ausgabespalten der Anreicherung hinzugefügt.](assets/uc2_enrich_enrich5.png)
 
 Nach der Anreicherung stellen sich die Daten der Workflow-Arbeitstabelle wie folgt dar:
 
-![Arbeitstabellendaten nach der Anreicherung, mit der Spalte „Postleitzahl-Referenz“ neben „productName“, „productPrice“ und „storeName“](assets/uc2_enrich_population1.png)
+![Arbeitstabellendaten nach der Anreicherung, mit der Spalte „Postleitzahl-Referenz“ neben „productName“, „productPrice“ und „storeName“.](assets/uc2_enrich_population1.png)
 
 ## Schritt 2: Schreiben der angereicherten Daten in die Tabelle &quot;Käufe&quot; {#step-2--writing-enriched-data-to-the--purchases--table}
 
 In diesem Schritt wird beschrieben, wie die importierten und angereicherten Daten in die Tabelle „Käufe“ geschrieben werden. Dafür müssen wir eine Aktivität vom Typ **Daten-Update** verwenden.
 
-Vor der Aktualisierung sind die Daten der Workflow-Arbeitstabelle mit denen aus der Zielgruppendimension **Verkauf** abzustimmen.**&#x200B;**
+Vor der Aktualisierung sind die Daten der Workflow-Arbeitstabelle mit denen aus der Zielgruppendimension **Verkauf** abzustimmen.****
 
 1. Gehen Sie in den Tab **[!UICONTROL Abstimmung]** der Anreicherung.
 1. Wählen Sie die Zielgruppendimension, im vorliegenden Beispiel also das Schema &#39;Verkauf&#39;, aus.
@@ -136,7 +142,7 @@ Vor der Aktualisierung sind die Daten der Workflow-Arbeitstabelle mit denen aus 
 1. Geben Sie dann einen Zielausdruck für die Daten der Verkauf-Tabelle an (hier &quot;NameGeschäft&quot;).
 1. Aktivieren Sie die Option **[!UICONTROL Nicht abgestimmte Daten aus der Arbeitstabelle beibehalten]**.
 
-![Registerkarte „Abstimmung“ mit der Zielgruppendimension „Bestellungen“ und „storeName“, die mit &quot;@storeName“ abgeglichen wurden.](assets/uc2_enrich_reconciliation.png)
+![Registerkarte „Abstimmung“ mit der Zielgruppendimension „Käufe“ und dem StoreName, der mit @storeName abgeglichen wurde.](assets/uc2_enrich_reconciliation.png)
 
 Konfigurieren Sie die **Datenaktualisierung**-Aktivität wie folgt:
 
@@ -160,7 +166,7 @@ Ziel dieser zweiten Anreicherung ist es, ein Aggregat von Verkaufsdaten zu erste
 1. Wählen Sie im Fenster **[!UICONTROL Auswahl der hinzuzufügenden Daten]** erneut die Option **[!UICONTROL Daten in Relation mit der Filterdimension]** aus.
 1. Markieren Sie den Knoten **[!UICONTROL Verkauf]** und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Felder auswählen, um ein Fenster mit Daten hinzuzufügen, die mit der ausgewählten Filterdimension verknüpft sind, und dem hervorgehobenen Knoten „Bestellungen“.](assets/uc2_enrich_enrich9.png)
+   ![Select-Felder zum Hinzufügen eines Fensters mit Daten, die mit der ausgewählten Filterdimension verknüpft sind, und hervorgehobenem Kaufknoten.](assets/uc2_enrich_enrich9.png)
 
 1. Wählen Sie aus der Dropdown-Liste des Felds **[!UICONTROL Abgerufene Daten]** die Option **[!UICONTROL Aggregate]** aus.
 
@@ -169,7 +175,7 @@ Ziel dieser zweiten Anreicherung ist es, ein Aggregat von Verkaufsdaten zu erste
 1. Klicken Sie auf **[!UICONTROL Weiter]**.
 1. Geben Sie folgenden Ausdruck an, um für jeden Kontakt die Summe der Verkäufe zu berechnen: &quot;Sum(@artikelpreis)&quot;.
 
-   ![Daten zum Hinzufügen des Fensters mit dem Ausdruck „Summe (Produktpreis)“, der als Ausgabespalte definiert ist, um die Gesamtkäufe zu ergänzen.](assets/uc2_enrich_enrich6.png)
+   ![Daten zum Hinzufügen des Fensters mit dem Ausdruck „Summe(Produktpreis)“, der als Ausgabespalte definiert ist, um die Gesamtkäufe zu ergänzen.](assets/uc2_enrich_enrich6.png)
 
 Für die zusammenfassende Liste werden Felder aus dem Verkaufsschema und aus der ersten Anreicherung benötigt.
 
@@ -196,4 +202,4 @@ Nach Ausführung des Workflows enthält die Liste folgende Informationen:
 * eine Spalte mit Geschäftsbezeichnungen,
 * eine Spalte mit der Referenz-Postleitzahl für die Geschäfte, die im Referenzschema der Geschäfte enthalten sind.
 
-![Endgültiger Listeninhalt mit Kontakten, Summe(productPrice), Storename und Postleitzahl-Spalten.](assets/uc2_enrich_listfinal.png)
+![Abschließender Listeninhalt mit Kontakten, Summe(productPrice), Storename und Postleitzahl-Spalten.](assets/uc2_enrich_listfinal.png)

@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 63e73a31c5c46cb7544917557c3a0670d7ac91c9
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '716'
-ht-degree: 84%
+source-wordcount: '748'
+ht-degree: 80%
 ---
 # Audit-Protokoll{#audit-trail}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie auf das Audit-Protokoll zugreifen, die letzten Änderungen an Ihren Entitäten überprüfen und es für eine bestimmte Aktivität aktivieren oder deaktivieren können, um Speicherplatz in der Datenbank zu sparen.
+
+>[!ENDSHADEBOX]
 
 Die Funktion **[!UICONTROL Audit-Protokoll]** in Adobe Campaign bietet eine detaillierte Aufzeichnung aller Änderungen, die an wichtigen Entitäten in Ihrer Instanz vorgenommen wurden. Dies sind typischerweise Änderungen, die den reibungslosen Betrieb der Instanz wesentlich beeinflussen. Es dient als Echtzeit-Protokoll und erfasst eine detaillierte Liste von Aktionen und Ereignissen, sobald sie auftreten.
 
@@ -50,7 +56,7 @@ Die Funktion **[!UICONTROL Audit-Protokoll]** in Adobe Campaign bietet eine deta
 
 * **Schema-Audit-Protokoll**: ermöglicht es Ihnen, die Änderungen an Ihren Schemata zu untersuchen und zu identifizieren, wer diese Änderungen vorgenommen hat und wann sie vorgenommen wurden.
 
-  Ausführliche Informationen zu Schemata finden Sie auf dieser [Seite](../dev/schemas.md).
+  Detaillierte Informationen zu Schemata finden Sie auf dieser [Seite](../dev/schemas.md).
 
 * Das **Workflow-Audit-Protokoll** verfolgt alle Aktionen im Zusammenhang mit Ihren Workflows, einschließlich:
 
@@ -119,11 +125,11 @@ So greifen auf das **[!UICONTROL Audit-Protokoll]** Ihrer Instanz zu:
    * **[!UICONTROL Aktion]**: Letzte Aktion, die für diese Entität ausgeführt wurde, entweder „Erstellt“, „Geändert“ oder „Gelöscht“.
    * **[!UICONTROL Änderungsdatum]**: Datum der letzten Aktion, die an dieser Entität durchgeführt wurde.
 
-   ![Audit-Entitätsdetails mit Typ, Entität, Geändert von, Aktion und Änderungsdatum](assets/audit-trail-2.png)
+   ![Details der Audit-Entität anzeigen: Typ, Entität, Geändert von, Aktion und Änderungsdatum](assets/audit-trail-2.png)
 
 >[!NOTE]
 >
->Standardmäßig ist der Aufbewahrungszeitraum für (Audit **[!UICONTROL Protokolle) auf 180 Tage]**. Dieser Wert kann im Bereitstellungsassistenten geändert werden.
+>Standardmäßig ist der Aufbewahrungszeitraum für **[!UICONTROL Auditprotokolle]** auf 180 Tage festgelegt. Dieser Wert kann im Bereitstellungsassistenten geändert werden.
 
 ## Aktivieren/Deaktivieren des Audit-Protokolls {#enable-disable-audit-trail}
 
@@ -148,7 +154,7 @@ Gehen Sie dabei folgendermaßen vor:
    * Für Operator: **[!UICONTROL XtkAudit_Operator]**
    * Für jede Entität: **[!UICONTROL XtkAudit_Enable_All]**
 
-   ![Optionsliste unter Administration, Plattform gefiltert nach XtkAudit_ mit ausgewählter Option XtkAudit_Delivery](assets/audit-trail-3.png)
+   ![Optionsliste unter „Administration“, Plattform nach XtkAudit_ gefiltert, mit ausgewählter Option XtkAudit_Delivery](assets/audit-trail-3.png)
 
 1. Ändern Sie den **[!UICONTROL Wert]** in „1“, wenn Sie die Entität aktivieren möchten, oder in „0“, wenn Sie sie deaktivieren möchten.
 

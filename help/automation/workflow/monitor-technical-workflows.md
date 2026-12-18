@@ -24,12 +24,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '538'
-ht-degree: 92%
+source-wordcount: '571'
+ht-degree: 87%
 ---
 # Überwachen technischer Workflows {#monitoring-technical-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Dashboard zur Instanzüberwachung verwenden, technische Workflows überprüfen, die Workflow-Überwachung einrichten und die Überwachung planen und automatisieren können, um die Effizienz zu verbessern und den Ressourcenaufwand zu reduzieren.
+
+>[!ENDSHADEBOX]
 
 Technische Workflows müssen überwacht werden und bei einer Störung müssen Maßnahmen ergriffen werden.
 
@@ -37,7 +43,7 @@ Technische Workflows müssen überwacht werden und bei einer Störung müssen Ma
 
 Auf das Instanz-Monitoring-Dashboard können Sie über den Tab **[!UICONTROL Monitoring]** zugreifen.
 
-![Dashboard zur Instanzüberwachung mit der Prozessliste, Links zu fehlgeschlagenen Workflows und Sendungen und Systemindikatoren](assets/monitoring_technical_workflows1.png)
+![Dashboard zur Instanzüberwachung mit Links zur Prozessliste, zu fehlgeschlagenen Workflows und Sendungen und zu Systemindikatoren](assets/monitoring_technical_workflows1.png)
 
 Prüfen Sie unter „Systemindikator“ und „Core-Dateien“, ob Indikatoren rot hervorgehoben sind. Wenn dies der Fall ist, sollten Sie Folgendes tun:
 
@@ -93,7 +99,7 @@ Alle benutzerdefinierten technischen Workflows sollten in einem Arbeitsblatt mit
 * Verantwortlicher für die Überwachung
 * Maßnahmen beim Auftreten eines Fehlers
 
-![Wartungsarbeitsblatt mit Angaben zu Häufigkeit, Start, Dauer, Ordner, Name, Kritikpunkt und Abhängigkeiten des Workflows](assets/monitoring_technical_workflows4.png)
+![Wartungsarbeitsblatt mit Angaben zu Häufigkeit, Start, Dauer, Ordner, Name, Kritikpunkt und Abhängigkeiten der Workflows](assets/monitoring_technical_workflows4.png)
 
 ## Planung und Automatisierung der Überwachung {#planning-and-automation-of-monitoring}
 

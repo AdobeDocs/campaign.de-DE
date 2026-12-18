@@ -27,21 +27,25 @@ role_v2:
     internal-label: User
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1975'
-ht-degree: 78%
+source-wordcount: '2014'
+ht-degree: 77%
 ---
 # Abfrage{#query}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Abfrage erstellen, mit der ein Ziel ausgewählt wird, Daten zu ihm hinzufügen und Best Practices für Joins und Indizes anwenden, damit Sie den Arbeitsaufwand für die Datenbank begrenzen und das Benutzererlebnis verbessern können.
+
+>[!ENDSHADEBOX]
 
 ## Erstellen einer Abfrage {#creating-a-query}
 
 Mit einer Abfrage können Sie eine Zielgruppe anhand von Kriterien auswählen. Sie können dem Abfrageergebnis einen Segment-Code zuordnen und zusätzliche Daten darin einfügen.
-Erfahren Sie anhand von Anwendungsfällen in „Abfrage [&#x200B; Empfängertabelle“, wie Sie Abfragen &#x200B;](querying-recipient-table.md). Siehe auch den Abschnitt über den [Abfrage-Editor](../../v8/start/query-editor.md).
+Erfahren Sie in [Abfrage der Empfängertabelle](querying-recipient-table.md), wie Sie Abfragen anhand von Anwendungsfällen durchführen. Siehe auch den Abschnitt über den [Abfrage-Editor](../../v8/start/query-editor.md).
 
-![Dialogfeld „Abfrageaktivität“ mit den Feldern „Abfrage bearbeiten“, „Daten hinzufügen“, „Zusätzliche Daten und Ergebnisse bearbeiten“ und „Segment-Code“.](assets/query-activity.png){width="70%" align="center" zoomable="yes"}
+![Dialogfeld für die Abfrageaktivität mit den Feldern „Abfrage bearbeiten“, „Daten hinzufügen“, „Zusätzliche Daten und Ergebnisse bearbeiten“ und „Segment-Code“.](assets/query-activity.png){width="70%" align="center" zoomable="yes"}
 
 >[!NOTE]
 >
@@ -57,15 +61,15 @@ Klicken Sie auf den Link **[!UICONTROL Abfrage bearbeiten...]** und gehen Sie wi
 
    Weitere Informationen hierzu finden Sie unter [Zielgruppenbestimmungs- und Filterdimension](targeting-workflows.md#targeting-and-filtering-dimensions).
 
-   ![Schritt Zielgruppendimension und Filterdimension mit Empfängern als Zielgruppendimension und Empfänger als Filterdimension.](assets/targeting-filtering-dimensions.png){width="70%" align="center" zoomable="yes"}
+   ![Schritt der Zielgruppenbestimmungs- und Filterdimension mit „Empfänger“ als Zielgruppendimension und „Empfänger“ als Filterdimension.](assets/targeting-filtering-dimensions.png){width="70%" align="center" zoomable="yes"}
 
    Eine Abfrage kann sich bei Bedarf auf die Daten der eingehenden Transition beziehen. Aktivieren Sie in diesem Fall bei der Auswahl der Zielgruppenbestimmungs- und Filterdimension die Option **[!UICONTROL Temporäres Schema]**.
 
-   ![Schritt Zielgruppendimension und Filterdimension , wobei die Option Temporäres Schema und die Schemaabfrage ausgewählt wurden.](assets/query_temporary_table.png){width="70%" align="center" zoomable="yes"}
+   ![Schritt der Zielgruppenbestimmungs- und Filterdimension, bei dem die Option Temporäres Schema ausgewählt und die Schemaabfrage A ausgewählt ist.](assets/query_temporary_table.png){width="70%" align="center" zoomable="yes"}
 
 1. Definieren Sie die Populationen mithilfe des Assistenten. Je nach Zielgruppentyp können die angezeigten Felder unterschiedlich sein. Sie können die Vorschau der Zielpopulation mit Ihren aktuellen Kriterien über die Registerkarte **[!UICONTROL Vorschau]** anzeigen.
 
-   ![Abfragefilterschritt mit einem Ordner, einem Versand und einem als Kriterien ausgewählten Informations-Service sowie einer Registerkarte „Vorschau“.](assets/query-sample.png){width="70%" align="center" zoomable="yes"}
+   ![Abfragefilterschritt mit einem Ordner, einem Versand und einem Informations-Service, die als Kriterien ausgewählt wurden, sowie einer Registerkarte „Vorschau“.](assets/query-sample.png){width="70%" align="center" zoomable="yes"}
 
 1. Wenn Sie in Schritt 1 **[!UICONTROL Filterbedingungen]** ausgewählt haben oder die Option **[!UICONTROL Filter]** > **[!UICONTROL Erweiterter Filter…]** verwenden, müssen Sie später manuell Filterkriterien hinzufügen.
 
@@ -85,7 +89,7 @@ Die Auswahl dieser Zusatzinformationen erfolgt über den Link **[!UICONTROL Date
 
 Wählen Sie im ersten Fenster des Assistenten zunächst den Typ der hinzuzufügenden Daten aus:
 
-![Assistent für zusätzliche Daten mit den Optionen Daten in Verbindung mit der Filterdimension, Externe Daten und Angebotsvorschläge.](assets/wf_add_data_1st_option.png){width="70%" align="center" zoomable="yes"}
+![Assistent für zusätzliche Daten mit den Optionen Daten, die mit der Filterdimension verknüpft sind, externe Daten und Angebotsvorschläge.](assets/wf_add_data_1st_option.png){width="70%" align="center" zoomable="yes"}
 
 * Die Option **[!UICONTROL Daten in Relation mit der Filterdimension]** erlaubt den Zugriff auf Daten aus der Adobe Campaign-Datenbank.
 * Wählen Sie **[!UICONTROL Externe Daten]** aus, um Daten aus einer externen Datenbank hinzuzufügen. Diese Option ist nur verfügbar, wenn Sie die Option **Federated Data Access** erworben haben. Weitere Informationen hierzu finden Sie unter [Zugriff auf eine externe Datenbank (FDA)](accessing-an-external-database-fda.md).
@@ -97,7 +101,7 @@ Gehen Sie folgendermaßen vor, um Daten aus der Adobe Campaign-Datenbank hinzuzu
 
 1. Wählen Sie den Typ der Daten aus, die sie hinzufügen möchten. Dabei kann es sich um zur Filterdimension gehörende Daten oder in verknüpften Tabellen gespeicherte Daten handeln.
 
-   ![Wählen Sie Felder aus, um einen Schritt mit Daten der ausgewählten Filterdimension und Daten hinzuzufügen, die mit der Filterdimension verknüpft sind.](assets/query_add_columns.png){width="70%" align="center" zoomable="yes"}
+   ![Select-Felder, um Daten der ausgewählten Filterdimension und Daten, die mit der Filterdimension verknüpft sind, hinzuzufügen.](assets/query_add_columns.png){width="70%" align="center" zoomable="yes"}
 
 1. Wenn die Daten aus der Filterdimension der Abfrage stammen, können Sie sie direkt aus der Liste der verfügbaren Felder auswählen, um sie in den Ausgabespalten anzuzeigen.
 
@@ -115,7 +119,7 @@ Gehen Sie folgendermaßen vor, um eine mit einer Zielpopulation verknüpfte Info
 1. Wählen Sie im ersten Schritt des Assistenten die Option **[!UICONTROL Daten in Relation mit der Filterdimension]** aus.
 1. Markieren Sie die Tabelle, die die abzurufenden Informationen enthält und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Felder auswählen, um einen Schritt mit Daten hinzuzufügen, die mit der ausgewählten Filterdimension und einem Baum verknüpfter Tabellen verknüpft sind.](assets/wf_add_data_linked_table.png){width="70%" align="center" zoomable="yes"}
+   ![Select-Felder, um einen Schritt mit Daten, die mit der ausgewählten Filterdimension verknüpft sind, und einem Baum verknüpfter Tabellen hinzuzufügen.](assets/wf_add_data_linked_table.png){width="70%" align="center" zoomable="yes"}
 
 1. Geben Sie bei Bedarf die Anzahl von Sammlungselementen an, die Sie beibehalten möchten, indem Sie einen der Werte aus dem Feld **[!UICONTROL Abgerufene Daten]** auswählen. Standardmäßig werden alle Zeilen der Sammlung abgerufen und nach den im nächsten Schritt definierten Bedingungen gefiltert.
 
@@ -134,7 +138,7 @@ Gehen Sie folgendermaßen vor, um eine mit einer Zielpopulation verknüpfte Info
 
 1. Geben Sie die Unterauswahl der Sammlung an.
 
-   ![Filterschritt für die Sammlung mit der Bedingungsbeschriftung enthält Angebote und Erstellungsdatum nach einem bestimmten Datum.](assets/query_add_columns_collection_filter.png){width="70%" align="center" zoomable="yes"}
+   ![Der Filterschritt für die Sammlung mit der Bedingungsbezeichnung enthält Angebote und das Erstellungsdatum nach einem bestimmten Datum.](assets/query_add_columns_collection_filter.png){width="70%" align="center" zoomable="yes"}
 
 1. Wenn Sie die Option **[!UICONTROL Zeilenanzahl begrenzen]** ausgewählt haben, definieren Sie die Reihenfolge der Filterung der abgerufenen Daten. Dies ermöglicht es, die beizubehaltenden Daten anzugeben, wenn die Anzahl abgerufener Zeilen die Anzahl der Zeilen übersteigt, die Sie beibehalten möchten.
 
@@ -208,7 +212,7 @@ Im folgenden Abschnitt finden Sie Best Practices zur Optimierung der in Adobe Ca
 
 Verwenden Sie die Filterdimension der Abfrage, anstatt den Operator „wie“ zu verwenden.
 
-![Filterbedingungen mit Versand-Logs der Empfänger (broadLog) existieren z. B. , wobei der interne Name einem Versand entspricht.](assets/optimize-queries-filtering.png){width="70%" align="center" zoomable="yes"}
+![Filterbedingungen mit Empfängerversandprotokollen (broadLog) existieren, z. B. mit dem internen Namen wie ein Versand.](assets/optimize-queries-filtering.png){width="70%" align="center" zoomable="yes"}
 
 In Abfragen sind „wie“-Bedingungen in Filtern nicht effizient. Sie entsprechen einer Subabfrage in SQL:
 
@@ -216,13 +220,13 @@ In Abfragen sind „wie“-Bedingungen in Filtern nicht effizient. Sie entsprech
 
 Am besten verwenden Sie stattdessen die Filterdimension der Abfrage:
 
-![Zielgruppendimension Empfänger, deren Filterdimension auf Versandlogs der Empfänger eingestellt ist.](assets/optimize-queries-filtering2.png){width="70%" align="center" zoomable="yes"}
+![Die Zielgruppendimension zielt auf Empfänger ab, deren Filterdimension auf Versandlogs der Empfänger festgelegt ist.](assets/optimize-queries-filtering2.png){width="70%" align="center" zoomable="yes"}
 
 Das Äquivalent der Filterdimension in SQL ist der innere Join:
 
 `select iRecipientId from nmsRecipient INNER JOIN nmsBroadLog ON (...)`
 
-Weitere Informationen zu Filterdimensionen finden Sie unter [Erstellen eines Workflows](build-a-workflow.md).
+Weitere Informationen zu Filterdimensionen finden Sie unter [Workflow erstellen](build-a-workflow.md).
 
 ### Architektur {#architecture}
 

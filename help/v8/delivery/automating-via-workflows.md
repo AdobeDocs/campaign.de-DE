@@ -37,12 +37,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 22d1f1c0d684951999f8f49772629c0e9afceca2
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '843'
-ht-degree: 100%
+source-wordcount: '883'
+ht-degree: 95%
 ---
 # Automatisieren mit Workflows{#automating-via-workflows}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Inhaltserstellung und -bereitstellung automatisieren, Inhalte für eine spätere Veröffentlichung erstellen und den Versand und seinen Inhalt mit Workflows erstellen, damit Sie den Versand starten können, sobald die Zielgruppenabfrage und Inhaltsaktualisierungen abgeschlossen sind.
+
+>[!ENDSHADEBOX]
 
 Das Erstellen, Bearbeiten und Veröffentlichen von Content-Management-Inhalten kann mithilfe eines Workflows automatisiert werden.
 

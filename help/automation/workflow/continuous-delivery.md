@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '398'
-ht-degree: 94%
+source-wordcount: '433'
+ht-degree: 86%
 ---
 # Versand (fortlaufend){#continuous-delivery}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie mit einer fortlaufenden Versandaktion neue Empfänger zu einem bestehenden Versand hinzufügen, Fehler verarbeiten und ihn so einrichten, dass Sie nicht jedes Mal einen neuen Versand erstellen müssen.
+
+>[!ENDSHADEBOX]
 
 Eine Aktivität des Typs **Versand (fortlaufend)** ermöglicht das Hinzufügen neuer Empfänger bzw. Empfängerinnen zu einem bestehenden Versand. Bei diesem Versandtyp muss nicht jedes Mal ein neuer Versand erstellt werden. Dieser Modus ist häufig effizienter, besonders für Warnhinweise für geringes Volumen oder Benachrichtigungen, die bei Bedarf gesendet werden.
 
@@ -38,7 +42,7 @@ Eine Aktivität des Typs **Versand (fortlaufend)** ermöglicht das Hinzufügen n
 
 Auf der Ebene der Versandvorlagen können Sie ein Script zur Berechnung der Beschriftung (und des Kampagnenordners) des zugehörigen Versands angeben. Wenn das Script einen Versand berechnet, der noch nicht vorhanden ist, wird er sofort erstellt.
 
-![Aktivität Versand (fortlaufend) mit einem Vorlagenfeld und den Optionen „Empfänger“ sowie dem Kontrollkästchen „Fehler verarbeiten“](assets/edit_diffusion_fil.png)
+![Versandaktivität fortlaufend mit einem Vorlagenfeld und Empfängeroptionen sowie dem Kontrollkästchen „Fehler verarbeiten“](assets/edit_diffusion_fil.png)
 
 Die Option **[!UICONTROL Fehler verarbeiten]** zeigt eine bestimmte Transition an, die aktiviert wird, wenn ein Fehler erzeugt wird. In diesem Fall wechselt der Workflow nicht in den Fehlermodus und wird anschließend ausgeführt.
 
@@ -79,6 +83,6 @@ Bei einem fortlaufenden Versand wird EIN Versand erstellt. Versandlogs (Broadlog
 
 In diesem Video wird gezeigt, wie Sie einen fortlaufenden Versand mit einer inkrementellen Abfrage konfigurieren.
 
->[!VIDEO](https://video.tv.adobe.com/v/30084?captions=ger&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/25039?quality=12)
 
 Weitere Anleitungsvideos zu Campaign finden Sie [hier](https://experienceleague.adobe.com/docs/campaign-learn/tutorials/getting-started/introduction-to-adobe-campaign.html?lang=de){target="_blank"}.

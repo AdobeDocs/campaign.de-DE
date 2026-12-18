@@ -30,14 +30,18 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '646'
-ht-degree: 100%
+source-wordcount: '679'
+ht-degree: 95%
 ---
 # Erweiterte Funktionen{#advanced-functionalities}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie externe Skripte referenzieren, eine Skript-Aktivität hinzufügen und einen URL-Parameter hinzufügen können, damit Sie Daten verarbeiten, komplexe Abfragen erstellen und einen Bericht zugänglicher machen können.
+
+>[!ENDSHADEBOX]
 
 Als technischer Benutzer können Sie zusätzlich zu den [allgemeinen Eigenschaften](properties-of-the-report.md) erweiterte Funktionen für die Konfiguration Ihrer Berichte nutzen, z. B.:
 

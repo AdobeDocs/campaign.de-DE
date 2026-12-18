@@ -24,12 +24,18 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '492'
-ht-degree: 63%
+source-wordcount: '535'
+ht-degree: 57%
 ---
 # Spezifische FFDA-Kampagnen-APIs{#gs-new-api}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die APIs xtk.session.ingest und xtk.session.ingestExt in einem Workflow- oder SOAP-Aufruf zum Einfügen, Aktualisieren oder Löschen von Daten verwenden können, damit Sie Daten zwischen der lokalen Campaign-Datenbank und der Cloud-Datenbank in einer Enterprise (FFDA)-Bereitstellung verwalten können.
+
+>[!ENDSHADEBOX]
 
 Im Kontext einer [Enterprise (FFDA)-Bereitstellung](enterprise-deployment.md) verfügt Campaign v8 über zwei konkrete APIs zum Verwalten von Daten zwischen der lokalen Campaign-Datenbank und der Cloud-Datenbank. Voraussetzungen für ihre Verwendung sind die Aktivierung des Staging-Mechanismus im Schema. [Weitere Informationen](staging.md)
 
@@ -102,7 +108,7 @@ Nach Ausführung des Workflows wird die Staging-Tabelle erwartungsgemäß befül
 
 Daher wird die Staging-Tabelle erwartungsgemäß befüllt.
 
-![Inhalt der Staging-Schema-Beispieltabelle (Staging) mit vier Datensätzen mit den Werten „Testspalte 1“ und „Testspalte 2“](assets/no-reconciliation.png)
+![Inhalt der Staging-Schema-Beispieltabelle (Staging), in der vier Datensätze mit den Werten „Testspalte 1“ und „Testspalte 2“ aufgelistet sind](assets/no-reconciliation.png)
 
 ### Einfügen mit Abstimmung
 
@@ -164,7 +170,7 @@ Daher wird die Staging-Tabelle erwartungsgemäß befüllt.
 
 ## Aktualisieren oder Löschen von Daten{#data-update-api}
 
-Die **xtk.session.IngestExt**-API ist für die Aktualisierung/Löschung von Daten optimiert. Zum Einfügen verwenden Sie **xtk.session.ingest**. Das Einfügen funktioniert, wenn sich der Datensatzschlüssel nicht in der Staging-Tabelle befindet.
+Die API **xtk.session.IngestExt** ist für die Aktualisierung/Löschung von Daten optimiert. Zum Einfügen verwenden Sie **xtk.session.ingest**. Das Einfügen funktioniert, wenn sich der Datensatzschlüssel nicht in der Staging-Tabelle befindet.
 
 ### Einfügen/Aktualisieren
 
@@ -183,7 +189,7 @@ xtk.session.IngestExt(xmlStagingRecipient);
 
 Nach Ausführung des Workflows wird die Staging-Tabelle erwartungsgemäß aktualisiert.
 
-![Staging-Tabelleninhalte, bei denen der Datensatz ABC12345 jetzt testValue A (aktualisiert) und testValue B (aktualisiert) anzeigt](assets/updated-data.png)
+![Staging-Tabelleninhalte, bei denen der Datensatz 12345ABC) jetzt testValue A (aktualisiert) und testValue B (aktualisiert) anzeigt](assets/updated-data.png)
 
 **Von einem SOAP-Aufruf**
 
@@ -222,7 +228,7 @@ Als Ergebnis wird die Staging-Tabelle erwartungsgemäß aktualisiert.
 
 ## Abonnementverwaltung {#sub-apis}
 
-Die Abonnementverwaltung in Campaign wird unter [Verwalten von Abonnements und Abmeldungen in Campaign](../start/subscriptions.md) beschrieben.
+Die Abonnementverwaltung in Campaign wird unter [Abonnements und Abmeldungen in Campaign verwalten](../start/subscriptions.md) beschrieben.
 
 Die Eingabe von An- und Abmeldedaten beruht auf dem [Staging-Mechanismus](staging.md) in der lokalen Campaign-Datenbank. Abonnenteninformationen werden vorübergehend in Staging-Tabellen in der lokalen Datenbank gespeichert, und der Synchronisations-Workflow sendet diese Daten von der lokalen Datenbank an die Cloud-Datenbank. Aus diesem Grund sind die An- und Abmeldevorgänge **asynchron**. Opt-in- und Opt-out-Anfragen werden stündlich über einen bestimmten technischen Workflow verarbeitet. [Weitere Informationen](replication.md#workflows)
 

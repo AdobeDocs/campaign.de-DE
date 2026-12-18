@@ -28,14 +28,20 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ba520da057d2568b2ef65042342301f5ad5eacd8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '801'
-ht-degree: 89%
+source-wordcount: '837'
+ht-degree: 85%
 ---
 # Campaign-Add-on für verbesserte Sicherheit {#enhanced-security}
 
-Diese Seite ist Teil der [öffentlich verfügbaren empfohlenen sicheren Konfigurationsanleitung von Adobe &#x200B;](security.md#public-guidance) Campaign v8.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Integration sicherer kundenverwalteter Schlüssel und das Secure Virtual Private Network-Tunneling einrichten, um die Sicherheit Ihrer Netzwerkverbindung zu erhöhen und die Sicherheit Ihrer Ressourcen zu verbessern.
+
+>[!ENDSHADEBOX]
+
+Diese Seite ist Teil der [öffentlich verfügbaren empfohlenen sicheren Konfigurationsanleitung](security.md#public-guidance) von Adobe für Campaign v8.
 
 Um die Netzwerkverbindung sicherer zu machen und die Sicherheit Ihrer Ressourcen zu verbessern, bietet [!DNL Adobe Campaign] ein neues Add-on für **verbesserte Sicherheit**.
 
@@ -75,7 +81,7 @@ Um die CMK-Integration in Campaign zu aktivieren, führen Sie die folgenden Schr
 
 1. Geben Sie Ihren [Amazon-Ressourcennamen (Schlüssel-ARN)](https://docs.aws.amazon.com/kms/latest/developerguide/find-cmk-id-arn.html){target="_blank"} für [!DNL Adobe Campaign] frei. Wenden Sie sich dazu an den Adobe-Support. <!--or Adobe transition manager?-->
 
-1. Erstellen und testen Sie die Amazon EventBridge-Regeln, um die Überwachung Ihrer Schlüssel durch Adobe zu ermöglichen&#x200B; [Weitere Informationen](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html){target="_blank"}.
+1. Erstellen und testen Sie die Amazon EventBridge-Regeln, um die Überwachung Ihrer Schlüssel durch Adobe zu aktivieren. &#x200B;[Weitere Informationen](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-rules.html){target="_blank"}.
 
 
 ### Schutzmechanismen und Einschränkungen {#cmk-callouts}

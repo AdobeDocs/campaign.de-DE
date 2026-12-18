@@ -27,12 +27,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1241'
-ht-degree: 74%
+source-wordcount: '1276'
+ht-degree: 72%
 ---
 # Personalisierte Gutscheine{#personalized-coupons}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie anonyme und individuelle Gutscheine erstellen, einen Gutschein in einen E-Mail-Versand einfügen und unzureichende Gutscheine verwalten können, damit Sie Ihren Empfängern einen größeren Wert für Produkte und Services bieten können.
+
+>[!ENDSHADEBOX]
 
 Indem Sie Coupons zu Ihren Sendungen hinzufügen, können Ihre Empfängerinnen und Empfänger einen größeren Wert aus Ihren Produkten und Services erzielen. Mit dem Campaign-Coupon-Modul können Sie eine Reihe von Coupons erstellen, die Sie künftigen Marketing-Angeboten hinzufügen möchten. Wenn Sie bereit zum Erstellen eines Versands sind, weisen Sie die entsprechenden Coupons zu. Da Coupons für einen bestimmten Zeitraum gültig sind, ist ein zugewiesener Coupon eindeutig mit der Versandnachricht verknüpft. Außerdem bestätigt Campaign vor Durchführen des Versands, dass ausreichend Coupons für die Anzahl der Nachrichten vorhanden sind.
 
@@ -58,9 +64,9 @@ Bevor Sie die folgenden Schritte ausführen, entscheiden Sie sich für einen Gut
    ![Kampagnenstruktur mit Ressourcen, erweiterte Kampagnenverwaltung und ausgewähltem Couponknoten](assets/deliv_coup_01.png)
 
 1. Klicken Sie auf die Schaltfläche **[!UICONTROL Neu]**.
-1. Geben Sie den Namen des Coupons im Feld **[!UICONTROL Titel]** ein. In das Feld **[!UICONTROL Couponcode]** wurde automatisch ein eindeutiger Code eingefügt. Sie können den Code beibehalten oder einen neuen eingeben.
+1. Geben Sie den Namen des Coupons im Feld **[!UICONTROL Bezeichnung]** ein. In das Feld **[!UICONTROL Couponcode]** wurde automatisch ein eindeutiger Code eingefügt. Sie können den Code beibehalten oder einen neuen eingeben.
 
-   ![Gutscheinliste und Registerkarte Allgemein eines Gutscheins mit den Feldern Titel, Gutscheincode, Gutscheintyp, Startdatum und Enddatum](assets/deliv_coup_02.png)
+   ![Couponliste und Registerkarte „Allgemein“ eines Coupons mit den Feldern „Bezeichnung“, „Couponcode“, „Coupontyp“, „Startdatum“ und „Enddatum“](assets/deliv_coup_02.png)
 
 1. Wählen Sie das **[!UICONTROL Startdatum]** und das **[!UICONTROL Enddatum]**, um den Gültigkeitszeitraum des Gutscheins festzulegen.
 1. Wählen Sie in **[!UICONTROL Coupontyp]** zwischen einem anonymen und einem individuellen Gutschein.
@@ -81,7 +87,7 @@ Bevor Sie die folgenden Schritte ausführen, entscheiden Sie sich für einen Gut
 
 ### Konfigurieren von individuellen Gutscheinen {#configuring-individual-coupons}
 
-![Registerkarte „Gutscheine“ eines Gutscheins, auf der einzelne Gutscheincodes mit jeweils dem Status „Verfügbar“ aufgeführt sind](assets/deliv_coup_03.png)
+![Registerkarte „Gutscheine“ eines Gutscheins, auf der einzelne Gutscheincodes mit jeweils einem Status „Verfügbar“ aufgelistet sind](assets/deliv_coup_03.png)
 
 Die Registerkarte „Coupons“ ist nur für individuelle Coupons verfügbar. Nachdem ein Coupon mit einem Versand verknüpft wurde, werden in der Registerkarte „Coupons“ folgende Details angezeigt:
 
@@ -104,7 +110,7 @@ Im folgenden Beispiel wird von der Startseite aus ein Versand erstellt. Detailli
 1. Wählen Sie **[!UICONTROL An]** aus, um Empfänger hinzuzufügen.
 1. Wählen Sie **[!UICONTROL Hinzufügen]** aus, um Empfänger für den Versand auszuwählen. Wählen Sie nach der Auswahl der Empfänger **[!UICONTROL OK]**, um zum Versand zurückzukehren.
 
-   ![Das Dialogfeld „Ziel auswählen“ auf der Registerkarte „Hauptzielgruppe“ mit der hervorgehobenen Schaltfläche „Hinzufügen“](assets/deliv_coup_05.png)
+   ![Dialogfeld &quot;Select-Ziel“ auf der Registerkarte „Hauptzielgruppe“ mit hervorgehobener Schaltfläche „Hinzufügen“](assets/deliv_coup_05.png)
 
 1. Geben Sie einen Betreff ein und fügen Sie der Nachricht einen Inhalt hinzu.
 
@@ -113,11 +119,11 @@ Im folgenden Beispiel wird von der Startseite aus ein Versand erstellt. Detailli
 1. Wählen Sie in der Symbolleiste **[!UICONTROL Eigenschaften]** und danach den Tab **[!UICONTROL Erweitert]** aus.
 1. Wählen Sie das Ordnersymbol für **[!UICONTROL Couponverwaltung]** aus.
 
-   ![Registerkarte „Erweiterte Versandeigenschaften“ mit dem Ordnersymbol neben dem Couponfeld in der Couponverwaltung hervorgehoben](assets/deliv_coup_07.png)
+   ![Registerkarte „Erweitert“ der Versandeigenschaften mit dem Ordnersymbol neben dem Couponfeld in der Couponverwaltung](assets/deliv_coup_07.png).
 
 1. Wählen Sie den Gutschein und danach **[!UICONTROL OK]** aus. Wählen Sie erneut **[!UICONTROL OK]** aus.
 
-   ![Dialogfeld „Couponauswahl“, in dem Coupondokumente mit ausgewählten Fußball-Coupons aufgelistet werden](assets/deliv_coup_08.png)
+   ![Dialogfeld zur Couponauswahl mit der Liste der Coupondokumente mit ausgewählten Fußballcoupons](assets/deliv_coup_08.png)
 
 1. Klicken Sie auf die Nachricht, um zu kennzeichnen, wo Sie den Gutschein platzieren möchten.
 
@@ -131,7 +137,7 @@ Im folgenden Beispiel wird von der Startseite aus ein Versand erstellt. Detailli
 
    * Individueller Gutschein: **[!UICONTROL Couponwert > Couponcode]**
 
-     ![Personalization-Menü mit Couponwert und ausgewähltem Couponcode für einen individuellen Coupon](assets/deliv_coup_11.png)
+     ![Personalization-Menü mit Couponwert und ausgewähltem Couponcode für einen individuellen Gutschein](assets/deliv_coup_11.png)
 
      Der Coupon wird nicht über den von Ihnen zugewiesenen Namen in die Nachricht eingefügt, sondern in Form von Code. Der Code wird im vorkonfigurierten Datenmodell von Campaign verwendet.
 
@@ -139,7 +145,7 @@ Im folgenden Beispiel wird von der Startseite aus ein Versand erstellt. Detailli
 
 1. Führen Sie einen Test durch, um den von Ihnen dem Gutschein zugewiesenen Namen zu überprüfen. Klicken Sie dazu auf der Registerkarte **[!UICONTROL Vorschau]** auf **[!UICONTROL Personalisierung testen]**. Wählen Sie eine Empfängerin bzw. einen Empfänger für den Test aus.
 
-   ![Registerkarte „Vorschau“ mit geöffnetem Personalisierungsmenü „Test“ und hervorgehobener Option „Empfänger“](assets/deliv_coup_13.png)
+   ![Registerkarte „Vorschau“ mit geöffnetem Personalisierungsmenü „Test“ und hervorgehobener Empfängeroption](assets/deliv_coup_13.png)
 
    Nach dem Test sollte auf dem Gutschein der zugewiesene Name anstatt des Codes angezeigt werden.
 
@@ -147,22 +153,22 @@ Im folgenden Beispiel wird von der Startseite aus ein Versand erstellt. Detailli
 
 1. Klicken Sie in der Symbolleiste links oben auf **[!UICONTROL Senden]** und wählen Sie aus, wie Sie die Nachricht senden möchten.
 
-   ![Senden Sie mit der Option So bald wie möglich versenden und der Schaltfläche Analysieren an die Hauptzielgruppe des Versands](assets/deliv_coup_15.png)
+   ![Senden Sie mit der Option So bald wie möglich versenden und der Schaltfläche Analysieren an das Hauptzieldialogfeld des Versands](assets/deliv_coup_15.png)
 
 1. Klicken Sie auf **[!UICONTROL Analysieren]**. Wenn im Analyseprotokoll bestätigt wird, dass für alle Empfänger genügend Gutscheine vorhanden sind, versenden Sie die Nachrichten durch die Auswahl von **[!UICONTROL Absendung bestätigen]**.
 
-   ![Versandanalyseprotokoll mit 2 recycelten Coupons und der Schaltfläche „Versand bestätigen“ verfügbar](assets/deliv_coup_16.png)
+   ![Versandanalyseprotokoll mit 2 wiederverwerteten Coupons und der Schaltfläche „Versand bestätigen“ verfügbar](assets/deliv_coup_16.png)
 
 >[!NOTE]
 >
->Anweisungen zur Vorgehensweise, wenn nicht genügend Coupons für einen Versand vorhanden sind, finden Sie unter [Verwalten bei unzureichender Anzahl von Gutscheinen](#managing-insufficient-coupons).
+>Anweisungen zum Verwalten unzureichender Coupons für einen Versand finden Sie unter [Verwalten unzureichender Coupons](#managing-insufficient-coupons).
 
 So prüfen Sie, ob der Versand erfolgreich war:
 
 1. Gehen Sie zu **[!UICONTROL Explorer > Ressourcen > Kampagnenverwaltung > Coupons]**.
 1. Wählen Sie den Tab **[!UICONTROL Sendungen]**.
 
-   ![Registerkarte Sendungen eines Coupons, auf der die Sendungen aufgelistet sind, die ihn verwenden, einschließlich ihrer Status- und Nachrichtenanzahl](assets/deliv_coup_17.png)
+   ![Registerkarte „Sendungen“ eines Coupons, auf der die Sendungen aufgelistet sind, die ihn verwenden, einschließlich Status und Nachrichtenanzahl](assets/deliv_coup_17.png)
 
    Eine erfolgreiche Sendung ist im Status als **[!UICONTROL Abgeschlossen]** gekennzeichnet.
 
@@ -180,12 +186,12 @@ Die Versandanalyse wird angehalten, wenn weniger Coupons als Nachrichten vorhand
 1. Wählen Sie **[!UICONTROL An]**.
 1. Gehen Sie unter **[!UICONTROL Auswahl der Zielgruppe]** zum Tab **[!UICONTROL Ausschlüsse]**.
 
-   ![Das Dialogfeld „Ziel auswählen“ mit hervorgehobener Registerkarte „Ausschlüsse“ und dem hervorgehobenen Link „Bearbeiten“ für die Ausschlusseinstellungen](assets/deliv_coup_18.png)
+   ![Dialogfeld &quot;Select-Ziel“ mit hervorgehobener Registerkarte „Ausschlüsse“ und hervorgehobener Schaltfläche „Link für Ausschlusseinstellungen bearbeiten“](assets/deliv_coup_18.png)
 
 1. Wählen Sie im Bereich für die Einstellungen der Ausschlüsse **[!UICONTROL Bearbeiten]** aus.
 1. Geben Sie die Anzahl der zu sendenden Nachrichten in **[!UICONTROL Versand begrenzen auf … Nachrichten]** ein und klicken Sie auf **[!UICONTROL OK]**. Sie können den Versand jetzt durchführen.
 
-   ![Dialogfeld „Ausschlusseinstellungen“ mit hervorgehobenem Feld Versand auf 20 Nachrichten beschränken](assets/deliv_coup_19.png)
+   ![Dialogfeld mit den Ausschlusseinstellungen, wobei das Feld Versand auf 20 Nachrichten beschränken hervorgehoben wurde](assets/deliv_coup_19.png)
 
 >[!NOTE]
 >

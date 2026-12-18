@@ -23,12 +23,18 @@ topic_v2:
     internal-label: Personalization
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '915'
-ht-degree: 78%
+source-wordcount: '950'
+ht-degree: 75%
 ---
 # Verwenden von Workflow-Daten{#how-to-use-workflow-data}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie die temporäre Arbeitstabelle des Workflows anzeigen und analysieren, targetData-Felder in einem Versand verwenden und Listen und die Datenbank aktualisieren können, damit Sie Nachrichten mit Workflow-Daten personalisieren können.
+
+>[!ENDSHADEBOX]
 
 Sie können Workflow-Aktivitäten zur Durchführung unterschiedlicher Aufgaben verwenden. Im Folgenden finden Sie Beispiele zur Aktualisierung der Datenbank durch die Erstellung von Listen, die Verwaltung von Abonnements, den Versand von Nachrichten über einen Workflow oder die Anreicherung von Sendungen und ihren Zielgruppen.
 

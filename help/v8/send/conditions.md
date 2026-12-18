@@ -20,12 +20,18 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: f058ae441fff4b10bcffd84e1b7e44f00e4828a8
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '442'
-ht-degree: 95%
+source-wordcount: '470'
+ht-degree: 89%
 ---
 # Bedingte Inhalte erstellen{#conditional-content}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie bedingte Inhalte mit if, else und else if-Ausdrücken erstellen und eine mehrsprachige E-Mail erstellen können, damit Sie eine erweiterte Personalisierung erstellen können.
+
+>[!ENDSHADEBOX]
 
 Durch die Konfiguration bedingter Inhalte können Sie erweiterte Personalisierung erstellen. Gesamte Textblöcke und/oder Bilder werden ersetzt, wenn eine bestimmte Bedingung erfüllt ist.
 
@@ -99,4 +105,4 @@ Im folgenden Beispiel erfahren Sie, wie Sie eine mehrsprachige E-Mail erstellen.
 
 Erfahren Sie, wie Sie einem Versand bedingte Inhalte hinzufügen können, beispielsweise einen mehrsprachigen Newsletter.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446720?captions=ger&quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/335682?quality=12)

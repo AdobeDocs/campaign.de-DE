@@ -5,6 +5,7 @@ feature: Monitoring
 role: User, Developer
 level: Beginner
 exl-id: ed88e1d6-c0d5-4a85-9f3e-be670f4bcc10
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/VeDV3OsmWKOlAGNhUiDb5uDmjX0lXWa1RnA3KHm6F-w'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -28,12 +29,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '643'
-ht-degree: 47%
+source-wordcount: '676'
+ht-degree: 44%
 ---
 # Konfigurieren getrackter Links {#how-to-configure-tracked-links}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie URLs anzeigen, den Tracking-Modus und die Kategorie jedes Links festlegen und URLs in Trennzeichen einschließen, damit Sie das Empfängerverhalten verfolgen und fehlerhafte Links vermeiden können.
+
+>[!ENDSHADEBOX]
 
 Für jeden Versand können Sie den Empfang von Nachrichten und die Aktivierung der im Nachrichteninhalt eingefügten Links verfolgen. Auf diese Weise können Sie das Verhalten von Empfängern verfolgen, die den Aktionen folgen, auf die sie abzielten.
 
@@ -45,11 +52,11 @@ Das Nachverfolgen von Nachrichten ist standardmäßig aktiviert. Gehen Sie wie f
 
 1. Wählen Sie die Option **[!UICONTROL URLs anzeigen]** im unteren Bereich des Versandassistenten unter dem Nachrichtentext aus.
 
-   ![HTML-Inhalt mit der Option „URLs anzeigen“ unter dem Inhalt bereitstellen, noch nicht ausgewählt](assets/s_ncs_user_email_del_display_urls.png)
+   ![Versand von HTML-Inhalten mit der Option „URLs anzeigen“ unter dem Inhalt, noch nicht ausgewählt](assets/s_ncs_user_email_del_display_urls.png)
 
    Sobald Sie eine URL in der Liste der getrackten URLs markieren, wird sie im Versandinhalt optisch hervorgehoben. (Dies gilt nicht für den Mirrorseite-Link und den Abmelde-Link, die zum Standard-Package der Anwendung gehören.)
 
-   ![Liste der getrackten URLs mit einer ausgewählten URL und dem entsprechenden Link, der im Versandinhalt hervorgehoben ist](assets/s_ncs_user_email_del_show_urls.png)
+   ![Liste getrackter URLs mit einer ausgewählten URL und einem entsprechenden Link, der im Versandinhalt hervorgehoben ist](assets/s_ncs_user_email_del_show_urls.png)
 
 1. Aktivieren oder deaktivieren Sie das Tracking für jede in der Nachricht enthaltene URL.
 
@@ -67,18 +74,18 @@ Das Nachverfolgen von Nachrichten ist standardmäßig aktiviert. Gehen Sie wie f
 
 1. Sie können den gewünschten Tracking-Modus in der Spalte **[!UICONTROL Tracking]** ändern. Wählen Sie dazu einen neuen Modus wie unten dargestellt aus.
 
-   ![Dropdown-Liste „Tracking-Spalte“ mit den Tracking-Modi für eine URL von Aktiviert bis Mirror-Seite](assets/s_ncs_user_select_tracking_mode.png)
+   ![Dropdown-Liste der Tracking-Spalten mit den Tracking-Modi für eine URL von Aktiviert bis Mirror-Seite](assets/s_ncs_user_select_tracking_mode.png)
 
    Für jede einzelne URL können Sie den Tracking-Modus auf einen dieser Werte festlegen.
 
    * **[!UICONTROL Aktiviert]**: Aktiviert das Tracking dieser URL.
-   * **[!UICONTROL Nicht aktiviert]** Deaktiviert das Tracking dieser URL.
-   * **[!UICONTROL Immer aktiviert]** Das Tracking dieser URL wird immer aktiviert. Diese Informationen werden gespeichert, sodass das Tracking der URL automatisch aktiviert wird, wenn sie das nächste Mal in einem zukünftigen Nachrichteninhalt erneut angezeigt wird.
-   * **[!UICONTROL Nie verfolgt]**: Das Tracking dieser URL wird nie aktiviert. Diese Informationen werden gespeichert, sodass das Tracking der URL automatisch deaktiviert wird, wenn sie in einer zukünftigen Nachricht erneut angezeigt wird.
+   * **[!UICONTROL Nicht aktiviert]**: Deaktiviert das Tracking dieser URL.
+   * **[!UICONTROL Immer aktiviert]**: Aktiviert das Tracking dieser URL immer. Diese Informationen werden gespeichert, sodass das Tracking der URL automatisch aktiviert wird, wenn sie das nächste Mal in einem zukünftigen Nachrichteninhalt erneut angezeigt wird.
+   * **[!UICONTROL Nie verfolgt]**: Aktiviert das Tracking dieser URL nie. Diese Informationen werden gespeichert, sodass das Tracking der URL automatisch deaktiviert wird, wenn sie in einer zukünftigen Nachricht erneut angezeigt wird.
    * **[!UICONTROL Opt-out]**: Diese URL wird als Opt-out-URL behandelt.
-   * **[!UICONTROL Mirrorseite]**: Diese URL wird als URL der Mirrorseite behandelt.
+   * **[!UICONTROL Mirrorseite]**: Diese URL wird als URL der Mirrorseite betrachtet.
 
-1. Zusätzlich können Sie für jede getrackte URL in der Dropdown-Liste der Spalte **[!UICONTROL Kategorie]** eine Kategorie auswählen. Diese Kategorien können in Berichten angezeigt werden, wie z. B. im Bericht **[!UICONTROL URLs und Clickstreams]** (siehe [URLs und Clickstreams](../reporting/delivery-reports.md#urls-and-click-streams)). Kategorien werden in einer bestimmten Auflistung definiert: **[!UICONTROL urlCategory]**. Weitere Informationen zum Arbeiten mit Auflistungen finden Sie unter [Verwalten von Auflistungen](../config/enumerations.md).
+1. Zusätzlich können Sie für jede getrackte URL in der Dropdown-Liste der Spalte **[!UICONTROL Kategorie]** eine Kategorie auswählen. Diese Kategorien können in Berichten angezeigt werden, wie beispielsweise im Bericht **[!UICONTROL URLs und Clickstreams]** (siehe [URLs und Clickstreams](../reporting/delivery-reports.md#urls-and-click-streams)). Kategorien werden in einer bestimmten Auflistung definiert: **[!UICONTROL urlCategory]**. Weitere Informationen zum Arbeiten mit Auflistungen finden Sie unter [Verwalten von Auflistungen](../config/enumerations.md).
 
 ## Best Practices für URL-Trennzeichen {#url-delimiters}
 
@@ -88,8 +95,8 @@ Es wird dringend empfohlen, URLs auf der Registerkarte **[!UICONTROL Textinhalt]
 * Eckige Klammern [ ]
 * Geschweifte Klammern { }
 
-In diesem Beispiel folgt auf die URL https://www.adobe.com/de ein Semikolon. Das Semikolon kann von E-Mail-Clients der Empfänger als Teil der URL interpretiert werden. Daher kann der Link beschädigt sein. Um dieses Problem zu vermeiden, können Sie die URL auf eine der folgenden Arten in Trennzeichen einschließen:
+In diesem Beispiel folgt auf die URL https://www.adobe.com ein Semikolon. Das Semikolon kann von E-Mail-Clients der Empfänger als Teil der URL interpretiert werden. Daher kann der Link beschädigt sein. Um dieses Problem zu vermeiden, können Sie die URL auf eine der folgenden Arten in Trennzeichen einschließen:
 
-* (https://www.adobe.com/de);
-* [https://www.adobe.com/de];
-* {https://www.adobe.com/de};
+* (https://www.adobe.com);
+* [https://www.adobe.com];
+* {https://www.adobe.com};

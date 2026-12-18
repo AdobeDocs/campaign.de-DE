@@ -23,12 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1798'
-ht-degree: 80%
+source-wordcount: '1838'
+ht-degree: 78%
 ---
 # Verwenden der lokalen Validierungsaktivität{#using-the-local-approval-activity}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Datenverteilungsvorlage erstellen, den Zielgruppen-Workflow mit Aktivitäten vom Typ „Lokale Validierung und Warten“ erstellen und Validierungsaufgaben verfolgen, damit Sie vor dem Versand einen Validierungsprozess für Empfänger einrichten können.
+
+>[!ENDSHADEBOX]
 
 Im Rahmen eines Zielgruppen-Workflows ermöglicht die Aktivität **[!UICONTROL Lokale Validierung]** die Formalisierung eines Validierungsprozesses, der die Überprüfung der ausgewählten Empfänger vor Absendung der Kampagne sicherstellt.
 
@@ -44,7 +50,7 @@ Der lokale Validierungsprozess gliedert sich in folgende Schritte:
 
 1. Die aus der Zielgruppenbestimmung resultierende Population wird mithilfe einer **[!UICONTROL Aufspaltung]** mit einer Datenverteilungsvorlage begrenzt.
 
-   ![Datenverteilungsliste bei 10 Prozent pro Domain, wodurch die Aufspaltungsausgabe von 3.332 auf 333 Empfängerinnen und Empfänger im Workflow beschränkt wird](assets/local_validation_intro_1.png)
+   ![Datenverteilungsliste bei 10 Prozent pro Domain, wodurch die Aufspaltungsausgabe von 3.332 auf 333 Empfänger im Workflow beschränkt wird](assets/local_validation_intro_1.png)
 
 1. Die Aktivität **[!UICONTROL Lokale Validierung]** sendet im Anschluss daran eine E-Mail-Benachrichtigung an alle lokalen Validierungsverantwortlichen. Die Aktivität bleibt im Wartezustand, bis alle Verantwortlichen die ihnen zugewiesenen Empfangenden validiert haben.
 
@@ -77,7 +83,7 @@ Weitere Informationen zum Erstellen einer Datenverteilungsvorlage finden Sie unt
 1. Geben Sie im Feld **[!UICONTROL Validierungsspeicherung]** das dem verwendeten Zielgruppenbestimmungsschema entsprechende Speicherschema an. Im Folgenden wird das standardmäßige Speicherschema verwendet: **[!UICONTROL Lokale Validierung der Empfangenden]**.
 1. Klicken Sie dann auf den Link **[!UICONTROL Erweiterte Parameter...]**
 
-   ![Erweiterte Parameter: Validieren Sie die zielgerichteten Nachrichten, die Versandkennzeichnung, das Gruppierungsfeld und bearbeiten Sie zielgerichtete Nachrichten](assets/local_validation_data_distribution_3.png)
+   ![Erweiterte Parameter: Validieren Sie die ausgewählten Nachrichten, die Versandkennzeichnung und das Gruppierungsfeld und bearbeiten Sie die ausgewählten Nachrichten](assets/local_validation_data_distribution_3.png)
 
 1. Damit alle Empfänger in der Liste der zu validierenden Empfänger erscheinen, lassen Sie die Option **[!UICONTROL Nachrichten validieren]** angekreuzt.
 1. Behalten Sie im Feld **[!UICONTROL Versandtitel]** den Standardausdruck bei (Compute-String des Versands) bei. Auf diese Weise wird in der Feedback-Benachrichtigung der ursprüngliche Versandtitel verwendet.
@@ -85,7 +91,7 @@ Weitere Informationen zum Erstellen einer Datenverteilungsvorlage finden Sie unt
 1. Im Abschnitt **[!UICONTROL Nachrichten bearbeiten]** sind die Web-Anwendung **[!UICONTROL Empfänger bearbeiten]** und der Parameter **[!UICONTROL recipientId]** ausgewählt. Auf diese Weise werden die Empfangenden in den Validierungs- und Feedback-Benachrichtigungen anklickbar und leiten auf die entsprechende URL der Web-Anwendung weiter. Der zusätzliche Parameter der URL ist **[!UICONTROL recipientId]**.
 1. Klicken Sie anschließend auf die Registerkarte **[!UICONTROL Verteilung]**. Füllen Sie für jede Domain die folgenden Felder aus:
 
-   ![Registerkarte Aufschlüsselung mit Angabe der Domain, ihres Prozentsatzes, ihrer Beschriftung und der ihr zugewiesenen Gruppe oder Benutzer](assets/local_validation_data_distribution_4.png)
+   ![Registerkarte „Aufschlüsselung“, auf der jede Domain mit ihrem Prozentsatz, ihrer Bezeichnung und der ihr zugewiesenen Gruppe oder dem ihr zugewiesenen Benutzer aufgeführt ist](assets/local_validation_data_distribution_4.png)
 
    * **[!UICONTROL Wert]**: Geben Sie den Domainnamen ein.
    * **[!UICONTROL Prozentsatz/Feste Größe]**: Geben Sie für jede Domain die maximale Anzahl der Empfangenden ein, an die der Versand gesendet werden soll. Im vorliegenden Beispiel wird der Versand auf 10 % jeder Domain begrenzt.
@@ -123,23 +129,23 @@ Wenn Sie die aus der Abfrage resultierende Population nicht einschränken möcht
 
 1. Öffnen Sie die Aufspaltung und kreuzen Sie im Bereich **[!UICONTROL Begrenzung der Anzahl von Datensätzen]** die Option **[!UICONTROL Anzahl von Datensätzen begrenzen]** an. Klicken Sie anschließend auf den Link **[!UICONTROL Bearbeiten...]**.
 
-   ![Registerkarte Teilmengen aufteilen mit der aktivierten Option Ausgewählte Datensätze begrenzen und dem Link „Bearbeiten“ unter „Begrenzung der Datensatzanzahl“](assets/local_validation_split_1.png)
+   ![Registerkarte „Teilmengen aufteilen“ mit ausgewählter Option „Ausgewählte Datensätze begrenzen“ und Link „Bearbeiten“ unter Begrenzung der Datensatzanzahl](assets/local_validation_split_1.png)
 
 1. Aktivieren Sie die Option **[!UICONTROL Die ersten, aus einer Sortierung hervorgehenden Elemente beibehalten]** und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Art des Grenzschritts mit Nur die ersten, nach dem Sortieren ausgewählten Einträge beibehalten](assets/local_validation_split_1bis.png)
+   ![Art des Limitschritts mit Nur die ersten Datensätze nach dem Sortieren beibehalten](assets/local_validation_split_1bis.png)
 
 1. Fügen Sie im Bereich **[!UICONTROL Sortierungsspalten]** das Feld hinzu, nach dem die Liste sortiert werden soll. Im vorliegenden Beispiel ist dies **[!UICONTROL E-Mail]**. Klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Sortierschritt mit der E-Mail-Spalte, die in den Sortierspalten und der Schaltfläche Weiter hinzugefügt wurde](assets/local_validation_split_2.png)
+   ![Sortierschritt mit der E-Mail-Spalte, die der Sortierungsspalte und der Schaltfläche Weiter hinzugefügt wurde](assets/local_validation_split_2.png)
 
 1. Wählen Sie die Option **[!UICONTROL Durch Datenverteilung]**, wählen Sie die zuvor erstellte Verteilungsvorlage aus (siehe [Schritt 1: Erstellung der Datenverteilungsvorlage](#step-1--creating-the-data-distribution-template-)) und klicken Sie auf **[!UICONTROL Beenden]**.
 
-   ![Beschränkt den Schritt mit der ausgewählten Datenverteilung und der ausgewählten Vorlage Verteilung auf Empfänger](assets/local_validation_split_3.png)
+   ![Schritt begrenzen mit ausgewählter Datenverteilung und angewendeter Verteilung auf Empfängervorlage](assets/local_validation_split_3.png)
 
 In der Verteilungsvorlage wurde die Population auf 10 % je Gruppierungswert begrenzt. Dies spiegelt sich im Workflow wieder (340 Empfänger in der eingehenden Transition, 34 in der ausgehenden).
 
-![Datenverteilungsliste bei 10 Prozent pro Domain, wodurch die Aufspaltungsausgabe von 3.332 auf 333 Empfängerinnen und Empfänger im Workflow beschränkt wird](assets/local_validation_intro_1.png)
+![Datenverteilungsliste bei 10 Prozent pro Domain, wodurch die Aufspaltungsausgabe von 3.332 auf 333 Empfänger im Workflow beschränkt wird](assets/local_validation_intro_1.png)
 
 ### Validierungsbenachrichtigung {#approval-notification}
 
@@ -147,7 +153,7 @@ Die **[!UICONTROL Lokale Validierung]** erlaubt den Versand einer Benachrichtigu
 
 Weiterführende Informationen zur Konfiguration der **[!UICONTROL lokalen Validierung]** finden Sie im Abschnitt [Lokale Validierung](local-approval.md).
 
-![Lokale Validierungsaktivität auf die Zielvalidierungsbenachrichtigung gesetzt, angegeben in der Transition, mit einer 3D-Verzögerung und einer Erinnerung](assets/local_validation_workflow_2.png)
+![Lokale Validierungsaktivität auf die Zielvalidierungsbenachrichtigung gesetzt, in der Transition angegeben, mit einer 3D-Verzögerung und einer Erinnerung](assets/local_validation_workflow_2.png)
 
 Folgende Angaben sind erforderlich:
 
@@ -165,13 +171,13 @@ Durch die Aktivität **[!UICONTROL Lokale Validierung]** wird eine Benachrichtig
 
 Die Warteaktivität verzögert den Start der zweiten Validierungsaktivität, welche die Versandreaktionen-Benachrichtigungen versendet. Im Feld **[!UICONTROL Wartezeit]** wurde hier **[!UICONTROL 5T]**, also 5 Tage, angegeben. Auf diese Weise werden die Empfängerreaktionen der nächsten fünf Tage in der Versandreaktionen-Benachrichtigung berücksichtigt.
 
-![Warteaktivität mit dem Feld Dauer auf 5T gesetzt](assets/local_validation_workflow_3.png)
+![Warteaktivität mit dem Feld „Dauer“ auf 5d](assets/local_validation_workflow_3.png) gesetzt
 
 ### Feedback-Benachrichtigung {#feedback-notification}
 
 Die zweite Aktivität vom Typ **[!UICONTROL Lokale Validierung]** sendet an jeden lokalen Verantwortlichen einen Feedback-Bericht.
 
-![Aktivität „Lokale Validierung“ auf Bericht zu Versand-Feedback mit dem in der Transition angegebenen Versand eingestellt](assets/local_validation_workflow_4.png)
+![Aktivität „Lokale Validierung“ auf „Bericht zu Versand-Feedback“ mit dem in der Transition angegebenen Versand eingestellt](assets/local_validation_workflow_4.png)
 
 Folgende Angaben sind erforderlich:
 
@@ -197,7 +203,7 @@ Eine weitere Zugriffsmöglichkeit besteht über den Tab **[!UICONTROL Validierun
 
 Markieren Sie die zu überwachende Aufgabe und klicken Sie auf die Schaltfläche **[!UICONTROL Detail]**. Im **[!UICONTROL Allgemein]**-Tab der Aufgabe werden die wichtigsten Informationen zur Aufgabe angezeigt. Es besteht des Weiteren die Möglichkeit, die Validierungs-Deadline und das Erinnerungsdatum zu ändern.
 
-![Registerkarte „Allgemein“ der lokalen Validierungsaufgabe mit Titel, Kennung, Verteilung, Workflow, Kampagne, Validierung und Erinnerungsdaten](assets/local_validation_admin_3.png)
+![Registerkarte „Allgemein“ der lokalen Validierungsaufgabe mit Titel, Kennung, Verteilung, Workflow, Kampagne, Validierungs- und Erinnerungsdaten](assets/local_validation_admin_3.png)
 
 Folgende Informationen stehen zur Verfügung:
 
@@ -209,11 +215,11 @@ Folgende Informationen stehen zur Verfügung:
 
 Im Tab **[!UICONTROL Verteilung]** der Aufgabe werden die Validierungslogs und -status, die Anzahl potenziell zu sendender Nachrichten, das Validierungsdatum und die validierenden Benutzer angezeigt.
 
-![Registerkarte „Aufgabenaufschlüsselung“ mit lokalen Validierungsprotokollen mit Status, Zielgruppennachrichten, Validierungsdatum und der genehmigenden Person](assets/local_validation_admin_4.png)
+![Registerkarte mit Aufgabenaufschlüsselung, auf der die lokalen Validierungsprotokolle mit Status, zielgerichteten Nachrichten, Validierungsdatum und der genehmigenden Person aufgelistet sind](assets/local_validation_admin_4.png)
 
 Markieren Sie ein Validierungslog und klicken Sie auf die Schaltfläche **[!UICONTROL Details...]** für genauere Informationen. Die Registerkarte **[!UICONTROL Allgemein]** des Validierungslogs zeigt allgemeine Log-Informationen an. Darüber hinaus kann der Validierungsstatus geändert werden.
 
-![Registerkarte „Allgemein“ des Validierungsprotokolls mit der Validierungsaufgabe, dem Status, der genehmigenden Person, dem Validierungsdatum und den zielgerichteten und genehmigten Nachrichten](assets/local_validation_admin_5.png)
+![Registerkarte „Allgemein“ des Validierungsprotokolls mit Validierungsaufgabe, Status, Genehmiger, Validierungsdatum und ausgewählten und genehmigten Nachrichten](assets/local_validation_admin_5.png)
 
 Folgende Informationen stehen zur Verfügung:
 
@@ -225,4 +231,4 @@ Folgende Informationen stehen zur Verfügung:
 
 In der Registerkarte **[!UICONTROL Zielgruppe]** des Validierungslogs wird die Liste der potenziellen Empfangenden und ihr Validierungsstatus angezeigt. Sie können diesen Status bei Bedarf ändern.
 
-![Registerkarte „Genehmigungsprotokoll - Zielgruppe“ mit Zielgruppenempfängerinnen und -empfängern mit einem bearbeitbaren Kontrollkästchen für „Ja“ oder „Nein“ &#x200B;](assets/local_validation_admin_6.png)
+![Registerkarte „Zielgruppenbestimmungs-Genehmigungsprotokoll“ mit Zielgruppenempfängern mit bearbeitbarer Genehmigung - Kontrollkästchen „Ja“ oder „Nein“](assets/local_validation_admin_6.png)

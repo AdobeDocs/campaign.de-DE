@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 011875268793bca1a000d745818dbd6c69461227
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '2046'
-ht-degree: 83%
+source-wordcount: '2083'
+ht-degree: 82%
 ---
 # Konfigurieren des Push-Benachrichtigungskanals {#push-notification-configuration}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Berechtigungen einrichten, eine mobile Tag-Eigenschaft einrichten, Ihre Mobile Services in Campaign konfigurieren und die Adobe Campaign-Erweiterung konfigurieren, damit Sie Push-Benachrichtigungen mit Adobe Campaign senden können.
+
+>[!ENDSHADEBOX]
 
 Um Push-Benachrichtigungen mit Adobe Campaign zu senden, müssen Sie zunächst Ihre Umgebung und App wie auf dieser Seite beschrieben konfigurieren. In Adobe Campaign ist der Kanal für das Senden von Push-Benachrichtigungen der Mobile-App-Kanal.
 
@@ -61,7 +67,7 @@ Gehen Sie wie folgt vor, um Ihre App mit Adobe Experience Platform Mobile SDKs e
 1. (optional) Fügen Sie [Adobe Experience Platform Assurance zu Ihrer App hinzu](https://developer.adobe.com/client-sdks/documentation/getting-started/validate/){target="_blank"}, um Ihre Implementierung zu validieren. [Auf dieser Seite](https://developer.adobe.com/client-sdks/documentation/platform-assurance-sdk/){target="_blank"} erfahren Sie, wie Sie die Adobe Experience Platform Assurance-Erweiterung implementieren.
 1. Konfigurieren Sie Ihre Mobile Services für iOS und Android in Adobe Campaign, wie [auf dieser Seite](#push-service) beschrieben.
 1. Installieren und konfigurieren Sie die [Adobe Campaign-Erweiterung](#configure-extension) in Ihrer Mobile-Eigenschaft.
-1. Folgen Sie der Dokumentation zu [Adobe Experience Platform Mobile SDK](https://developer.adobe.com/client-sdks/documentation/getting-started/){target="_blank"} um die Einrichtung in Ihrer App mit Adobe Experience Platform Mobile SDKs durchzuführen.
+1. Folgen Sie der [Dokumentation zu Adobe Experience Platform Mobile SDK](https://developer.adobe.com/client-sdks/documentation/getting-started/){target="_blank"}, um die Adobe Experience Platform Mobile SDKs in Ihrer App einzurichten.
 
 ## Voraussetzungen {#before-starting}
 
@@ -118,7 +124,7 @@ Die technische Einrichtung erfordert eine enge Zusammenarbeit zwischen der Perso
 Folgen Sie den Implementierungsschritten, die in den folgenden Links beschrieben werden:
 
 * Für **Apple iOS**: In der [Apple-Dokumentation](https://developer.apple.com/documentation/usernotifications/registering_your_app_with_apns){target="_blank"} erfahren Sie, wie Sie Ihre App mit APNs registrieren.
-* Für **Google Android**: Erfahren Sie in der [Google-Dokumentation, wie Sie eine Firebase Cloud Messaging-Client-App auf Android einrichten](https://firebase.google.com/docs/cloud-messaging/android/client){target="_blank"}
+* Für **Google Android**: Erfahren Sie in der [Google-Dokumentation](https://firebase.google.com/docs/cloud-messaging/android/client){target="_blank"}, wie Sie eine Firebase Cloud Messaging-Client-App auf Android einrichten
 
 <!--
 ## Add your app push credentials in Adobe Experience Platform Data Collection {#push-credentials}
@@ -190,7 +196,7 @@ Gehen Sie wie folgt vor, um einen Dienst zum Senden von Push-Benachrichtigungen 
 
 1. Navigieren Sie zu **[!UICONTROL Profile und Zielgruppen > Services und Abonnements]** und klicken Sie auf **[!UICONTROL Erstellen]**.
 
-   ![Dialogfeld „Neuer Service“ mit dem Typ der Mobile App und dem Zielgruppen-Mapping der abonnierten Anwendungen](assets/new-service-push.png){width="800"}
+   ![Dialogfeld „Neuer Service“ mit dem Typ der Mobile App und der Zielzuordnung der abonnierten Anwendungen](assets/new-service-push.png){width="800"}
 
 1. Geben Sie einen **[!UICONTROL Titel]** und einen **[!UICONTROL internen Namen]** ein und wählen Sie den Typ **[!UICONTROL Mobile App]** aus.
 
@@ -208,7 +214,7 @@ Gehen Sie wie folgt vor, um eine App für iOS-Geräte zu erstellen:
 
 1. Wählen Sie **[!UICONTROL iOS-Anwendung erstellen]** aus und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Assistent zum Erstellen von Mobile Apps mit der Auswahl von iOS-App erstellen und der Schaltfläche Weiter](assets/new-ios-app.png){width="600"}
+   Assistent zum Erstellen von ![Mobile Apps mit ausgewählter Option &quot;iOS-App erstellen“ und der Schaltfläche „Weiter“](assets/new-ios-app.png){width="600"}
 
 1. Geben Sie den Namen Ihrer App im Feld **[!UICONTROL Titel]** ein.
 1. (Optional) Sie können den Inhalt einer Push-Nachricht mit einigen **[!UICONTROL Anwendungsvariablen]** anreichern. Diese sind vollständig anpassbar und Teil der an das mobile Gerät gesendeten Nachrichten-Payload.
@@ -217,9 +223,9 @@ Gehen Sie wie folgt vor, um eine App für iOS-Geräte zu erstellen:
 
    ![Schritt „Allgemeine Parameter“ des iOS-App-Assistenten, in dem mediaURL und mediaExt als Anwendungsvariablen aufgeführt sind](assets/ios-app-parameters.png){width="600"}
 
-1. Navigieren Sie zur Registerkarte **[!UICONTROL Abonnementparameter]**, um die Zuordnung mit einer Erweiterung des Schemas **[!UICONTROL Abonnierte Anwendungen (nms:appsubscriptionRcp)]** definieren.
+1. Navigieren Sie zur Registerkarte **[!UICONTROL Abonnementparameter]**, um die Zuordnung mit einer Erweiterung des Schemas **[!UICONTROL Abonnierte Anwendungen (nms:appsubscriptionRcp)]** zu definieren.
 
-1. Navigieren Sie zur Registerkarte **[!UICONTROL Töne]**, um einen Ton festzulegen, der wiedergegeben werden soll. Klicken Sie **[!UICONTROL Hinzufügen]** und füllen Sie das Feld **[!UICONTROL Interner Name]** aus, das den Namen der in die Anwendung eingebetteten Datei oder den Namen des Systemtons enthalten muss.
+1. Navigieren Sie zur Registerkarte **[!UICONTROL Töne]**, um einen Ton festzulegen, der wiedergegeben werden soll. Klicken Sie auf **[!UICONTROL Hinzufügen]** und füllen Sie das Feld **[!UICONTROL Interner Name]** aus, das den Namen der in die Anwendung eingebetteten Datei oder den Namen des Systemtons enthalten muss.
 
 1. Klicken Sie auf **[!UICONTROL Weiter]**, um mit dem Konfigurieren der Entwicklungsanwendung zu beginnen.
 
@@ -236,7 +242,7 @@ Gehen Sie wie folgt vor, um eine App für iOS-Geräte zu erstellen:
    >
    > Sie können nicht dasselbe Zertifikat sowohl für die Entwicklungsversion (Sandbox) als auch für die Produktionsversion der Anwendung verwenden.
 
-1. Wählen Sie das Symbol aus dem Feld **[!UICONTROL Anwendungssymbol]**, um die Mobile App in Ihrem Dienst zu personalisieren.
+1. Select verwendet das Symbol aus dem Feld **[!UICONTROL Anwendungssymbol]**, um die Mobile App in Ihrem Dienst zu personalisieren.
 
 1. Wählen Sie den **[!UICONTROL Authentifizierungsmodus]** aus. Zwei Modi sind verfügbar:
 
@@ -258,7 +264,7 @@ Gehen Sie wie folgt vor, um eine App für Android-Geräte zu erstellen:
 
 1. Wählen Sie **[!UICONTROL Android-Anwendung erstellen]** aus und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Assistent zum Erstellen von Mobile Apps mit der Auswahl von Android-App erstellen und der Schaltfläche Weiter](assets/new-android-app.png){width="600"}
+   Assistent zum Erstellen von ![Mobile Apps mit ausgewählter Option &quot;Android-App erstellen“ und der Schaltfläche „Weiter“](assets/new-android-app.png){width="600"}
 
 1. Geben Sie den Namen Ihrer App im Feld **[!UICONTROL Titel]** ein.
 1. Der Integrationsschlüssel ist für jede Anwendung spezifisch. Dadurch wird die Mobile App mit Adobe Campaign verknüpft.
@@ -274,7 +280,7 @@ Gehen Sie wie folgt vor, um eine App für Android-Geräte zu erstellen:
    >
 
 1. Wählen Sie im Feld **[!UICONTROL Anwendungssymbol]** das Symbol aus, um die Mobile App in Ihrem Dienst zu personalisieren.
-1. Wählen **HTTP v1** in der Dropdown **[!UICONTROL Liste „API-Version]** aus.
+1. Select **HTTP v1** in der Dropdownliste **[!UICONTROL API-Version]**.
 1. Klicken Sie auf **[!UICONTROL Projekt-JSON-Datei zum Extrahieren der Projektdetails laden...]**, um Ihre JSON-Schlüsseldatei direkt zu laden. Weitere Informationen dazu, wie Sie die JSON-Datei extrahieren, finden Sie in der [Dokumentation zu Google Firebase](https://firebase.google.com/docs/admin/setup#initialize-sdk){target="_blank"}.
 
    Sie können auch die folgenden Details manuell eingeben:

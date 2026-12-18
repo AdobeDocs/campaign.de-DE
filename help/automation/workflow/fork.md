@@ -21,14 +21,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '388'
-ht-degree: 95%
+source-wordcount: '423'
+ht-degree: 87%
 ---
 # Verzweigung{#fork}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie die Aktivität Verzweigung konfigurieren, ihre ausgehenden Transitionen mit einer UND-Verknüpfung verbinden und ein Abfrageergebnis segmentieren, sodass Sie innerhalb desselben Workflows mehrere Aktivitäten unabhängig voneinander ausführen können.
+
+>[!ENDSHADEBOX]
 
 Sie können die Aktivität **[!UICONTROL Verzweigung]** verwenden, um mehrere ausgehende Transitionen zu erstellen und innerhalb desselben Workflows mehrere Aktivitäten unabhängig voneinander auszuführen.
 
@@ -40,7 +44,7 @@ Gehen Sie wie folgt vor, um eine Aktivität **[!UICONTROL Verzweigung]** und die
 
 1. Öffnen Sie die Aktivität **[!UICONTROL Verzweigung]** und definieren Sie den Namen und den Titel der ausgehenden Transitionen.
 
-   ![Aktivität Verzweigung mit vier Transitionen und dem Fenster Transition zum Bearbeiten des Namens und der Beschriftung der Transition 4.](assets/s_user_segmentation_fork.png)
+   ![Aktivität Verzweigung mit vier Transitionen und dem Transitionsfenster, das zum Bearbeiten des Namens und der Beschriftung der Transition verwendet wird 4.](assets/s_user_segmentation_fork.png)
 
 1. Öffnen Sie jede ausgehende Transition und konfigurieren Sie sie.
 1. Um ausgehende Transitionen miteinander zu verbinden, fügen Sie optional eine UND-Verknüpfung hinzu. [Weitere Informationen](and-join.md).

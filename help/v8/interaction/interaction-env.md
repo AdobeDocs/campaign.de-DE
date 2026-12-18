@@ -5,6 +5,7 @@ feature: Interaction, Offers
 role: User, Admin
 level: Beginner
 exl-id: 31f38870-1781-4185-9022-d4fd6a31c94a
+version: Campaign v8, Campaign Classic v7
 TQID: 'https://experienceleague.adobe.com/SQgbIgxLE5Ef10i6wI07XBeEgBsTpxpMrFIMjgv5Lwo'
 product_v2:
   - id: dfc56824-e8b9-499e-85d4-21aedb507314
@@ -27,12 +28,18 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8bfb312d62f56f19899a83de6b0dd58c56e04ab2
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '519'
-ht-degree: 79%
+source-wordcount: '557'
+ht-degree: 73%
 ---
 # Arbeiten mit Umgebungen{#work-with-environments}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Design- und Live-Umgebungen funktionieren und wie Sie eine Umgebung für anonyme Interaktionen erstellen, damit dem Kontakt verschiedene Angebote zur Verfügung gestellt werden, je nachdem, ob dieser Kontakt identifiziert wurde oder nicht.
+
+>[!ENDSHADEBOX]
 
 ## Live-/Design-Umgebung{#live-design-environments}
 
@@ -41,7 +48,7 @@ Interaction arbeitet mit zwei Angebotsumgebungstypen:
 * **[!UICONTROL Design]**-Angebotsumgebungen, in denen Angebote bearbeitet werden und verändert werden können. Diese Angebote haben den Validierungszyklus nicht durchlaufen und werden nicht an Kontakte gesendet.
 * **[!UICONTROL Live]**-Angebotsumgebungen, in denen validierte Angebote so zur Verfügung stehen, wie sie Kontakten unterbreitet werden. Die Angebote in dieser Umgebung sind schreibgeschützt.
 
-![Explorer-Baumstruktur mit Design- und Live-Angebotsumgebungen, jeweils mit Angebotsplatzierungen und Administrationsordnern.](assets/offer_environments_overview_001.png)
+![Explorer-Baumstruktur mit Design- und Live-Angebotsumgebungen, jeweils mit Platzierungen und Administrationsordnern.](assets/offer_environments_overview_001.png)
 
 Jede **[!UICONTROL Design]**-Umgebung ist mit einer **[!UICONTROL Live]**-Umgebung verknüpft. Nach Erstellung eines Angebots durchlaufen sein Inhalt und seine Eignungsregeln einen Validierungszyklus. Das Angebot wird automatisch für die **[!UICONTROL Live-Umgebung]** bereitgestellt. Ab diesem Zeitpunkt ist es für den Versand verfügbar.
 
@@ -51,7 +58,7 @@ Standardmäßig verfügt Campaign über eine **[!UICONTROL Design]**-Umgebung un
 >
 >Um die Empfängertabelle auszuwählen, müssen Sie den Zielgruppen-Mapping-Assistenten zur Erstellung der Umgebungen verwenden. [Weitere Informationen](#creating-an-offer-environment).
 
-![Registerkarte „Design-Umgebung - Allgemein“ mit hervorgehobenem Design-Typ und dem zugehörigen Feld Verknüpfte Live-Umgebung .](assets/offer_environments_overview_002.png)
+![Registerkarte „Allgemein“ der Design-Umgebung mit hervorgehobenem Design-Typ und seinem verknüpften Feld „Live-Umgebung“.](assets/offer_environments_overview_002.png)
 
 Versandverantwortliche können nur die **[!UICONTROL Live]**-Umgebung anzeigen und Angebote bereitstellen. Angebotsverantwortliche können die **[!UICONTROL Design]**-Umgebung anzeigen und nutzen und die **[!UICONTROL Live]**-Umgebung anzeigen. [Weitere Informationen](interaction-operators.md)
 
@@ -63,11 +70,11 @@ Gehen Sie wie folgt vor:
 
 1. Navigieren Sie zu **[!UICONTROL Administration]** > **[!UICONTROL Kampagnenverwaltung]** > **[!UICONTROL Zielgruppen-Mappings]**, klicken Sie mit der rechten Maustaste auf das gewünschte Zielgruppen-Mapping und wählen Sie **[!UICONTROL Aktionen]** > **[!UICONTROL Optionen der Zielgruppendimension ändern]** aus.
 
-   ![Zielgruppen-Mappings werden mit dem Menü Aktionen aufgelistet und die Optionen der ausgewählten Zielgruppendimension werden geändert.](assets/offer_env_anonymous_001.png)
+   ![Liste der Zielgruppen-Mappings mit dem Menü „Aktionen“ und Ausgewählte Optionen der Zielgruppendimension ändern.](assets/offer_env_anonymous_001.png)
 
 1. Klicken Sie auf **[!UICONTROL Weiter]**, wählen Sie die Option **[!UICONTROL Speicherschema für Vorschläge erzeugen]** und klicken Sie auf **[!UICONTROL Speichern]**.
 
-   ![Schritt Erweiterungen des Assistenten mit ausgewähltem Schritt Speicherschema für Vorschläge generieren](assets/offer_env_anonymous_002.png)
+   ![Schritt „Erweiterungen“ des Assistenten mit ausgewähltem Schritt „Speicherschema für Vorschläge generieren“.](assets/offer_env_anonymous_002.png)
 
    >[!NOTE]
    >
@@ -81,7 +88,7 @@ Mit dieser Option können Sie anonyme, für Interaktionen spezifische Funktionen
 
 Sie können beispielsweise eine Platzierung der Empfängerumgebung (identifizierter Kontakt) mit einer Platzierung verknüpfen, die einer Besucherumgebung (nicht identifizierter Kontakt) entspricht. Auf diese Weise werden dem Kontakt verschiedene Angebote unterbreitet, je nachdem, ob er identifiziert wurde oder nicht. Weitere Informationen hierzu finden Sie unter [Angebotsplatzierungen](interaction-offer-spaces.md).
 
-![Design- und Live-Umgebungen der Besucher, wobei die Option für eingehende anonyme Interaktionen aktiviert ist.](assets/offer_env_anonymous_003.png)
+![Design- und Live-Umgebungen für Besucher, wobei die Option für eingehende anonyme Interaktionen aktiviert ist.](assets/offer_env_anonymous_003.png)
 
 >[!NOTE]
 >

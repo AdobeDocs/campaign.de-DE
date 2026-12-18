@@ -34,14 +34,20 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 9d4ec9f8454acd6a939221075251c265a1ffd672
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '345'
-ht-degree: 70%
+source-wordcount: '383'
+ht-degree: 63%
 ---
 # Campaign-API-Staging-Mechanismus
 
-Im Kontext einer [Enterprise (FFDA)-Bereitstellung](enterprise-deployment.md) ist es im Hinblick auf die Performance (Latenz und Gleichzeitigkeit) nicht empfehlenswert, einzelne Abfragen zu starten. Batch-Vorgänge **müssen) verwendet werden, es sei denn** Sie senden extrem geringe Mengen. Um die Performance zu verbessern, werden Aufnahme-APIs an die lokale Datenbank weitergeleitet.
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie ein benutzerdefiniertes Schema erstellen, den Staging-Mechanismus aktivieren und die Datenbankstruktur aktualisieren, damit Sie die Leistung verbessern können, indem Sie Aufnahme-APIs in einer Enterprise (FFDA)-Bereitstellung an die lokale Datenbank umleiten.
+
+>[!ENDSHADEBOX]
+
+Im Kontext einer [Enterprise (FFDA)-Bereitstellung](enterprise-deployment.md) ist es im Hinblick auf die Performance (Latenz und Gleichzeitigkeit) nicht empfehlenswert, einzelne Abfragen zu starten. Sofern Sie keine extrem geringe Menge versenden, müssen Batch-Vorgänge **** verwendet werden. Um die Performance zu verbessern, werden Aufnahme-APIs an die lokale Datenbank weitergeleitet.
 
 Die Staging-Funktion von Campaign ist in einigen nativen Schemata standardmäßig aktiviert. Sie kann auch für jedes benutzerdefinierte Schema aktiviert werden. Staging-Verfahren in Kürze:
 
@@ -100,6 +106,6 @@ Gehen Sie wie folgt vor, um den Campaign-Staging-Mechanismus für eine bestimmte
 
 1. Speichern Sie die Änderung. Ein neues Staging-Schema ist nun verfügbar, bei dem es sich um eine lokale Kopie des ursprünglichen Schemas handelt.
 
-   ![XML-Quelle des generierten Staging-Schemas :sampleTableStgdem) für die Beispieltabelle (Staging), eine lokale Kopie des ursprünglichen Schemas](assets/staging-mechanism.png)
+   ![XML-Quelle des generierten Staging-Schemas DEM:sampleTableStg für Beispieltabelle (Staging), eine lokale Kopie des ursprünglichen Schemas](assets/staging-mechanism.png)
 
 1. Datenbankstruktur aktualisieren. Die Staging-Tabelle wird in der lokalen Campaign-Datenbank erstellt.

@@ -24,12 +24,18 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '398'
-ht-degree: 78%
+source-wordcount: '438'
+ht-degree: 71%
 ---
 # Senden einer Kopie Ihrer Nachrichten an eine BCC-Adresse {#bcc}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie E-Mail-BCC für eine Versandvorlage aktivieren und den Leitplanken folgen, damit Sie eine Kopie der gesendeten E-Mails in einer BCC-Adresse speichern können, wo ein externes System sie verarbeiten und archivieren kann.
+
+>[!ENDSHADEBOX]
 
 <!--
 >[!NOTE]
@@ -60,9 +66,9 @@ Gehen Sie wie folgt vor, um BCC für eine bestimmte [Versandvorlage](create-temp
 1. Navigieren Sie im Campaign-Explorer zum Ordner „Versandvorlagen“. Standardmäßig werden Versandvorlagen im Ordner **[!UICONTROL Ressourcen]** > **[!UICONTROL Vorlagen]** > **[!UICONTROL Versandvorlagen]** gespeichert.
 1. Bearbeiten Sie die Versandvorlage, um sie mit BCC zu aktualisieren.
 1. Wählen Sie die **[!UICONTROL Eigenschaften]**-Schaltfläche aus.
-1. Aktivieren Sie auf der **[!UICONTROL Versand]** die Option **[!UICONTROL E-Mail-BCC mit erweitertem MTA]**.
+1. Überprüfen Sie auf der Registerkarte **[!UICONTROL Versand]** die Option **[!UICONTROL E-Mail-BCC mit erweitertem MTA]**.
 
-   ![Versandeigenschaften Registerkarte „Versand“ mit hervorgehobener Option „E-Mail-BCC mit erweitertem Momentum“](assets/email-bcc.png)
+   ![Versandeigenschaften auf der Registerkarte „Versand“ mit hervorgehobener Option „E-Mail-BCC mit erweitertem Momentum“](assets/email-bcc.png)
 
 1. Klicken Sie zum Bestätigen auf **[!UICONTROL OK]**.
 
@@ -78,6 +84,6 @@ Bei der Verwendung von E-Mail-BCC mit Adobe Campaign gelten die folgenden Leitli
 
 * E-Mail-BCC <!--with Enhanced MTA--> sendet die Nachrichten an die BCC-E-Mail-Adresse, bevor sie an die Empfänger gesendet werden. Dies kann dazu führen, dass BCC-Nachrichten gesendet werden, auch wenn die Original-Sendungen möglicherweise einen Bounce erzeugt haben. Weitere Informationen zu Bounces finden Sie unter [Fehlgeschlagene Sendungen](delivery-failures.md).
 
-* E-Mails, die an eine BCC-Adresse gesendet werden, sollten nicht geöffnet und angeklickt werden, da diese Aktivitäten in der Versandanalyse in **[!UICONTROL Öffnungen insgesamt]** berücksichtigt werden und **[!UICONTROL Klicks]** zu falschen Berechnungen führen können.
+* E-Mails, die an eine BCC-Adresse gesendet werden, sollten nicht geöffnet und angeklickt werden, da diese Aktivitäten in den **[!UICONTROL Gesamtöffnungen]** berücksichtigt werden. **[!UICONTROL Klicks]** aus der Versandanalyse können zu falschen Berechnungen führen.
 
 <!--Only successfully sent emails are taken in account, bounces are not.-->

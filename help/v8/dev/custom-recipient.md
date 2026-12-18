@@ -36,14 +36,20 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e83cfc5cfc81035f9cd8f72eeb894318d6547b8b
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '662'
-ht-degree: 11%
+source-wordcount: '698'
+ht-degree: 10%
 ---
 # Verwenden einer benutzerdefinierten Empfängertabelle{#gs-ac-custom-recipient}
 
-Adobe Campaign umfasst eine integrierte Profitabelle: **nmsRecipient**. Diese Tabelle beinhaltet eine Reihe vordefinierter Felder und Tabellen, die sich leicht erweitern lassen. Weitere Informationen zu dieser Tabelle finden [&#x200B; in der integrierten Profiltabelle](datamodel.md#ootb-profiles).
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wann Sie eine benutzerdefinierte Empfängertabelle verwenden sollten, um Aktualisierungen an und aus der Campaign-Datenbank zu vermeiden, wie Sie Ihre Instanz konfigurieren und welche Empfehlungen und Einschränkungen gelten.
+
+>[!ENDSHADEBOX]
+
+Adobe Campaign umfasst eine integrierte Profitabelle: **nmsRecipient**. Diese Tabelle beinhaltet eine Reihe vordefinierter Felder und Tabellen, die sich leicht erweitern lassen. Weitere Informationen zu dieser Tabelle finden Sie in [Integrierte Profiltabelle](datamodel.md#ootb-profiles).
 
 Die integrierte Tabellenerweiterung bietet Flexibilität, ermöglicht jedoch nicht das Entfernen einiger nicht verwendeter Felder oder Links. Wenn Ihr Datenmodell deutlich von der in Campaign integrierten Empfängertabellenstruktur abweicht oder Sie über eine große Anzahl von Profilen verfügen, kann daher die Verwendung einer benutzerdefinierten Empfängertabelle sinnvoll sein.  Bei ihrer Implementierung ist allerdings gewisse Vorsicht geboten.
 
@@ -53,7 +59,7 @@ Mithilfe einer benutzerdefinierten (oder externen) Empfängertabelle kann Campai
 * Lassen Sie die Prozesse, die in der vorhandenen Datenbank ausgeführt werden, unverändert.
 * Verwenden Sie eine Profildatenbank mit einer nicht standardmäßigen Struktur und senden Sie sie an Profile, die in verschiedenen Tabellen mit verschiedenen Strukturen gespeichert sind, indem Sie eine einzige Instanz verwenden.
 * Vermeiden Sie Änderungen oder Wartungsarbeiten beim Aktualisieren der Campaign-Datenbank.
-* Vermeiden Sie die integrierte Empfängertabelle, wenn Sie die meisten ihrer Felder nicht benötigen oder wenn Ihr Datenbankmodell nicht auf den Empfängern zentriert ist. Bei einer großen Anzahl von Profilen ist eine Tabelle mit wenigen Feldern ebenfalls effizienter.
+* Vermeiden Sie die integrierte Empfängertabelle, wenn Sie die meisten ihrer Felder nicht benötigen oder wenn Ihr Datenbankmodell nicht auf die Empfänger zentriert ist. Bei einer großen Anzahl von Profilen ist eine Tabelle mit wenigen Feldern ebenfalls effizienter.
 
 Um das in diesem Abschnitt vorgestellte Material zu verstehen, sind gute Kenntnisse der Prinzipien des Bildschirm- und Schemaentwurfs erforderlich.
 
@@ -82,23 +88,23 @@ Die Verwendung einer benutzerdefinierten Empfängertabelle weist die folgenden E
 
   Wir empfehlen:
 
-  * Zuweisen der **[!UICONTROL nms:BroadLogRcp]** und **[!UICONTROL nms:TrackingLogRcp]**-Schemata zu den vorkonfigurierten **[!UICONTROL nms:Recipientschema]**. Diese beiden Protokolltabellen sollten nicht mit einer zusätzlichen benutzerdefinierten Empfängertabelle verknüpft werden.
+  * Die **[!UICONTROL nms:BroadLogRcp]**- und **[!UICONTROL nms:TrackingLogRcp]**-Schemata werden den vorkonfigurierten **[!UICONTROL nms:Recipientschema]** zugewiesen. Diese beiden Protokolltabellen sollten nicht mit einer zusätzlichen benutzerdefinierten Empfängertabelle verknüpft werden.
   * Definieren von dedizierten benutzerdefinierten Broadlog- und Trackinglog-Schemata für jedes neue benutzerdefinierte Empfängerschema. Dies kann automatisch erfolgen, wenn Sie das Zielgruppen-Mapping einrichten. Siehe [Zielgruppen-Mapping](../configuration/target-mapping.md).
 
-* Sie können die im Produkt angebotenen **[!UICONTROL Services und Abonnements]** nicht verwenden. Der in [&#x200B; Abschnitt beschriebene Vorgang &#x200B;](../start/subscriptions.md) daher nicht anwendbar.
+* Die im Produkt angebotenen Standard-**[!UICONTROL Services und Abonnements]** können nicht verwendet werden. Der in [diesem Abschnitt](../start/subscriptions.md) beschriebene Vorgang ist daher nicht anwendbar.
 
-* Die Verknüpfung mit der **[!UICONTROL Besucher]**-Tabelle funktioniert nicht. Um das Modul **[!UICONTROL Social Marketing]** verwenden zu können, müssen Sie den Speicherschritt so konfigurieren, dass er auf die richtige Tabelle verweist. Ebenso müssen Sie bei Verwendung von Verweisfunktionen die standardmäßige Vorlage für die erste Nachrichtenübertragung anpassen.
+* Die Verknüpfung mit der Tabelle **[!UICONTROL Besucher]** funktioniert nicht. Um das Modul **[!UICONTROL Social-Media-Marketing]** verwenden zu können, müssen Sie den Speicherschritt so konfigurieren, dass er auf die richtige Tabelle verweist. Ebenso müssen Sie bei Verwendung von Verweisfunktionen die standardmäßige Vorlage für die erste Nachrichtenübertragung anpassen.
 
-* Profile können nicht manuell zu einer Liste hinzugefügt werden. Das in [&#x200B; Abschnitt beschriebene Verfahren &#x200B;](../audiences/create-audiences.md) daher ohne eine zusätzliche Konfiguration nicht anwendbar.
+* Profile können nicht manuell zu einer Liste hinzugefügt werden. Das in [diesem Abschnitt](../audiences/create-audiences.md) beschriebene Verfahren ist daher ohne eine zusätzliche Konfiguration nicht anwendbar.
 
   >[!NOTE]
   >
-  >Empfängerlisten können weiterhin mithilfe von Workflows erstellt werden. Siehe [Erstellen einer Profilliste mit einem Workflow](../configuration/creating-a-profile-list-with-a-workflow.md).
+  >Empfängerlisten können weiterhin mithilfe von Workflows erstellt werden. Siehe [Profilliste mit einem Workflow erstellen](../configuration/creating-a-profile-list-with-a-workflow.md).
 
 Überprüfen Sie auch die in den verschiedenen vordefinierten Konfigurationen verwendeten Standardwerte: Je nach den von Ihnen verwendeten Funktionen müssen mehrere Anpassungen vorgenommen werden. Beispiel:
 
-* Bestimmte Standardberichte, insbesondere die von **Interaction** und **Mobile Apps**, müssen neu entwickelt werden. Siehe [Berichte verwalten](../configuration/managing-reports.md).
-* Die Standardkonfigurationen bestimmter Workflow-Aktivitäten verweisen auf die standardmäßige Empfängertabelle (**[!UICONTROL nms:recipient]**). Ändern Sie diese Konfigurationen, wenn Sie eine externe Empfängertabelle verwenden. Siehe [Workflows verwalten](../configuration/managing-workflows.md).
-* Der standardmäßige Gestaltungsbaustein **[!UICONTROL Abmelde-Link]** muss angepasst werden.
+* Bestimmte Standardberichte, insbesondere die von **Interaction** und den **Mobile Apps**, müssen neu entwickelt werden. Siehe [Berichte verwalten](../configuration/managing-reports.md).
+* Die Standardkonfigurationen bestimmter Workflow-Aktivitäten verweisen auf die Standard-Empfängertabelle (**[!UICONTROL nms:recipient]**). Ändern Sie diese Konfigurationen, wenn Sie eine externe Empfängertabelle verwenden. Siehe [Workflows verwalten](../configuration/managing-workflows.md).
+* Der standardmäßige Abmelde-Link **[!UICONTROL Personalisierungsblock]** muss angepasst werden.
 * Das Zielgruppen-Mapping der Standard-Versandvorlagen muss geändert werden.
 * V4-Formulare sind nicht mit einer externen Empfängertabelle kompatibel: Sie müssen Web-Anwendungen verwenden.

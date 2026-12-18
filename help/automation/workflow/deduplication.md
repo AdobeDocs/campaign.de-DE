@@ -23,14 +23,18 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: e13b3537d149f2bdad7e9dd66768837e5c4b595b
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1390'
-ht-degree: 83%
+source-wordcount: '1428'
+ht-degree: 81%
 ---
 # Deduplizierung{#deduplication}
 
+>[!BEGINSHADEBOX]
 
+**Auf dieser Seite:** Erfahren Sie, wie Sie eingehende Flüsse mit einer Vereinigungsaktivität vereinheitlichen, die Deduplizierungsmethode so konfigurieren, dass Duplikate ausgeschlossen werden, und Felder in einem einzigen Datensatz zusammenführen, um zu vermeiden, dass ein Versand mehrmals an denselben Empfänger gesendet wird.
+
+>[!ENDSHADEBOX]
 
 Die Deduplizierung dient der Identifizierung von Dubletten in der oder den eingehenden Aktivitäten. Zur Deduplizierung können beispielsweise die E-Mail-Adresse, eine Telefonnummer oder andere Felder herangezogen werden.
 

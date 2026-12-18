@@ -37,12 +37,18 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 4815c3387143b4512bcc33b634fb5dc74af22505
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1079'
-ht-degree: 94%
+source-wordcount: '1117'
+ht-degree: 91%
 ---
 # Best Practices für die Nutzung von SFTP-Servern und die Fehlerbehebung {#sftp-server-usage}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie SFTP-Server-Empfehlungen anwenden, Best Practices für die Speicherung befolgen, um zu verhindern, dass Dateien bei nachfolgenden Uploads abgeschnitten werden, Pfade für einen externen SFTP-Server angeben und Verbindungsprobleme mit in Adobe gehosteten SFTP-Servern beheben.
+
+>[!ENDSHADEBOX]
 
 ## Allgemeine Empfehlungen zu SFTP-Servern {#global-recommendations}
 
@@ -70,7 +76,7 @@ Um solche Probleme zu vermeiden, empfiehlt Adobe, die unten stehenden Best Pract
 
 >[!NOTE]
 >
->* Sie können den SFTP-Server-Speicher mit dem Campaign [Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html?lang=de){target="_blank"} überwachen.
+>* Der SFTP-Serverspeicher kann mit dem Campaign [Control Panel](https://experienceleague.adobe.com/docs/control-panel/using/sftp-management/sftp-storage-management.html?lang=de){target="_blank"} überwacht werden.
 >
 >* Das Control Panel steht allen Administratoren zur Verfügung. Die Schritte, um einem Benutzer Administratorzugriff zu gewähren, finden Sie auf [dieser Seite](https://experienceleague.adobe.com/docs/control-panel/using/discover-control-panel/managing-permissions.html?lang=de#discover-control-panel){target="_blank"}.
 

@@ -22,12 +22,18 @@ subfeature_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1185'
-ht-degree: 70%
+source-wordcount: '1220'
+ht-degree: 69%
 ---
 # Erfasste Daten veröffentlichen, tracken und verwenden{#publish-track-and-use-collected-data}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie das Umfrage-Dashboard verwenden, Antworten in Protokollen und Berichten verfolgen und Antworten exportieren können, damit Sie sie später verarbeiten und die erfassten Daten in einem Zielgruppenbestimmungs-Workflow wiederherstellen können.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
@@ -171,7 +177,7 @@ Bearbeiten Sie die Aufspaltungsbox, um sie zu konfigurieren:
 
 * Wählen Sie die Option **[!UICONTROL Die ersten aus einer Sortierung hervorgehenden Elemente beibehalten]** und dann die Spalte, nach der sortiert werden soll, aus. Aktivieren Sie die Option **[!UICONTROL Absteigende Sortierung]**.
 
-  Assistent zur Begrenzung der Datensatzanzahl mit Beibehalten der ersten Datensätze nach dem Sortieren und absteigender Sortierung nach der Bewertung![&#128279;](assets/s_ncs_admin_survey_responses_wf_box_8.png)
+  Assistent zur Begrenzung der Datensatzanzahl mit Beibehalten der ersten Datensätze nach dem Sortieren und absteigender Sortierung nach der Bewertung](assets/s_ncs_admin_survey_responses_wf_box_8.png)![
 
 * Wählen Sie die Schaltfläche **[!UICONTROL Weiter]** aus und beschränken Sie die Anzahl der Datensätze auf fünf.
 

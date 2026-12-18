@@ -30,12 +30,18 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c4f3ffbf421621fa15b1b4d56480bd0ff9304254
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '2806'
-ht-degree: 82%
+source-wordcount: '2843'
+ht-degree: 81%
 ---
 # Erstellen eines Rich-Push-Versands in Android {#rich-push}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Android-Rich-Push-Inhalte mit Vorlagen wie Karussell, Eingabefeld und Timer definieren und Benachrichtigungsoptionen und zusätzliche HTTPv1-Optionen festlegen, um Ihre Push-Benachrichtigung weiter zu personalisieren.
+
+>[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
@@ -79,17 +85,17 @@ Navigieren Sie durch die folgenden Registerkarten, um mehr über die Personalisi
 
 1. Wählen Sie **[!UICONTROL Standard]** aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]**.
 
-   ![Liste „Benachrichtigungstyp“ mit der Auswahl „Standard“ auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_default.png)
+   ![Liste „Benachrichtigungstyp“ mit ausgewähltem Standard auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_default.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]** und **[!UICONTROL Nachricht]** ein.
 
-   ![Standardbenachrichtigung mit Feldern für Titel und Nachricht, die in ein Angebot mit Promo-Code eingetragen sind](assets/rich_push_default_2.png)
+   ![Standardbenachrichtigung mit Feldern für Titel und Nachricht, die in einem Angebot mit Promo-Code ausgefüllt sind](assets/rich_push_default_2.png)
 
 1. Verwenden Sie dynamische Personalisierungsfelder, um Inhalte zu definieren, Daten zu personalisieren und dynamische Inhalte hinzuzufügen. [Weitere Informationen](../send/personalize.md)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 
-   ![Benachrichtigungsoptionen und HTTPv1-zusätzliche Optionen für eine Standardbenachrichtigung ausgefüllt](assets/rich_push_default_3.png)
+   ![Benachrichtigungsoptionen und zusätzliche HTTPv1-Optionen für eine Standardbenachrichtigung](assets/rich_push_default_3.png)
 
 Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnentinnen und -abonnenten verwenden, um die Nachricht in der Vorschau anzuzeigen und zu testen.
 
@@ -97,7 +103,7 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Einfach]** aus.
 
-   ![Liste „Benachrichtigungstyp“ mit auf der Registerkarte &quot;Android-Inhalt“ ausgewähltem Standard](assets/rich_push_basic.png)
+   ![Liste der Benachrichtigungstypen mit der Option „Einfach“ auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_basic.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
 
@@ -130,11 +136,11 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
    Weitere Informationen über die Handhabung von Android-App-Links finden Sie in der [Entwicklerdokumentation zu Android](https://developer.android.com/training/app-links).
 
-   ![Grundlegende Tabelle mit Benachrichtigungsschaltflächen mit einer Web-URL-Schaltfläche mit der Bezeichnung Jetzt kaufen! Erinnern und später eingegebene Felder](assets/rich_push_basic_3.png)
+   ![Tabelle mit einfachen Benachrichtigungsschaltflächen mit einer Web-URL-Schaltfläche namens „Jetzt kaufen“! Erinnern und später ausgefüllte Felder ](assets/rich_push_basic_3.png)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 
-   ![Benachrichtigungsoptionen und HTTPv1-zusätzliche Optionen für eine einfache Benachrichtigung ausgefüllt](assets/rich_push_basic_4.png)
+   ![Benachrichtigungsoptionen und zusätzliche HTTPv1-Optionen für eine einfache Benachrichtigung](assets/rich_push_basic_4.png)
 
 Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnentinnen und -abonnenten verwenden, um die Nachricht in der Vorschau anzuzeigen und zu testen.
 
@@ -142,7 +148,7 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Karussell]** aus.
 
-   ![Liste „Benachrichtigungstyp“ mit ausgewähltem Karussell auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_carousel.png)
+   ![Liste der Benachrichtigungstypen mit Karussell auf der Registerkarte &quot;Android-Inhalt“ ausgewählt](assets/rich_push_carousel.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
 
@@ -159,13 +165,13 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
    * **[!UICONTROL Automatisch]**: Die Bilder werden automatisch in vordefinierten Intervallen als Folien wiedergegeben.
    * **[!UICONTROL Manuell]**: Benutzende können manuell zwischen den Folien streichen, um durch die Bilder zu navigieren.
 
-1. Wählen Sie aus **[!UICONTROL Dropdown]** Layout die Option **[!UICONTROL Filmstreifen]** aus, um neben der Hauptfolie eine Vorschau des vorherigen und nächsten Bildes anzuzeigen.
+1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Layout]** die Option **[!UICONTROL Filmstreifen]** aus, um neben der Hauptfolie eine Vorschau der vorherigen und nächsten Bilder einzuschließen.
 
 1. Klicken Sie auf **[!UICONTROL Bild hinzufügen]** und geben Sie Ihre Bild-URL, Ihren Text und Ihre Aktions-URL ein.
 
    Stellen Sie sicher, dass Sie mindestens drei und maximal fünf Bilder einfügen.
 
-   ![Karusselloptionen sind auf Manuell mit Filmstreifen-Layout und drei Bildern mit Aktions-URIs in der Bildtabelle festgelegt](assets/rich_push_carousel_2.png)
+   ![Karusselloptionen, die auf Manuell mit Filmstrip-Layout und drei Bildern mit Aktions-URIs in der Bildtabelle eingestellt sind](assets/rich_push_carousel_2.png)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 
@@ -177,11 +183,11 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Symbolschaltflächen]** aus.
 
-   ![Liste „Benachrichtigungstyp“ mit ausgewählten Symbolschaltflächen auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_icon.png)
+   ![Liste der Benachrichtigungstypen mit ausgewählten Symbolschaltflächen auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_icon.png)
 
 1. Geben Sie im Menü **[!UICONTROL Farboptionen]** die hexadezimalen Farb-Codes für Ihren **[!UICONTROL Hintergrund]** ein.
 
-   ![Benachrichtigung mit Symbolschaltflächen mit einem Hexadezimalwert, der in der Hintergrundfarbe eingegeben wurde](assets/rich_push_icon_2.png)
+   ![Benachrichtigung über Symbolschaltflächen mit einem Hexadezimalwert, der in die Hintergrundfarbe eingegeben wurde](assets/rich_push_icon_2.png)
 
 1. Geben Sie die URL für das **[!UICONTROL Bild der Schaltfläche „Abbrechen“]** an.
 
@@ -189,11 +195,11 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
    Stellen Sie sicher, dass Sie mindestens drei Bilder und maximal fünf Schaltflächen einfügen.
 
-   ![Tabelle mit Bild-URL der Schaltfläche „Abbrechen“ und Bild-Schaltflächen-Symbol mit drei Web-URL-Schaltflächen](assets/rich_push_icon_3.png)
+   ![Bild-URL der Schaltfläche „Abbrechen“ und Tabelle der Symbolbild-Schaltflächen mit drei Web-URL-Schaltflächen](assets/rich_push_icon_3.png)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 
-   ![Benachrichtigungsoptionen und zusätzliche HTTPv1-Optionen für eine Benachrichtigung über Icon-Schaltflächen ausgefüllt](assets/rich_push_icon_5.png)
+   ![Benachrichtigungsoptionen und zusätzliche HTTPv1-Optionen für eine Benachrichtigung über Symbolschaltflächen](assets/rich_push_icon_5.png)
 
 Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnentinnen und -abonnenten verwenden, um die Nachricht in der Vorschau anzuzeigen und zu testen.
 
@@ -211,18 +217,18 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Geben Sie im Menü **[!UICONTROL Farboptionen]** die hexadezimalen Farb-Codes für den **[!UICONTROL Titel]**, die **[!UICONTROL Nachricht]** und den **[!UICONTROL Hintergrund]** ein.
 
-1. Füllen Sie **[!UICONTROL Menü „Optionen]** Eingabefeld“ die folgenden Optionen aus:
+1. Füllen Sie im Menü **[!UICONTROL Optionen für Eingabefeld]** die folgenden Optionen aus:
 
    * **[!UICONTROL Namen der Empfängerin bzw. des Empfängers eingeben]**: Geben Sie den Namen oder die Kennung für die Empfängerin bzw. den Empfänger der Eingabe ein.
    * **[!UICONTROL Eingabetext]**: Geben Sie den Text für das **Eingabefeld** ein.
    * **[!UICONTROL Feedback-Text]**: Geben Sie den Text ein, der nach einer Antwort angezeigt werden soll.
    * **[!UICONTROL Feedback-Bild]**: Fügen Sie die URL für das Bild hinzu, das nach einer Antwort angezeigt wird.
 
-   ![Optionen im Eingabefeld: Name des Eingabeempfängers, Eingabetext, Feedbacktext und Feedbackbild ausgefüllt](assets/rich_push_input_3.png)
+   ![Optionen für Eingabefeld: Name des Eingabeempfängers, Eingabetext, Feedbacktext und Feedbackbild ausgefüllt](assets/rich_push_input_3.png)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 
-   ![Benachrichtigungsoptionen und HTTPv1-zusätzliche Optionen für eine Benachrichtigung im Eingabefeld ausgefüllt](assets/rich_push_input_4.png)
+   ![Benachrichtigungsoptionen und zusätzliche HTTPv1-Optionen für eine Benachrichtigung im Eingabefeld ausgefüllt](assets/rich_push_input_4.png)
 
 Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnentinnen und -abonnenten verwenden, um die Nachricht in der Vorschau anzuzeigen und zu testen.
 
@@ -230,17 +236,17 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Produktkatalog]** aus.
 
-   ![Liste „Benachrichtigungstyp“ mit ausgewähltem Produktkatalog auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_catalog.png)
+   ![Liste der Benachrichtigungstypen mit ausgewähltem Produktkatalog auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_catalog.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
 
    Der Text der **[!UICONTROL Nachricht]** wird in der ausgeblendeten Ansicht angezeigt, während die **[!UICONTROL Erweiterte Nachricht]** angezeigt wird, wenn die Benachrichtigung erweitert wird.
 
-   ![Benachrichtigung zum Produktkatalog mit ausgefüllten Feldern „Titel“ und „Nachricht“](assets/rich_push_catalog_2.png)
+   ![Benachrichtigung zum Produktkatalog mit ausgefüllten Feldern für Titel und Nachricht](assets/rich_push_catalog_2.png)
 
 1. Geben Sie im Menü **[!UICONTROL Farboptionen]** die hexadezimalen Farb-Codes für Ihren **[!UICONTROL Titel]**, die **[!UICONTROL Nachricht]** und den **[!UICONTROL Hintergrund]** ein.
 
-1. Füllen **[!UICONTROL im Menü]** Produktkatalogoptionen“ die folgenden Optionen aus:
+1. Füllen Sie unter dem Menü **[!UICONTROL Produktkatalogoptionen]** die folgenden Optionen aus:
 
    * **[!UICONTROL Text der Aktionsschaltfläche]**: Text, der auf der Schaltfläche angezeigt wird.
    * **[!UICONTROL Textfarbe der Aktionsschaltfläche]**: Farbe des Textes der Aktionsschaltfläche.
@@ -270,21 +276,21 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Produktbewertung]** aus.
 
-   ![Benachrichtigungstypliste mit ausgewählter Produktbewertung auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_rating.png)
+   ![Liste der Benachrichtigungstypen mit ausgewählter Produktbewertung auf der Registerkarte &quot;Android-Inhalte“](assets/rich_push_rating.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
 
    Der Text der **[!UICONTROL Nachricht]** wird in der ausgeblendeten Ansicht angezeigt, während die **[!UICONTROL Erweiterte Nachricht]** angezeigt wird, wenn die Benachrichtigung erweitert wird.
 
-   ![Benachrichtigung über Produktbewertung mit ausgefüllten Feldern „Titel“ und „Nachricht“](assets/rich_push_rating_2.png)
+   ![Benachrichtigung über Produktbewertung mit ausgefüllten Feldern für Titel und Nachricht](assets/rich_push_rating_2.png)
 
 1. Geben Sie im Menü **[!UICONTROL Farboptionen]** die hexadezimalen Farb-Codes für Ihren **[!UICONTROL Titel]**, die **[!UICONTROL Nachricht]** und den **[!UICONTROL Hintergrund]** ein.
 
 1. Geben Sie im Menü **[!UICONTROL Produktbewertungsoptionen]** die URLs für das **[!UICONTROL Bewertungssymbol im nicht ausgewählten Zustand]** und das **[!UICONTROL Bewertungssymbol im ausgewählten Zustand]** ein.
 
-   ![Produktbewertungsoptionen mit Bild-URLs für das Bewertungssymbol im nicht ausgewählten Status und im ausgewählten Status](assets/rich_push_rating_3.png)
+   ![Optionen für die Produktbewertung mit Bild-URLs für das Bewertungssymbol im nicht ausgewählten Status und im ausgewählten Status](assets/rich_push_rating_3.png)
 
-1. Klicken Sie im Menü **[!UICONTROL Produktbewertungselemente]** auf **[!UICONTROL Hinzufügen]** und geben Sie Ihren **[!UICONTROL Link-URI]** ein und wählen Sie Ihren **[!UICONTROL Link-Typ]**.
+1. Klicken Sie unter dem Menü **[!UICONTROL Produktbewertungselemente]** auf **[!UICONTROL Hinzufügen]**, geben Sie Ihren **[!UICONTROL Link-URI]** ein und wählen Sie Ihren **[!UICONTROL Link-Typ]** aus.
 
    * **[!UICONTROL Web-URL]**: Web-URLs leiten Benutzende zu Online-Inhalten weiter. Beim Anklicken öffnen sie den Standard-Webbrowser des Geräts und navigieren zu der angegebenen URL.
 
@@ -308,23 +314,23 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Timer]** aus.
 
-   ![Liste „Benachrichtigungstyp“ mit ausgewähltem Zeitgeber auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_timer.png)
+   ![Liste der Benachrichtigungstypen mit ausgewähltem Zeitgeber auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_timer.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
 
    Der Text der **[!UICONTROL Nachricht]** wird in der ausgeblendeten Ansicht angezeigt, während die **[!UICONTROL Erweiterte Nachricht]** angezeigt wird, wenn die Benachrichtigung erweitert wird.
 
-   ![Timer-Benachrichtigung mit ausgefüllten Feldern für Titel und Nachricht sowie den Feldern für die alternative Nachricht](assets/rich_push_timer_2.png)
+   ![Zeitgeberbenachrichtigung mit ausgefüllten Feldern für Titel und Nachricht sowie alternativen Nachrichtenfeldern](assets/rich_push_timer_2.png)
 
 1. Geben Sie den Text, der nach Ablauf des Timers angezeigt werden soll, in die Felder **[!UICONTROL Alternativer Titel]**, **[!UICONTROL Alternative Nachricht]** und **[!UICONTROL Alternative erweiterte Nachricht]** ein.
 
 1. Geben Sie im Menü **[!UICONTROL Farboptionen]** die hexadezimalen Farb-Codes für Ihren **[!UICONTROL Titel]**, die **[!UICONTROL Nachricht]**, den **[!UICONTROL Hintergrund]** und den **[!UICONTROL Timer]** ein.
 
-   ![Farboptionen der Timer-Benachrichtigung: Titelfarbe, Nachrichtenfarbe, Hintergrundfarbe und Timerfarbe](assets/rich_push_timer_3.png)
+   ![Farboptionen für Zeitgeberbenachrichtigungen: Titelfarbe, Nachrichtenfarbe, Hintergrundfarbe und Zeitgeberfarbe](assets/rich_push_timer_3.png)
 
 1. Legen Sie die **[!UICONTROL Dauer des Timers]** in Sekunden oder den **[!UICONTROL Zeitstempel für Timer-Ende]** auf einen bestimmten Epoch-Zeitstempel fest und fügen Sie die URL für **[!UICONTROL Alternatives Bild]** ein, das nach Ablauf des Timers angezeigt wird.
 
-   ![Timer-Optionen mit einer Timer-Dauer von 3600 und einer alternativen Bild-URL](assets/rich_push_timer_4.png)
+   ![Zeitgeberoptionen mit einer auf 3600 gesetzten Zeitgeberdauer und einer alternativen Bild-URL](assets/rich_push_timer_4.png)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 
@@ -334,7 +340,7 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Wählen Sie aus der Dropdown-Liste **[!UICONTROL Art der Benachrichtigung]** die Option **[!UICONTROL Rahmenlos]** aus.
 
-   ![Benachrichtigungstypliste mit ausgewählter Blende null auf der Registerkarte Android-Inhalt &#x200B;](assets/rich_push_bezel.png)
+   ![Liste der Benachrichtigungstypen mit ausgewählter Blende null auf der Registerkarte &quot;Android-Inhalt“](assets/rich_push_bezel.png)
 
 1. Um Ihre Nachricht zu erstellen, geben Sie Ihren Text in die Felder **[!UICONTROL Titel]**, **[!UICONTROL Nachricht]** und **[!UICONTROL Erweiterte Nachricht]** ein.
 
@@ -346,7 +352,7 @@ Sobald Sie den Inhalt Ihrer Nachricht definiert haben, können Sie Testabonnenti
 
 1. Fügen Sie im Menü **[!UICONTROL Optionen für rahmenlose Displays]** Ihre Bild-URL im Feld **[!UICONTROL Ausgeblendeter Benachrichtigungsstil]** hinzu.
 
-   ![Blendenoptionen auf null mit einer Bild-URL im Stil „Ausgeblendete Benachrichtigung“](assets/rich_push_zero_3.png)
+   ![Keine Blendenoptionen mit Bild-URL im reduzierten Benachrichtigungsstil](assets/rich_push_zero_3.png)
 
 1. Um Ihre Push-Benachrichtigung weiter zu personalisieren, konfigurieren Sie die **[!UICONTROL Benachrichtigungsoptionen]** und die **[!UICONTROL zusätzlichen HTTPv1-Optionen]** Ihrer Push-Benachrichtigung. [Weitere Informationen](#push-advanced)
 

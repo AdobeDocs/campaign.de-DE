@@ -32,12 +32,18 @@ topic_v2:
     internal-label: Implementation
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 12916e1a607c3026f5938a301fcfb634fcb5c5cb
+source-git-commit: b1e8b69916c2323ff9cbda0470f0932228b693e4
 workflow-type: tm+mt
-source-wordcount: '1664'
-ht-degree: 100%
+source-wordcount: '1697'
+ht-degree: 98%
 ---
 # Erstellen des ersten deskriptiven Analyseberichts {#using-the-descriptive-analysis-wizard}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie den Assistenten für deskriptive Analysen starten, einen Filter definieren, damit Sie Statistiken zu einem Teil der Daten erstellen können, und konfigurieren Sie die Vorlagen für die qualitative und quantitative Verteilung.
+
+>[!ENDSHADEBOX]
 
 Um einen deskriptiven Analysebericht zu erstellen, befolgen Sie die Schritte des dedizierten Assistenten. Seine Konfiguration hängt von den zu analysierenden Daten sowie der gewünschten Darstellung ab.
 

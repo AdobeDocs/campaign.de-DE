@@ -22,12 +22,18 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 85%
+source-wordcount: '969'
+ht-degree: 82%
 ---
 # Wiederkehrende und periodische Kampagnen {#recurring-and-periodic-campaigns}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Vorlage für wiederkehrende Kampagnen erstellen, die wiederkehrende Kampagne erstellen und eine periodische Kampagne erstellen, damit Workflows und Kampagneninstanzen automatisch auf Basis eines Zeitplans erstellt werden können.
+
+>[!ENDSHADEBOX]
 
 Eine **wiederkehrende Kampagne** ist eine auf einer bestimmten Vorlage basierende Kampagne, deren Workflows so konfiguriert sind, dass sie entsprechend einem verknüpften Zeitplan ausgeführt werden. Die Zielgruppenbestimmung wird bei jeder Ausführung dupliziert und die verschiedenen Prozesse und Zielpopulationen werden nachverfolgt.  Nach der Konfiguration erstellen wiederkehrende Kampagnen automatisch einen neuen Workflow (durch Duplizieren der Workflow-Vorlage) und führen ihn aus. Wenn Sie beispielsweise monatliche Erinnerungen an ein Zielgruppen-Segment senden möchten, konfigurieren Sie eine wiederkehrende Kampagne so, dass zu Beginn jedes Jahres zwölf Workflows erstellt werden, einer pro Monat. [Weitere Informationen](#create-a-recurring-campaign)
 
@@ -61,7 +67,7 @@ Gehen Sie wie folgt vor, um eine Vorlage für wiederkehrende Kampagnen zu erstel
    >
    >Dieser Workflow muss als Vorlage für einen wiederkehrenden Workflow gespeichert werden. Öffnen Sie hierzu die Eigenschaften des Workflows und wählen Sie die Option **[!UICONTROL Vorlage für einen wiederkehrenden Workflow]** im Tab **[!UICONTROL Ausführung]** aus.
 
-   ![Workflow-Eigenschaften, Registerkarte Ausführung mit ausgewählter Option „Vorlage für wiederkehrenden Workflow“.](assets/recurring-campaign-wf-properties.png)
+   ![Workflow-Eigenschaften, Registerkarte „Ausführung“, mit ausgewählter Option „Vorlage für wiederkehrenden Workflow“.](assets/recurring-campaign-wf-properties.png)
 
 ### Erstellen einer wiederkehrenden Kampagne {#create-the-recurring-campaign}
 
@@ -81,13 +87,13 @@ Um eine wiederkehrende Kampagne zu erstellen und ihre Workflows der festgelegten
 
 1. Wiederkehrende Workflows werden automatisch über die Workflow-Vorlage in der Kampagne erstellt. Sie werden im Tab **[!UICONTROL Zielbestimmungen und Workflows]** der Kampagne angezeigt.
 
-   ![Registerkarte Zielgruppenbestimmungen und Workflows mit dem standardmäßigen Workflow und den nummerierten wiederkehrenden Instanzen #1 und #2.](assets/recurring-wf-created.png)
+   Registerkarte ![Zielgruppenbestimmungen und Workflows mit einer Liste des Standard-Workflows und seiner wiederkehrenden Instanzen, nummeriert #1 und #2.](assets/recurring-wf-created.png)
 
    Der Titel der Instanz eines wiederkehrenden Workflows setzt sich aus dem Titel seiner Vorlage sowie der Workflow-Nummer zusammen, getrennt durch eine Raute.
 
    Die basierend auf der Planung erstellten Workflows werden dieser automatisch in der Spalte **[!UICONTROL Workflow]** des Tabs **[!UICONTROL Planung]** zugeordnet.
 
-   ![Registerkarte „Planung“ mit der Workflow-Spalte, die die erstellten Workflows mit den Zeitplanken verknüpft; „Im Voraus erstellt“ für ist 15d.](assets/recurring-wf-schedule-executed.png)
+   ![Registerkarte „Planung“ mit der Workflow-Spalte, die die erstellten Workflows mit den Zeitplanken verknüpft. Im Voraus erstellt für ist 15d.](assets/recurring-wf-schedule-executed.png)
 
    Jeder Workflow kann von diesem Tab aus bearbeitet werden.
 

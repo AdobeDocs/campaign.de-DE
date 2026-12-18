@@ -28,12 +28,18 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8839c1717cb026a38987a745ffc080a79f344bce
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '3752'
-ht-degree: 87%
+source-wordcount: '3787'
+ht-degree: 86%
 ---
 # Druckregeln{#pressure-rules}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie eine Druckregel erstellen, Schwellenwerte und Gewichtungen definieren und den Zeitraum so festlegen, dass Sie eine Überforderung der Population in der Datenbank, auch als Marketing-Müdigkeit bezeichnet, vermeiden können.
+
+>[!ENDSHADEBOX]
 
 Durch die Implementierung des Werbedruck-Managements können Sie eine Überfrachtung der Datenbankpopulation vermeiden, die zur sogenannten Marketing-Müdigkeit führen würde. Zu diesem Zweck können Sie eine maximale Anzahl von Nachrichten pro Empfängerin bzw. Empfänger definieren. Außerdem können Sie zwischen Kampagnen Schlichtungsregeln implementieren, um die beste Nachricht an die ausgewählte Zielgruppe zu senden.
 
@@ -57,7 +63,7 @@ Andernfalls ist die Empfängerin bzw. der Empfänger **[!UICONTROL Ausgeschlosse
 
 ## Erstellen einer Druckregel {#create-a-pressure-rule}
 
-Um eine Schlichtung zwischen Adobe Campaign-Kampagnen einzurichten, müssen zunächst Kampagnentypologien erstellt und die damit verbundenen Typologieregeln definiert werden.**&#x200B;**
+Um eine Schlichtung zwischen Adobe Campaign-Kampagnen einzurichten, müssen zunächst Kampagnentypologien erstellt und die damit verbundenen Typologieregeln definiert werden.****
 
 >[!NOTE]
 >
@@ -67,17 +73,17 @@ Um eine Typologieregel vom Typ **[!UICONTROL Druck]** zu erstellen und zu konfig
 
 1. Klicken Sie in der Liste der Kampagnentypologieregeln auf das Symbol **[!UICONTROL Neu]** oberhalb der Liste.
 
-   ![Liste der Typologieregeln im Ordner Administration, wobei das Symbol Neu oberhalb der Liste hervorgehoben ist.](assets/campaign_opt_create_a_rule_01.png)
+   ![Liste der Typologieregeln im Administrationsordner mit hervorgehobenem Symbol „Neu“ oberhalb der Liste.](assets/campaign_opt_create_a_rule_01.png)
 
 1. Wählen Sie auf der Registerkarte **[!UICONTROL Allgemein]** der neuen Regel den Regeltyp **Druck** aus und geben Sie einen Namen sowie eine Beschreibung ein.
 
-   ![Neue Typologieregel, Registerkarte Allgemein, mit in der Liste Regeltyp ausgewähltem Druck.](assets/campaign_opt_create_a_rule_02.png)
+   ![Neue Typologieregel, Registerkarte „Allgemein“, mit ausgewähltem Druck in der Liste „Regeltyp“.](assets/campaign_opt_create_a_rule_02.png)
 
 1. Sie können die Ausführungsreihenfolge nach Bedarf ändern. Wenn mehrere Typologieregeln in Form eines Sets von **[!UICONTROL Typologien]** angewendet werden, werden die Regeln mit der niedrigeren Reihenfolge zuerst angewendet. [Weitere Informationen](apply-rules.md#execution-order).
 1. Definieren Sie im Bereich **[!UICONTROL Berechnungsparameter]** eine Frequenz, wenn Sie die Zielgruppenbestimmung über die nächste tägliche Neuschlichtung hinaus speichern möchten. [Weitere Informationen](apply-rules.md#adjust-calculation-frequency).
 1. Gehen Sie in den Tab **[!UICONTROL Druck]** und wählen Sie den Zeitraum im Kalender aus, während dessen die Regel angewandt werden soll.
 
-   ![Registerkarte „Druck“ mit dem Abschnitt „Gleitperiode“ und der Liste „Periodentyp“, die die Gruppierungsoptionen anzeigt.](assets/campaign_opt_create_a_rule_03.png)
+   ![Registerkarte „Druck“ mit dem Abschnitt „Gleitender Zeitraum“ und der Liste „Periodentyp“, die die Gruppierungsoptionen anzeigt.](assets/campaign_opt_create_a_rule_03.png)
 
    Die Regel wird auf Sendungen angewandt, deren Kontaktdatum im betroffenen Zeitraum liegt.
 
@@ -91,11 +97,11 @@ Um eine Typologieregel vom Typ **[!UICONTROL Druck]** zu erstellen und zu konfig
 
    Die Schwelle ist standardmäßig konstant. Die von der Regel erlaubte maximale Nachrichtenanzahl muss festgelegt werden.
 
-   ![Registerkarte „Druck“ mit einem auf „Konstant“ und einer Menge von 4,](assets/campaign_opt_create_a_rule_03b.png) festgelegten Schwellenwert
+   ![Registerkarte „Druck“ mit einem auf „Konstant“ gesetzten Schwellenwert und einer Menge von 4.](assets/campaign_opt_create_a_rule_03b.png)
 
    Um eine variable Schwelle anzugeben, wählen Sie den Wert **[!UICONTROL Empfängerabhängig]** im Feld **[!UICONTROL Schwellentyp]** und öffnen Sie den Ausdruckseditor über das rechts vom Feld gelegene Symbol.
 
-   ![Liste „Schwellenwerttyp“, die „Konstante“ anzeigt und vom Empfänger abhängt.](assets/campaign_opt_create_a_rule_04.png)
+   ![Liste des Schwellenwerttyps, die „Konstante“ anzeigt und vom Empfänger abhängt.](assets/campaign_opt_create_a_rule_04.png)
 
    Weitere Informationen hierzu finden Sie unter [Maximale Nachrichtenanzahl](#maximum-number-of-messages).
 
@@ -122,7 +128,7 @@ In jeder Druckregel wird eine Schwelle definiert, also eine maximale Nachrichten
 
 Schwellenwerte können entweder konstant sein oder durch eine Formel mit Variablen berechnet werden. Das bedeutet, dass unterschiedliche Profile in einem bestimmten Zeitraum unterschiedliche Schwellen aufweisen können oder Schwellen sogar innerhalb desselben Profils variieren können.
 
-![Bereich „Maximale Anzahl von Nachrichten“ auf der Registerkarte „Druck“, hervorgehoben, mit einem konstanten Schwellenwert von 1.](assets/campaign_opt_create_a_rule_threshold.png)
+![Bereich „Maximale Nachrichtenanzahl“ der Registerkarte „Druck“, hervorgehoben, mit einem konstanten Schwellenwert von 1.](assets/campaign_opt_create_a_rule_threshold.png)
 
 >[!CAUTION]
 >
@@ -156,7 +162,7 @@ Im folgenden Beispiel wird die Gewichtung von Musik-Newslettern abhängig von de
 1. Erstellen Sie ein neues Feld, um die für die Neigung der Empfangenden ermittelten Werte festzuhalten. Dieses Feld, hier **@Music**, kann mit Antworten auf Online-Erhebungen und -Umfragen, erfassten Trackingdaten etc. angereichert werden.
 1. Erstellen Sie eine Typologieregel, um die Nachrichtengewichtung auf diesem Feld basierend zu berechnen.
 
-   ![Wählen Sie ein Ausdrucksdialogfeld aus der Formel Gewicht aus, wobei das Feld Musik in den verfügbaren Feldern ausgewählt ist.](assets/campaign_opt_pressure_weight_sample.png)
+   ![Select hat ein Ausdrucksdialogfeld aus der Gewichtungsformel geöffnet, wobei das Feld „Musik“ in den verfügbaren Feldern ausgewählt wurde.](assets/campaign_opt_pressure_weight_sample.png)
 
 1. Wenden Sie diese Regel auf Nachrichten wie Newsletter, Sonderangebote etc. an. Die Gewichtung dieser Sendungen, also ihre Priorität, hängt folglich von den Neigungswerten des einzelnen Empfängers ab.
 
@@ -191,19 +197,19 @@ Wenn ein Zeitraum größer als 0 ist (z. B. 1), kann der Berechnungsschwellenwe
 
 In diesem Beispiel wird eine Druckregel erstellt, die die Kundenansprache auf drei Nachrichten über einen Zeitraum von 15 Tagen hinweg begrenzt, mit einer Gruppierung nach Kalendermonat.
 
-![Registerkarte „Druck“ mit einem Zeitraum von 15 Tagen, Gruppierung nach Kalendermonat und einem konstanten Schwellenwert von 3 Nachrichten.](assets/campaign_opt_pressure_period_sample_1a.png)
+![Registerkarte „Druck“ mit einem Zeitraum von 15 Tagen, einer Gruppierung nach Kalendermonat und einem konstanten Schwellenwert von 3 Nachrichten.](assets/campaign_opt_pressure_period_sample_1a.png)
 
 Nehmen wir an, es sind sechs Newsletter gleicher Gewichtung für die Daten 30.4., 3.5., 8.5., 12.5., 22.5. und 30.5. geplant.
 
-![Zwei Kalender vom November 2016; der zweite zeigt den 3., 8., 12., 22. und 30. Liefertermin.](assets/campaign_opt_pressure_period_sample_0.png)
+![Zwei Kalender für November 2016; der zweite zeigt das 3., 8., 12., 22. und 30. Lieferdatum.](assets/campaign_opt_pressure_period_sample_0.png)
 
 Die für den 12. und 30.5. geplanten Sendungen werden nicht verschickt: Die Sendung vom 12.5. würde die erlaubte Schwelle von drei Nachrichten in 15 Tagen überschreiten und die Sendung vom 30. würde die Schwelle der pro Monat erlaubten Nachrichten überschreiten.
 
-![Versandliste mit den Status „Ausstehend“, „Fehlgeschlagen“ und „In Bearbeitung“ sowie den Zählungen „Zielgruppe“ und „Zu versenden“.](assets/campaign_opt_pressure_period_sample_1.png)
+![Versandliste mit den Status „Ausstehend“, „Fehlgeschlagen“ und „In Bearbeitung“ sowie mit der Anzahl der Zielgruppen und zu versendenden Nachrichten.](assets/campaign_opt_pressure_period_sample_1.png)
 
 Alle Empfänger dieser Sendungen werden durch die Schlichtung während der Analysephase ausgeschlossen:
 
-![Ausschlusslogs eines Versands, in dem Empfänger mit dem Grund nach Schlichtung ausgeschlossen werden.](assets/campaign_opt_pressure_period_sample_2.png)
+![Ausschlusslogs eines Versands, in dem Empfänger nach Schlichtung mit dem Grund ausgeschlossen werden.](assets/campaign_opt_pressure_period_sample_2.png)
 
 Gruppiert man für die gleiche Regel die Sendungen pro Quartal, werden die Empfänger des **5. Newsletters** ebenfalls ausgeschlossen und der Newsletter wird nicht versendet.
 
@@ -223,7 +229,7 @@ Adobe Campaign stellt so für jeden Empfänger sicher, dass die Anzahl der zu se
 
 Bei Überschreiten der Schwelle werden die in der Kampagnentypologie bestimmten Schlichtungsregeln angewandt und die Empfänger werden durch die Schlichtung von Kampagnen mit geringerer Gewichtung ausgeschlossen.
 
-![Versandzusammenfassung mit 12 Zielgruppen- und 9 Versandlogs sowie Ausschlusslogs, die nach Schlichtung ausgeschlossen werden.](assets/campaign_opt_pressure_exclusion.png)
+![Versandzusammenfassung mit 12 Zielgruppen- und 9 Versandlogs sowie Ausschlusslogs, die nach der Schlichtung ausgeschlossen werden.](assets/campaign_opt_pressure_exclusion.png)
 
 >[!NOTE]
 >
@@ -244,21 +250,21 @@ Befolgen Sie die nachstehenden Schritte, um die Regel zu konfigurieren:
 
    Klicken Sie auf die Schaltfläche **[!UICONTROL Erweiterte Auswahl]**, um die Formel zu erstellen.
 
-   ![Wählen Sie ein Dialogfeld für einen Ausdruck aus dem Feld Formel aus, wobei das Feld Status ausgewählt ist.](assets/campaign_opt_pressure_sample_1_1.png)
+   ![Select Ein Ausdrucksdialogfeld wurde über das Formelfeld geöffnet, wobei das Statusfeld ausgewählt war.](assets/campaign_opt_pressure_sample_1_1.png)
 
 1. Wählen Sie die Option **[!UICONTROL Formel von einem Ausdruck ausgehend erstellen]** aus und klicken Sie auf **[!UICONTROL Weiter]**.
 
-   ![Schritt vom Typ Formel mit der Option Formel mithilfe eines Ausdrucks bearbeiten ausgewählt.](assets/campaign_opt_pressure_sample_1_2.png)
+   Schritt vom Typ ![Formel mit ausgewählter Option Formel mit Ausdruck bearbeiten.](assets/campaign_opt_pressure_sample_1_2.png)
 
 1. Wählen Sie in der Funktionsliste im Knoten **[!UICONTROL Sonstige]** mit einem Doppelklick die Funktion **Iif** aus.
 
    Wählen Sie anschließend den **Status** des Empfängers im Abschnitt **[!UICONTROL Verfügbare Felder]** aus.
 
-   ![Bearbeiten Sie das Dialogfeld „Ausdruck“ mit der Iif-Funktion aus „Sonstige“ und das Feld „Status“ in der Formel.](assets/campaign_opt_pressure_sample_1_3.png)
+   ![Bearbeiten Sie das Ausdrucksdialogfeld mit der Iif-Funktion aus „Sonstige“ und das Feld „Status“ in der Formel.](assets/campaign_opt_pressure_sample_1_3.png)
 
    Geben Sie die folgende Formel ein: **Iif(@status=0,2,4)**
 
-   ![Bearbeiten des Ausdrucksdialogfelds mit der abgeschlossenen Formel Iif(@status=0,2,4).](assets/campaign_opt_pressure_sample_1_4.png)
+   ![Ausdrucksdialogfeld mit der abgeschlossenen Formel Iif(@status=0,2,4) bearbeiten.](assets/campaign_opt_pressure_sample_1_4.png)
 
    Diese Formel ordnet einem Status gleich 0 den Wert 2 und jedem anderen Status den Wert 4 zu.
 
@@ -275,13 +281,13 @@ Verknüpfen Sie nun die eben erstellte Regel mit einer Typologie, um sie bei Sen
 1. Erstellen Sie eine Kampagnentypologie.
 1. Klicken Sie im Tab **[!UICONTROL Regeln]** auf die Schaltfläche **[!UICONTROL Hinzufügen]** und wählen Sie die zuvor erstellte Regel aus.
 
-   ![Registerkarte „Regeln“ einer neuen Typologie mit dem Dialogfeld „Regeln hinzufügen“, in dem die auszuwählenden Typologieregeln aufgelistet sind.](assets/campaign_opt_pressure_sample_1_6.png)
+   Registerkarte ![Regeln einer neuen Typologie mit dem Dialogfeld Regeln hinzufügen , in dem die auszuwählenden Typologieregeln aufgelistet sind.](assets/campaign_opt_pressure_sample_1_6.png)
 
 1. Speichern Sie die Typologie, um sie der Liste der bereits vorhandenen Typologien hinzuzufügen.
 
 Um diese Typologie in Ihren Sendungen verwenden zu können, wählen Sie sie wie nachfolgend beschrieben im Tab **[!UICONTROL Typologie]** der jeweiligen Versandeigenschaften aus:
 
-![Versandeigenschaften, Registerkarte Typologie, auf der die Drucktypologie Clients/Interessenten in der Typologieliste ausgewählt ist.](assets/campaign_opt_pressure_sample_1_7.png)
+![Versandeigenschaften, Registerkarte „Typologie“, auf der die Drucktypologie „Kunden/Interessenten“ in der Typologieliste ausgewählt ist.](assets/campaign_opt_pressure_sample_1_7.png)
 
 >[!NOTE]
 >
@@ -295,7 +301,7 @@ Bei der Versandanalyse werden Empfangende ausgeschlossen, wenn sie bereits eine 
 
 * den Versand öffnen und auf den Tab **[!UICONTROL Sendungen]** sowie den Untertab **[!UICONTROL Ausschlüsse]** klicken:
 
-  ![Registerkarte Versand, Unterregisterkarte Ausschlüsse mit Ausschlusslogs, die nach Schlichtung ausgeschlossen werden.](assets/campaign_opt_pressure_sample_1_9.png)
+  ![Registerkarte „Versand“, Unterregisterkarte „Ausschlüsse“, auf der die Ausschlusslogs nach der Schlichtung ausgeschlossen werden.](assets/campaign_opt_pressure_sample_1_9.png)
 
 * auf den Tab **[!UICONTROL Verfolgung]** und anschließend den Untertab **[!UICONTROL Ausschlussgründe]** klicken, um die Anzahl der Ausschlüsse und die angewandten Typologieregeln anzeigen zu lassen:
 
@@ -338,7 +344,7 @@ Konfigurieren Sie zuerst die Druckregel.
 1. Erstellen Sie eine Druckregel. [Weitere Informationen](#create-a-pressure-rule).
 1. Wählen Sie im Tab **[!UICONTROL Allgemein]** die Option **[!UICONTROL Zu Beginn der Personalisierung Regel erneut anwenden]** aus.
 
-   ![Registerkarte „Allgemein“ einer Druckregel, wobei die Option Regel zu Beginn der Personalisierung erneut anwenden ausgewählt ist.](assets/campaign_opt_pressure_example_5.png)
+   ![Registerkarte „Allgemein“ einer Druckregel, auf der die Option Regel zu Beginn der Personalisierung erneut anwenden ausgewählt ist.](assets/campaign_opt_pressure_example_5.png)
 
    Diese Option überschreibt den im Feld **[!UICONTROL Frequenz]** definierten Wert und wendet die Regel während der Personalisierung automatisch an. [Weitere Informationen](apply-rules.md#adjust-calculation-frequency).
 
@@ -353,7 +359,7 @@ Erstellen und konfigurieren Sie jetzt einen Workflow für jeden Versand, auf den
 1. Fügen Sie zum Workflow die Aktivität **[!UICONTROL E-Mail-Versand]** hinzu und öffnen Sie ihn. Weiterführende Informationen zur Verwendung dieser Aktivität finden Sie in [diesem Abschnitt](../workflow/delivery.md).
 1. Gehen Sie zum Tab **[!UICONTROL Validierungen]** der **[!UICONTROL Versandeigenschaften]** und deaktivieren Sie alle Validierungen.
 
-   ![Versandeigenschaften, Registerkarte Validierungen , wobei alle Validierungsoptionen und Versandbestätigungen gelöscht sind.](assets/campaign_opt_pressure_example_2.png)
+   ![Versandeigenschaften, Registerkarte „Validierungen“, auf der alle Validierungsoptionen und Versandbestätigungen gelöscht sind.](assets/campaign_opt_pressure_example_2.png)
 
 1. Wählen Sie in der Registerkarte **[!UICONTROL Typologie]** der **[!UICONTROL Versandeigenschaften]** die Kampagnentypologie aus, auf die die Regel angewendet werden soll. Definieren Sie eine Versandgewichtung.
 
@@ -363,7 +369,7 @@ Erstellen und konfigurieren Sie jetzt einen Workflow für jeden Versand, auf den
 1. Legen Sie das Extraktionsdatum mit 10 Minuten fest (aktuelles Datum + 10 Minuten).
 1. Legen Sie das Kontaktdatum mit dem nächsten Tag fest (aktueller Tag + 1 Tag).
 
-   ![Planungsdialog mit Extraktion festgelegt auf aktuelles Datum + 10 Minuten und Kontaktdatum auf aktuelles Datum + 1 Tag.](assets/campaign_opt_pressure_example_4.png)
+   ![Dialogfeld „Planung“ mit Extraktion auf aktuelles Datum + 10 Minuten und Kontaktdatum auf aktuelles Datum + 1 Tag eingestellt.](assets/campaign_opt_pressure_example_4.png)
 
    Damit die Ausschlüsse für die Druckregel erfolgreich implementiert werden können, legen Sie das Extraktionszeitpunkt vor dem Kontaktzeitpunkt sowie vor der erneuten Durchführung der nächtlichen Schlichtung fest. [Weitere Informationen](#exclusion-after-arbitration).
 

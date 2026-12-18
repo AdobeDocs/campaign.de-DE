@@ -30,12 +30,18 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 765af3342eb29f27dafa12f72634f5d91361bed5
+source-git-commit: 73929647a4f71cc04911cd08fdd221a406fc2781
 workflow-type: tm+mt
-source-wordcount: '1061'
-ht-degree: 67%
+source-wordcount: '1097'
+ht-degree: 65%
 ---
 # Arbeiten mit Campaign und Adobe Experience Manager {#ac-aem}
+
+>[!BEGINSHADEBOX]
+
+**Auf dieser Seite:** Erfahren Sie, wie Sie Adobe Experience Manager as a Cloud Service verbinden, E-Mail-Inhalte importieren und Assets importieren, damit Sie den Inhalt Ihrer E-Mail-Sendungen direkt in Adobe Experience Manager verwalten können.
+
+>[!ENDSHADEBOX]
 
 Die Integration von Adobe Campaign und Adobe Experience Manager ermöglicht es Ihnen, den Inhalt von E-Mail-Sendungen sowie von Formularen direkt in Adobe Experience Manager zu verwalten.
 
@@ -85,17 +91,17 @@ Mit dieser Integration kann beispielsweise ein Newsletter in Adobe Experience Ma
 
 1. Wenn Ihre E-Mail fertig ist, navigieren Sie zum Menü **[!UICONTROL Seiteninformationen]** und klicken Sie auf **[!UICONTROL Workflow starten]**.
 
-   ![Newsletter-Seiteneditor mit hervorgehobenem Menü „Seiteninformationen“ und hervorgehobenem Punkt „Workflow starten“](assets/aem_authoring_4.png)
+   ![Newsletter-Seiteneditor mit hervorgehobenem Menü „Seiteninformationen“, das „Öffnen“ und „Workflow starten“ enthält](assets/aem_authoring_4.png)
 
 1. Wählen Sie in der ersten Dropdown-Liste als Workflow-Modell **[!UICONTROL Adobe Campaign genehmigen]** aus und klicken Sie auf **[!UICONTROL Workflow starten]**.
 
-   ![Das Dialogfeld „Workflow starten“ mit der Option „Für Adobe Campaign genehmigen“ als Workflow-Modell](assets/aem_authoring_5.png)
+   ![Workflow-Dialogfeld starten, bei dem „Für Adobe Campaign genehmigen“ als Workflow-Modell ausgewählt ist](assets/aem_authoring_5.png)
 
 1. Oben auf Ihrer Seite erscheint ein Haftungsausschluss mit folgendem Inhalt: `This page is subject to the workflow Approve for Adobe Campaign`. Klicken Sie neben dem Haftungsausschluss auf **[!UICONTROL Fertig]**, um die Überprüfung zu bestätigen, und klicken Sie dann auf **[!UICONTROL Ok]**.
 
 1. Klicken Sie erneut auf **[!UICONTROL Fertig]** und wählen Sie danach **[!UICONTROL Newsletter-Genehmigung]** in der Dropdown-Liste **[!UICONTROL Nächster Schritt]**.
 
-   ![Das Dialogfeld „Arbeitselement abschließen“ mit der in der Liste Nächster Schritt ausgewählten Newsletter-Genehmigung und der Schaltfläche „OK“](assets/aem_authoring_6.png)
+   ![Dialogfeld „Arbeitselement abschließen“ mit ausgewählter Newsletter-Genehmigung in der Liste Nächster Schritt und Schaltfläche „OK“](assets/aem_authoring_6.png)
 
 Ihr Newsletter ist jetzt fertig und in Adobe Campaign synchronisiert.
 
@@ -117,7 +123,7 @@ Ihr Newsletter ist jetzt fertig und in Adobe Campaign synchronisiert.
 
 1. Wählen Sie den zuvor in [!DNL Adobe Experience Manager] erstellten Versand aus und bestätigen Sie durch Klicken auf **[!UICONTROL OK]**.
 
-   ![Mit AEM-Inhalt synchronisieren Dialogfeld mit der Liste genehmigter AEM-E-Mails mit ausgewählter Newsletter-Zeile](assets/aem_authoring_11.png)
+   ![Mit AEM-Inhaltsdialogfeld synchronisieren, in dem die genehmigten AEM-E-Mails mit der ausgewählten Newsletter-Zeile aufgelistet sind](assets/aem_authoring_11.png)
 
 1. Stellen Sie sicher, dass Sie immer dann auf die Schaltfläche **[!UICONTROL Inhalt aktualisieren]** klicken, wenn Änderungen an Ihrem AEM-Versand vorgenommen werden.
 
@@ -135,7 +141,7 @@ Sie können Assets auch direkt aus Ihrer [!DNL Adobe Experience Manager Assets L
 
 1. Navigieren Sie zu Ihrer [!DNL Adobe Experience Manager]-Autoreninstanz und klicken Sie oben links auf der Seite auf „Adobe Experience“. Wählen Sie im Menü **[!UICONTROL Assets]** `>` **[!UICONTROL Dateien]**.
 
-   ![AEM Assets-Navigationsmenü mit hervorgehobener Option „Dateien“](assets/aem_assets_1.png)
+   ![AEM Assets-Navigationsmenü mit hervorgehobener Dateioption](assets/aem_assets_1.png)
 
 1. Klicken Sie auf **Erstellen** und dann auf **Dateien**, um das Asset in Ihre **Adobe Experience Manager Assets-Bibliothek** zu importieren. Weitere Informationen hierzu finden Sie in der [Dokumentation zu Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager-65/content/assets/managing/manage-assets.html?lang=de#uploading-assets){target="_blank"}.
 
@@ -149,7 +155,7 @@ Ihr Asset wurde jetzt in Ihre **Adobe Experience Manager Assets-Bibliothek** hoc
 
 1. Um einen neuen Versand zu erstellen, gehen Sie in Adobe Campaign zur Registerkarte **Kampagnen**, klicken Sie auf **Sendungen** und anschließend oberhalb der Liste der vorhandenen Sendungen auf die Schaltfläche **Erstellen**.
 
-   ![Liste der Sendungen in Campaign auf der Registerkarte Kampagnen mit hervorgehobener Schaltfläche „Erstellen“](assets/aem_assets_3.png)
+   ![Liste der Kampagnensendungen auf der Registerkarte „Kampagnen“ mit hervorgehobener Schaltfläche „Erstellen“](assets/aem_assets_3.png)
 
 1. Wählen Sie eine **Versandvorlage** aus und benennen Sie Ihren Versand.
 
@@ -159,14 +165,14 @@ Ihr Asset wurde jetzt in Ihre **Adobe Experience Manager Assets-Bibliothek** hoc
 
    Wählen Sie Ihr **AEM-Konto** und aktivieren Sie die Option **[!UICONTROL obige AEM-Instanz als freigegebene Asset-Bibliothek verwenden]**.
 
-   ![Registerkarte „Erweitert“ der Versandeigenschaften mit AEM-Kontosatz und aktivierter Option „Freigegebene Asset-Bibliothek“](assets/aem_authoring_9.png)
+   ![Registerkarte „Erweitert“ der Versandeigenschaften, auf der das AEM-Konto und die Option „Freigegebene Asset-Bibliothek“ aktiviert sind](assets/aem_authoring_9.png)
 
 1. Navigieren Sie über das **Bild**-Symbol zum Menü **[!UICONTROL Ein freigegebenes Asset auswählen]**.
 
-   ![Bildmenü des Campaign-E-Mail-Editors mit hervorgehobener Option „Freigegebenes Asset auswählen“](assets/aem_assets_4.png)
+   ![Bildmenü des Kampagnen-E-Mail-Editors mit hervorgehobenem Select-Asset für freigegebene Assets](assets/aem_assets_4.png)
 
 1. Wählen Sie im Auswahlfenster ein Bild aus Ihrer **Adobe Experience Manager Assets-Bibliothek** und klicken Sie auf **Auswählen**.
 
-   ![Wählen Sie ein Fenster mit freigegebenen Assets, in dem AEM Assets-Bibliotheksdateien mit der Option „jogging-newsletter.jpg“ aufgelistet werden](assets/aem_assets_5.png)
+   ![Fenster für freigegebene Select-Assets mit AEM Assets-Bibliotheksdateien und ausgewähltem jogging-newsletter.jpg](assets/aem_assets_5.png)
 
 Ihr Asset wird jetzt in Ihren E-Mail-Versand hochgeladen. Jetzt können Sie die Zielgruppe festlegen, den Versand bestätigen und mit dem Senden fortfahren.
